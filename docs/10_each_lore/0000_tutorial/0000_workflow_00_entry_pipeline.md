@@ -792,7 +792,9 @@ Public execution remains one input:
 python -m src.orchestration.entry_pipeline <Entry_ID>
 ```
 
-Run from the standalone repository root. Runtime prerequisites are:
+Run from the standalone repository root. With uv, use
+`uv run --with jsonschema python -m src.orchestration.entry_pipeline <Entry_ID>`.
+Runtime prerequisites are:
 
 - Codex CLI installed on the execution host.
 - Codex CLI authenticated with **ChatGPT login**, verified by
