@@ -126,7 +126,7 @@ def imported_artifact_relation(
     if old_blob is None or (target_blob_sha is not None and target_blob_sha != old_blob):
         return "missing"
 
-    cutover = evidence["import_commit"]
+    cutover = artifact.get("import_commit", evidence["import_commit"])
     relation = compare_commits(cutover, current.commit_sha, repo=repo)
     if relation not in {"exact", "left_ancestor"}:
         return "missing"

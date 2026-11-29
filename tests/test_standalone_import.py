@@ -1,16 +1,21 @@
 import subprocess
 from types import SimpleNamespace
 
+import pytest
+
 from src.status_management import git_state
 from src.status_management.reconcile import reconcile
 from src.status_management.sync_controlplane import _relations
 
 
-def test_imported_artifact_applicability(tmp_path, monkeypatch):
+@pytest.mark.parametrize("followup_import", [False, True])
+def test_imported_artifact_applicability(tmp_path, monkeypatch, followup_import):
     def git(*args):
         return subprocess.check_output(["git", "-C", str(tmp_path), *args], text=True).strip()
 
     git("init", "-q")
+    git("-c", "user.name=Test", "-c", "user.email=test@example.com", "commit", "-qm", "root", "--allow-empty")
+    root = git("rev-parse", "HEAD")
     path = tmp_path / "canonical.json"
     path.write_text("imported\n")
     git("add", path.name)
@@ -29,8 +34,9 @@ def test_imported_artifact_applicability(tmp_path, monkeypatch):
     updated = git("rev-parse", "HEAD")
     old_current, old_stale, stale_blob = "1" * 40, "2" * 40, "3" * 40
     monkeypatch.setattr(git_state, "_standalone_import", lambda: {
-        "import_commit": imported,
+        "import_commit": root if followup_import else imported,
         "artifacts": {path.name: {
+            **({"import_commit": imported} if followup_import else {}),
             "old_current": old_current,
             "blob": blob,
             "stale": {old_stale: stale_blob},
