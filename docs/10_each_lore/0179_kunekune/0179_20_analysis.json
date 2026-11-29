@@ -4,7 +4,7 @@
   "macro_category": "ネット怪談",
   "entry_type": "物語・伝説",
   "version_scope": {
-    "description": "現在直接内容を確認できる最も早い安定した共有核として、2001年後代再録の『分からないほうがいい』型をprimary Scopeとする。遠方の白い人物のくねくねした異常動作、兄が対象を見た後に何であるか分かったように語ること、後に兄が知的障害になったと伝えられることを含む。2000年3月5日の先行記録は後代解説が指示する原ページ未固定の候補であり、確定起源としては用いない。2003年の意図的混成・増補型は、発動条件、終端、回避規則等を追加変更するlater variantとしてScope外に置く。",
+    "description": "現在直接内容を確認できる最も早い安定した共有核として、2001年後代再録の『分からないほうがいい』型をprimary Scopeとする。投稿者→弟→弟の友人A君というFOAF伝聞と『本当の話／実体験だそう』という提示、家の中から窓越しに遠方の白い人物を観察する場面、そのくねくねした異常動作、兄が対象を見た後に何であるか分かったように語ること、後に兄が知的障害になったと伝えられることを含む。この提示はA君の体験の独立確認ではない。2000年3月5日の先行記録は後代解説が指示する原ページ未固定の候補であり、確定起源としては用いない。2003年の意図的混成・増補型は、屋外・双眼鏡による詳細視認、発動条件、終端、回避規則等を追加変更するlater variantとしてScope外に置く。",
     "included_variants": [
       "VAR-001"
     ],
@@ -14,7 +14,8 @@
     "content_refs": [
       "CNT-001",
       "CNT-002",
-      "CNT-003"
+      "CNT-003",
+      "CNT-013"
     ],
     "notes": "2001年原ページは未固定で、2000年候補も後代解説のみで原ページ未固定。2003年型は投稿者自身が先行怪談との混成を明示し、双眼鏡、祖父の警告、兄の模倣的終端、家族処置、語り手の終端視認を追加するため、primary Scopeへ遡及させない。"
   },
@@ -42,19 +43,17 @@
       "dimension_id": "D02",
       "status": "I",
       "primary": {
-        "code_id": "D02.WEB.FORUM",
+        "code_id": "D02.WEB.WEBSITE",
         "parent_id": "D02.WEB"
       },
       "secondary": [],
-      "rationale": "2001年レス212は後代Web再録から確認するため、媒体写像は可能だがDirectとはしない。",
-      "manifestation": "初期確認形は匿名Web掲示板の怪談投稿である。",
+      "rationale": "後代解説は、2000年3月5日の怪談投稿サイト掲載を2001年の2ちゃんねる再掲より早い原型記録として整理する。原ページは未固定のため、最古確認媒体はwebsiteとIで扱う。",
+      "manifestation": "現在確認できる最古の記録は、2000年に怪談投稿サイトへ掲載されたとされる『分からないほうがいい』である。",
       "content_refs": [
-        "CNT-001",
-        "CNT-002"
+        "CNT-012"
       ],
       "evidence_refs": [
-        "EVD-001",
-        "EVD-002"
+        "EVD-010"
       ],
       "taxonomy_gap": {
         "present": false
@@ -67,16 +66,23 @@
         "code_id": "D03.WEB.FORUM",
         "parent_id": "D03.WEB"
       },
-      "secondary": [],
-      "rationale": "primary Scopeの2001年型は後代再録で確認する匿名掲示板投稿である。再録記事は現在のEvidence取得経路であり、このScope内で受容者へ流通した別媒体としては数えない。",
-      "manifestation": "primary Scopeでは匿名Web掲示板投稿として流通する。",
+      "secondary": [
+        {
+          "code_id": "D03.ORL.FAMILY_ORAL",
+          "parent_id": "D03.ORL"
+        }
+      ],
+      "rationale": "primary Scopeの2001年型は後代再録で確認する匿名掲示板投稿であり、Scope成立に構造的に不可欠なためPrimaryとする。投稿者→弟→A君という明示された伝聞経路は、別個の家族内FOAF流通としてSecondaryとする。再録記事は現在のEvidence取得経路であり、このScope内で受容者へ流通した別媒体としては数えない。",
+      "manifestation": "primary Scopeでは匿名Web掲示板投稿として流通し、投稿者が弟から聞いた話として提示される家族内の伝聞経路も併存する。",
       "content_refs": [
         "CNT-001",
-        "CNT-002"
+        "CNT-002",
+        "CNT-013"
       ],
       "evidence_refs": [
         "EVD-001",
-        "EVD-002"
+        "EVD-002",
+        "EVD-011"
       ],
       "taxonomy_gap": {
         "present": false
@@ -84,18 +90,24 @@
     },
     {
       "dimension_id": "D04",
-      "status": "U",
-      "primary": null,
+      "status": "I",
+      "primary": {
+        "code_id": "D04.VAR.ACCRETION",
+        "parent_id": "D04.VAR"
+      },
       "secondary": [],
-      "rationale": "primary Scopeの2001年型だけでは、時間を通じた変容パターンを確定できない。2003年の混成・増補型はContent上のlater variantとして保持するが、Scope外の構造をD04の値として取り込まない。",
-      "manifestation": "primary Scope内で確認できるのは一つの後代再録形であり、変容型は未確定である。",
+      "rationale": "2003年型は投稿者が先行話と自身の体験を混ぜたと明示し、秋田・田園・双眼鏡・祖父・名称等を増補する。さらにSRC-003は2003年以降に黒い個体、水辺、目撃談、正体説等が追加・発展したと整理する。個別の後続派生の初出・安定性は未固定だが、2001年型から2003年混成・増補型への要素蓄積はContentで直接追跡できるため、D04をIのACCRETIONとする。",
+      "manifestation": "2001年の『分からないほうがいい』型へ、2003年に先行話との混成を通じて舞台・観察手段・警告・名称等が加わり、その後も設定・解釈の追加が報告される。",
       "content_refs": [
-        "CNT-001",
-        "CNT-002"
+        "CNT-004",
+        "CNT-008",
+        "CNT-014"
       ],
       "evidence_refs": [
-        "EVD-001",
-        "EVD-002"
+        "EVD-003",
+        "EVD-006",
+        "EVD-007",
+        "EVD-013"
       ],
       "taxonomy_gap": {
         "present": false
@@ -112,12 +124,10 @@
       "rationale": "primary Scopeの2001年型は、語り手が弟から聞いた話として、弟の友人A君の体験をさらに伝える形式で提示される。後代再録経由のためI。",
       "manifestation": "直接の体験者ではない語り手から、近接した人物連鎖を通じて伝えられるFOAF形式である。",
       "content_refs": [
-        "CNT-001",
-        "CNT-002"
+        "CNT-013"
       ],
       "evidence_refs": [
-        "EVD-001",
-        "EVD-002"
+        "EVD-011"
       ],
       "taxonomy_gap": {
         "present": false
@@ -133,12 +143,10 @@
       "rationale": "primary Scopeの2001年型は、語り手が弟から聞いた『本当の話』であり、弟は友人A君の実体験だとする。したがって、Scopeが要求する本当らしさは近接伝聞である。後代再録経由のためI。",
       "manifestation": "A君の実体験という主張を、弟を介する近接伝聞として提示する。",
       "content_refs": [
-        "CNT-001",
-        "CNT-002"
+        "CNT-013"
       ],
       "evidence_refs": [
-        "EVD-001",
-        "EVD-002"
+        "EVD-011"
       ],
       "taxonomy_gap": {
         "present": false
@@ -178,19 +186,15 @@
         "code_id": "D08.DEX.DIRECT_EVENT",
         "parent_id": "D08.DEX"
       },
-      "secondary": [
-        {
-          "code_id": "D08.DEX.PERCEPTUAL_ANOMALY",
-          "parent_id": "D08.DEX"
-        }
-      ],
-      "rationale": "人物が白い存在を直接視認することが問題化の入口だが、Contentは保存記録・後代再録から確認するためI。",
-      "manifestation": "遠方の異常な対象を目撃するところから謎が始まる。",
+      "secondary": [],
+      "rationale": "人物が家の中から窓越しに遠方の白い存在を直接視認することが問題化の入口だが、Contentは保存記録・後代再録から確認するためI。",
+      "manifestation": "家の中から窓越しに遠方の異常な対象を目撃するところから謎が始まる。",
       "content_refs": [
         "CNT-001"
       ],
       "evidence_refs": [
-        "EVD-001"
+        "EVD-001",
+        "EVD-012"
       ],
       "taxonomy_gap": {
         "present": false
@@ -203,12 +207,7 @@
         "code_id": "D09.UNK.FORBIDDEN_INQUIRY",
         "parent_id": "D09.UNK"
       },
-      "secondary": [
-        {
-          "code_id": "D09.UNK.DELIBERATE_NONRESOLUTION",
-          "parent_id": "D09.UNK"
-        }
-      ],
+      "secondary": [],
       "rationale": "兄は何であるか分かったように見えた後、『分からないほうがいい』と答える。正体を開示せず、知ることを避けるべきものとして残す操作がprimary Scopeで確認できる。",
       "manifestation": "対象を説明して解消せず、『分からないほうがよい』とすることで、知識化を禁じられた謎として保持する。",
       "content_refs": [
@@ -224,16 +223,22 @@
     },
     {
       "dimension_id": "D10",
-      "status": "U",
-      "primary": null,
+      "status": "I",
+      "primary": {
+        "code_id": "D10.PHN.ANOMALOUS_EXPERIENCE",
+        "parent_id": "D10.PHN"
+      },
       "secondary": [],
-      "rationale": "白い存在の正体は確定されず、妖怪・霊等へ固定できない。",
-      "manifestation": "作用主体は『正体不明の白い何か』のまま残る。",
+      "rationale": "primary Scopeでは、正体不明の白い人物様存在の異常な運動を視認し、兄が何であるかを理解したように語った後に認知的異変が伝えられる。妖怪・霊・物理過程などの原因主体や超自然性は確定されないが、原因主体を固定しない異常体験としては明示されるため、現象・体験系ChildをIで選ぶ。",
+      "manifestation": "窓越しに視認される正体不明の異常な存在・運動と、その理解らしき認知後の異変が、主体種別を閉じない異常体験として構成される。",
       "content_refs": [
+        "CNT-001",
+        "CNT-002",
         "CNT-003"
       ],
       "evidence_refs": [
         "EVD-001",
+        "EVD-012",
         "EVD-002"
       ],
       "taxonomy_gap": {
@@ -253,12 +258,15 @@
           "parent_id": "D11.SEN"
         }
       ],
-      "rationale": "兄は対象を見た後に何であるか分かったようにされ、後に知的障害になったと伝えられる。理解と視認は物語内で危害に先行するが、詳細視認の程度、理解内容、因果は未確定なのでIに留める。",
-      "manifestation": "視認に続く理解らしき認知状態が、兄の後の異変に先行する条件として置かれる。",
+      "rationale": "A君と兄は白い対象を視認するが、兄だけが何であるか分かったように振る舞い、『分からないほうがいい』と応答した後に知的障害になったと伝えられる。したがって、物語内で害と選別的に連結される中心的接触条件は理解・認識への移行である。視覚的曝露は両者に共通する物理的接触として独立にSecondaryへ置く。理解内容、理解と後続異変の現実因果、詳細視認の程度は確定しないためIとする。",
+      "manifestation": "A君と兄は家の中から窓越しに白い対象を視認するが、兄だけが理解したように転じて非開示の発話をし、その後に異変が伝えられる。理解が異変を現実に発動したとは確定しない。",
       "content_refs": [
+        "CNT-001",
         "CNT-002"
       ],
       "evidence_refs": [
+        "EVD-001",
+        "EVD-012",
         "EVD-002"
       ],
       "taxonomy_gap": {
@@ -269,19 +277,17 @@
       "dimension_id": "D12",
       "status": "I",
       "primary": {
-        "code_id": "D12.OTH.SPECIFIC_OTHER",
+        "code_id": "D12.OTH.VICTIM_TARGET",
         "parent_id": "D12.OTH"
       },
       "secondary": [],
-      "rationale": "primary Scopeで明示的な異変を受けるのは兄だけである。",
-      "manifestation": "対象を見て理解したように語る兄が、後に伝えられる知的障害の直接の受け手となる。",
+      "rationale": "D13の主作用である認知的危害を直接受けるのは、primary Scopeでは兄である。",
+      "manifestation": "対象を見て理解したように語る兄が、認知的危害として後に伝えられる知的障害を直接受ける。",
       "content_refs": [
-        "CNT-002",
-        "CNT-001"
+        "CNT-002"
       ],
       "evidence_refs": [
-        "EVD-002",
-        "EVD-001"
+        "EVD-002"
       ],
       "taxonomy_gap": {
         "present": false
@@ -447,12 +453,12 @@
     },
     {
       "dimension_id": "D21",
-      "status": "D",
+      "status": "I",
       "primary": {
         "code_id": "D21.A0"
       },
       "secondary": [],
-      "rationale": "primary Scopeは『母の田舎』とするだけで、実在の地域名・地点・制度・事件に接続しない。後代型の秋田はScope外である。",
+      "rationale": "primary Scopeは『母の田舎』とするだけで、実在の地域名・地点・制度・事件に接続しない。後代型の秋田はScope外である。この判断はSRC-001の後代再録に依拠するためIとする。",
       "manifestation": "怪異の場は匿名の田舎としてのみ語られ、特定可能な現実アンカーを持たない。",
       "content_refs": [
         "CNT-001"
@@ -465,5 +471,5 @@
       }
     }
   ],
-  "analysis_notes": "primary Version Scopeを、現在直接内容を確認できる最も早い安定した共有核である2001年『分からないほうがいい』型へ限定した。2000年3月5日候補は後代解説のみが示す原ページ未固定の記録であり、確定起源としてコードしない。2003年の意図的混成・増補型はlater variantとしてScope外に置いた。その結果、2003年専用の一人称回想、双眼鏡による詳細視認、祖父の回避警告、兄の同一性喪失的終端、家族処置、語り手の終端視認、秋田をD05/D06/D09/D11-D17/D20/D21のprimary値へ遡及させない。D20は情報保持者の支持不足のためUとする。"
+  "analysis_notes": "primary Version Scopeを、現在直接内容を確認できる最も早い安定した共有核である2001年『分からないほうがいい』型へ限定した。このScopeでは、A君と兄が家の中から窓越しに白い人物を観察する。2000年3月5日候補は後代解説のみが示す原ページ未固定の記録であり、確定起源としてコードしない。2003年の意図的混成・増補型はlater variantとしてScope外に置くため、2003年専用の一人称回想、屋外・双眼鏡による詳細視認、祖父の回避警告、兄の同一性喪失的終端、家族処置、語り手の終端視認、秋田をD05/D06/D09/D11-D17/D20/D21のprimary値へ遡及させない。ただしD04は生成・変容パターンを問うため、2001年型から2003年混成・増補型への要素蓄積と、後続設定増殖の限定付き報告をD04.VAR.ACCRETIONとして扱う。D10は原因主体を固定しない異常体験としてD10.PHN.ANOMALOUS_EXPERIENCEをIとする。D11は兄だけに後続異変と選別的に連結される理解・認識への移行をPrimary、両者に共通する視覚的曝露をSecondaryとするが、理解と異変の現実因果は確定しない。D20は情報保持者の支持不足のためUとする。"
 }
