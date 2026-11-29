@@ -53,11 +53,20 @@ Notion checkpoint は保持する。再調査で canonical が更新された場
 | `0356` | 再レビュー待、Seq 3 | `REVIEW_READY`、3件 stale | `NOOP` |
 | `0002` | 未 | `NEW` | `NOOP` |
 
+これらの snapshot に対し connector 用の `reconcile_payload()` で明示イベントを
+試した。 `0001` と `0356` の Review 開始では3成果物が `レビュー中`、
+`0081` の分析修正開始と `0002` の初回調査開始では該当成果物が `調査中`
+となる差分を確認した。いずれも Status の差分のみで、書き込みは実行していない。
+
 既存27 Entry の read-only 照合では24件が `NOOP`、3件が停止した。
 
 - `0179` と `0198` は各3行の `post-commitSHA` が旧
   `origin/workflow/0179` と `origin/workflow/0198` の後続版を参照する。
   旧履歴内の祖先関係を確認し、6件すべての blob が移行済み版と異なることを確認した。
+  `0179` は移行済み Seq 5 と旧作業ブランチ Seq 13、
+  `0198` は移行済み Seq 4 と旧作業ブランチ Seq 7 に分かれている。
+  旧作業ブランチの最新 Review は各3点とも Pass で、6件の Notion checkpoint と
+  対象 commit SHA が一致する。
   `unsafe_controlplane_sha_relation:*:missing` で停止し、更新計画は空だった。
   後続版を引き継ぐ場合は該当する旧ブランチの canonical と Review の差分を調べ、
   移行対象を個別に確定した上で、既存行の状態・Seq・SHA の退避、更新直前の照合、
