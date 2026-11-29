@@ -98,6 +98,7 @@ Workflow 20を開始してよいのは次のいずれかの場合だけとする
   - Workflow 90が `PASS / UPDATED` の場合、00 / 10 / 20のReview対象行がすべて `Status=レビュー中` であることを確認する。
 - 初回Reviewでは通常 `レビュー待 -> レビュー中`、修正後re-reviewでは `再レビュー待 -> レビュー中` となる。
 - 同一Review cycleは00 / 10 / 20の完全な3点セットであるため、修正されなかったartifactが直前Review `Pass` により `完了` のままでも、current版と直前Review targetがexact一致する場合は `完了 -> レビュー中` を許容する。
+- この遷移用の直前 Review 照合には [Workflow 90 §5.3](0000_workflow_90_sync_controlplane.md#53-step-2-sha-relation取得) を使う。新しい cycle の freeze には現行 Git の commit SHA / blob SHA を使う。
 - semantic Review中はprepareで得たcycle snapshotを保持し、対象版を後から読み替えない。
 - Review中にcanonical artifactが更新された場合はtarget freeze違反であり、Workflow 90の `artifact_changed_during_review` 等によりfail-stopする。
 

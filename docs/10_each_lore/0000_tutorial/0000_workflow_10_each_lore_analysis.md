@@ -221,6 +221,7 @@ Workflow 00経由の場合、Workflow 00のstate classification / finalization�
 - Review返却後、最初に通常のWorkflow 90同期を実行する。この同期では `research_started` を渡さない。
 - stale Review、control plane更新漏れ、Review対象より新しいCoder成果物、divergenceが検出された場合は修正を開始しない。
 - current artifact / control plane post-SHA / latest non-Pass Review targetがexact一致し、適用可能なFindingを持つ修正対象artifactを確定する。
+- 独立移行前の checkpoint / Review target を照合するときは [Workflow 90 §5.3](0000_workflow_90_sync_controlplane.md#53-step-2-sha-relation取得) の対象版判定を使う。対象版一致が確認できた Finding は現行リポジトリ上の同じ canonical 成果物へ適用する。
 - **対象artifactを実際に調査・編集し始める直前**に、Workflow 90へ `research_started: [Artifact...]` を明示して再同期する。
   - optional external adapterを使用する場合は、対象artifactごとに `--research-started <Artifact>` を付けて `python -m src.status_management.sync_controlplane <Entry_ID>` を実行する。
   - Workflow 00経由ですでに同一eventが反映済みでも、重複eventはidempotentなので `PASS` / NOOPを許容する。
