@@ -2,6 +2,8 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+from functools import lru_cache
+import json
 from pathlib import Path
 import subprocess
 
@@ -91,3 +93,46 @@ def compare_commits(left_sha: str | None, right_sha: str | None, *, repo: Path |
     if _run(repo, "merge-base", "--is-ancestor", right_sha, left_sha, check=False).returncode == 0:
         return "right_ancestor"
     return "diverged"
+
+
+@lru_cache(maxsize=1)
+def _standalone_import() -> dict:
+    path = Path(__file__).with_name("standalone_import.json")
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def imported_artifact_relation(
+    old_sha: str,
+    current: GitArtifactState,
+    *,
+    repo: Path,
+    target_blob_sha: str | None = None,
+) -> str:
+    """Check applicability of a recorded old checkpoint to this artifact only.
+
+    The return value describes artifact versions across the cutover. It makes
+    no assertion of SHA equality or cross-repository Git ancestry.
+    """
+    if not current.commit_sha or not current.blob_sha:
+        return "missing"
+    path = current.path.resolve().relative_to(repo.resolve()).as_posix()
+    evidence = _standalone_import()
+    artifact = evidence["artifacts"].get(path)
+    if artifact is None:
+        return "missing"
+
+    old_was_current = old_sha == artifact["old_current"]
+    old_blob = artifact["blob"] if old_was_current else artifact.get("stale", {}).get(old_sha)
+    if old_blob is None or (target_blob_sha is not None and target_blob_sha != old_blob):
+        return "missing"
+
+    cutover = evidence["import_commit"]
+    relation = compare_commits(cutover, current.commit_sha, repo=repo)
+    if relation not in {"exact", "left_ancestor"}:
+        return "missing"
+    imported_blob = _run(repo, "rev-parse", "--verify", f"{cutover}:{path}", check=False)
+    if imported_blob.returncode or imported_blob.stdout.strip() != artifact["blob"]:
+        return "missing"
+    if relation == "exact" and current.blob_sha != artifact["blob"]:
+        return "missing"
+    return "exact" if old_was_current and relation == "exact" else "left_ancestor"

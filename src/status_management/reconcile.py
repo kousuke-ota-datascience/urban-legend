@@ -319,7 +319,6 @@ def reconcile(
                     pass
                 else:
                     changes["最新レビュー版"] = review.review_seq
-                    changes["post-SHA"] = git.commit_sha
                     if cp.status == "調査中" and review.verdict != "Pass":
                         # During post-Review research, the triggering non-Pass
                         # Review remains the latest fact until a new Review cycle.
