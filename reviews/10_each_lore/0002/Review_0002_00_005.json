@@ -1,0 +1,80 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "1979年の名称用例と、1983年刊に遡る三要素の採録は区別できる。後年の読者向け提示には、2022年8月より前に同じ三要素を備える日付付き資料があり、D02の比較に必要な記録が欠けている。",
+      "status": "FINDING"
+    },
+    "evidence_integrity": {
+      "notes": "確認した引用と要約では、短い発話を含む要約の扱い、掲載日と更新日の区別、原頁の未閲覧表示が妥当。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "和賀は廣田の再引用、石橋町は日文研の要約を経由する。大島自身の調査と、松谷らに依拠した歴史整理の由来は記録され、松本らの報告は二症例の診療記録と考察を区別している。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "早期採録、後年の再提示、地域異伝の発動・作用・終端・対処、受容記録を照合した。2022年より前の提示資料と、登録済みの青森テレビ記事にある対処・別の出現場所・取材で確認した認知範囲が欠ける。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "採録の再引用、採録カード、書誌、調査論文、症例原著、再話の公開元を用途に応じて区別している。公開元は各再話の発信を確認する典拠になる。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "和賀の位置・名指し・応答、石橋町のノック・誘い・応答・出現、2022年の開扉後の引き込み、2023年の無応答時の分岐を公開資料で照合した。登録済み記述への支持と、同じ資料からの抽出漏れは別に判定した。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "起源、採録以前の伝達、同頁の山形二カードの関係、日文研の神奈川表記の出典対応、臨床所見への寄与は未確定としている。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0002",
+  "findings": [
+    {
+      "category": "earliest_attestation",
+      "evidence_refs": [
+        "EVD-052",
+        "EVD-053"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "先行資料の掲載日、媒体種別、三要素、独自の追加展開を来歴Evidenceに記録し、採録・公開再話・実際の伝達の証拠を照合してD02の適格性と順位を再判定する。",
+      "impact": "現行基準でも2022年を最早の読者向け提示とする順位が崩れ、ウェブサイトをD02の媒体として直接確定する根拠が弱まる。1983年刊の早期採録の位置づけは維持できる。",
+      "notes": "参照IDは比較対象の凍結資料を指す。先行資料は未登録であり、その記事から和賀・石橋町への系譜や全国到達は確定しない。",
+      "rationale": "Meyerの2010年10月27日付ブログは三階の三番目で名指しし、少女の肯定の声が返る型を再話する。Drugaの2013年刊論文本文にも三番目、名指し、肯定の返事がそろう。2018年3月1日付の日本語ブログも、三番目で三回ノックして名を含めて遊びに誘うと肯定の声が返ると再提示する。いずれも凍結版D02が桐原醸造に適用した三要素の基準を満たす。[Meyerの2010年記事](https://matthewmeyer.net/blog/2010/10/27/a-yokai-a-day-hanako-san-or-hanako-of-the-toilet/) [Drugaの2013年論文](https://wittprojects.net/ojs/index.php/wueasj/article/view/562) [2018年の日本語記事](https://tyz-yokai.blog.jp/archives/1069892119.html)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-020",
+        "SRC-021"
+      ],
+      "summary": "2022年8月より前に三要素をそろえて公開した資料が比較から落ちている。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-053"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "便所の撃退法、プールの関連談、取材対象と認知を別々のEvidenceに記録する。撃退法がどの分岐に適用されるか、各児童が具体的にどの型を知っていたかは記事の明示範囲に留める。",
+      "impact": "2023年の比較形で何によって対処できると語られたか、便所以外でどのような作用が語られたか、どの集団で認知が確認されたかを下流で再構成できない。",
+      "notes": "取材対象者の認知は記事公開前の受容に関する記録であり、記事の読者数や全国分布は別途確認を要する。",
+      "rationale": "SRC-021の同じ花子さん節は、満点のテスト、赤と青の物、ドリル帳を示すという撃退法を挙げる。学校のプールの特定レーンで足を引かれて溺れさせられる別の語りも掲載する。記事1頁は青森市内の小学校数校で怖い話を好む児童約20人を取材したと説明し、3頁は取材児童全員が花子さんを知っていたと報告する。EVD-053は便所の応答と無応答時の分岐までを収録している。[取材概要](https://newsdig.tbs.co.jp/articles/-/639205?display=1) [花子さんの記述](https://newsdig.tbs.co.jp/articles/atv/639205?page=3)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-021"
+      ],
+      "summary": "青森テレビの比較異伝にある対処と、記事が記録する受容の範囲が抽出されていない。"
+    }
+  ],
+  "review_notes": "Research suggestion — 1983年和賀と1999年久野の採録原頁、1990年・1992年児童書の該当箇所、毎日新聞連載第14回の紙面を照合する。原採録・原誌面が閲覧できない箇所は、確認できた書誌・再引用・要約の範囲で評価した。",
+  "review_seq": 5,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0002_toire_no_hanako_san/0002_00_sources.json",
+    "blob_sha": "fa7485ec7deeca344956e00854bf41a80b46681c",
+    "commit_sha": "411a80213ea4a5bb2974085e93b3cee25ba64925",
+    "reviewed_at": "2026-12-05T17:48:32Z"
+  },
+  "verdict": "Moderate"
+}
