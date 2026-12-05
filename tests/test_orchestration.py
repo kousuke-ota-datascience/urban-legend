@@ -1,14 +1,20 @@
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
+import subprocess
+import sys
 from types import SimpleNamespace
 
 import pytest
+from jsonschema import Draft202012Validator
 
 from src.orchestration import codex_cli
 from src.orchestration.codex_cli import RuntimeResult, RuntimeSession
 from src.orchestration import entry_pipeline as pipeline
+from src.orchestration.review_output import omit_optional_nulls, review_response_schema
+from src.reviewing.review_writer import RESERVED_FIELDS, SCHEMAS, SEMANTIC_GATE_CATEGORIES
 
 
 def _git_snapshot(*, commit: str = "c1", blob: str = "b1"):
@@ -349,6 +355,19 @@ def test_review_retry_after_writer_value_error_uses_fresh_reviewer(monkeypatch):
     assert len(set(runtime.reviewer_threads)) == 2
 
 
+def test_saved_review_is_not_retried_after_commit_failure(monkeypatch):
+    _stub_review_cycle_dependencies(monkeypatch, write_review_cycle=_successful_write)
+
+    def fail(_written):
+        raise ValueError("commit failed after saving")
+
+    monkeypatch.setattr(pipeline, "_commit_review_cycle", fail)
+    runtime = _RetryRuntime(['{"reviews":{"00":{},"10":{},"20":{}}}'])
+    with pytest.raises(ValueError, match="commit failed after saving"):
+        pipeline._run_review_cycle("0001", runtime)
+    assert len(runtime.reviewer_threads) == 1
+
+
 def test_review_cycle_limit_blocks_after_five(monkeypatch):
     classification = pipeline.EntryClassification(
         "0001",
@@ -485,6 +504,8 @@ def test_codex_reviewer_is_fresh_read_only_and_isolated(monkeypatch):
     def invoke(args, prompt, *, cwd):
         calls.append((list(args), prompt, cwd))
         assert (cwd / ".git").exists()
+        schema = json.loads(Path(args[args.index("--output-schema") + 1]).read_text())
+        assert set(schema["properties"]["reviews"]["required"]) == {"00", "10", "20"}
         return "thread-review", '{"reviews":{"00":{},"10":{},"20":{}}}'
 
     monkeypatch.setattr(runtime, "_invoke", invoke)
@@ -492,7 +513,7 @@ def test_codex_reviewer_is_fresh_read_only_and_isolated(monkeypatch):
     session = runtime.create_reviewer_session("0001", 4)
     result = runtime.run_reviewer(
         session,
-        {"entry_id": "0001", "review_seq": 4},
+        {"entry_id": "0001", "review_seq": 4, "schemas": _review_schemas()},
         "review this frozen cycle",
     )
 
@@ -511,6 +532,56 @@ def test_codex_reviewer_is_fresh_read_only_and_isolated(monkeypatch):
     assert "resume" not in args
     assert cwd != codex_cli.ARTICLE_ROOT
     assert "Creator conversation" in prompt
+
+    monkeypatch.setattr(runtime, "_invoke", lambda *_args, **_kwargs: ("thread-invalid", '{"reviews":'))
+    invalid = runtime.create_reviewer_session("0001", 4)
+    with pytest.raises(codex_cli.CodexCLIExecutionError, match="emitted invalid JSON"):
+        runtime.run_reviewer(invalid, {"schemas": _review_schemas()}, "review this frozen cycle")
+
+
+def _review_schemas():
+    return {p.name: json.loads(p.read_text()) for p in codex_cli.SCHEMA_ROOT.glob("review*.json")}
+
+
+def test_structured_review_preserves_canonical_review_bodies():
+    schema = review_response_schema(_review_schemas())
+    validator = Draft202012Validator(schema)
+    validator.check_schema(schema)
+    reviews = {}
+    for artifact in SCHEMAS:
+        path = codex_cli.ARTICLE_ROOT / f"reviews/10_each_lore/0179/Review_0179_{artifact}_013.json"
+        reviews[artifact] = {k: v for k, v in json.loads(path.read_text()).items() if k not in RESERVED_FIELDS}
+
+    def fill_optionals(value, shape):
+        if "anyOf" in shape:
+            return fill_optionals(value, shape["anyOf"][0]) if value is not None else None
+        if shape["type"] == "object":
+            return {name: fill_optionals(value[name], child) if name in value else None
+                    for name, child in shape["properties"].items()}
+        if shape["type"] == "array":
+            return [fill_optionals(item, shape["items"]) for item in value]
+        return value
+
+    body = {"reviews": reviews}
+    wire_body = fill_optionals(body, schema)
+    validator.validate(wire_body)
+    assert omit_optional_nulls(wire_body, schema) == body
+    gate, _ = SEMANTIC_GATE_CATEGORIES["00"]
+    wire_body["reviews"]["00"]["checks"][gate] = None
+    assert not validator.is_valid(wire_body)
+    assert omit_optional_nulls(wire_body, schema)["reviews"]["00"]["checks"][gate] is None
+
+
+def test_codex_exec_timeout_stops_the_process(monkeypatch, tmp_path):
+    monkeypatch.setattr(codex_cli.shutil, "which", lambda _binary: sys.executable)
+    runtime = codex_cli.CodexCLIRuntime(timeout_seconds=1)
+    pidfile = tmp_path / "pid"
+    code = "import os, time, pathlib; pathlib.Path('pid').write_text(str(os.getpid())); time.sleep(20)"
+    with pytest.raises(codex_cli.CodexCLITimeoutError, match="timed out after 1s"):
+        runtime._invoke([sys.executable, "-c", code], "", cwd=tmp_path)
+    if os.name == "posix":
+        with pytest.raises(ProcessLookupError):
+            os.kill(int(pidfile.read_text()), 0)
 
 
 def test_codex_runtime_rejects_non_chatgpt_login(monkeypatch):
