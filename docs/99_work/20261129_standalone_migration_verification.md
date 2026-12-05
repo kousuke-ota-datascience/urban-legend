@@ -173,3 +173,10 @@ Seq 9 の3回の Reviewer セッションログから、同一の凍結入力3�
 3行が `レビュー中` となり、元の Creator と別セッションで Reviewer を起動した。
 今回の隔離実行は1 Review cycle に限定し、CLI 呼び出しに20分の上限を付けた。
 移管ブランチの Workflow 定義と本番の判定条件をそのまま使用した。
+
+新規 Reviewer `01a24567-2cbe-7582-9f1c-efb1e29c3780` の Review 3件を
+`f76bd14dce8f8cffc77a937b780999d790ef3321` に保存した。復元候補での Seq 1 は
+00 / 10 / 20 の順に Moderate / Minor / Moderate。隔離 control plane は
+3行とも `要修正 / Seq 1` となり、Review target と commit / blob が一致した。
+決定論的 validation は PASS、再同期は更新0件。Workflow 00 は隔離実行の1 cycle
+上限に達して `BLOCKED / MAX_REVIEW_CYCLES` で終了した。AC-04 は未達。
