@@ -1,0 +1,64 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "1983年は三要素を確認できる採録の刊行年。1979年の名称用例、1948年頃の遡及的な関連談、1977年の整理上の事例年、成立年代を区別している。読者向けWeb再提示の先後に関する欠落はF001に記録した。",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "再引用・採録要約・書誌・問診・著者の解釈を辿れる。宇都宮の放水回数はカード表記の解釈として明示されている。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "和賀は廣田の再引用、石橋町は採録本文のカード要約。大島論文は自身の調査と先行採録の整理を用途別に明示し、症例報告は診療者自身の報告として扱う。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "共有型の条件・応答・終端と、比較異伝の識別、刊行・再提示、受容に関わる証拠を監査した。2025年以前の日付付き公開記事で位置・名指し・肯定応答が揃う提示があり、D02の候補比較に必要な証拠が欠けている。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "和賀の再引用、1983年3月刊の書誌、石橋町カードの要約を照合した。大島論文の聞き取りと松本らの症例1も公開資料で確認した。和賀・石橋町の採録原頁は未照合。[よみタイ](https://yomitai.jp/special/yoshidahirota-01/) [CiNii Books](https://ci.nii.ac.jp/ncid/BN09256869) [日文研](https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/simsearch.cgi?ID=0970079) [大島論文](https://www.ko-sho.org/download/k_043/SFNRJ_K_043_12.pdf) [松本らの症例報告](https://repository.kulib.kyoto-u.ac.jp/dspace/bitstream/2433/116009/1/43_593.pdf#page=1)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "和賀の返事の方向、石橋町でのノックと誘い、返事と出現、1987年投稿の不成功、症例1の問診はそれぞれ引用・要約・症例記述の範囲に沿う。1987年投稿の具体的な試行手順は留保されている。[対談第2頁](https://yomitai.jp/special/yoshidahirota-01/2/)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "初期伝達、原頁、出所同定、同頁の山形二カードの関係、臨床上の因果と介入別の効果を留保している。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0002",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-036",
+        "EVD-051"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "公開日と本文を位置・名指し・返事・追加手順・追加帰結に分けて採録し、D02で用いる再提示の同一性基準を明示する。元の採録年代や全国到達を示す証拠とは区別する。",
+      "impact": "共有核を含む再提示に同じ選定基準を適用すると、比較できる日付が2025年より前に遡る。個別の手順と帰結も記録すれば、共有核の再提示と和賀・石橋町の個別採録の再録を見分けられる。",
+      "notes": "参照IDは比較対象の凍結証拠。外部記事は本文のリンクで特定した。",
+      "rationale": "青森テレビの2023年8月5日付記事は、個室前での周回・ノック・花子さんへの誘いを繰り返し、三番目の個室から肯定の声が返る手順を本文に掲載する。桐原醸造の2022年8月号にも、順にノックして名を呼び、三番目から肯定の声が返る再話がある。後者には開扉後の引き込みが加わる。両資料は、EVD-051を日付付きの三要素の再提示として優先する比較に直接関係する。[青森テレビ](https://newsdig.tbs.co.jp/articles/atv/639205?page=3) [桐原醸造新聞](https://kirihara-shoyu.com/newspaper/august_2022/)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-002",
+        "SRC-015"
+      ],
+      "summary": "2025年以前の、三要素が揃う日付付きWeb再提示が未収録。"
+    }
+  ],
+  "review_notes": "Research suggestion — 岩手県教育委員会の1983年採録原頁と久野1999年の原文を照合し、事例の前後、採集情報、伝達に関する記述を確認する。日文研第14回の新聞掲載と書籍収録本文も照合候補とする。",
+  "review_seq": 4,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0002_toire_no_hanako_san/0002_00_sources.json",
+    "blob_sha": "b44b3e48adb8ec7e7f9b70a9740e2c24ced6d315",
+    "commit_sha": "546e41fd19b994453135ae1a2df7a2592a5434b4",
+    "reviewed_at": "2026-12-05T17:38:32Z"
+  },
+  "verdict": "Moderate"
+}
