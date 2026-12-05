@@ -796,7 +796,7 @@ Run from the standalone repository root. With uv, use
 `uv run --with jsonschema python -m src.orchestration.entry_pipeline <Entry_ID>`.
 Runtime prerequisites are:
 
-- Codex CLI installed on the execution host.
+- Codex CLI with `codex exec --output-schema` support installed on the execution host.
 - Codex CLI authenticated with **ChatGPT login**, verified by
   `codex login status` returning `Logged in using ChatGPT`.
 - Python with `jsonschema` installed. Use the same Python environment for Creator commands.
@@ -820,6 +820,15 @@ Creator and Reviewer isolation is enforced at runtime:
   use `codex exec ... resume <thread_id>` so Creator context is preserved.
 - Every Workflow 20 cycle launches a **fresh** `codex exec` Reviewer process;
   Reviewer threads are never resumed.
+- The Reviewer receives a structured JSON response schema derived from the
+  current Review schemas. Save-time validation stays with `review_writer.py`.
+  Invalid JSON from the structured CLI call stops the run as an execution error.
+  Save-time validation failures before a Review is saved allow up to three
+  attempts on the same freeze. Commit, push, and synchronization failures stop
+  the pipeline after the save.
+- Creator and Reviewer CLI calls have a default timeout of 1,200 seconds per
+  call, configurable via `WORKFLOW_CODEX_TIMEOUT_SECONDS` as a positive integer.
+  A timeout stops the run and reports `CodexCLITimeoutError`.
 - Reviewer input is rebuilt from a whitelist containing Entry_ID, Workflow 20,
   the freeze-bound canonical target, schemas, taxonomy/coding rules, and
   external Evidence.
