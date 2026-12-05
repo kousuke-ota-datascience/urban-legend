@@ -297,6 +297,7 @@ def _creator_prompt(entry_id: str, classification: EntryClassification) -> str:
 Applicable current Review Finding bundle:
 {json.dumps(findings, ensure_ascii=False, sort_keys=True)}
 
+Address the Findings. Treat research suggestions in review_notes as optional follow-up.
 Determine the highest-upstream semantic root cause yourself. Do not use fixed
 artifact mapping from Review severity/artifact. Re-evaluate all invalidated
 downstream artifacts. Immediately before actual work on each artifact, emit the
@@ -482,26 +483,28 @@ def _run_review_cycle(
         try:
             reviews = _parse_reviewer_output(output.output)
             written = write_review_cycle(entry_id, cycle=cycle, reviews=reviews)
-            commit_sha = _commit_review_cycle(written)
-            after = sync_controlplane(entry_id)
-            if after.get("result") not in {"PASS", "UPDATED"} or not after.get("verified"):
-                raise RuntimeError(
-                    "post-Review Workflow 90 failed: "
-                    + json.dumps(after, ensure_ascii=False, sort_keys=True)
-                )
-            return {
-                "review_seq": prepared.review_seq,
-                "review_session_id": reviewer.session_id,
-                "review_commit_sha": commit_sha,
-                "verdicts": written["verdicts"],
-            }
         except (json.JSONDecodeError, ValueError) as exc:
             last_error = exc
             prompt = (
-                "Your previous response failed deterministic Review save validation. "
+                "A previous attempt failed deterministic Review save validation. "
                 f"Attempt {attempt}: {exc}. Correct the JSON against the supplied "
                 "Workflow 20 and schemas. Return the full 00/10/20 JSON bundle only."
             )
+            continue
+
+        commit_sha = _commit_review_cycle(written)
+        after = sync_controlplane(entry_id)
+        if after.get("result") not in {"PASS", "UPDATED"} or not after.get("verified"):
+            raise RuntimeError(
+                "post-Review Workflow 90 failed: "
+                + json.dumps(after, ensure_ascii=False, sort_keys=True)
+            )
+        return {
+            "review_seq": prepared.review_seq,
+            "review_session_id": reviewer.session_id,
+            "review_commit_sha": commit_sha,
+            "verdicts": written["verdicts"],
+        }
 
     raise RuntimeError(f"Reviewer response did not validate: {last_error}")
 

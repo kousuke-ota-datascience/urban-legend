@@ -301,6 +301,13 @@ D07〜D10を中心とするsense-making Reviewでは、参照文書の責務を�
 
 # 8. FindingとVerdict
 
+## 8.0. 今回の審査対象と追加調査
+
+- 審査対象は凍結された3成果物、そこで扱う Version Scope と比較異伝、および判定に必要な典拠とする。外部資料の探索は、主張の裏付けを検証する場合や、必須判定を左右しうる欠落・反証を確かめる場合に絞る。
+- 合格を止める欠陥は Finding とし、どの必須判定に影響するか、対象箇所と根拠、修正しない場合の具体的な影響を示す。たとえば、採録された異伝の発動条件を取り違えた場合は、伝承の再構成に影響するため Finding とする。
+- 既存主張の妥当性や必要な再構成・分析の結論に影響しない追加資料、周辺の比較事例、調査の候補は `review_notes` に「追加調査提案」として記録する。提案だけで check を `FINDING` にしたり、Verdict を変えたりしない。
+- 凍結版の主張を覆す根拠や必須判定に必要な欠落が確認できた場合は、未登録の典拠から判明した場合も Finding とする。史料上確定できないことは、適切な留保とともに記録されていれば、その不確実性だけで Finding としない。
+
 ## 8.1. Finding
 
 - Findingは対象artifactのReview Schemaに従う。
@@ -324,6 +331,7 @@ ReviewerはFindingの意味論的内容を記述し、独自ルールでVerdict�
 
 - Review開始時はSection 3に従って `review_writer prepare` 後に `review_started: [00, 10, 20]` を発行し、Review対象3artifactを `レビュー中` へ遷移させる。
 - 00 / 10 / 20のsemantic Reviewが完了したら、prepareで得た `cycle` と3 artifactのsemantic bodyを1つのJSON bundleとして `python -m src.reviewing.review_writer write <Entry_ID>` のstdinへ渡す。
+- Codex CLI 実行では `--output-schema` を使い、現行 Review Schema 由来の JSON 構造を指定する。出力上の省略可能な `null` は保存前に省略へ戻す。意味論の gate、参照、最終 Schema の検証は writer が行う。
 - writerは保存直前に、Entry validation PASS、次Seq、対象commit/blob、working tree一致を再確認する。prepare後にartifact更新または別Review cycleの追加があれば保存せずERRORとする。
 - writerは3 artifactを同一 `Review_Seq` で一括validationし、3ファイルすべてが有効な場合だけappend-onlyで保存する。
 - 保存後、当該3 Review JSONだけを1つのReview cycle commitとしてcommit / pushする。

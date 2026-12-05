@@ -16,11 +16,13 @@ import json
 import os
 from pathlib import Path
 import shutil
+import signal
 import subprocess
 import tempfile
 from typing import Any, Mapping, Protocol
 from uuid import uuid4
 
+from src.orchestration.review_output import omit_optional_nulls, review_response_schema
 from src.status_management.git_state import repository_root
 
 ARTICLE_ROOT = Path(__file__).resolve().parents[2]
@@ -30,6 +32,8 @@ WORKFLOW_20 = TUTORIAL_ROOT / "0000_workflow_20_review.md"
 SCHEMA_ROOT = TUTORIAL_ROOT / "schemas"
 TAXONOMY = ARTICLE_ROOT / "docs/00_research_overview/taxonomy_catalog.json"
 CODING_RULES = ARTICLE_ROOT / "docs/00_research_overview/30_urban_legend_analysis_coding_rules.md"
+DEFAULT_CODEX_TIMEOUT_SECONDS = 1200
+LOGIN_TIMEOUT_SECONDS = 30
 
 
 class CodexCLIUnavailable(RuntimeError):
@@ -42,6 +46,10 @@ class CodexCLIAuthError(RuntimeError):
 
 class CodexCLIExecutionError(RuntimeError):
     """Raised when codex exec fails or emits malformed output."""
+
+
+class CodexCLITimeoutError(CodexCLIExecutionError):
+    """Raised when a Codex CLI operation reaches its time limit."""
 
 
 @dataclass
@@ -198,6 +206,7 @@ class CodexCLIRuntime:
         *,
         binary: str | None = None,
         model: str | None = None,
+        timeout_seconds: int | None = None,
     ) -> None:
         configured = binary or os.environ.get("WORKFLOW_CODEX_BIN") or "codex"
         resolved = shutil.which(configured)
@@ -208,18 +217,33 @@ class CodexCLIRuntime:
             )
         self.binary = resolved
         self.model = model or os.environ.get("WORKFLOW_CODEX_MODEL")
+        value = timeout_seconds if timeout_seconds is not None else os.environ.get(
+            "WORKFLOW_CODEX_TIMEOUT_SECONDS", DEFAULT_CODEX_TIMEOUT_SECONDS,
+        )
+        try:
+            self.timeout_seconds = int(str(value))
+            if self.timeout_seconds <= 0:
+                raise ValueError
+        except ValueError as exc:
+            raise CodexCLIExecutionError(
+                "WORKFLOW_CODEX_TIMEOUT_SECONDS must be a positive integer"
+            ) from exc
         self._auth_checked = False
 
     def _ensure_chatgpt_login(self) -> None:
         if self._auth_checked:
             return
-        proc = subprocess.run(
-            [self.binary, "login", "status"],
-            text=True,
-            stdout=subprocess.PIPE,
-            stderr=subprocess.PIPE,
-            check=False,
-        )
+        try:
+            proc = subprocess.run(
+                [self.binary, "login", "status"],
+                text=True,
+                stdout=subprocess.PIPE,
+                stderr=subprocess.PIPE,
+                check=False,
+                timeout=LOGIN_TIMEOUT_SECONDS,
+            )
+        except subprocess.TimeoutExpired as exc:
+            raise CodexCLITimeoutError(f"codex login status timed out after {LOGIN_TIMEOUT_SECONDS}s") from exc
         status = "\n".join(x for x in (proc.stdout.strip(), proc.stderr.strip()) if x)
         if proc.returncode != 0 or "Logged in using ChatGPT" not in status:
             raise CodexCLIAuthError(
@@ -236,10 +260,6 @@ class CodexCLIRuntime:
         sandbox_mode: str,
         approval_policy: str | None = None,
     ) -> list[str]:
-        # Keep the subprocess interface deliberately small for compatibility
-        # across Codex CLI releases. The installed CLI already guarantees
-        # --json and -c/--config; runtime policy is expressed via documented
-        # config keys instead of newer convenience flags.
         args = [
             self.binary,
             "exec",
@@ -264,21 +284,33 @@ class CodexCLIRuntime:
         *,
         cwd: Path,
     ) -> tuple[str, str]:
-        proc = subprocess.run(
+        new_session = os.name == "posix"
+        with subprocess.Popen(
             [*args, "-"],
             cwd=cwd,
-            input=prompt,
             text=True,
+            stdin=subprocess.PIPE,
             stdout=subprocess.PIPE,
             stderr=subprocess.PIPE,
-            check=False,
-        )
+            start_new_session=new_session,
+        ) as proc:
+            try:
+                stdout, stderr = proc.communicate(prompt, timeout=self.timeout_seconds)
+            except subprocess.TimeoutExpired as exc:
+                try:
+                    if new_session:
+                        os.killpg(proc.pid, signal.SIGKILL)
+                    else:
+                        proc.kill()
+                except ProcessLookupError:
+                    pass
+                raise CodexCLITimeoutError(f"codex exec timed out after {self.timeout_seconds}s") from exc
         if proc.returncode != 0:
-            detail = proc.stderr.strip() or proc.stdout.strip()
+            detail = stderr.strip() or stdout.strip()
             raise CodexCLIExecutionError(
                 f"codex exec failed with exit code {proc.returncode}: {detail}"
             )
-        return _parse_codex_jsonl(proc.stdout)
+        return _parse_codex_jsonl(stdout)
 
     def create_creator_session(self, entry_id: str) -> RuntimeSession:
         self._ensure_chatgpt_login()
@@ -356,6 +388,8 @@ Isolation contract:
 - Do not execute local shell commands or inspect paths outside the supplied context.
 - Do not read the repository working tree and do not modify canonical artifacts.
 - Reconstruct the Review independently from the frozen target.
+- For each Finding, identify the affected required judgment, its evidence, and the material impact.
+- Record additional research suggestions in review_notes as `Research suggestion`. They do not change checks or Verdict.
 
 Return one JSON object only:
 {{"reviews":{{"00":{{...}},"10":{{...}},"20":{{...}}}}}}
@@ -363,6 +397,7 @@ Return one JSON object only:
 Each body must satisfy the supplied Review schemas and Workflow 20 semantics.
 Do not include writer-managed fields: schema_version, entry_id, artifact,
 review_seq, target, verdict. The deterministic review_writer derives/verifies them.
+Use null for unused optional response fields. Required checks need their actual outcomes.
 
 Whitelist context:
 {json.dumps(context, ensure_ascii=False, sort_keys=True)}
@@ -375,8 +410,12 @@ Task:
             sandbox_mode="read-only",
             approval_policy="never",
         )
+        schema = review_response_schema(context["schemas"])
         with tempfile.TemporaryDirectory(prefix="workflow00-review-") as tmp:
             review_cwd = Path(tmp)
+            schema_path = review_cwd / "review-response.schema.json"
+            schema_path.write_text(json.dumps(schema, ensure_ascii=False), encoding="utf-8")
+            args += ["--output-schema", str(schema_path)]
             # Older Codex CLI versions require execution from a Git repository.
             # An empty temporary repository keeps Reviewer process context
             # separate from the production working tree without relying on
@@ -396,4 +435,10 @@ Task:
                 )
             thread_id, output = self._invoke(args, reviewer_prompt, cwd=review_cwd)
         session.thread_id = thread_id
-        return RuntimeResult(output)
+        try:
+            body = json.loads(output)
+        except json.JSONDecodeError as exc:
+            raise CodexCLIExecutionError(
+                f"codex --output-schema emitted invalid JSON at line {exc.lineno}, column {exc.colno}"
+            ) from exc
+        return RuntimeResult(json.dumps(omit_optional_nulls(body, schema), ensure_ascii=False))
