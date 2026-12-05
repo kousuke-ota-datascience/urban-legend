@@ -1,0 +1,62 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "確認範囲で三番目・名指し・肯定応答がそろう最早の刊行記述は、再引用で確認した1983年3月刊の和賀の採録。1948年頃の黒沢尻回想、1977年とされる事例、1979年刊の名称用例はそれぞれ別の事実を示し、成立時期は未確定である。[1983年版の書誌](https://ci.nii.ac.jp/ncid/BN09256869) [大島論文](https://www.ko-sho.org/download/k_043/SFNRJ_K_043_12.pdf)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "伝承上の発話を短く残した要約、調査対象者の回想、論文著者の解釈は区別できる。宇都宮の放水回数にはカード表記を文脈で読んだことが明記されている。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "和賀は原採録からの部分再引用、久野らの事例は採録のカード要約として扱う。大島論文は著者自身の調査と既刊資料の整理を注記で区別している。松本らの症例報告は診療者による記録である。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "共有型と比較異伝の条件・作用・終端、早期の刊行と事例年、媒体と受容の記録を監査した。大島論文の後年の調査から、描画で確認された髪型と、出現場所が便所の外にも及ぶことがEvidenceに反映されていない。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "和賀の再引用と刊行書誌、石橋町・山形・横浜などの日文研カード、中山の現行Web解説、大島論文、症例報告、講談社の紹介を公開資料で照合した。採録本文、採録要約、書誌、後年の解釈でそれぞれ確認できる範囲は区別されている。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "照合した記述は、和賀の右から三番目での声の返事、石橋町のノック・誘い・返事・出現、山形と横浜の比較異伝を支持する。中山のWeb本文が紹介する栃木の返事は、カードで確認できる返事の文言や出現と区別されている。[廣田・吉田の対談](https://yomitai.jp/special/yoshidahirota-01/) [石橋町カード](https://www.nichibun.ac.jp/YoukaiCard/0970079.html) [日文研「異界の杜」](https://www.nichibun.ac.jp/YoukaiDB/ikai/report.html#e014)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "原頁の未確認、二つの山形カードの一連性、神奈川表記と参照カードの対応、試行した版と手順、臨床経過の因果の限界を保持している。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0002",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-009",
+        "EVD-021"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "描画で確認された髪型を作品での描写と区別して記録し、便所の外にも及ぶ出現場所を大島の調査上の観察として記録する。",
+      "impact": "後年の作品像と受け手が想像した像の一致点、および便所内の位置差を越える舞台の変異をEvidenceから復元できない。いずれも和賀・石橋町の共有型の要素を追加する根拠にはならない。",
+      "rationale": "大島論文p.151は、2014年度卒業生が想像した姿に白いシャツと赤いスカートに加え、おかっぱ頭の共通点があったと報告する。同頁では、語られる出現場所が便所にとどまらないこともあったと記す。EVD-009ではおかっぱ頭が作品比較にしか現れず、EVD-021では出現場所の差が学校・集団ごとの違いまでにとどまる。[大島論文 p.151](https://www.ko-sho.org/download/k_043/SFNRJ_K_043_12.pdf#page=6)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-007"
+      ],
+      "summary": "後年の受容資料から、想像された姿と出現場所の具体的な差が落ちている。"
+    }
+  ],
+  "review_notes": "1979年報告書の公開PDFは確認できたが、今回のWeb取得では該当頁を独立に再判読できなかった。名称用例の存在は廣田の報告とも照合した。Research suggestion — 1983年和賀の原頁、久野1999年の該当頁、常光1990年版のpp.63–66、髙橋1990年のp.31を照合する。吉田が挙げる1985年の学年誌の号と本文、日文研第14回の新聞掲載日も調査候補とする。[1979年報告書](https://foundation.tokyu.co.jp/wp-content/uploads/2024/10/G006.pdf) [1985年の学年誌に関する吉田の記述](https://diamond.jp/articles/-/348840?page=6)",
+  "review_seq": 2,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0002_toire_no_hanako_san/0002_00_sources.json",
+    "blob_sha": "06ac612781f878fe9bca520e319ad934b5201f55",
+    "commit_sha": "67d3b7c34fda846182974cfbf651308f1739a303",
+    "reviewed_at": "2026-12-05T17:21:03Z"
+  },
+  "verdict": "Minor"
+}
