@@ -6,7 +6,7 @@ import json
 import sys
 from collections.abc import Iterable
 
-from .git_state import compare_commits, load_entry_git_state
+from .git_state import compare_commits, imported_artifact_relation, load_entry_git_state
 from .notion_controlplane import apply_mutations, load_entry_state
 from .reconcile import reconcile
 from .review_state import load_entry_review_state
@@ -20,10 +20,21 @@ def _relations(cp, git, reviews) -> dict[tuple[str, str], str]:
             continue
         c = cp.artifacts.get(artifact)
         if c and c.post_sha:
-            facts[("cp_post", artifact)] = compare_commits(c.post_sha, g.commit_sha, repo=git.repository_root)
+            relation = compare_commits(c.post_sha, g.commit_sha, repo=git.repository_root)
+            if relation == "missing":
+                relation = imported_artifact_relation(c.post_sha, g, repo=git.repository_root)
+            facts[("cp_post", artifact)] = relation
         r = reviews.latest.get(artifact)
         if r:
-            facts[("review_target", artifact)] = compare_commits(r.target_commit_sha, g.commit_sha, repo=git.repository_root)
+            relation = compare_commits(r.target_commit_sha, g.commit_sha, repo=git.repository_root)
+            if relation == "missing":
+                relation = imported_artifact_relation(
+                    r.target_commit_sha,
+                    g,
+                    repo=git.repository_root,
+                    target_blob_sha=r.target_blob_sha,
+                )
+            facts[("review_target", artifact)] = relation
     return facts
 
 

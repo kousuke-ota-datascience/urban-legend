@@ -179,6 +179,24 @@ relationの意味はSection 6に従う。
 
 LLMがcommit時刻や見た目の順序からancestryを推測してはならない。
 
+独立移行前の SHA が新リポジトリに存在せず `missing` となった場合は、
+`src.status_management.git_state.imported_artifact_relation()` を実行する。
+connector 経路でも、取得した Git facts と一致する `urban-legend` の
+ローカル checkout で同じ関数を使う。`load_entry_git_state(Entry_ID)` で得た
+snapshot の `artifacts[artifact]` と `repository_root` を渡し、
+Review の照合には `target_blob_sha` も渡す。checkout が取得した
+current commit / blob と一致しない場合は `missing` のまま扱う。
+
+移行時の検証済み path・旧 SHA・blob の組だけを対象にする。
+artifact が移行時点から更新されていなければ、移行時の current 版は
+reconcile 上の `exact`（対象版一致）として扱う。旧履歴上の古い版、
+または移行後に更新済みの版は `left_ancestor`（対象版が古い）として扱う。
+この値は適用可否の判定に使い、旧・新 SHA の同一性や両リポジトリ間の
+Git 上の祖先関係を表さない。版が一致するだけの旧 `post-SHA` は保持し、
+artifact 更新時は通常の遷移で `pre-SHA` / `post-SHA` を進める。
+証拠がなければ `missing` のままにする。
+
+
 ## 5.4. Step 3: deterministic reconcile実行
 
 connectorで得たfactsをJSON payloadへ正規化し、**current mainの `src/status_management/reconcile.py::reconcile_payload()` をPython execution environmentで実行する。**

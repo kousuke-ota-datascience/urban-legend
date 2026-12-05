@@ -792,12 +792,15 @@ Public execution remains one input:
 python -m src.orchestration.entry_pipeline <Entry_ID>
 ```
 
+Run from the standalone repository root. With uv, use
+`uv run --with jsonschema python -m src.orchestration.entry_pipeline <Entry_ID>`.
 Runtime prerequisites are:
 
 - Codex CLI installed on the execution host.
 - Codex CLI authenticated with **ChatGPT login**, verified by
   `codex login status` returning `Logged in using ChatGPT`.
-- Existing Workflow 90 Notion credentials.
+- Python with `jsonschema` installed. Use the same Python environment for Creator commands.
+- Existing Workflow 90 Notion credentials in `NOTION_TOKEN` or `NOTION_API_TOKEN`.
 - Git credentials that can commit/push the execution branch.
 - The push remote is resolved dynamically; the remote name does not have to be `origin`.
 
@@ -836,9 +839,14 @@ Creator and Reviewer isolation is enforced at runtime:
 - `review_writer.prepare_review_cycle` and `write_review_cycle` continue to
   enforce freeze/current SHA consistency and append-only Review persistence.
 - `MAX_REVIEW_CYCLES_PER_RUN = 5` remains the fail-stop bound.
-- A pipeline run returns `PASS` only after deterministic validation, exact
-  current canonical/latest Review target agreement, three Pass verdicts, and
-  final Workflow 90 convergence all hold.
+- A pipeline run returns `PASS` only after deterministic validation, agreement
+  between the current canonical and latest Review targets, three Pass verdicts,
+  and final Workflow 90 convergence. Workflow 90 §5.3 defines the limited
+  imported-artifact compatibility rule used by all Workflow 00/10/20/90
+  target applicability checks. Newly frozen or written Review targets still
+  require exact current Git commit/blob agreement. For a previously completed
+  entry carried across the cutover, `canonical_review_exact` is false when a
+  target was verified as the imported version and its commit SHA differs.
 
 This implementation supersedes the pre-orchestrator operational assumption in
 section 16.1 that a dedicated Python runner was not part of the current runtime.

@@ -22,7 +22,11 @@ from src.orchestration.codex_cli import (
     build_reviewer_context,
 )
 from src.reviewing.review_writer import prepare_review_cycle, write_review_cycle
-from src.status_management.git_state import compare_commits, load_entry_git_state
+from src.status_management.git_state import (
+    compare_commits,
+    imported_artifact_relation,
+    load_entry_git_state,
+)
 from src.status_management.review_state import ReviewFact, load_entry_review_state
 from src.status_management.sync_controlplane import sync_controlplane
 from src.validation.validate_entry import validate_entry
@@ -111,6 +115,19 @@ def _target_relations(git: Any, facts: Mapping[str, ReviewFact]) -> dict[str, st
             current.commit_sha,
             repo=git.repository_root,
         )
+        if commit_relation == "missing":
+            imported_relation = imported_artifact_relation(
+                fact.target_commit_sha,
+                current,
+                repo=git.repository_root,
+                target_blob_sha=fact.target_blob_sha,
+            )
+            if imported_relation == "exact":
+                relations[artifact] = "imported_current"
+                continue
+            if imported_relation == "left_ancestor":
+                relations[artifact] = "stale"
+                continue
         if (
             commit_relation == "exact"
             and fact.target_blob_sha == current.blob_sha
@@ -200,7 +217,7 @@ def classify_entry_state(entry_id: str) -> EntryClassification:
     unsafe = {
         artifact: relation
         for artifact, relation in relations.items()
-        if relation not in {"exact", "stale"}
+        if relation not in {"exact", "imported_current", "stale"}
     }
     if unsafe:
         return EntryClassification(
@@ -214,9 +231,9 @@ def classify_entry_state(entry_id: str) -> EntryClassification:
         )
 
     all_pass = all(verdicts[a] == PASS_VERDICT for a in ARTIFACTS)
-    all_exact = all(relations[a] == "exact" for a in ARTIFACTS)
+    all_applicable = all(relations[a] in {"exact", "imported_current"} for a in ARTIFACTS)
 
-    if all_exact and all_pass:
+    if all_applicable and all_pass:
         return EntryClassification(
             entry_id,
             COMPLETE,
@@ -225,7 +242,7 @@ def classify_entry_state(entry_id: str) -> EntryClassification:
             review_verdicts=verdicts,
             review_target_relation=relations,
         )
-    if all_exact:
+    if all_applicable:
         return EntryClassification(
             entry_id,
             CORRECTION_REQUIRED,
