@@ -1,0 +1,62 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "1948年頃は関連談の遡及年代、1977年は後年整理された事例年、1979年は名称記録。三番目・名指し・肯定の声がそろう最早の確認刊行記述を1983年の和賀とする限定は維持できる。",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "再引用を介した採録、カードの要約、同時代の作文、後年の回想、臨床所見と著者の解釈を識別できる。宇都宮の放水回数にはカード表記からの読みが明記されている。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "和賀の確認は再引用、石橋町は直接派生の採録要約。大島論文の旧採録整理と本人による聞き取り・描画調査は、同じ論文内で出所を区別している。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "採用二例の条件・応答、異伝を分ける位置・作用、刊行と受容を分ける資料を監査した。SRC-002にある、年月日が確認できる和賀型全文の読者向けWeb再提示が、媒体史の証拠として抽出されていない。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "和賀の一文は後年の対談、石橋町は採録を要約した日文研カードで確認できる。岩手の刊年は書誌で別に照合できる。並木小の回想と臨床二症例は、それぞれ調査者・診療者による報告として扱われている。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "よみタイ掲載の和賀の引用、日文研カード0970079の手順と終端、第14回本文の栃木・山形・神奈川の記載を照合した。第14回本文の返事と、リンク先カードの肯定の声・出現は確認できる範囲が異なる。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "1983年・1999年採録の原頁、1987年の投稿全文、山形二カードの一連性、日文研の手の話の出典対応、臨床例で聞かれた版が未確認であることを保持している。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0002",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-002",
+        "EVD-036"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "1983年採録の内容証拠を保持し、2025年7月12日のWeb再提示を、掲載箇所と確認できる範囲を明記したH証拠として記録する。",
+      "impact": "1983年の採録と、共有核の全要素を本文に載せた後年のWeb発信とを、D02の候補として比較できない。公開日の確認から読者層や到達範囲までは決まらない。",
+      "rationale": "SRC-002の前編は2025年7月12日付で、和賀の三番目・名指し・肯定の声を記事本文にそろえて掲載する。EVD-002は1983年の採録内容の確認に使われているが、同じ頁が年月日を特定できる読者向けの再提示でもあることはEvidenceに記録されていない。[よみタイ対談前編](https://yomitai.jp/special/yoshidahirota-01/)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-002"
+      ],
+      "summary": "和賀型を再提示したWeb記事の公開日が媒体史の証拠に残っていない。"
+    }
+  ],
+  "review_notes": "和賀の引用と書誌、石橋町カード、日文研第14回、大島論文の該当箇所を選択的に再照合した。和賀と久野の採録原頁は今回も直接照合できなかった。[岩手の採録書誌](https://ci.nii.ac.jp/ncid/BN09256869) [石橋町カード](https://www.nichibun.ac.jp/YoukaiCard/0970079.html) [日文研第14回](https://www.nichibun.ac.jp/YoukaiDB/ikai/report.html#e014) [大島論文](https://www.ko-sho.org/download/k_043/SFNRJ_K_043_12.pdf)\nResearch suggestion: 岩手・久野の採録原頁、廣田の2022年の検証が参照した1960年代の資料、毎日新聞の第14回該当紙面を取り寄せ、位置・名指し・肯定応答の組み合わせと資料ごとの日付を照合する。",
+  "review_seq": 3,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0002_toire_no_hanako_san/0002_00_sources.json",
+    "blob_sha": "e4f2f34421008f46e98709ee6e04537104d88b44",
+    "commit_sha": "e28dc019a76b6c46303872ae4c9bd813db43264b",
+    "reviewed_at": "2026-12-05T17:29:23Z"
+  },
+  "verdict": "Minor"
+}
