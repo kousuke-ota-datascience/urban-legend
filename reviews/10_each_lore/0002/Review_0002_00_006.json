@@ -1,0 +1,76 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "1948年頃の関連談の時期、1977年などの整理上の事例年、1979年刊の名称用例、1983年刊の和賀の三要素を含む記述が区別されている。今回の照合で、三要素を備えた1983年より早い刊行記述は確認できなかった。[よみタイの再引用](https://yomitai.jp/special/yoshidahirota-01/) [1983年採録の書誌](https://ci.nii.ac.jp/ncid/BN09256869) [大島論文](https://www.ko-sho.org/download/k_043/SFNRJ_K_043_12.pdf)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "主要な記録には照合箇所が示され、要約、部分再引用、原資料本文の閲覧範囲が追跡できる。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "和賀の現行掲載と1983年の採録、石橋町のカードと1999年の採録本文、比較再話の公開元とその再話の伝承史上の出典を区別している。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "登録資料では比較再話の応答者の存在類型に欠落がある。外部照合では、和賀の一文をよみタイ経由で再引用した公開例があり、採用版のWeb経由の伝達を検討するための証拠が欠けている。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "採録の再引用・採録カード、書誌、後年の再話、聞き取り、症例報告を、それぞれが直接確認できる範囲で扱っている。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "和賀の再引用と石橋町のカードは三番目・名指し・肯定の声を支持する。青森テレビの記事では後日の攻撃は無応答時に限られ、桐原醸造新聞では引き込みは応答した戸を開けた場合に起こる。記録済みの主張について、照合結果と実質的な矛盾は確認しなかった。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "原頁未確認、成立・伝達経路、山形の二カードの関係、症例の版と因果の限界が保持されている。追加で確認したWeb再引用から推定できる到達も、引用者による利用の範囲に限られる。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0002",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-051"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "対談の2025年掲載と、後続ページによる出典明記・引用・翻訳を別の証拠として記録する。後続ページの初出と読者範囲は確認できた範囲を明示する。",
+      "impact": "同一の採用形がWebを経由したことを示す具体例が失われ、D02で直接再掲の媒体を評価する際に、掲載の確認だけしかないように見える。到達者の規模や全国普及はこの事例からは決まらない。",
+      "rationale": "EVD-051は2025年の掲載を記録する。その後の韓国語の比較解説は、よみタイの対談を日付とリンクで明示し、右から三番目、名指し、肯定の声を含む同じ和賀の一文を引用して韓国語でも提示している。このページは引用・翻訳という掲載後の具体的な利用を本文上で確認できる。伝承史に関する同ページの一般論に依存する必要はない。[再引用と参考資料欄](https://dokkaebi.in-9.com/hakgyo-hwajangsil-gwisin/#%EC%9D%BC%EB%B3%B8-%EB%8F%85%EC%9E%90-%EC%A3%BC%EC%84%9D-%ED%8F%AC%EC%9D%B8%ED%8A%B8)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-002"
+      ],
+      "summary": "よみタイを経由した和賀の呼び出し型の再伝達が採証されていない。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-056"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "応答者の明示的な同定を2018年の再話に帰属させて記録する。後続の一般的な死因・弱点の記述は、その場面に適用されるかの確度を保持する。",
+      "impact": "採用二例で応答者の素性が未確定であることと、同じ招待・応答を持つ2018年の再話が応答者の存在類型を明示することの差を復元できない。",
+      "rationale": "SRC-024の解説は肯定の声の直後に、その声の主体を花子さんという霊として同定し、そこから追質問へ進む場合を述べる。EVD-056には少女の声と追質問があるが、両者をつなぐ明示的な同定が落ちている。[新版TYZの解説本文](https://tyz-yokai.blog.jp/archives/1069892119.html)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-024"
+      ],
+      "summary": "新版TYZの比較再話は、応答した少女の声を花子さんという霊に明示的に帰属させている。"
+    }
+  ],
+  "review_notes": "Research suggestion — 1983年和賀の原頁と前後の調査記載、1990年と1992年の児童書の該当本文、1987年9月号の投稿全文を照合する。今回の外部確認では和賀の原頁と石橋町の採録本文は直接照合できなかった。[石橋町の採録カード](https://www.nichibun.ac.jp/YoukaiCard/0970079.html) [1987年投稿の部分再引用](https://yomitai.jp/special/yoshidahirota-01/2/)",
+  "review_seq": 6,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0002_toire_no_hanako_san/0002_00_sources.json",
+    "blob_sha": "6f63a7a2e56f95990963b2734689dd39afa747ad",
+    "commit_sha": "0a196fb522b0fff761085eefd49e5eebc17ec42b",
+    "reviewed_at": "2026-12-05T17:59:05Z"
+  },
+  "verdict": "Moderate"
+}
