@@ -1,0 +1,441 @@
+{
+  "artifact": "10",
+  "checks": {
+    "evidence_content_support": {
+      "notes": "中核の条件・応答は支持される。大島の表に付された年と黒沢尻の回想の概年が一箇所で混ざっている。",
+      "status": "FINDING"
+    },
+    "narrative_reconstruction": {
+      "notes": "和賀と石橋町の発動手順と終端、比較異伝の分岐と具体的帰結を再構成できる。",
+      "status": "PASS"
+    },
+    "salient_content_completeness": {
+      "notes": "凍結EVD-001〜049を母集団とし、中核の位置・主体・行為順・声と出現、各異伝の発動と終端、比較資料の年代・媒体・受容・留保を照合した。既存Evidenceにある独立した重要構造の抽出漏れは確認しなかった。Review 00で報告したSource固有の欠落は、この判定に補入していない。",
+      "status": "PASS"
+    },
+    "structural_probe": {
+      "notes": "P01〜P12の全件で、要約から得られる構造と現行Contentが一致する。",
+      "status": "PASS"
+    },
+    "summary_reconstruction": {
+      "notes": "coverage_refs全49件の具体的な意味を要約から再構成できる。年の表記差はEvidenceからContentへの転記に生じている。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "本人の体験、採録本文、派生の系譜、聞かれた版の限界が要約に残る。",
+      "status": "PASS"
+    },
+    "variant_boundary": {
+      "notes": "石橋町固有の出現、黒沢尻の逆向きの呼びかけ、宇都宮・横浜・山形・浜松の異なる条件や帰結を区別している。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0002",
+  "findings": [
+    {
+      "category": "evidence_content_support",
+      "content_refs": [
+        "CNT-008",
+        "CNT-016"
+      ],
+      "evidence_refs": [
+        "EVD-007",
+        "EVD-012"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "CNT-016と要約の表1に関する文を昭和23年（1948年）表記にそろえ、黒沢尻の回想の説明では1948年頃を保持する。",
+      "impact": "表での記載年の精度と、元の語りを遡及して紹介する際の精度を追跡しにくい。",
+      "rationale": "EVD-012は表の事例20に括弧のない昭和23年と記録されるとする。CNT-016と要約はこの表の表記自体を1948年頃とする。概年は黒沢尻の回想を紹介したEVD-007で保持されている。",
+      "severity": "Minor",
+      "summary": "大島の表1の事例20に付された年が、黒沢尻の回想の概年と混ざっている。"
+    }
+  ],
+  "reconstruction": {
+    "analysis_invariance": {
+      "notes": "凍結Content内では、D07〜D10の異常音声・条件付きの言い分・規則化と主体帰属・素性の留保、D11〜D18の発動・対象・作用・終端・時間・制御・層、D19〜D21の受容範囲・情報保持・現実の位置関係を要約から同様に検討できる。版境界を復元でき、上流未抽出の情報は補入していない。",
+      "status": "PASS"
+    },
+    "blind_decode": "和賀では便所の右から三番目で花子さんと呼ぶと、中から「ハイ」と返る。学校かどうかは分からず、引用は返事で切れる。石橋町の女子生徒の語りでは、学校三階の三番目の戸を三回叩き、花子さんを名指しして遊びに誘うと、「はーい」と返事をして姿を現す。数える方向、男女別、声の位置、省略時の応答は不明。二例が共有する場面は肯定の声を聞くところまでで、素性、返事の理由、呼び手のその後、回避方法は分からない。確認範囲で和賀の記述は1983年刊の再引用、石橋町は1999年刊の採録要約にさかのぼる。1979年刊の作文では合宿の便所で一番臭いものとして名称が使われ、出るときに涙が出たという。何を指すかは不明。1948年頃の黒沢尻の回想では児童が奥から三番目を避け、入室者が呼びかけられ、床の穴から白い手が出る。昭和50年代の岐阜では古い非水洗便所のどこかを三回まわって呼ぶと返事があり、大阪では三階で三丁目または三番目を含む名を呼ぶと肯定の声が返る。大島の事例48は1977年、58は1980〜1986年で、表の1948年頃の事例20にも花子の表記と手の印がある。三例とも音声欄は空白で、岐阜・大阪との対応は不明。\n宇都宮では閉じた戸に三回名を呼ぶと内側から三回戸を叩く音が返る。別の型では戸を開けて三回名を呼び、紙を落として三回水を流すと手が出る。山形県の退出時に呼ぶ型は肯定の返事の声色で警戒を分ける。同頁由来の別カードでは三つ頭で三メートルのトカゲ姿が少女の声で安心させ、突然現れて食べる。両カードが一続きかは不明。山形市の児童の話は学校西側の便所の左から二番目で肯定の声が返る。横浜では男子便所にヨースケさん、女子便所にハナコさんとされ、呼びかけて三秒以内に逃げないと殺される。同じカードに男子便所で三回まわって名を呼ぶと血だらけの手が出る話と、タローさん・ジローさんの別名がある。それぞれの規則の対応は不明。浜松では前から三番目への入室が禁じられ、花子さんやおばけの出現や引き込みが語られる。\n1986年の漫画の紹介では二人が女子便所の右から二番目を確かめ、笑い声、開かない鍵、体当たりでの脱出を経験する。名前は出ず、江東区は投稿者の地域。初期の漫画化二話の一つとされ、隣に募集と次号予告があったという。1987年の投稿は自校で試して失敗したという部分引用で、版と実際の手順は分からない。試しやすさが普及を促したという説明や、複数人のノックと呼びかけが結束につながるという説明は対談者の見方。1990年初頭の週刊誌と石丸の呼称は対談での報告。1990年の常光の本は学校の便所での出現が版元紹介にあり、1992年のポプラ社の本は題名で三番目と花子さんを結び、各地の特集が紹介される。両書の攻撃型は作品比較上の分類で、具体的な手順と帰結は未確認。日文研のWeb解説は栃木の手順と返事を典型例として再話し、肯定と出現はリンク先で確認される。山形の捕食も紹介する。神奈川とする放水による手の話と宇都宮・横浜の参照先との対応は不明。コーナー追加は2003年12月25日で、2006年刊の書誌は毎日新聞の大阪・西部両版との関係を示す。当該回の初出・本文の異同・受容範囲は不明。\n並木小の2007年度卒業生15人が質問紙に答え、2人が聞き取りに協力した。友達やきょうだいが認知経路の回答で最多で、漫画・アニメも目立つ。自校への当てはめ、女子児童だった協力者の確認行動、不可解なことを花子さんのせいにする回想、男子児童だった協力者が女子便所の少女の幽霊を自分と無関係な会話の題材と見た回想がある。2014年度卒業生の調査では、男子便所にも出るとの話での動揺、改修前後で便器の形式が変わっても同じ位置が出る場所とされたこと、マッハ三秒で走るとの描写と口裂け女への類似判断がある。便所を恐れた回想も報告される。描画では白いブラウスと赤いスカートが多い。作品では1993年以降のおかっぱ・シャツまたはブラウス・スカート、1994年以降の友好化、2009年以降のパロディ、2015年以降の短髪制服と長髪軍服の男性像が挙がる。臨床の二例では、学校の便所での排尿困難と回避・中断の訴え、遺尿、膀胱壁の肥厚と逆流が記される。症例1では入学頃から学校で花子さんが話題で、症例2の右側の逆流は就学前からあった。複数の介入後に恐怖、遺尿、逆流が軽減した。症状への関与やHinman症候群の初期像は著者の解釈で、聞かれた版と各介入の寄与は不明。",
+    "coverage_audit": [
+      {
+        "blind_reconstruction": "位置と声が共通し、和賀の呼びかけと石橋町の操作を区別できる。",
+        "content_ref": "CNT-002",
+        "difference": "NONE",
+        "salient_meaning": "三番目で各例の名指し手順を行うと肯定の声が返る。"
+      },
+      {
+        "blind_reconstruction": "右から三番目で呼ぶと中からハイ。引用はそこで終わり、学校かは不明。",
+        "content_ref": "CNT-003",
+        "difference": "NONE",
+        "salient_meaning": "和賀の右から三番目、中からの肯定応答、学校の特定なし。"
+      },
+      {
+        "blind_reconstruction": "指定位置、回数、誘い、数える方向と男女別の不明を復元。",
+        "content_ref": "CNT-004",
+        "difference": "NONE",
+        "salient_meaning": "石橋町の学校三階・三番目、ノック三回と名を含む遊びへの誘い。"
+      },
+      {
+        "blind_reconstruction": "出現まで、姿の細部とその後は不明。",
+        "content_ref": "CNT-005",
+        "difference": "NONE",
+        "salient_meaning": "石橋町では返事に続いて姿を現す。"
+      },
+      {
+        "blind_reconstruction": "内側から戸を叩く音が返る型で、声・姿・その後は不明。",
+        "content_ref": "CNT-006",
+        "difference": "NONE",
+        "salient_meaning": "宇都宮の閉じた戸で三回の名指しに三回のノック。"
+      },
+      {
+        "blind_reconstruction": "手順順と手の出現、回数表記の読み、手の主とその後の不明が残る。",
+        "content_ref": "CNT-007",
+        "difference": "NONE",
+        "salient_meaning": "開いた戸、名を三回、紙、放水三回、手。"
+      },
+      {
+        "blind_reconstruction": "1948年頃の回想、体育館裏の共用便所、呼び声・手と系譜の留保。",
+        "content_ref": "CNT-008",
+        "difference": "NONE",
+        "salient_meaning": "黒沢尻で奥から三番目を避け、入ると呼ばれて床の穴から白い手。"
+      },
+      {
+        "blind_reconstruction": "合宿作文の経過と指示対象の不明、常光本の出現紹介と本文未確認。",
+        "content_ref": "CNT-009",
+        "difference": "NONE",
+        "salient_meaning": "1979年刊作文の名称・臭さ・涙と、1990年刊本の版元紹介。"
+      },
+      {
+        "blind_reconstruction": "質問紙15人、聞き取り2人、友達・きょうだい最多、漫画・アニメも目立ち、件数・版不明。",
+        "content_ref": "CNT-010",
+        "difference": "NONE",
+        "salient_meaning": "2007年度卒業生の認知経路の調査。"
+      },
+      {
+        "blind_reconstruction": "1993年以降の外見、1994年以降の友好化、描画での白いブラウスと赤いスカート。",
+        "content_ref": "CNT-011",
+        "difference": "NONE",
+        "salient_meaning": "作品の外見・友好性の変化と、聞き取りと描画の違い。"
+      },
+      {
+        "blind_reconstruction": "1983年の和賀、1999年刊の栃木の採録要約、石橋町の女子生徒と経路未確認。",
+        "content_ref": "CNT-012",
+        "difference": "NONE",
+        "salient_meaning": "確認できた最早の刊行記述、再引用とカード、伝達・起源の不明。"
+      },
+      {
+        "blind_reconstruction": "声までを共有し、理由、姿の細部、呼び手のその後と回避は不明。",
+        "content_ref": "CNT-013",
+        "difference": "NONE",
+        "salient_meaning": "素性・応答理由・危害や利益・回避の記載なし。"
+      },
+      {
+        "blind_reconstruction": "学校と手順、返事の文言と三番目指定の不明。",
+        "content_ref": "CNT-014",
+        "difference": "NONE",
+        "salient_meaning": "岐阜の古い非水洗便所のどこかを三周して呼ぶ。"
+      },
+      {
+        "blind_reconstruction": "三番目は呼称で、位置指定なし。肯定の声が聞こえる。",
+        "content_ref": "CNT-015",
+        "difference": "NONE",
+        "salient_meaning": "大阪では三階で三丁目または三番目を含む名を呼ぶ。"
+      },
+      {
+        "blind_reconstruction": "1977年、1980〜1986年、1948年頃の表記、手の印、音声欄、岐阜・大阪との対応不明が残る。",
+        "content_ref": "CNT-016",
+        "difference": "NONE",
+        "salient_meaning": "大島の事例48・58・20の年と分類、音声欄の空白。"
+      },
+      {
+        "blind_reconstruction": "現実の確認行動を聞き取りで把握し、手順・知覚・版は不明。",
+        "content_ref": "CNT-017",
+        "difference": "NONE",
+        "salient_meaning": "当時女子児童だった協力者が確かめに出向いた。"
+      },
+      {
+        "blind_reconstruction": "後年の卒業生調査での反応。回避実数と怪異知覚は確認されない。",
+        "content_ref": "CNT-018",
+        "difference": "NONE",
+        "salient_meaning": "男子便所の話での動揺と、便所を恐れたとの語り。"
+      },
+      {
+        "blind_reconstruction": "排尿困難、昼夜の遺尿、膀胱壁肥厚、右の逆流。",
+        "content_ref": "CNT-019",
+        "difference": "NONE",
+        "salient_meaning": "症例1の問診の訴え、遺尿と検査所見。"
+      },
+      {
+        "blind_reconstruction": "二例の機序とHinman症候群初期像の可能性、版と一般化の留保。",
+        "content_ref": "CNT-020",
+        "difference": "NONE",
+        "salient_meaning": "排尿の我慢・中断と症状の関係は著者の解釈。"
+      },
+      {
+        "blind_reconstruction": "驚かしから危害を含む分類で、本文の発動・具体的作用・結末は未確認。",
+        "content_ref": "CNT-021",
+        "difference": "NONE",
+        "salient_meaning": "常光1990年版は作品比較上の攻撃型。"
+      },
+      {
+        "blind_reconstruction": "子ども向け媒体の先行、1990年の言及、原誌未照合と普及・編集の推測。",
+        "content_ref": "CNT-022",
+        "difference": "NONE",
+        "salient_meaning": "週刊誌の扱いと学校霊花子の呼称についての対談。"
+      },
+      {
+        "blind_reconstruction": "女子便所右から二番目、笑い声、開かない鍵、体当たりで脱出。江東区は投稿地の情報。",
+        "content_ref": "CNT-023",
+        "difference": "NONE",
+        "salient_meaning": "1986年の関連漫画の二人、笑い、鍵、脱出。"
+      },
+      {
+        "blind_reconstruction": "複数の回想、学校・集団による位置の差、手順・版・知覚は不明。",
+        "content_ref": "CNT-024",
+        "difference": "NONE",
+        "salient_meaning": "漫画・アニメから自校に当てはめた受容と場所の違い。"
+      },
+      {
+        "blind_reconstruction": "排尿指導、薬、心理介入、家族への働きかけ、軽減と個別効果の不明。",
+        "content_ref": "CNT-025",
+        "difference": "NONE",
+        "salient_meaning": "複数介入と追跡時の恐怖・症状・逆流の軽減。"
+      },
+      {
+        "blind_reconstruction": "昼間遺尿と夜尿悪化、膀胱壁と両側逆流、就学前の右逆流。",
+        "content_ref": "CNT-026",
+        "difference": "NONE",
+        "salient_meaning": "症例2の便所忌避と排尿中断、既往所見。"
+      },
+      {
+        "blind_reconstruction": "洋式隣の和式から和式隣の洋式へ、図と聞き取りによる比較。",
+        "content_ref": "CNT-027",
+        "difference": "NONE",
+        "salient_meaning": "改修で便器の形式が変わるが出現箇所の空間的位置は同じ。"
+      },
+      {
+        "blind_reconstruction": "2007年度卒業生の原因帰属と同情の回想。",
+        "content_ref": "CNT-028",
+        "difference": "NONE",
+        "salient_meaning": "不可解なことが花子さんのせいとされ、回答者は同情した。"
+      },
+      {
+        "blind_reconstruction": "女子便所の少女の幽霊、自分への関わりは薄く、会話の題材で真偽を重視しない。",
+        "content_ref": "CNT-029",
+        "difference": "NONE",
+        "salient_meaning": "男子児童だった協力者の受け止め方。"
+      },
+      {
+        "blind_reconstruction": "対談者による掲載の説明、誌面未確認と版の違い。",
+        "content_ref": "CNT-030",
+        "difference": "NONE",
+        "salient_meaning": "1986年漫画は初期の投稿漫画化二話の一つで、誌面に募集と次号予告。"
+      },
+      {
+        "blind_reconstruction": "優しい声と地の底から湧く嫌な声の違い、具体的帰結と同頁の捕食との接続は不明。",
+        "content_ref": "CNT-031",
+        "difference": "NONE",
+        "salient_meaning": "山形県の退出時応答は声色で警戒を分ける。"
+      },
+      {
+        "blind_reconstruction": "ヨースケさんとハナコさん、呼びかけ後の期限と殺害の主張、音声は未記載。",
+        "content_ref": "CNT-032",
+        "difference": "NONE",
+        "salient_meaning": "横浜の男女別の幽霊と三秒以内の逃走規則。"
+      },
+      {
+        "blind_reconstruction": "小学二年生の語りと位置、発声位置とその後の不明。",
+        "content_ref": "CNT-033",
+        "difference": "NONE",
+        "salient_meaning": "山形市の学校西側の左から二番目で肯定の声。"
+      },
+      {
+        "blind_reconstruction": "便器の周回、手の出現、逃走規則との関係と手の主の不明。",
+        "content_ref": "CNT-034",
+        "difference": "NONE",
+        "salient_meaning": "横浜の男子便所で三周と名指しに続く血だらけの手。"
+      },
+      {
+        "blind_reconstruction": "石橋町の採録より前の本で、本文と肯定応答の有無は未確認。",
+        "content_ref": "CNT-035",
+        "difference": "NONE",
+        "salient_meaning": "1992年の本の題名、各地の特集と攻撃型分類。"
+      },
+      {
+        "blind_reconstruction": "2014年度卒業生の語り。走る条件、作用、結末は不明。",
+        "content_ref": "CNT-036",
+        "difference": "NONE",
+        "salient_meaning": "並木小で花子さんがマッハ三秒で走ると語られた。"
+      },
+      {
+        "blind_reconstruction": "話者の比較と大島の読解を区別し、伝播の有無と方向を保留。",
+        "content_ref": "CNT-037",
+        "difference": "NONE",
+        "salient_meaning": "口裂け女との類似判断と混同についての解釈。"
+      },
+      {
+        "blind_reconstruction": "再話の範囲とリンク先の肯定・出現、典型性・到達の留保。",
+        "content_ref": "CNT-038",
+        "difference": "NONE",
+        "salient_meaning": "Webの栃木の典型例、手順と返事、カードへの案内。"
+      },
+      {
+        "blind_reconstruction": "大阪・西部版と文化面、記事単位の初出、本文の異同、読者と伝達の未確認。",
+        "content_ref": "CNT-039",
+        "difference": "NONE",
+        "salient_meaning": "2003年のコーナー追加と2006年の連載書籍化。"
+      },
+      {
+        "blind_reconstruction": "三メートル、順序、条件の不明、退出時応答との接続未確認、Webの再話範囲。",
+        "content_ref": "CNT-040",
+        "difference": "NONE",
+        "salient_meaning": "山形県の三つ頭のトカゲが少女の声で安心させ、出現して捕食。"
+      },
+      {
+        "blind_reconstruction": "部分再引用と原誌未照合、具体手順・期待・判定・経路の不明。",
+        "content_ref": "CNT-041",
+        "difference": "NONE",
+        "salient_meaning": "1987年9月号の自校での試行と不成功。"
+      },
+      {
+        "blind_reconstruction": "ノックと周回の例を、投稿者の実施内容や他校の実測から区別できる。",
+        "content_ref": "CNT-042",
+        "difference": "NONE",
+        "salient_meaning": "試しやすさと普及・他校での試行に関する廣田の解釈。"
+      },
+      {
+        "blind_reconstruction": "Web本文の省略、両カードの異なる手順、出典対応の不明。",
+        "content_ref": "CNT-043",
+        "difference": "NONE",
+        "salient_meaning": "Webの神奈川表記の放水・手と、宇都宮・横浜カードの違い。"
+      },
+      {
+        "blind_reconstruction": "集団での行為とされ、実例数や位置・回数・応答・版は不明。",
+        "content_ref": "CNT-044",
+        "difference": "NONE",
+        "salient_meaning": "吉田による複数人のノックと呼びかけの説明。"
+      },
+      {
+        "blind_reconstruction": "効果の測定や普及の実証は示されない。",
+        "content_ref": "CNT-045",
+        "difference": "NONE",
+        "salient_meaning": "吉田によるコミュニケーション・結束と継続の解釈。"
+      },
+      {
+        "blind_reconstruction": "学校での話題化と、媒体・範囲・版の不明を復元。",
+        "content_ref": "CNT-046",
+        "difference": "NONE",
+        "salient_meaning": "症例1の問診で入学頃から学校で話題化。"
+      },
+      {
+        "blind_reconstruction": "学校の便所、禁忌と作用、順序・主体・その後の不明。",
+        "content_ref": "CNT-047",
+        "difference": "NONE",
+        "salient_meaning": "浜松の前から三番目への入室禁止、出現または引き込み。"
+      },
+      {
+        "blind_reconstruction": "別名の記録と、便所・手順・三秒規則・応答との対応の不明。",
+        "content_ref": "CNT-048",
+        "difference": "NONE",
+        "salient_meaning": "横浜カード末尾のタローさん・ジローさん。"
+      },
+      {
+        "blind_reconstruction": "2009年以降のパロディと境界のRINNE、2015年以降の二作品の外見と伝播・系譜の不明。",
+        "content_ref": "CNT-049",
+        "difference": "NONE",
+        "salient_meaning": "後年作品のパロディと男性像。"
+      },
+      {
+        "blind_reconstruction": "三階・三番目、ノック三回、名を含む誘い、はーい、発声位置の不明。",
+        "content_ref": "CNT-050",
+        "difference": "NONE",
+        "salient_meaning": "石橋町で所定の手順を行った人に肯定の声。"
+      }
+    ],
+    "probes": [
+      {
+        "blind": "呼び手と、花子さんとされる応答者。",
+        "difference": "NONE",
+        "probe_id": "P01",
+        "reference": "各例の手順を行う呼び手と、肯定の声で応じる花子さん。"
+      },
+      {
+        "blind": "肯定の声を聞くのは手順を行った人。",
+        "difference": "NONE",
+        "probe_id": "P02",
+        "reference": "主作用を直接受ける呼び手。"
+      },
+      {
+        "blind": "和賀は右から三番目への名指し。石橋町は学校三階の三番目でノック三回、名を含む誘い。",
+        "difference": "NONE",
+        "probe_id": "P03",
+        "reference": "両例の位置と操作は同じ区別で記述される。"
+      },
+      {
+        "blind": "声は花子さんの返事とされ、素性と応答理由は不明。",
+        "difference": "NONE",
+        "probe_id": "P04",
+        "reference": "花子さんへの帰属があり、素性・応答理由は未確定。"
+      },
+      {
+        "blind": "各例の所定の呼びかけに肯定の声が返る。",
+        "difference": "NONE",
+        "probe_id": "P05",
+        "reference": "応答は音声で、和賀では中からとされる。石橋町の発声位置は不明。"
+      },
+      {
+        "blind": "手順を行う場面から声を聞く場面へ移り、石橋町では姿の出現へ続く。",
+        "difference": "NONE",
+        "probe_id": "P06",
+        "reference": "共有部分は手順から応答。石橋町のみ出現まで記録。"
+      },
+      {
+        "blind": "位置を選び、所定の手順の後に同じ場面で返る。三回は石橋町のノック。",
+        "difference": "NONE",
+        "probe_id": "P07",
+        "reference": "手順の反復回数と呼びかけ・返事の順序を区別。秒数は共有型にない。"
+      },
+      {
+        "blind": "指定位置と名指し。石橋町でノックや誘いの省略の効果は不明。浜松の入室禁止は別型。",
+        "difference": "NONE",
+        "probe_id": "P08",
+        "reference": "共有規則、石橋町の省略の不明、浜松の禁忌は別に記述される。"
+      },
+      {
+        "blind": "意図的に応答を引き出す手順がある。共有型で応答後の回避方法は分からない。",
+        "difference": "NONE",
+        "probe_id": "P09",
+        "reference": "呼び出しの利用が明示され、停止・回避は未確認。"
+      },
+      {
+        "blind": "和賀と共有部分は声、石橋町の採録は出現まで。呼び手のその後は不明。",
+        "difference": "NONE",
+        "probe_id": "P10",
+        "reference": "共有部分と個別採録の終端を区別する。"
+      },
+      {
+        "blind": "起源、伝達、素性、発声箇所、省略条件、異伝間の関係に留保がある。",
+        "difference": "NONE",
+        "probe_id": "P11",
+        "reference": "事例固有の不明と資料・伝播上の不明が保持される。"
+      },
+      {
+        "blind": "和賀は早期の確認形、石橋町にはノックと出現、他資料には手・声色・捕食・逃走・引き込みなどの別展開。",
+        "difference": "NONE",
+        "probe_id": "P12",
+        "reference": "二採録の共有部分と個別追加、関連談・後年の提示と受容を区別する。"
+      }
+    ],
+    "reference_story": "和賀の1983年刊採録を引く一文では、便所の右から三番目で名を呼ぶ人に中から肯定の声が返る。石橋町の1999年刊採録のカードでは、学校三階の三番目で戸を三回叩き、名を含めて遊びに誘った人に花子さんが肯定の声で応じ、さらに姿を現す。石橋町で音の位置や手順省略時の応答は特定できない。和賀の引用の終端は声、石橋町のカードの終端は出現、二例の共有部分の終端は声で、呼び手のその後と花子さんの素性は不明。先行する黒沢尻の回想は入室者への呼び声と白い手、1979年の作文は臭さに結び付いた名称用例。岐阜の周回と大阪の呼称、山形市の左から二番目、宇都宮の返りノックまたは放水後の手は別の条件を示す。山形県の声色による警戒とトカゲの捕食は同頁由来の別カードで、一連性は未確認。横浜の三秒の規則、周回後の血だらけの手、タローさん・ジローさんは対応関係が不明。浜松の入室禁忌には出現・引き込みがある。\n1986年の漫画紹介は笑い声、開かない鍵、体当たりでの脱出、同誌の投稿募集を伝える。1987年の投稿は自校での不成功の報告だけが確認できる。1990年・1992年の本と週刊誌の話は書誌・分類・対談の確認範囲にとどまる。日文研は栃木の手順と返事、山形の捕食、神奈川表記の放水による手を読者向けに提示する。栃木は石橋町に案内される一方、放水例の参照先との対応と第14回の各媒体での初出・到達は不明。並木小では友達・きょうだいや漫画・アニメからの認知、自校への当てはめ、確認に出向く行動、恐怖や動揺、原因の帰属、男子の受け止め、改修後も同じ位置とされた個室、口裂け女に似た高速走行の語りが記録された。後年の描画・作品には衣服や髪型、友好化、パロディ、男性像の違いがある。症例報告には学校での話題化、便所での排尿困難や回避と中断、症状・検査所見、複数介入後の軽減と著者の機序の解釈がある。臨床や受容資料で共有型が聞かれたかは特定できない。",
+    "verdict": "PASS"
+  },
+  "review_seq": 1,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0002_toire_no_hanako_san/0002_10_contents.json",
+    "blob_sha": "f9bea23df9688faa45cb89e5f2a8ab95e656c02b",
+    "commit_sha": "6b6a3711964bbbe60558e4741afb257f93053fb9",
+    "reviewed_at": "2026-12-05T16:04:29Z"
+  },
+  "verdict": "Minor"
+}

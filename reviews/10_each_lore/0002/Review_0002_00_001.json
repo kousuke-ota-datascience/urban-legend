@@ -1,0 +1,80 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "1948年頃の関連談の回想、1977年の事例整理、1979年の名称用例、1983年刊の和賀の再引用は別の年代証拠。三番目・名指し・肯定の声がそろう、より早い刊行記述は今回の公開照合で確認できなかった。",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "和賀の再引用、石橋町のカード、1987年の投稿の部分再引用、日文研の読者向け再話で、確認できた本文の範囲と要約の扱いを照合した。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "和賀・石橋町の採録本文と、公開状態で照合できた再引用・カードを区別している。症例報告の問診・診療所見は原著にさかのぼる。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "早期二例の位置・発動・応答・出現と、比較資料の条件・終端・受容・変容を監査した。大島の近年事例に関する呼び出し手順の変化と、症例2の学校での接触時期に抽出漏れがある。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "採録の再引用・カード要約、版元・書誌の紹介、聞き取りと臨床の原著を用途ごとに区別している。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "主要な発動・応答の記述、横浜と山形の異なる条件、症例の訴えと著者の解釈の区別を支持する。追加抽出が必要な記述は完全性のFindingに記録した。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "採録原頁、事例年の対応、山形二カードの連続性、日文研の放水例の出典、受容記録で聞かれた版の不確実性を保持している。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0002",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-012",
+        "EVD-049"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "p.148の比較を独立した比較Evidenceとして記録し、対象事例群に関する著者の観察として、個々の版の系譜や全国的傾向とは区別する。",
+      "impact": "発動規則をもつ共有型と、存在のみを述べる後年の語りの境界を検証しにくい。",
+      "notes": "[大島論文 p.148](https://www.ko-sho.org/download/k_043/SFNRJ_K_043_12.pdf#page=3)",
+      "rationale": "大島論文p.148はノックや呼びかけを経て出現する例を挙げたうえで、近年事例では呼び出し方法を語るものが少なく、花子さんが出ることだけを語る例が多いと述べる。収録済みの外見・友好性・パロディの比較では、この発動手順の有無を復元できない。",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-007"
+      ],
+      "summary": "呼び出し手順を語らず存在だけを語る後年事例について、大島の比較が抽出されていない。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-023",
+        "EVD-046"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "症例2の問診Evidenceに学校での話題化と時期を補い、具体的な版、伝達経路、影響範囲は未特定のまま記録する。",
+      "impact": "二例それぞれについて、学校での話題化と本人の行動がどこまで同じ資料で確認できるかを比較しにくい。",
+      "notes": "[松本ら 症例2](https://repository.kulib.kyoto-u.ac.jp/dspace/bitstream/2433/116009/1/43_593.pdf#page=3)",
+      "rationale": "松本らp.595は症例2についても、小学校入学頃から学校で話題になっていた花子さんへの恐怖、便所を嫌がること、排尿の中断を同じ問診で記す。凍結Evidenceでは学校での話題化の時期が症例1にだけ収録されている。",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-009"
+      ],
+      "summary": "症例2にも入学頃からの学校での話題化が問診に記録されている。"
+    }
+  ],
+  "review_notes": "公開本文、検索可能なカード、書誌を照合した。和賀と久野の採録原頁、1990年・1992年の児童書本文、初期雑誌の当該誌面は直接確認できなかった。主要な照合先は[よみタイ前編](https://yomitai.jp/special/yoshidahirota-01/)、[日文研 石橋町カード](https://www.nichibun.ac.jp/YoukaiCard/0970079.html)、[日文研 異界の杜](https://www.nichibun.ac.jp/YoukaiDB/ikai/report.html#e014)、[国立国会図書館 1992年版書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000002215504)。",
+  "review_seq": 1,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0002_toire_no_hanako_san/0002_00_sources.json",
+    "blob_sha": "c6445ef37f76029d3a448d1e3df6ccd02c9efdc0",
+    "commit_sha": "3ba59bfa79d5cbe3ae5d0e63c3d0a3b78f54e035",
+    "reviewed_at": "2026-12-05T16:04:29Z"
+  },
+  "verdict": "Moderate"
+}
