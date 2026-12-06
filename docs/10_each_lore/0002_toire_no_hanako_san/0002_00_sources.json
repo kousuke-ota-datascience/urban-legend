@@ -1,0 +1,155 @@
+{
+  "schema_version": "1.0",
+  "entry_id": "0002",
+  "sources": [
+    {
+      "source_id": "SRC-001",
+      "source_type": "reliable_secondary_or_research",
+      "title": "「トイレの花子さん」は、いつから、なぜ学校の怪談のメインキャラになったのか",
+      "locator": "廣田龍平の発言、『岩手の俗信 第６集』と多摩川の調査報告書を挙げる段落",
+      "relation_to_primary": "direct_derivative",
+      "evidence_role": ["C", "H"],
+      "url": "https://yomitai.jp/special/yoshidahirota-01/",
+      "bibliographic_info": "吉田悠軌・廣田龍平対談、よみタイ（集英社）",
+      "notes": "1983年資料の短い直接引用と、1979年資料についての記述を使用。両原資料の該当紙面は今回未実見。"
+    },
+    {
+      "source_id": "SRC-002",
+      "source_type": "reliable_secondary_or_research",
+      "title": "生活に関する俗信",
+      "locator": "全国文化財総覧の書誌、シリーズ番号・発行機関・発行年月日",
+      "relation_to_primary": "not_applicable",
+      "evidence_role": ["H"],
+      "url": "https://sitereports.nabunken.go.jp/ja/94975",
+      "bibliographic_info": "岩手県教育委員会、岩手県文化財調査報告書79、岩手の俗信6、1983年3月",
+      "notes": "採録の収載誌を同定する書誌。伝承本文の証拠はSRC-001の引用に依存する。"
+    },
+    {
+      "source_id": "SRC-003",
+      "source_type": "reliable_secondary_or_research",
+      "title": "怪異・妖怪伝承データベース「花子さん」1140615",
+      "locator": "カード1140615の要約・話者・掲載頁",
+      "relation_to_primary": "direct_derivative",
+      "evidence_role": ["C", "H"],
+      "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1140615",
+      "bibliographic_info": "国際日本文化研究センター。原採録は高橋敏弘「山形の噂一観」『西郊民俗』139号、1992年6月21日、p.32。山形市、小学二年生"
+    },
+    {
+      "source_id": "SRC-004",
+      "source_type": "reliable_secondary_or_research",
+      "title": "怪異・妖怪伝承データベース「花子さん」0970079",
+      "locator": "カード0970079の要約・話者・掲載頁",
+      "relation_to_primary": "direct_derivative",
+      "evidence_role": ["C", "H"],
+      "url": "https://www.nichibun.ac.jp/YoukaiCard/0970079.html",
+      "bibliographic_info": "国際日本文化研究センター。原採録は久野俊彦「高校生が知っている不思議な話」『下野民俗』39号、1999年3月20日、pp.43–44。栃木県石橋町、女子生徒"
+    },
+    {
+      "source_id": "SRC-005",
+      "source_type": "later_summary_or_commentary",
+      "title": "悲劇の少女霊から、強く優しい子供の味方となった「トイレの花子さん」の変異／学校の怪談",
+      "locator": "「変幻自在な花子さん」「幽霊ファミリーが爆誕」",
+      "relation_to_primary": "direct_derivative",
+      "evidence_role": ["C", "H"],
+      "url": "https://web-mu.jp/history/44684/",
+      "bibliographic_info": "朝里樹、webムー、2024年8月8日",
+      "notes": "黒沢尻例は松谷みよ子『現代民話考7』経由の紹介。本文未実見。地名は記事では「沢尻町」、別の紹介では「黒沢尻町」と表記。"
+    },
+    {
+      "source_id": "SRC-006",
+      "source_type": "reliable_secondary_or_research",
+      "title": "怪異・妖怪伝承データベース「花子さん」1140575",
+      "locator": "カード1140575の要約・掲載頁",
+      "relation_to_primary": "direct_derivative",
+      "evidence_role": ["C", "H"],
+      "url": "https://www.nichibun.ac.jp/YoukaiCard/1140575.html",
+      "bibliographic_info": "国際日本文化研究センター。原採録は高橋敏弘「怪異雑考（八）」『西郊民俗』132号、1990年9月16日、p.31。山形県"
+    },
+    {
+      "source_id": "SRC-007",
+      "source_type": "reliable_secondary_or_research",
+      "title": "『ネット怪談の民俗学』第1章「ネット怪談と民俗学」",
+      "locator": "学校の怪談の収集・投稿・雑誌報道を扱う段落",
+      "relation_to_primary": "indirect_derivative",
+      "evidence_role": ["H"],
+      "url": "https://www.hayakawabooks.com/n/n31867e9b8061",
+      "bibliographic_info": "廣田龍平、早川書房による第1章の公開抜粋",
+      "notes": "花子さん一般のメディア史。各誌がどの個室・作法・帰結を扱ったかまでは確定できない。"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "EVD-001",
+      "source_id": "SRC-001",
+      "locator": "廣田の1983年『岩手の俗信 第６集』引用（和賀）",
+      "content": "便所の右から三番目で花子さんと呼ぶと、中から「ハイ」と声が返る。",
+      "representation": "paraphrase",
+      "uncertainty": "引用部分では学校かどうか、階・ノック・姿・応答後の出来事は特定できない。"
+    },
+    {
+      "evidence_id": "EVD-002",
+      "source_id": "SRC-001",
+      "locator": "同じ発言中の1979年『多摩川を探検しよう』への言及",
+      "content": "廣田は、とうきゅう環境浄化財団の1979年の活動報告書に収められた中学生の文章に、トイレの花子さんの名称が出ると報告する。",
+      "representation": "paraphrase",
+      "uncertainty": "確認できる言及は名称まで。呼び出し手順・応答や、どの媒体で覚えたかはこの記述から特定できない。"
+    },
+    {
+      "evidence_id": "EVD-003",
+      "source_id": "SRC-002",
+      "locator": "書誌欄「発行年月日」「シリーズ番号」",
+      "content": "和賀の呼びかけと返事の例が引用される岩手の俗信第6集は、1983年3月刊の岩手県文化財調査報告書79である。",
+      "representation": "paraphrase",
+      "uncertainty": "刊行時点を示す。成立年や原初の流通媒体は特定できない。"
+    },
+    {
+      "evidence_id": "EVD-004",
+      "source_id": "SRC-003",
+      "locator": "1140615、要約",
+      "content": "学校の西側の便所で左から二番目の個室に入り、花子さんと呼ぶと「ハーイ」と答えが返る。",
+      "representation": "paraphrase",
+      "uncertainty": "要約の終点は返事。姿や呼んだ人のその後は記されていない。"
+    },
+    {
+      "evidence_id": "EVD-005",
+      "source_id": "SRC-004",
+      "locator": "0970079、要約",
+      "content": "学校の三階にある三番目の個室の扉を三回たたき、花子さんを遊びに誘うように呼ぶと、「はーい」と答えて現れるという。",
+      "representation": "paraphrase",
+      "uncertainty": "要約は出現まで。性別で区分された便所か、どんな姿か、出現後に何が起こるかは示されない。"
+    },
+    {
+      "evidence_id": "EVD-006",
+      "source_id": "SRC-005",
+      "locator": "「変幻自在な花子さん」、松谷みよ子『現代民話考7』の例",
+      "content": "1948年とされる岩手の話では、体育館の便所の奥から三番目に入った人に「三番目の花子さん」と声がかかり、下から白い手が出る。",
+      "representation": "paraphrase",
+      "uncertainty": "年代は後年の採録を介した回顧。1948年当時の記録と、呼び出して返事を得る型への直接の系譜は確認できない。"
+    },
+    {
+      "evidence_id": "EVD-007",
+      "source_id": "SRC-006",
+      "locator": "1140575、要約",
+      "content": "山形の別例では、花子さんは頭が三つある体長約三メートルのトカゲで、女の子の声で相手を安心させ、突如姿を現して相手を食べる。",
+      "representation": "paraphrase",
+      "uncertainty": "カードはこの例の個室や呼び出し手順を示さない。"
+    },
+    {
+      "evidence_id": "EVD-008",
+      "source_id": "SRC-007",
+      "locator": "1989年から1990年初めの雑誌特集を述べる段落",
+      "content": "廣田は1989年から1990年初めにティーン向け雑誌が花子さんなどを特集し、大衆雑誌も取り上げたと述べる。",
+      "representation": "paraphrase",
+      "uncertainty": "伝承群としての再提示を示す。共有核と同一の内容が掲載されたかは記事本文ごとの照合が必要。"
+    },
+    {
+      "evidence_id": "EVD-009",
+      "source_id": "SRC-005",
+      "locator": "「幽霊ファミリーが爆誕」末尾",
+      "content": "声だけの話や、姿を見せても衣装などが異なる話があり、朝里はおかっぱ頭とスカートの外見がアニメなどで定着した可能性を指摘する。",
+      "representation": "paraphrase",
+      "uncertainty": "外見定着の説明は著者の見立て。外見・生前の経歴を個々の早い採録に遡及できない。"
+    }
+  ],
+  "notes": "調査は成立時の原資料を特定できないこと、記述を伴う早い記録と独立した地域採録で呼びかけと返事の核を比較できること、その核と発動や帰結が異なる例を分けられることを確認して終了した。第一報・生成年・最初の伝播経路は未確定。後年の採録・索引公開・雑誌特集は来歴であり、怪異による現実の被害や行動変化を示す資料は採取していない。"
+}
