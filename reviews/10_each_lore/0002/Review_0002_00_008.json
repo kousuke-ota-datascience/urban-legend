@@ -1,0 +1,76 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "1948年頃と1977年は遡及的に示された事例年、1979年は名称用例、1983年は三番目・名指し・肯定応答がそろう今回最早の確認刊行記述。調査範囲内の最早という限定がある。",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "再引用・要約・調査者の解釈・臨床所見を識別できる。EVD-006の放水回数はカード表記の読みとして明記されている。 [日文研0970081](https://www.nichibun.ac.jp/YoukaiCard/0970081.html)",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "書誌は刊行と提供、廣田の発言は本人による取得の報告と和賀の再引用、韓国語ページはその再利用を示す。大島の卒業生調査と松本らの診療記録は、それぞれの観察について原報告として扱える。 [大島論文](https://www.ko-sho.org/download/k_043/SFNRJ_K_043_12.pdf) [松本らの症例報告](https://repository.kulib.kyoto-u.ac.jp/dspace/bitstream/2433/116009/1/43_593.pdf#page=3)",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "共有型の両採録、後年の取得・再掲、媒体と受容の資料、登録済みの比較再話について、手順・主体・分岐・終端・制御の保存を監査した。Meyerの比較再話には主体と制御の欠落があり、同頁で別筋とされた妻の学校の話には具体的分岐の欠落がある。Drugaの同じ比較段落にある留保付きの素性も欠落している。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "和賀は後年の対談中の再引用、石橋町は採録のカード要約。両者の資料階層は妥当。刊行年月は書誌でも照合できる。 [よみタイ](https://yomitai.jp/special/yoshidahirota-01/) [日文研0970079](https://www.nichibun.ac.jp/YoukaiCard/0970079.html) [CiNii Books](https://ci.nii.ac.jp/ncid/BN09256869)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "和賀と石橋町の手順・応答・記述の終点、1987年投稿の部分再引用、よみタイから韓国語解説への再引用を照合した。青森テレビの肯定応答と無応答時の後日談、新版TYZの記事とコメントもそれぞれ区別できる。 [よみタイ前編2頁](https://yomitai.jp/special/yoshidahirota-01/2/) [韓国語比較解説](https://dokkaebi.in-9.com/hakgyo-hwajangsil-gwisin/) [青森テレビ](https://newsdig.tbs.co.jp/articles/atv/639205?page=3) [新版TYZ](https://tyz-yokai.blog.jp/archives/1069892119.html)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "原頁の未照合、採録以前の経路、引用の初出、読者の範囲、回想と臨床所見の帰属限界を保持している。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0002",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-054"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "英語本文の主体と回避を記録し、妻の学校の話は条件・問いの方向・肯定と拒否の各終端を別Evidenceにする。地域を記す場合は後日の著者返信に帰属させる。",
+      "impact": "登録済みの2010年比較例で因果源と接触前の制御が復元できず、妻の話では誰が先に接触し、応答で何が分岐するかが復元できない。",
+      "rationale": "SRC-022の英語本文は呼び出しに応じて引き込む花子さんを少女の幽霊とし、隠れ場所に近づかない回避も述べる。EVD-054は妻の小学校の話を別筋と記すが、女子児童が一人で行ったときに花子さん側から友達になろうと問い、肯定しても拒んでも異なる危害に至る条件分岐を落としている。2014年の著者返信は妻の話の地域を福井県丹南とする。 [Meyer本文とコメント欄](https://matthewmeyer.net/blog/2010/10/27/a-yokai-a-day-hanako-san-or-hanako-of-the-toilet/)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-022"
+      ],
+      "summary": "Meyerの登録済み比較資料から、主体・回避と別筋の分岐が落ちている。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-055"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "空襲で死亡した少女の霊という説を、同段落が紹介する任意の素性として記録する。空襲の史実確認や起源の確定、開扉分岐への一律適用とは区別する。",
+      "impact": "後年の比較例で確認できる死者霊としての同定と、初期共有型で素性が不明であることを十分に比較できない。",
+      "rationale": "SRC-023のp.1は、手順と分岐を紹介する同じ段落で、第二次世界大戦中の空襲で便所使用中に死亡した少女の霊だとする説を紹介する。EVD-055の留保は論文の成立・普及に関する説明に触れるだけで、語りの中で提示されるこの素性を保存していない。 [Druga論文p.1](https://wittprojects.net/ojs/index.php/wueasj/article/download/562/436/510#page=1)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-023"
+      ],
+      "summary": "Drugaの比較段落にある留保付きの少女霊説がEvidenceにない。"
+    }
+  ],
+  "review_notes": "和賀の採録原頁と久野の原論文は直接照合できなかった。和賀の引用は対談と後続ページ、石橋町の記述は公開カードの索引本文で確認した。1979年報告書の作文は凍結Evidenceの読取りに依拠した。Research suggestion — 廣田の2022年刊『謎解き「都市伝説」』第29項に当たり、1960年代後半とされる回想の出典と三要素の有無を確認する。1994年の児童調査は花子さん等の認知と校内の出現場所を尋ねるが、この設問では共有型の手順と応答が特定できない。 [彩図社書誌](https://saiz.co.jp/saizhtml/bookisbn.php?i=4-8013-0635-6) [児童調査の調査票](https://benesse.jp/berd/shotouchutou/research/pdf/monograph/1/1-vol-14-5_2.pdf#page=21)",
+  "review_seq": 8,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0002_toire_no_hanako_san/0002_00_sources.json",
+    "blob_sha": "3e77a8c99a386f6210ec76c91511892d5b97a849",
+    "commit_sha": "cd33a0ad60ca4ad414dac6aa7485ffed59fa72d0",
+    "reviewed_at": "2026-12-06T00:29:44Z"
+  },
+  "verdict": "Moderate"
+}
