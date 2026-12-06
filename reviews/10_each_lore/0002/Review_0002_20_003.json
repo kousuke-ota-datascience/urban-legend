@@ -1,0 +1,126 @@
+{
+  "artifact": "20",
+  "checks": {
+    "analysis_invariance": {
+      "notes": "要約とScoped Contentのいずれからも、名呼び、応答、対象、時間順序、制御、終端、異伝の構造上の除外理由を再構成できる。D04の再話過程はいずれからも立証できない。",
+      "status": "PASS"
+    },
+    "causality": {
+      "notes": "位置と名呼びが接触を成立させ、呼び手がそれへの声の応答を受ける。返事以後の結果や現実社会の作用を因果列に加えていない。",
+      "status": "PASS"
+    },
+    "content_layer_bypass": {
+      "notes": "作用の根拠はCNT-001〜003にあり、初期記録の留保と山形市の話者属性はContentのuncertaintiesとVAR-001から追跡できる。D04は参照Contentの過剰解釈であり、Evidenceだけにある事実の持ち込みは確認できない。",
+      "status": "PASS"
+    },
+    "d12_d13_d15_causal_chain": {
+      "notes": "呼び手が直接の応答先であり、主作用は聞こえる声での返事である。聴取が終端となり、知識、身体、行動などに別の変化を与える記述はないため、D15のNAは整合する。",
+      "status": "PASS"
+    },
+    "d18_scope_independent_x_evidence": {
+      "notes": "D18はL1のみである。凍結Scope内で再現行為や社会的帰結を支える独立のX Evidenceに結びついたContentは確認できない。採録や再掲載はL3を支えない。",
+      "status": "PASS"
+    },
+    "d19_publicability_vs_national_distribution": {
+      "notes": "山形市の小学生は採録話者として同定できる。話者の属性、二地域での採録、資料の公開可能性から受容集団や全国流通を推定していない。",
+      "status": "PASS"
+    },
+    "d20_missing_info_vs_no_one_knows": {
+      "notes": "正体や追加の対処を知る特権的主体も、候補者を照会して情報が得られない展開も示されないため、Uが妥当である。公開された呼び出し手順だけでは知識分布は確定しない。",
+      "status": "PASS"
+    },
+    "d21_reality_anchor": {
+      "notes": "A1は、位置を指定できる便所という一般的な現実の設備に対応する。山形市という採録地、学校という一般的舞台、資料の実在から、特定の学校や史実への依存を加えていない。",
+      "status": "PASS"
+    },
+    "dimension_semantics": {
+      "notes": "D04のRETELLINGは、位置指定の相違から生成・変容の過程を推定している。F001。D05〜D18の提示形式、徴候、主体帰属、接触条件、主作用、終端と時間順序の切り分けは共有核と整合する。",
+      "status": "FINDING"
+    },
+    "entry_classification": {
+      "notes": "学校怪談は山形市の例を含む伝承群を表す分類として整合する。共有核は特定人物の一回の体験談より、聞き手が実行できる条件規則として構成されている。学校が和賀例の必須条件になるわけではない。",
+      "status": "PASS"
+    },
+    "evidence_confidence_ceiling": {
+      "notes": "D04は採録間の差が支える範囲を越えて再話という過程にIを付けている。F001。他の実質的なコードはIにとどまり、成立年や応答者の存在種別はUで留保される。",
+      "status": "FINDING"
+    },
+    "semantic_traceability": {
+      "notes": "D04が参照するCNT-002とCNT-003から追跡できるのは採録間の位置指定の違いまでである。再話による変容の根拠は追跡できない。F001。",
+      "status": "FINDING"
+    },
+    "status_reasoning": {
+      "notes": "D04は変容を示す来歴の根拠が不足するためUが妥当である。D01〜D03、D10、D19〜D20のUとD15のNAには、次元ごとの理由がある。",
+      "status": "FINDING"
+    },
+    "taxonomy_gap": {
+      "notes": "確認された声の応答はD13で表現される。D15で別の帰結領域を必要とする状態変化は共有核に成立していない。D04とD10に残る不足はそれぞれ変容過程と存在種別の根拠に関する。",
+      "status": "PASS"
+    },
+    "version_scope": {
+      "notes": "和賀と山形市の指定位置での名呼びと声の応答を共有核とする。栃木は一致する部分の補強にとどまり、三回のノックと可視的出現は範囲外にある。発話の方向が逆の白い手の例と捕食例の除外も妥当である。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0002",
+  "findings": [
+    {
+      "category": "status_reasoning",
+      "content_refs": [
+        "CNT-002",
+        "CNT-003"
+      ],
+      "dimension_refs": [
+        "D04"
+      ],
+      "evidence_refs": [
+        "EVD-001",
+        "EVD-003",
+        "EVD-004"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "D04をUとして、採録間で位置指定が異なることはmanifestationに残す。伝承の再話や変容を追跡できる来歴が確認された場合にChildを再評価する。",
+      "impact": "D04.VAR.RETELLINGをIで集計すると、再話による変容を追跡できないエントリが、その過程に根拠のある事例と同じ集計に入る。",
+      "notes": "dimension_semantics、semantic_traceability、status_reasoning、evidence_confidence_ceilingに対応する。",
+      "rationale": "CNT-002とCNT-003では右から三番目と左から二番目という位置指定が異なる。VAR-001の採録情報は刊行順を与えるが、異なる指定が再話で生まれた過程は示さない。独立に記録された地域差でも同じ観測を説明できる。コーディング規則§10は変化を示すH証拠がなければUとする。",
+      "severity": "Moderate",
+      "summary": "D04は局所差から再話による変容を推定している。"
+    }
+  ],
+  "review_notes": "意味論の照合には提示されたコーディング規則とtaxonomy catalogを使用した。カタログにはD06.T5などの値の個別定義本文が含まれていないため、D06は条件付きの真実性提示という根拠までを確認した。",
+  "review_seq": 3,
+  "schema_version": "1.1",
+  "sensemaking_reconstruction": {
+    "content_refs": [
+      "CNT-001",
+      "CNT-002",
+      "CNT-003"
+    ],
+    "dimension_refs": [
+      "D07",
+      "D08",
+      "D09",
+      "D10",
+      "D11",
+      "D12",
+      "D13",
+      "D15",
+      "D16",
+      "D17"
+    ],
+    "evidence_refs": [
+      "EVD-001",
+      "EVD-004"
+    ],
+    "model": "便所の特定位置で、決まった名に応じる声が聞こえることが意味を与えられる対象である。呼んだ後に聞こえる肯定の声が徴候となり、それを花子さんという名に応じた返事として理解する。伝承は、その接触を指定位置での名呼びという実行可能な規則にする。位置は接触条件であり、何者が返事をしたかを分類できる描写はない。指定された場所で作法を行う人が声を直接受け、場面は応答で終わる。",
+    "notes": "声は伝承内での徴候として読める。採録前に誰かが実際に聴取したことや、霊が返事をしたことを前提としない。",
+    "status": "PASS"
+  },
+  "target": {
+    "artifact_path": "docs/10_each_lore/0002_toire_no_hanako_san/0002_20_analysis.json",
+    "blob_sha": "dc6895c1ec486da0246ea351af14743e7a33e520",
+    "commit_sha": "482e5245a582cd915e733abdee0f8b214a742aab",
+    "reviewed_at": "2026-12-06T03:31:42Z"
+  },
+  "verdict": "Moderate"
+}

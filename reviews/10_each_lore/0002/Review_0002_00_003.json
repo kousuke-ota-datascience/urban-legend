@@ -1,0 +1,45 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "1948年は別型の回顧年代、1979年は名称への言及、1983年3月は呼称と応答の関係を記載した和賀資料の刊行時点として扱われる。呼び出し型の成立年と最初の伝播経路には留保がある。[廣田対談](https://yomitai.jp/special/yoshidahirota-01/) [朝里記事](https://web-mu.jp/history/44684/)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "条件、応答の方向、出現と捕食の区別を保った要約である。発話の短い再現を含むEVD-001、EVD-004、EVD-005も、Evidence全体の表現は要約である。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "和賀本文は対談中の引用、1979年の名称は廣田による閲覧報告、地域採録三件はカードの要約、1948年とされる例は松谷採録を介した紹介である。SRC-002が同定する冊子と、その書誌から確認できる事実も区別されている。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜007について、発動条件、発話の方向、可視的出現、終端、異伝識別と年代の確度を監査した。凍結Scopeと収載比較異伝の再構成を変える抽出漏れは確認できなかった。廣田が紹介する1987年の試行投稿は、公開された一節から具体的な作法と凍結Scopeへの帰属を判定できない。[廣田対談2ページ目](https://yomitai.jp/special/yoshidahirota-01/2/)",
+      "status": "PASS"
+    },
+    "source_assessment": {
+      "notes": "対談の引用、採録を要約した日文研カード、刊行書誌、後代の研究・解説は、それぞれが支える主張に応じて使用されている。SRC-002の巻号と刊行年月は国立国会図書館の書誌でも一致した。[国立国会図書館サーチ](https://ndlsearch.ndl.go.jp/books/R100000002-I000001613598)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "和賀の指定位置と応答、山形市の入室条件、栃木のノックと出現、岩手の白い手、山形県の捕食を各典拠と照合した。EVD-008は伝承群の雑誌特集を支持し、所収異伝の同定には記事本文が必要である。[廣田対談](https://yomitai.jp/special/yoshidahirota-01/) [日文研1140615](https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1140615) [日文研0970079](https://www.nichibun.ac.jp/YoukaiCard/0970079.html) [日文研1140575](https://www.nichibun.ac.jp/YoukaiCard/1140575.html) [朝里記事](https://web-mu.jp/history/44684/) [廣田著書抜粋](https://www.hayakawabooks.com/n/n31867e9b8061)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "和賀の便所が学校に属するか、栃木で何を三番目と数えるか、白い手の例と応答型の系譜、雑誌記事に載った型はいずれも未確定として扱われる。外見の定着も著者の見立てとして保持されている。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0002",
+  "findings": [],
+  "review_notes": "Research suggestion — 1983年和賀例の原頁、東急財団の1979年報告書の該当文、廣田が紹介した『ホラーハウス』1987年9月号の試行投稿の全文を照合すると、原文の文脈と型の帰属を確認できる。朝里が紹介する1960年代後半の報告は、引用元で語られた年代と記録時点、呼称・発動条件・応答の有無を確認する余地がある。今回、これらの原頁は未確認である。[国立国会図書館サーチ](https://ndlsearch.ndl.go.jp/books/R100000002-I000001613598) [東急財団 No.006](https://foundation.tokyu.co.jp/history/general/project/006/) [廣田対談2ページ目](https://yomitai.jp/special/yoshidahirota-01/2/) [朝里記事](https://web-mu.jp/history/44684/)",
+  "review_seq": 3,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0002_toire_no_hanako_san/0002_00_sources.json",
+    "blob_sha": "84997c59e7dc6048853cca15369aa2ed33508a18",
+    "commit_sha": "747cd5e5dee063105c319e91ab1b42789b906fa2",
+    "reviewed_at": "2026-12-06T03:31:42Z"
+  },
+  "verdict": "Pass"
+}
