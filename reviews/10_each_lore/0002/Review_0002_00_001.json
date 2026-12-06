@@ -1,0 +1,61 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "1979年は名称への言及、1983年は条件と応答を伴う早期の刊行記録、1948年は発動の異なる比較例の回顧年代として区別されている。東急財団の書誌は1979年の報告を同定できるが、中学生の該当本文は確認できなかった。[廣田の対談](https://yomitai.jp/special/yoshidahirota-01/) [東急財団](https://foundation.tokyu.co.jp/history/general/project/006/) [全国文化財総覧](https://sitereports.nabunken.go.jp/ja/94975)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "引用を参照したEVD-001を含め、Evidenceの記述形式はいずれも要約として妥当。1983年の報告書について、書誌と本文の根拠を区別している。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "廣田による和賀例の引用、日文研の採録要約、朝里による松谷採録の紹介を、それぞれ原資料への間接的なアクセスとして扱っている。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "登録7資料について、共有核の発動・応答、比較異伝の発話方向・出現・捕食、早期記録の確度を照合した。確認できた追加の周辺事例からは、凍結範囲の必須判定を変更する抽出漏れを確定できなかった。1987年の再現報告は具体的作法と期待された応答が掲載文の紹介からは分からず、共有核との同定を保留した。[対談後半](https://yomitai.jp/special/yoshidahirota-01/2/) [廣田の公開章](https://www.hayakawabooks.com/n/n31867e9b8061) [朝里の記事](https://web-mu.jp/history/44684/)",
+      "status": "PASS"
+    },
+    "source_assessment": {
+      "notes": "対談と概説、発行書誌、原採録の要約カードを用途に応じて使っている。日文研の3件はカード番号で照合した。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "栃木例のカードはノック3回、誘い、返事、出現を支持する。数えている対象を「個室」と確定する根拠はカード本文にない。",
+      "status": "FINDING"
+    },
+    "uncertainty_preservation": {
+      "notes": "EVD-005は性別区分や出現後の出来事に留保を付けているが、番号が指す設備単位にも留保が必要。その他の成立年、系譜、後代の容姿に関する留保は保たれている。",
+      "status": "FINDING"
+    }
+  },
+  "entry_id": "0002",
+  "findings": [
+    {
+      "category": "source_evidence_support",
+      "evidence_refs": [
+        "EVD-005"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "カードの場所表現とドアへのノックを保存し、個室と読む場合は解釈であることを明示する。原採録に明記があれば該当箇所を示す。",
+      "impact": "比較異伝の発動場所を具体的に復元する際、山形例で明示される個室指定と栃木例の記載が、同じ精度の証拠で示されたように読める。",
+      "rationale": "EVD-005は学校の3階の「3番目の個室」とする。日文研カード0970079の記載は「3番目のトイレ」とそのドアであり、個室という読みは可能だが、要約文から設備単位までは確定しない。この差はsource_evidence_supportとuncertainty_preservationに影響する。[日文研カード0970079](https://www.nichibun.ac.jp/YoukaiCard/0970079.html)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-004"
+      ],
+      "summary": "栃木例の発動場所を、カードの記述より狭く確定している。"
+    }
+  ],
+  "review_notes": "Research suggestion — 1979年と1983年の該当紙面、松谷採録の1977年に位置づけられる例の語りの内容と採録時期、『ホラーハウス』1987年9月号の読者投稿の作法・期待された応答を照合する。1977年例を挙げる整理からは具体的な呼びかけと応答、および同時代記録の有無を確定できなかった。[大島万由子「学校の怪談におけるトイレの怪異」表1](https://ko-sho.org/download/k_043/SFNRJ_K_043_12.pdf) [廣田の対談後半](https://yomitai.jp/special/yoshidahirota-01/2/)",
+  "review_seq": 1,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0002_toire_no_hanako_san/0002_00_sources.json",
+    "blob_sha": "8d03802a0d4a36adf29a147063b1ea412a12a5c3",
+    "commit_sha": "917b4dd8597211a806e2e754575bdc8ec4226f79",
+    "reviewed_at": "2026-12-06T03:12:01Z"
+  },
+  "verdict": "Minor"
+}

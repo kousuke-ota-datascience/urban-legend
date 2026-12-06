@@ -1,0 +1,219 @@
+{
+  "artifact": "20",
+  "checks": {
+    "analysis_invariance": {
+      "notes": "主要な伝承内の作用は要約とScoped Contentの両方から読める。和賀例が学校か不明という留保は要約だけでは読めず、学校をD21の背景に用いる際の適用範囲が変わる。D19の話者層を学校という舞台から補うこともできない。",
+      "status": "FINDING"
+    },
+    "causality": {
+      "notes": "呼び手が応答を直接受けるという作用まで再構成できる。応答を聞くことから独立の知識帰結を導く段階に根拠が足りない。",
+      "status": "FINDING"
+    },
+    "content_layer_bypass": {
+      "notes": "D19は、比較例として除外した栃木例の話者属性をEvidence参照で持ち込み、共有核の学校年齢層への流通を正当化している。CNT-001に保存される栃木例との共通部分は発話と応答である。",
+      "status": "FINDING"
+    },
+    "d12_d13_d15_causal_chain": {
+      "notes": "呼ぶ作法を行った人が直接の対象で、個室からその人に声で応じるのが主作用。語られる終端は応答の聴取であり、それとは別の秘密の開示、存在の確認、信念の変化は具体化されない。",
+      "status": "FINDING"
+    },
+    "d18_scope_independent_x_evidence": {
+      "notes": "L1はScoped Contentの発話と応答で支えられる。話を聞いた受容者への作用や、独立したX証拠で確認された現実効果をコードに含めていない。",
+      "status": "PASS"
+    },
+    "d19_publicability_vs_national_distribution": {
+      "notes": "資料の公開や雑誌での再紹介から全国流通を推定していない。学校年齢層の流通を支える参照範囲と証拠の問題は別の所見に記録した。",
+      "status": "PASS"
+    },
+    "d20_missing_info_vs_no_one_knows": {
+      "notes": "特権的な知識保持者の探索や照会は描かれない。作法を語っていることから情報の独占も普遍的な共有も導かず、Uとしている。",
+      "status": "PASS"
+    },
+    "d21_reality_anchor": {
+      "notes": "一般的な便所の配置と、山形市例で明示される学校が背景になる。採録地や発行機関の実在性を、特定の実在校・史実・制度が発動に必要であることの根拠にしていない。",
+      "status": "PASS"
+    },
+    "dimension_semantics": {
+      "notes": "D05は具体的な呼び出し作法としての提示を優先して比較すべき。D10の妖怪への限定、D15の知識獲得、D19の流通範囲は根拠を再評価する必要がある。D04の局所差は再話の推定を支えるが、変化の方向までは特定できない。D06のT5は提供カタログに値の定義がなく、条件付きの真実性提示という説明までを確認した。",
+      "status": "FINDING"
+    },
+    "entry_classification": {
+      "notes": "学校怪談は山形市例を含む伝承群の分類として妥当。命題型は、名を呼べば返事があるという一般化可能な条件規則に整合する。",
+      "status": "PASS"
+    },
+    "evidence_confidence_ceiling": {
+      "notes": "二次資料に基づく判断にDを付けていない。Iであっても、応答の発生から妖怪という存在種別や知識の獲得を、限られた採録話者から流通集団を確定できるわけではない。",
+      "status": "FINDING"
+    },
+    "semantic_traceability": {
+      "notes": "D19の栃木の女子生徒という事実は参照Contentに存在せず、比較用に除外されたVAR-002の採録情報に依存する。D10とD15も、参照単位から選択した意味までの推論を支持できていない。",
+      "status": "FINDING"
+    },
+    "status_reasoning": {
+      "notes": "D01〜D03とD20でUを用いる理由は妥当。D10、D15、D19のIでは、選ばれたChildを合理的に支持するために必要な事実が足りない。",
+      "status": "FINDING"
+    },
+    "taxonomy_gap": {
+      "notes": "D15で確認できる終端は応答を聞くこと。そこに適合する既存の帰結Childが示されないまま、知識獲得へ寄せている。",
+      "status": "FINDING"
+    },
+    "version_scope": {
+      "notes": "1992年山形市例と1983年和賀例から呼びかけと応答を抽出する境界は妥当。栃木例は共通する発話と応答のみ補強に使うと宣言しているが、D19ではその例の話者属性を流通範囲の根拠にも用いている。",
+      "status": "FINDING"
+    }
+  },
+  "entry_id": "0002",
+  "findings": [
+    {
+      "category": "content_layer_bypass",
+      "content_refs": [
+        "CNT-001",
+        "CNT-003"
+      ],
+      "dimension_refs": [
+        "D19"
+      ],
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-005"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "現行ScopeではD19をUとして、確認できる話者属性と未確定の流通範囲を記述する。一般化を維持する場合は、共有核が当該集団に流通したことを示す証拠とそのContent層での位置づけを明示する。",
+      "impact": "伝承の舞台および採録話者の属性から、実際に伝承が届いていた社会集団を過大に推定する。",
+      "rationale": "Version ScopeはVAR-002を除外し、栃木例を呼びかけと返事の補強に限っている。D19はEVD-005の女子生徒という話者情報を使って、別地域の児童・生徒にまたがるとする。参照するCNT-001とCNT-003から復元できるのは学校での発動条件と返事であり、VAR-001の山形市の小学生という採録情報だけでは流通集団を裏づけきれない。version_scope、semantic_traceability、status_reasoningにも影響する。",
+      "severity": "Moderate",
+      "summary": "D19が、比較用に除外された栃木例の採録情報で共有核の流通範囲を支えている。"
+    },
+    {
+      "category": "dimension_semantics",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-003"
+      ],
+      "dimension_refs": [
+        "D05",
+        "D11",
+        "D17"
+      ],
+      "evidence_refs": [
+        "EVD-001",
+        "EVD-004"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "Scoped Contentの提示機能に照らしてD05.RUL.RITUAL_PROCEDUREを優先して比較し、予測命題を維持する場合は、作法型より直接的な根拠を示す。",
+      "impact": "提示形式の集計で、怪異に接触するための手順と、行為を指示せず結果を述べる予測が同じ扱いになる。",
+      "rationale": "CNT-001〜003では指定位置で名を発するという実行可能な手順を示し、返事はその手順を実行した結果として提示される。条件文という理由だけでは、D05.PRP.PREDICTIVE_CLAIMを手順型より優先する根拠にならない。D11とD17の判定も、この作法が意図的な接触を可能にすることを示している。",
+      "severity": "Minor",
+      "summary": "D05が、呼び出し作法を一般的な予測命題として優先している。"
+    },
+    {
+      "category": "dimension_semantics",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-003"
+      ],
+      "dimension_refs": [
+        "D09",
+        "D10"
+      ],
+      "evidence_refs": [
+        "EVD-001",
+        "EVD-004"
+      ],
+      "finding_id": "F003",
+      "fix_direction": "花子さんとして扱われる応答者という具体記述を保持し、存在種別はUを検討する。該当Childを維持する場合は分類を支持するScoped Contentを示す。",
+      "impact": "声の主の素性を保持したまま語る型と、怪異の種類が定まっている型を同一の因果源として集計する。",
+      "rationale": "共有核が示すのは、指定位置で名を呼ぶと声が返ることまでである。応答を花子さんに帰属するD09は復元できるが、名と応答から妖怪という種別を選ぶ手がかりは得られない。場所は接触条件として説明でき、場所自体が作用する証拠もない。evidence_confidence_ceilingとstatus_reasoningにも影響する。",
+      "severity": "Moderate",
+      "summary": "D10が、名指しに応じる相手を妖怪という存在種別に限定している。"
+    },
+    {
+      "category": "causality",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-003"
+      ],
+      "dimension_refs": [
+        "D12",
+        "D13",
+        "D15"
+      ],
+      "evidence_refs": [
+        "EVD-001",
+        "EVD-004"
+      ],
+      "finding_id": "F004",
+      "fix_direction": "終端を呼びかけに対する声の応答の聴取と明示し、独立した帰結が構造上非該当か、聴取終端を表現するChildがなく分類上の欠落となるかを判定する。",
+      "impact": "単なる応答・顕現が、秘密や事実を明かす型と同じ知識帰結に数えられる。",
+      "rationale": "D12の呼び手に対し、D13の作用として声で返事があり、そこで条件規則は完結する。「返事があった」と認識するのは聴取に付随するが、何かを知ることが別個の帰結として語られてはいない。応答者の素性が記載されないことだけで、未解決の状態そのものを主帰結とする根拠にもならない。d12_d13_d15_causal_chain、taxonomy_gap、evidence_confidence_ceilingに影響する。",
+      "severity": "Moderate",
+      "summary": "D15で応答を聞くこと自体を知識獲得とし、作用と帰結を重ねている。"
+    },
+    {
+      "category": "analysis_invariance",
+      "content_refs": [
+        "CNT-002",
+        "CNT-003",
+        "CNT-005"
+      ],
+      "dimension_refs": [
+        "D01",
+        "D11",
+        "D21"
+      ],
+      "evidence_refs": [
+        "EVD-001",
+        "EVD-004",
+        "EVD-006"
+      ],
+      "finding_id": "F005",
+      "fix_direction": "10の要約に舞台と系譜の留保を戻した後、Version ScopeとD21の適用範囲が同じように復元できることを確認する。",
+      "impact": "要約だけを条件にすると、学校が最古の応答型にも明示された必須条件であるか、異なる発動の回顧例が共有核の年代を支えるかを誤って判断しうる。",
+      "rationale": "和賀例の学校設定はCNT-002で留保されるが、要約は学校の便所を先に一般化し、和賀例を続ける。白い手の例の回顧年代と系譜の留保も要約から復元できない。ScopeとD21の根拠の読みが変わる。",
+      "severity": "Minor",
+      "summary": "要約からは、学校という舞台を共有核のどこまでに適用できるかを同じ精度で判断できない。"
+    }
+  ],
+  "review_notes": "提供されたtaxonomy catalogはコードと階層の照合に使った。値の詳細定義が収録されていない箇所は、提供されたコーディング規則とScoped Contentで確認できる意味までを評価した。",
+  "review_seq": 1,
+  "schema_version": "1.1",
+  "sensemaking_reconstruction": {
+    "content_refs": [
+      "CNT-001",
+      "CNT-002",
+      "CNT-003"
+    ],
+    "dimension_refs": [
+      "D07",
+      "D08",
+      "D09",
+      "D10",
+      "D11",
+      "D12",
+      "D13",
+      "D15",
+      "D16",
+      "D17",
+      "D18",
+      "D20",
+      "D21"
+    ],
+    "evidence_refs": [
+      "EVD-001",
+      "EVD-004"
+    ],
+    "model": "意味づけの対象は、便所の決まった位置で特定の名前を呼んだとき、内側から返事が返るという不可解さである。意味づけの徴候は「ハイ」「ハーイ」と聞こえる声で、名を発する行為と場所の指定はその声を引き出す条件である。伝承は声を花子さんへの呼びかけに対する応答として人物化し、指定位置で名を呼べば接触できるという規則にする。共有核から分かる因果源は、花子さんとして扱われる応答者までである。呼び手は同じ場面でその声を聞く。和賀例の便所が学校に属するか、応答者がどのような存在か、応答後に何が起きるかには留保がある。",
+    "notes": "D07の不可解な応答、D08の聴覚的徴候、D09の主体帰属と規則化は再構成できる。D10で応答者を妖怪に限定する根拠と、D15で聴取を知識獲得として扱う根拠が不足する。",
+    "status": "FINDING"
+  },
+  "target": {
+    "artifact_path": "docs/10_each_lore/0002_toire_no_hanako_san/0002_20_analysis.json",
+    "blob_sha": "a18ec8ce2c35f600cffa8d1466bfae90efc04c77",
+    "commit_sha": "0c6426d34fcdfee558d673f375b0a035ef84acde",
+    "reviewed_at": "2026-12-06T03:12:01Z"
+  },
+  "verdict": "Moderate"
+}
