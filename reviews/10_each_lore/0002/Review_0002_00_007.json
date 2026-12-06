@@ -1,0 +1,76 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "1948年頃の遡及事例、1977年の整理上の事例年、1979年刊の名称用例、三要素を確認できる1983年刊の和賀の記述を区別する。1983年の本文は後年の引用経由であり、成立年は未確定である。",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "和賀の応答と石橋町の応答・出現は典拠の表現を保つ。表記を文脈から読んだ宇都宮の放水回数や、原頁を確認できない再引用には留保がある。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "和賀の採録原頁、廣田の直接再引用、韓国語ページの孫引きを区別している。大島論文についても、自身の聞き取りと既刊採録に依拠する表の関係が注記で追える。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "採用核と、発動・帰結・対処・受容の判断に用いる比較資料を監査した。Drugaの明示的な事前回避と外見、新版TYZの公開本文に付随する日付付き読者反応が欠落している。いずれも比較資料に属する。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "和賀は対談中の採録引用と冊子の書誌、石橋町は日文研の採録要約として同定できる。発信元の公開本文、調査報告、採録の再引用、書誌の証明範囲は区別されている。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "和賀の引用、石橋町の要約、1987年の不成功報告、よみタイから韓国語ページへの再引用を照合した。登録済み主張の支持と、同じ資料中で未抽出の内容の監査は区別した。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "1983年刊当時の紙媒体による受容、日文研第14回の初出、山形の同頁二カードの一連性、韓国語ページの引用初出と受容範囲を保留している。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0002",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-055"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "接触前の回避と外見を再話の内容として採録し、戦時中の死に関する由来説を採る場合は伝聞の由来説として区別する。",
+      "impact": "比較異伝の識別に必要な、接触前の回避と応答を聞いた後の離脱という二段階の制御をEvidenceから再構成できない。典型的外見がどの再話に付随するかも失われる。",
+      "rationale": "EVD-055は呼び出し後に立ち去る選択と開扉時の分岐を収める。同じ段落は、指定場所に近づかないことを確実な回避として明記し、おかっぱ頭と赤いスカートを典型的な外見として記す。[Druga論文の該当段落](https://wittprojects.net/ojs/index.php/wueasj/article/download/562/436/510#page=1)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-023"
+      ],
+      "summary": "Drugaの比較再話から、接触前の回避規則と応答者の外見が落ちている。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-056"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "公開本文とコメントを別のEvidenceとして記録し、反応した話題、表示日、採用核の受容と結び付けられる範囲を明示する。",
+      "impact": "比較版について、公開の事実とページに反応した具体例を区別できず、2025年以前の媒体・受容候補を評価する証跡が欠ける。コメントからは応答手順を読んだことや読者の範囲までは決まらない。",
+      "rationale": "SRC-024の同じページには2018年3月4日と2021年8月2日のコメントがあり、前者は名称、後者は外見に反応する。EVD-056は公開本文を記録するが、この受容の痕跡を収めていない。[新版TYZ本文とコメント欄](https://tyz-yokai.blog.jp/archives/1069892119.html#comments)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-024"
+      ],
+      "summary": "新版TYZの比較再話に付いた日付付き読者反応がEvidence化されていない。"
+    }
+  ],
+  "review_notes": "Research suggestion — 和賀の採録原頁と久野の採録本文を照合し、和賀の採集時の文脈と石橋町の情報取得経路を確認する。日文研第14回に対応する新聞紙面と2006年書籍本文を探し、現行Web本文と照合する。",
+  "review_seq": 7,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0002_toire_no_hanako_san/0002_00_sources.json",
+    "blob_sha": "6dfc8a20096aed9250c86f326e45a1974fae4ca6",
+    "commit_sha": "3a2a5841c97c2352e270240a58ef4f9d89d96b08",
+    "reviewed_at": "2026-12-06T00:19:18Z"
+  },
+  "verdict": "Moderate"
+}
