@@ -1,0 +1,137 @@
+{
+  "artifact": "20",
+  "checks": {
+    "analysis_invariance": {
+      "notes": "要約と現行 Scoped Content から、共有する因果構造、根拠の確度、外部受容の帰属限界、実在アンカー、Web経由で確認できる受け手の限定を同じように導ける。",
+      "status": "PASS"
+    },
+    "causality": {
+      "notes": "指定位置で各例の手順を行うと、呼び手が同じ場面で肯定応答を聞く。呼び出しの作用と読者・児童・臨床症例の反応は別の証拠で扱う。",
+      "status": "PASS"
+    },
+    "content_layer_bypass": {
+      "notes": "分析上の意味は Content に対応する。和賀の取得、石橋町の固定版、比較異伝の回避、臨床症例の版の限界を Source や Evidence だけから補っていない。",
+      "status": "PASS"
+    },
+    "d12_d13_d15_causal_chain": {
+      "notes": "直接の受け手は呼びかけた実践者。音声の顕現がその人に届いて共有場面が終わる。知覚機能の変調や独立した結果状態を付ける根拠がなく、その後の不明は保持されている。",
+      "status": "PASS"
+    },
+    "d18_scope_independent_x_evidence": {
+      "notes": "L1の根拠は採録中の手順と応答。試行、恐怖、学校での話題化や臨床経過は現実の証拠として評価したが、採用版との対応が確認できず、L3は付与されていない。",
+      "status": "PASS"
+    },
+    "d19_publicability_vs_national_distribution": {
+      "notes": "公開可能性、出典の実利用、全国・国際普及を区別しており、全国・国際コードを与えていない。公開Web圏そのものを社会的到達範囲とした点は dimension_semantics の Finding に記録した。",
+      "status": "PASS"
+    },
+    "d20_missing_info_vs_no_one_knows": {
+      "notes": "真相や追加情報を偏って保有する役を同定できないため U。探索で全候補が退けられる筋は示されず、NO_ONE_KNOWSを選択していない。",
+      "status": "PASS"
+    },
+    "d21_reality_anchor": {
+      "notes": "三番目を指定できる便所という一般的な設備のアンカー。採録地、実在する報告書、後年の調査校や空襲説の実在性で加点していない。",
+      "status": "PASS"
+    },
+    "dimension_semantics": {
+      "notes": "D19の社会的到達範囲を示す根拠が不足する。他の次元では、内容と来歴、条件と作用、応答と後続結果の区別が保たれる。",
+      "status": "FINDING"
+    },
+    "entry_classification": {
+      "notes": "学校の怪談は石橋町の舞台と比較資料に整合する。和賀で学校か不明な点も保持される。Entry Typeは個別の目撃譚より、位置と手順に対応する呼び出し条件を記す命題型に整合する。",
+      "status": "PASS"
+    },
+    "evidence_confidence_ceiling": {
+      "notes": "D02・D03のショップではなく公開Webの主コードには固定版の直接の利用記録がある。D19では、それが確認する個別の受け手から社会的な到達範囲まで確信を広げている。",
+      "status": "FINDING"
+    },
+    "semantic_traceability": {
+      "notes": "主要な分析理由と比較のための除外根拠は Content から追跡できる。D19の問題は参照の欠如ではなく、参照が支える観測単位と結論の差にある。",
+      "status": "PASS"
+    },
+    "status_reasoning": {
+      "notes": "D19の I は、二件の出典利用から社会的範囲を推定するための根拠が足りない。D01、D10、D20の U とD15の限定された NA はそれぞれの理由を追える。",
+      "status": "FINDING"
+    },
+    "taxonomy_gap": {
+      "notes": "実証された構造に既存 Child がなく分類できない箇所は確認できない。D10の素性の未確定は資料不足で説明できる。",
+      "status": "PASS"
+    },
+    "version_scope": {
+      "notes": "二採録の応答までを核とする選択は妥当。石橋町のノック・誘いを保持し、出現や後代の危害は比較に限っている。出典付き再提示は来歴として追跡できる。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0002",
+  "findings": [
+    {
+      "category": "dimension_semantics",
+      "content_refs": [
+        "CNT-038",
+        "CNT-052",
+        "CNT-061",
+        "CNT-065"
+      ],
+      "dimension_refs": [
+        "D02",
+        "D03",
+        "D19"
+      ],
+      "evidence_refs": [
+        "EVD-036",
+        "EVD-051",
+        "EVD-060",
+        "EVD-064"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "受け手二件と経路は記述に保持し、社会的範囲を示す追加の Scoped Content が得られるまでD19を U とする。",
+      "impact": "公開サイトを介した二件の編集・引用行為が、公開Web上の社会的分布を示す値として集計される。",
+      "notes": "dimension_semantics、status_reasoning、evidence_confidence_ceiling に影響する。",
+      "rationale": "CNT-061は和賀の同文を取得して訳した引用者一件、CNT-065は石橋町の出典を利用した編集者一件を示す。どちらも実際の受け手なので D02・D03を支える。両事例から、採用型がどのオンライン集団・参加者層に流通したかは特定できず、D19の rationale 自体も人数、地域、集団を不明としている。",
+      "severity": "Moderate",
+      "summary": "D19の公開Web圏は、確認できた受領経路と社会的到達範囲を同一視している。"
+    }
+  ],
+  "review_notes": "番号のみの尺度値は、付属目録のコード識別子と提示された操作規則の範囲で評価した。Research suggestion — 採用した手順と肯定応答まで同定できる受容記録を優先し、引用者以外に届いた集団を確認する。",
+  "review_seq": 10,
+  "schema_version": "1.1",
+  "sensemaking_reconstruction": {
+    "content_refs": [
+      "CNT-001",
+      "CNT-002",
+      "CNT-003",
+      "CNT-004",
+      "CNT-005",
+      "CNT-013",
+      "CNT-050"
+    ],
+    "dimension_refs": [
+      "D07",
+      "D08",
+      "D09",
+      "D10",
+      "D11",
+      "D12",
+      "D13",
+      "D14",
+      "D15",
+      "D16",
+      "D17",
+      "D18"
+    ],
+    "evidence_refs": [
+      "EVD-002",
+      "EVD-004"
+    ],
+    "model": "所定の三番目で特定の呼びかけの後にだけ問題になる肯定の声が、説明されるべき不可解さである。語りを受け取る人には、手順と応答を結び付ける条件付きの言い分が提示される。その言い分に独立の目撃証言や物証は付されない。語りは、場所を選んで各例の行為を行えば声が返ると規則化し、その声を花子さんという名の応答者に帰属させる。名と応答からは、どのような存在かまでは分からない。和賀では指定位置で名を呼び、石橋町ではノックして名を含む誘いをする。直に作用を受けるのは呼び手で、声を聞くところが共有部分の区切り。石橋町の出現は個別の続きで、共有部分の主作用や帰結を変更しない。",
+    "notes": "D07の対象、D08の提示された徴候、D09の規則化と主体帰属、D10の存在類型の不明が、現在の分析と整合する。",
+    "status": "PASS"
+  },
+  "target": {
+    "artifact_path": "docs/10_each_lore/0002_toire_no_hanako_san/0002_20_analysis.json",
+    "blob_sha": "36c2ac7089eb4a84a9bd66c3e9538eb772dfe6e6",
+    "commit_sha": "9004631baec59641a310b7368cd2c8047734e7cf",
+    "reviewed_at": "2026-12-06T01:09:07Z"
+  },
+  "verdict": "Moderate"
+}

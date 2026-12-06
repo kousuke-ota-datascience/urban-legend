@@ -1,0 +1,101 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "1948年頃の関連談、1977年とされる事例、1979年の名称、1983年の三要素を含む採録の再引用を区別している。1983年を成立年や当時の流通確認年とする根拠は得られなかった。",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "確認した採録引用、カード要約、固定版の主要箇所は、引用と要約の区別を維持している。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "SRC-007は並木小の受容についての原調査と、昭和期事例についての既刊採録の整理を兼ねる。資料全体を not_applicable とする分類では利用箇所ごとの証拠距離が失われる。",
+      "status": "FINDING"
+    },
+    "salient_evidence_completeness": {
+      "notes": "採録の共有核と再利用を支える証拠に加え、登録済みの日英ブログ、論文、固定版を照合した。比較再話の成立条件・因果源を分ける記述が欠けている。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "採録の再引用、採録カード、原著の調査報告、公開再話、固定版、書誌を用途に応じて区別できる。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "和賀の位置・名指し・肯定応答と、石橋町のノック・誘い・応答・出現を照合した。2011年の固定版と韓国語解説はそれぞれ出典付き再提示を支持する。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "原頁未確認、書誌と本文の差、版の同一性、症例報告の観察と著者の解釈、公開と普及の差について概ね留保を保持している。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0002",
+  "findings": [
+    {
+      "category": "primary_source_relation",
+      "evidence_refs": [
+        "EVD-008",
+        "EVD-012",
+        "EVD-013",
+        "EVD-024"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "調査箇所と既刊採録の整理箇所の関係を、それぞれの Evidence から追えるようにする。",
+      "impact": "受容行動の原調査と古い語りの間接確認に同じ証拠距離が割り当てられ、確信度の再判定を誤りやすい。",
+      "rationale": "SRC-007は卒業生の質問紙、聞き取り、描画を著者自身が収集したことを記す。昭和期の年代表には松谷らの既刊採録を使用する。同じ not_applicable では両者の関係が分からない。 [大島論文](https://www.ko-sho.org/download/k_043/SFNRJ_K_043_12.pdf)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-007"
+      ],
+      "summary": "大島論文の一次性が資料全体の関係値に反映されていない。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-029",
+        "EVD-037",
+        "EVD-064"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "横浜と山形の固定版の記述を別 Evidence にし、採録要約との相違と脚注の対応を記す。",
+      "impact": "出典付きオンライン再話がどの規則を維持し、どの条件を変えたかを比較できない。固定版に付された条件を日本語採録へ逆投影するおそれがある。",
+      "rationale": "EVD-064は栃木の段落を採る。同じ固定版は横浜の三秒規則を花子またはヨースケから声をかけられた後とし、EVD-029の呼び手からの発話と方向が異なる。山形の段落では少女が便所で大きな音を立てて用を足すことが現れて食べられる条件であり、EVD-037の少女の声による安心は保持されない。 [ドイツ語版固定版の Inhalt](https://de.wikipedia.org/w/index.php?title=Toire_no_Hanako-san&oldid=92692513)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-027",
+        "SRC-012",
+        "SRC-016"
+      ],
+      "summary": "ドイツ語固定版の比較異伝に加わった発動条件と作用の変更が記録されていない。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-054",
+        "EVD-056",
+        "EVD-062"
+      ],
+      "finding_id": "F003",
+      "fix_direction": "それぞれの著者が紹介する比較版の記述として補い、説の一般化と各呼び出し分岐への適用範囲を明記する。",
+      "impact": "同じ三番目という場所が比較版ではどのように由来と結び付くかが復元できない。新版TYZの記述と読者の外見反応の比較にも欠落が残る。",
+      "rationale": "Meyerの英語本文は複数の出自説を挙げた直後、多くの話では花子が三階の三番目で死に、そこにとどまると説明する。EVD-054にはこの死と居場所の結び付きがない。新版TYZ本文は赤いスカートのおかっぱ頭をよく想像される姿とするが、EVD-056にその本文の記述がなく、EVD-062はコメントの外見反応だけを採る。 [Meyerの英語本文](https://matthewmeyer.net/blog/2010/10/27/a-yokai-a-day-hanako-san-or-hanako-of-the-toilet/) [新版TYZの解説とコメント](https://tyz-yokai.blog.jp/archives/1069892119.html)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-022",
+        "SRC-024"
+      ],
+      "summary": "登録済み比較再話の中で、場所と素性を結ぶ説明や外見の記述が欠けている。"
+    }
+  ],
+  "review_notes": "Research suggestion — 岩手1983年版と久野1999年版の原頁、松谷1987年版の事例番号、1990年・1992年の児童書本文と「異界の杜」第14回の新聞掲載面を照合する。2014年保存HTMLは今回の公開アクセスでは再取得できなかったため、固定版で確認できる2011年の脚注と保存記録の役割を分けて評価した。常光1990年版について、東京都の例を挙げる後年の解説は原頁探索の手がかりに限る。 [後年の解説](https://fushigi-archive.com/legends/toilet-hanako/)",
+  "review_seq": 10,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0002_toire_no_hanako_san/0002_00_sources.json",
+    "blob_sha": "1e9002dfef1d84e22934f97113b3bfc4a10d3477",
+    "commit_sha": "4465ad801745400ee15a2e1c95ab352a1f5f927d",
+    "reviewed_at": "2026-12-06T01:09:07Z"
+  },
+  "verdict": "Moderate"
+}
