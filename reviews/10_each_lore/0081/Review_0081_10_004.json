@@ -1,0 +1,220 @@
+{
+  "artifact": "10",
+  "checks": {
+    "evidence_content_support": {
+      "notes": "EVD-001〜009と照合した。牽引型、切断型、2021年の比較形と医師の説明には対応するEvidenceがあり、発生が検証された事例として扱っていない。",
+      "status": "PASS"
+    },
+    "narrative_reconstruction": {
+      "notes": "具体的な身体上の展開と終端は再構成できる。1989年形で誰が記事に語りを媒介したかはCNT-009からしか復元できない。",
+      "status": "FINDING"
+    },
+    "salient_content_completeness": {
+      "notes": "凍結EVD-001〜009全件について人物、操作対象、条件、帰結、時間、対処、提示、媒体、地理、異伝、認識上の留保を監査した。既存Evidenceの分析・再構成に関わる意味には対応するContent Unit、異伝または不確実性記述がある。Review 00の抽出不足はここで補っていない。",
+      "status": "PASS"
+    },
+    "structural_probe": {
+      "notes": "P01で1989年記事に語りを引用された人物を復元できない。P02〜P12の構造的意味は保持される。",
+      "status": "FINDING"
+    },
+    "summary_reconstruction": {
+      "notes": "主たる筋は復元できる。CNT-009の、進学で地方から上京した女性が雑誌記事に語りを引用されたという役割が要約から脱落している。",
+      "status": "FINDING"
+    },
+    "uncertainty_preservation": {
+      "notes": "初出・発祥、行為者・操作の詳細、原話の形式、時間間隔、資料関係、対処、比較形の分布の不明性が保持される。",
+      "status": "PASS"
+    },
+    "variant_boundary": {
+      "notes": "1989年の視神経切断型、1994年刊書・1998年刊論文に結び付く牽引型、2021年の比較形を区別している。牽引と切断の関係は保留される。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0081",
+  "findings": [
+    {
+      "category": "narrative_reconstruction",
+      "content_refs": [
+        "CNT-009"
+      ],
+      "evidence_refs": [
+        "EVD-008"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "summaryに、進学で地方から上京した女性の語りを記事が引用したという現行Contentの意味を反映する。引用者の人数や出身地の精度は、Evidenceの更新後に揃える。",
+      "impact": "1989年形の掲載時に誰が語りを媒介したかを復元できず、語りを提供した人物と穿孔・失明を語られる人物の関係が薄れる。発動・帰結と既存分析に必要な異伝境界は復元できる。",
+      "probe_refs": [
+        "P01"
+      ],
+      "rationale": "CNT-009は地方から進学のため上京した女性を記事が引用したと記す。summaryから分かるのは雪村の報告と、話し手に身近な失明当事者である。coverage_auditのCNT-009とP01にLOSSがあるため、narrative_reconstruction、summary_reconstruction、structural_probeに影響する。",
+      "severity": "Minor",
+      "summary": "1989年記事で語りを引用された女性の役割がsummaryから失われている。",
+      "variant_refs": [
+        "VAR-003"
+      ]
+    }
+  ],
+  "reconstruction": {
+    "analysis_invariance": {
+      "notes": "凍結Contentと要約は、D07〜D17に必要な異常、作用、具体的終端と時間・回避の留保、D18〜D21の判定材料、二形のScope境界を保持する。引用された語り手の来歴を戻しても、伝聞経路の確定、全国分布、固有地への因果依存の判断は変わらない。",
+      "status": "PASS"
+    },
+    "blind_decode": "1989年5月4日号の『週刊明星』にあると雪村が報告した形では、話し手の友人や先輩などが耳たぶにピアス穴を開けて本当に失明したという話から始まる。白い糸を視神経と考え、切断されると失明すると説明する。糸が現れる場面、誰がどう切断したか、引いたかどうか、経過時間は分からない。1994年刊書の出版社紹介と1998年刊の静岡県の採録要約では、ピアス穴から出た糸状物を引くと失明する。糸の正体、人物属性、観察だけの場合の帰結、出来事の間隔、一続きの場面かどうか、明示的な対処は不明。出版社紹介は疑問形、採録カードは条件則で、原話の語り口や資料の依存関係は不明。2021年の解説には、若者同士が安全ピンで穴を開けて白い糸を引くと見えなくなる形と、眼球が回る、顔面神経麻痺を起こすという別の帰結がある。医師は失明や麻痺の実例は未確認と述べ、穴の上皮化した皮膚が筒状にはがれて糸に見える場合を伝承の外から説明する。発祥、最初の流通経路、比較形の初出や分布は不明。",
+    "coverage_audit": [
+      {
+        "blind_reconstruction": "穴から糸状物が出る牽引型と白い糸の形象。",
+        "content_ref": "CNT-001",
+        "difference": "NONE",
+        "salient_meaning": "穴から糸状物が現れ、採録要約では白い糸に似る。"
+      },
+      {
+        "blind_reconstruction": "糸状物の牽引。人物属性と観察のみの結果は不明。",
+        "content_ref": "CNT-002",
+        "difference": "NONE",
+        "salient_meaning": "出た糸状物を引く。行為者の属性や観察だけの帰結は不明。"
+      },
+      {
+        "blind_reconstruction": "牽引後に失明し、時間と場面の連続性は不明。",
+        "content_ref": "CNT-003",
+        "difference": "NONE",
+        "salient_meaning": "牽引で失明する。間隔や場面の連続性は不明。"
+      },
+      {
+        "blind_reconstruction": "両証跡と依存関係の留保。",
+        "content_ref": "CNT-004",
+        "difference": "NONE",
+        "salient_meaning": "1994年刊書につながる紹介と1998年刊の静岡県の採録要約に牽引型が見える。"
+      },
+      {
+        "blind_reconstruction": "若者同士、安全ピン、白い糸の牽引と視覚喪失。",
+        "content_ref": "CNT-005",
+        "difference": "NONE",
+        "salient_meaning": "2021年の紹介では若者同士が安全ピンで穿孔し、糸を引くと見えなくなる。"
+      },
+      {
+        "blind_reconstruction": "両帰結と分布の留保。",
+        "content_ref": "CNT-006",
+        "difference": "NONE",
+        "salient_meaning": "眼球の回転と顔面神経麻痺という別帰結。"
+      },
+      {
+        "blind_reconstruction": "実例未確認と皮膚が筒状にはがれて糸に見えるという説明。",
+        "content_ref": "CNT-007",
+        "difference": "NONE",
+        "salient_meaning": "医師の実例未確認という報告と上皮化した皮膚についての外部説明。"
+      },
+      {
+        "blind_reconstruction": "雑誌名と号日付、最古確認と発祥の区別。",
+        "content_ref": "CNT-008",
+        "difference": "NONE",
+        "notes": "217頁という書誌上の所在は要約にないが、最古記録の同定と筋の復元は可能。",
+        "salient_meaning": "最古確認の同系統の公刊記録は1989年5月4日号。発祥や先行ルートは不明。"
+      },
+      {
+        "blind_reconstruction": "友人や先輩の失明を語る導入。記事に語りを引用された女性の役割と来歴は復元できない。",
+        "content_ref": "CNT-009",
+        "difference": "LOSS",
+        "notes": "語りの媒介者に関する欠落。",
+        "salient_meaning": "記事が進学で地方から上京した女性の語りを引用し、身近な人物の失明として話が始まる。"
+      },
+      {
+        "blind_reconstruction": "視神経同定、切断、失明、方法等の留保。",
+        "content_ref": "CNT-010",
+        "difference": "NONE",
+        "salient_meaning": "視神経とされる糸の切断による失明。切断者、牽引、出現場面等は不明。"
+      },
+      {
+        "blind_reconstruction": "紹介と採録要約の表現差と原話への留保。",
+        "content_ref": "CNT-011",
+        "difference": "NONE",
+        "salient_meaning": "出版社は疑問形、採録カードは条件形。原話の提示形式と真実性は未確定。"
+      }
+    ],
+    "probes": [
+      {
+        "blind": "話し手の友人・先輩、牽引型の属性不明の人物、2021年形の若者同士。",
+        "difference": "LOSS",
+        "notes": "CNT-009の語り手と被害者の役割を区別する情報の一部が失われる。",
+        "probe_id": "P01",
+        "reference": "加えて、1989年記事は地方から進学で上京した女性の語りを引用する。"
+      },
+      {
+        "blind": "糸状物が操作を受け、ピアシング当事者の視覚が失われる。",
+        "difference": "NONE",
+        "probe_id": "P02",
+        "reference": "切断される糸または引かれる糸状物と、失明する当事者。"
+      },
+      {
+        "blind": "1989年形は糸の切断。牽引型は穴から出た糸状物を引く。",
+        "difference": "NONE",
+        "probe_id": "P03",
+        "reference": "切断と牽引が各形の条件であり、両操作の関係は不明。"
+      },
+      {
+        "blind": "1989年形では糸を視神経とみなす。牽引型での正体は不明。",
+        "difference": "NONE",
+        "probe_id": "P04",
+        "reference": "視神経同定は1989年形に帰属し、後代の医学説明は伝承外。"
+      },
+      {
+        "blind": "糸の切断または牽引が失明につながる。",
+        "difference": "NONE",
+        "probe_id": "P05",
+        "reference": "1989年形は視神経とされる糸の切断、牽引型は詳細な機序を示さない牽引。"
+      },
+      {
+        "blind": "穿孔と失明が結び付けられ、牽引型では穴からの出現、牽引、失明の順となる。",
+        "difference": "NONE",
+        "probe_id": "P06",
+        "reference": "1989年形の切断による説明と、牽引型の出現から失明までの順を区別できる。"
+      },
+      {
+        "blind": "切断・牽引は失明に先行する。間隔と牽引型の場面の連続性は不明。",
+        "difference": "NONE",
+        "probe_id": "P07",
+        "reference": "順序はあるが、遅延・連続場面は定まらない。"
+      },
+      {
+        "blind": "操作が失明に結び付く。観察のみの帰結と明示的禁止は不明。",
+        "difference": "NONE",
+        "probe_id": "P08",
+        "reference": "操作と失明を結ぶ条件。観察だけの場合や明示的禁忌は未確認。"
+      },
+      {
+        "blind": "明示的な回避・制御は分からない。",
+        "difference": "NONE",
+        "probe_id": "P09",
+        "reference": "対処方法は資料から特定できない。"
+      },
+      {
+        "blind": "初期二形は失明。2021年資料では眼球の回転・顔面神経麻痺もある。",
+        "difference": "NONE",
+        "probe_id": "P10",
+        "reference": "失明と別帰結が異伝ごとに分かれる。"
+      },
+      {
+        "blind": "発祥、先行流通、各原文の細部、資料の関係、時間と対処、比較形の分布が不明。",
+        "difference": "NONE",
+        "probe_id": "P11",
+        "reference": "同じ不確実性が維持される。"
+      },
+      {
+        "blind": "1989年の切断、1994年刊書・1998年刊論文に結び付く牽引、2021年に記された安全ピンと別帰結。",
+        "difference": "NONE",
+        "probe_id": "P12",
+        "reference": "切断形と牽引型は操作の一致を保留し、2021年資料は比較形と外部説明を持つ。"
+      }
+    ],
+    "reference_story": "現行Contentで最古の同系統の公刊記録は『週刊明星』1989年5月4日号217頁の白い糸の記事。雪村によれば、記事は進学のため地方から上京した女性の語りを引用する。友人や先輩が耳たぶにピアス穴を開けて実際に失明したという導入が多く、糸を視神経とみなし、その切断で失明すると説明する。記事本文の立場、糸が出る場面、牽引の有無、切断の方法・行為者、時間、対処、発祥は不明。1994年刊書に結び付く出版社の疑問形の紹介と1998年刊の静岡県の採録論文に由来する条件形の要約は、穴から出た糸状物を引くと失明する筋を伝える。人物属性、糸の正体、明示的対処、時間間隔、連続場面かどうか、原話の提示形式、資料の依存関係は不明。2021年の医師の解説は、若者同士の安全ピンによる穴開けから白い糸の牽引と視覚喪失に至る形、眼球の回転や顔面神経麻痺という別帰結を記す。医師は失明や麻痺の実例は未確認と述べ、糸状に見える上皮化した皮膚の説明を外部から加える。別帰結の初出や分布は不明。",
+    "verdict": "FINDING"
+  },
+  "review_seq": 4,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0081_pierce_white_thread/0081_10_contents.json",
+    "blob_sha": "57723e644511f68c2e91922d3548475d0011f96b",
+    "commit_sha": "37ba3b299f34773dff0ff12b66b5e25f1167d965",
+    "reviewed_at": "2026-12-06T22:33:18Z"
+  },
+  "verdict": "Minor"
+}
