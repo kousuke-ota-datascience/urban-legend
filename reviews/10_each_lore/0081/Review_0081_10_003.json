@@ -1,0 +1,231 @@
+{
+  "artifact": "10",
+  "checks": {
+    "evidence_content_support": {
+      "notes": "CNT-001〜007の本文は、凍結済みEvidenceから復元できる。CNT-004は二資料への記録を述べる。summaryで追加された独立性は別途判定した。",
+      "status": "PASS"
+    },
+    "narrative_reconstruction": {
+      "notes": "糸状物の出現、引く操作、失明という具体的終端は保持される。現行Contentにある糸状物の外部医学説明をsummaryから復元できず、二資料の関係も強められている。",
+      "status": "FINDING"
+    },
+    "salient_content_completeness": {
+      "notes": "EVD-001〜006全件をContent Units、variants、uncertaintiesに照合した。凍結Evidenceにある条件・物・行為・帰結、刊行と採録、比較異伝、医学説明に対応する記述がある。1989年記事と出版社紹介の語り口は上流Evidenceの欠落であり、この判定に補入していない。",
+      "status": "PASS"
+    },
+    "structural_probe": {
+      "notes": "P01〜P12を照合した。P07は一続きの出来事への固定、P11は資料の独立性と比較資料側の留保・医学説明の保存に差がある。",
+      "status": "FINDING"
+    },
+    "summary_reconstruction": {
+      "notes": "中心となる出来事は復元できる。CNT-004に対する独立性の追加、比較資料における白い糸の外部説明の脱落、時間構造の強め過ぎが残る。",
+      "status": "FINDING"
+    },
+    "uncertainty_preservation": {
+      "notes": "起源と糸の同定の不明性は概ね保持される。summaryは資料の独立性を加え、別帰結の初出・頻度・地域分布が不明であるという留保を落としている。",
+      "status": "FINDING"
+    },
+    "variant_boundary": {
+      "notes": "凍結Evidenceに対してはVAR-001とVAR-002を区別できる。2021年は比較資料の記録年で、各形の成立時点は保留される。1989年の記録はReview 00の上流Findingとして扱う。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0081",
+  "findings": [
+    {
+      "category": "summary_reconstruction",
+      "content_refs": [
+        "CNT-004"
+      ],
+      "evidence_refs": [
+        "EVD-001",
+        "EVD-002",
+        "EVD-003"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "summaryの独立性の断定を、二資料への記録と依存関係の未確認を示す記述に改める。",
+      "impact": "異なる伝達経路で同じ筋が流通したという裏づけがあるように読め、共有核を採用する証拠の強さが変わる。",
+      "probe_refs": [
+        "P11"
+      ],
+      "rationale": "CNT-004とVAR-001は両資料で同じ筋が記録されることを示す。EVD-003の話者、採集時期、出所情報の限界から独立性は確定しない。coverage_auditのCNT-004はCONFLICTとなる。",
+      "severity": "Moderate",
+      "summary": "CNT-004の二資料の関係をsummaryが独立確認へ強めている。",
+      "variant_refs": [
+        "VAR-001"
+      ]
+    },
+    {
+      "category": "structural_probe",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-003"
+      ],
+      "evidence_refs": [
+        "EVD-002",
+        "EVD-003"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "順序は保持し、経過時間と一回の連続した場面としての提示は未確定とする。",
+      "impact": "D16の判定で、条件付きの語りを一回のエピソードとして扱う根拠に使われうる。",
+      "probe_refs": [
+        "P07"
+      ],
+      "rationale": "凍結Contentでは出現、牽引、失明の順が復元できる。各段階の間隔や、一回の連続した出来事として語られるかは不明である。",
+      "severity": "Moderate",
+      "summary": "summaryが因果順序を一続きの出来事として固定している。",
+      "variant_refs": [
+        "VAR-001"
+      ]
+    },
+    {
+      "category": "narrative_reconstruction",
+      "content_refs": [
+        "CNT-006",
+        "CNT-007"
+      ],
+      "evidence_refs": [
+        "EVD-005",
+        "EVD-006"
+      ],
+      "finding_id": "F003",
+      "fix_direction": "医学説明の具体的内容と別帰結の来歴の留保をsummaryに反映し、医学説明の外部情報としての帰属を保つ。",
+      "impact": "読者は噂の帰結が未確認であることは分かるが、糸状物の見た目に対して資料が示した説明と、異伝の成立・分布を保留する根拠を復元できない。",
+      "notes": "CNT-006とCNT-007はcoverage_refs外にあるため、coverage_auditの行は追加していない。",
+      "probe_refs": [
+        "P11"
+      ],
+      "rationale": "CNT-007は、上皮化した皮膚が白い糸に見える場合があるという説明を保持する。summaryは実例未確認のみを伝える。またCNT-006のnotesとuncertaintiesにある別帰結の初出・頻度・地域分布の不明性をsummaryに残していない。",
+      "severity": "Minor",
+      "summary": "比較資料の具体的な医学説明と異伝の来歴に関する留保をsummaryから復元できない。",
+      "variant_refs": [
+        "VAR-002"
+      ]
+    }
+  ],
+  "reconstruction": {
+    "analysis_invariance": {
+      "notes": "現行Scoped Contentとsummaryの双方から、身体上の異常、牽引条件、視覚喪失、回避法と情報保持者の不明性、L1、一般的なピアシングという背景を復元できる。一方、summaryの一続きという記述はD16を特定のエピソードへ寄せ、独立性の追加はScope選定と流通史の証拠評価を強める。外部医学説明の脱落はScope内の因果判定を変えない。",
+      "status": "FINDING"
+    },
+    "blind_decode": "ある人物がピアス穴を開ける、またはすでにある穴から白い糸状のものが出る。それを本人が引くと視覚を失うとされる。要約は、糸が現れてから失明するまでを一続きの展開として描く。糸の正体や因果主体、人物の属性、穴の開け方、語り手、最初の伝達媒体、回避方法は判明しない。1994年の伝説集の紹介と1998年の静岡の採録要約が筋を独立に確認するという説明が付く。2021年の解説には若者同士が安全ピンを使う設定と、眼球が動く、顔面神経麻痺になるという別の帰結が現れる。医学的解説では噂どおりの失明等の実例は確認されていないとされる。",
+    "coverage_audit": [
+      {
+        "blind_reconstruction": "ピアス穴を開けるか、すでにある穴から白い糸状物が現れる。",
+        "content_ref": "CNT-001",
+        "difference": "NONE",
+        "salient_meaning": "ピアス穴を開けるか、開いた穴から白い糸状物が現れる。"
+      },
+      {
+        "blind_reconstruction": "当事者が穴から出た白い糸状物を引く。",
+        "content_ref": "CNT-002",
+        "difference": "NONE",
+        "salient_meaning": "当事者が穴から出た糸状物を引っ張る。"
+      },
+      {
+        "blind_reconstruction": "引くと失明する。",
+        "content_ref": "CNT-003",
+        "difference": "NONE",
+        "salient_meaning": "糸状物を引いた結果として視覚を失う。"
+      },
+      {
+        "blind_reconstruction": "1994年刊行書の紹介と1998年の静岡県の採録要約が因果核を独立に確認する。起源と最初の流通媒体は不明。",
+        "content_ref": "CNT-004",
+        "difference": "CONFLICT",
+        "notes": "二資料に記録があるという主張に、資料の独立性が加えられている。F001に対応する。",
+        "salient_meaning": "1994年刊行書の紹介と1998年の静岡県の採録要約に共通核が記録される。1994年を生成・初出年とみなす根拠はない。資料間の関係は未確認。"
+      }
+    ],
+    "probes": [
+      {
+        "blind": "ピアス穴を開けるか、すでに穴がある当事者が糸状物を引く。",
+        "difference": "NONE",
+        "probe_id": "P01",
+        "reference": "当事者が糸状物を引く。早期の共有記述では人物属性を固定しない。"
+      },
+      {
+        "blind": "当事者の視覚が失われる。糸状物は引く操作を受ける。",
+        "difference": "NONE",
+        "probe_id": "P02",
+        "reference": "糸状物が引かれ、当事者の視覚が失われる。"
+      },
+      {
+        "blind": "ピアス穴から白い糸状物が現れ、それを引く。",
+        "difference": "NONE",
+        "probe_id": "P03",
+        "reference": "穴からの糸状物の出現が前提で、引くと失明する。"
+      },
+      {
+        "blind": "早期共有核では糸の解剖学的正体と作用主体が不明。",
+        "difference": "NONE",
+        "probe_id": "P04",
+        "reference": "早期共有核では糸の解剖学的正体と作用主体が不明。"
+      },
+      {
+        "blind": "糸状物を引くと視覚を失う。",
+        "difference": "NONE",
+        "probe_id": "P05",
+        "reference": "当事者による牽引が視覚喪失と因果的に結び付けられる。"
+      },
+      {
+        "blind": "ピアス穴があるか開ける、糸状物が現れる、引く、失明する。",
+        "difference": "NONE",
+        "probe_id": "P06",
+        "reference": "ピアス穴から糸状物が現れ、引くと失明する。"
+      },
+      {
+        "blind": "出現、牽引、失明が一続きの出来事として進む。",
+        "difference": "CONFLICT",
+        "notes": "summary.structure.temporal_structureは、順序に加えて連続した出来事であることを既知としている。",
+        "probe_id": "P07",
+        "reference": "出現、牽引、失明の順序がある。所要時間や特定の一回の出来事としての提示は確定できない。"
+      },
+      {
+        "blind": "糸状物を引けば失明する。警告性がある。",
+        "difference": "NONE",
+        "notes": "警告的な含意から禁止命令は復元していない。",
+        "probe_id": "P08",
+        "reference": "糸状物を引けば失明するという条件則。明示的な禁止命令は確認できない。"
+      },
+      {
+        "blind": "明示された回避・制御方法は不明。",
+        "difference": "NONE",
+        "probe_id": "P09",
+        "reference": "危険の条件は示される。対処や回避の指示は記録されていない。"
+      },
+      {
+        "blind": "共有核の終端は失明。",
+        "difference": "NONE",
+        "probe_id": "P10",
+        "reference": "共有核の終端は失明。眼球の動きや顔面神経麻痺は比較異伝の帰結。"
+      },
+      {
+        "blind": "起源と糸の正体は不明。二資料は独立とされ、医師は実例未確認と述べる。",
+        "difference": "CONFLICT",
+        "notes": "独立性の追加に加え、別帰結に関する留保と比較資料の外部説明に脱落がある。",
+        "probe_id": "P11",
+        "reference": "二資料の依存関係および別帰結の初出・頻度・分布は未確定。医師は実例未確認に加え、見た目が糸に似る現実の説明を提示する。"
+      },
+      {
+        "blind": "1994年・1998年の共有核と、2021年解説の安全ピンの設定や別帰結を区別する。",
+        "difference": "NONE",
+        "notes": "記録年と異伝の成立時期の区別はP11で監査した。",
+        "probe_id": "P12",
+        "reference": "VAR-001は確認済み資料の共有記述。VAR-002は2021年に記録された比較異伝。"
+      }
+    ],
+    "reference_story": "ピアス穴を開ける、または開いた穴から、白い糸のようなものが現れる。当事者がそれを引っ張ると失明する。この筋は1994年刊行の伝説集の紹介と1998年の静岡県の採録要約に記録される。1994年は早い刊行年で、成立時期や初出、最初の流通経路、両資料の依存関係は確定できない。糸の解剖学的正体、発動から失明までの所要時間、明示された回避方法も確定できない。2021年解説は若者同士が安全ピンで穴を開ける語りや、眼球が動く・顔面神経麻痺になるという異なる帰結を記す。別帰結の初出、頻度、地域分布は不明である。同じ解説に、噂どおりの失明や顔面神経麻痺の実例は未確認で、穴の上皮化した皮膚が糸状物に見える場合があるという外部説明がある。",
+    "verdict": "FINDING"
+  },
+  "review_notes": "比較基準は凍結済みContentである。1989年の記事情報はReference StoryとBlind Decodeに使用していない。",
+  "review_seq": 3,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0081_pierce_white_thread/0081_10_contents.json",
+    "blob_sha": "c2dd5fc004fe299a2216a4768778255722b6793f",
+    "commit_sha": "7106d70967d14205e7a66c289e6ee26db8ea8ce3",
+    "reviewed_at": "2026-12-06T21:03:47Z"
+  },
+  "verdict": "Moderate"
+}

@@ -1,0 +1,100 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "1989年5月4日号の『週刊明星』における白い糸と失明の語りを、雪村まゆみが記事名と語りの構造を示して報告する。号の存在は書誌で確認できる。記事本文は未確認で、1994年・1998年資料と発動条件が一致するかは保留する。 [雪村 2017、87頁](https://www.jstage.jst.go.jp/article/nichifutsusocio/28/0/28_75/_pdf#page=14) [1989年5月4日号の書誌](https://jpsearch.go.jp/item/dignl-1826413)",
+      "status": "FINDING"
+    },
+    "evidence_integrity": {
+      "notes": "EVD-001〜006はすべて要約として表示され、該当資料と参照箇所を追跡できる。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "SRC-002は出版社紹介の転載であり、原書本文の閲覧証拠として扱っていない。SRC-003は採録論文の要約カードで、SRC-004は後代の解説である。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "刊行・目次、出版社紹介、民俗採録カード、医師解説の比較異伝と医学説明、1989年記事を特定した研究を監査した。1989年の掲載記録と、それが伝える人物関係、視神経という同定、切断と失明の関係が欠けている。SRC-002については、出版社が出来事を疑問形で紹介するという、語りの提示形式を判定するための情報がEVD-002から落ちている。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "登録資料は、刊行書誌、出版社の紹介、原論文由来の採録要約、後代の医師による解説として識別できる。それぞれが裏づける範囲は異なる。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "書誌情報、糸状物を引くことと失明の結び付き、2021年解説の設定・帰結の変異・外部医学説明は、対応する資料で裏づけられる。出版社紹介の提示上の留保は完全性の判定で扱った。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "成立年、発祥、解剖学的同定、実例確認の留保はある。00のnotesが述べる1998年採録の独立性は未確認である。",
+      "status": "FINDING"
+    }
+  },
+  "entry_id": "0081",
+  "findings": [
+    {
+      "category": "earliest_attestation",
+      "evidence_refs": [
+        "EVD-001",
+        "EVD-002",
+        "EVD-003"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "論文経由で確認できる1989年の掲載と、原記事未確認の範囲を記録する。引っ張る操作まで一致するかを確かめ、Familyの早期公刊層と、完全に一致する因果核の最古確認を区別する。",
+      "impact": "確認可能な公刊史が書籍から始まるように読める。D02の媒体、初期異伝の境界、視神経同定を後代の要素とみなす判断を見直す必要がある。",
+      "notes": "1989年は記事の確認年であり、発祥年は依然不明である。",
+      "rationale": "雪村まゆみの2017年論文87頁は、『週刊明星』1989年5月4日号の記事で、友人・先輩に起きたと語られる耳たぶの穿孔と失明、白い糸の視神経同定と切断が紹介されたと報告する。該当号の存在は書誌から確認できる。 [雪村 2017、87頁](https://www.jstage.jst.go.jp/article/nichifutsusocio/28/0/28_75/_pdf#page=14) [該当号の書誌](https://jpsearch.go.jp/item/dignl-1826413)",
+      "severity": "Major",
+      "source_refs": [
+        "SRC-001",
+        "SRC-002",
+        "SRC-003"
+      ],
+      "summary": "最古公刊層を1994年とする評価に、1989年の同系統記事が反映されていない。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-002",
+        "EVD-003"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "1989年の語りは後年の論文による報告として追加する。EVD-002には、疑問形が出版社紹介の表現であることを明記し、書籍本文の語り口は保留する。",
+      "impact": "早期異伝の因果源と作用を比較できず、実話としての語り、出版社による紹介、採録者による条件則への要約を区別するための証跡が不足する。",
+      "rationale": "1989年記事を扱う研究は、身近な人の体験としての提示、糸の同定、切断による失明を報告する。またSRC-002の紹介文は出来事を疑問形で提示し、SRC-003の要約は条件則として記す。EVD-002は出来事の核を保持する一方、紹介文の語り口を保持していない。 [雪村 2017、87頁](https://www.jstage.jst.go.jp/article/nichifutsusocio/28/0/28_75/_pdf#page=14) [紀伊國屋書店の出版社内容情報](https://www.kinokuniya.co.jp/f/dsg-01-9784560040447) [民俗採録の要約カード](https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0890012_009)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-002",
+        "SRC-003"
+      ],
+      "summary": "早期の語りの具体的構造と、出版社紹介の提示形式がEvidence化されていない。"
+    },
+    {
+      "category": "uncertainty_preservation",
+      "evidence_refs": [
+        "EVD-002",
+        "EVD-003"
+      ],
+      "finding_id": "F003",
+      "fix_direction": "二資料に同じ筋が記録されると述べ、資料間の依存関係を未確認とする。",
+      "impact": "共通核が別経路で流通していた裏づけを、資料が許す以上に強く見積もる。",
+      "rationale": "EVD-003が依拠する要約カードには話者・引用文献の記載がなく、採集時期や1994年資料との関係も確認できない。 [民俗採録の要約カード](https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0890012_009)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-002",
+        "SRC-003"
+      ],
+      "summary": "別資料での確認から採録の独立性まで断定している。"
+    }
+  ],
+  "review_notes": "Research suggestion: 1994年の表題章と1998年の吉川論文本文を照合し、採集年月、話者、引用関係を追跡する。1991年の『ショッピング』の記事は、白っぽいものを神経とする近接した語りと医師による検証の比較資料になる。",
+  "review_seq": 3,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0081_pierce_white_thread/0081_00_sources.json",
+    "blob_sha": "8d336d27778df63dbdcd1699f3281e13da2110fc",
+    "commit_sha": "7106d70967d14205e7a66c289e6ee26db8ea8ce3",
+    "reviewed_at": "2026-12-06T21:03:47Z"
+  },
+  "verdict": "Major"
+}
