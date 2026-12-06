@@ -1,0 +1,82 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "1948年頃の遡及談、1977年等の整理上の事例年、1979年刊の名称用例、三番目・名指し・肯定応答がそろう1983年刊の引用を区別している。照合範囲で1983年より早く三要素がそろう刊行記述は確認できず、起源は未確定。 [よみタイの再引用](https://yomitai.jp/special/yoshidahirota-01/) [1983年刊の書誌](https://ci.nii.ac.jp/ncid/BN09256869) [大島論文](https://www.ko-sho.org/download/k_043/SFNRJ_K_043_12.pdf)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "確認できた再引用・要約・書誌の範囲が示されている。宇都宮の放水回数を「三回」とする読みも留保されている。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "和賀は廣田による採録の直接再引用、石橋町は久野の採録のカード要約、韓国語ページはよみタイを介した再引用として区別されている。大島の採録整理と自らの調査も区別されている。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "採用二例の条件・応答・記述終端と、比較資料の条件・主体・帰結・受容を照合した。登録済みの2011年固定版から、宇都宮の発動手順の改変と横浜の人物同定の改変がEvidenceに落ちている。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "採録の再引用、データベースの採録要約、原調査・原症例報告、後年の再話を区別して評価した。ドイツ語版固定版は2011年の再話を確認する一次記録として扱える。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "和賀の一文、石橋町のカード要約、日文研の栃木の再提示、ドイツ語固定版の栃木・横浜・山形の記述、および韓国語ページの引用経路を公開資料と照合した。山形の固定版では三メートルは三つの頭それぞれの長さを指す。 [日文研のカード検索表示](https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/simsearch.cgi?ID=0970081) [ドイツ語固定版](https://de.wikipedia.org/w/index.php?title=Toire_no_Hanako-san&oldid=92692513) [韓国語比較解説](https://dokkaebi.in-9.com/hakgyo-hwajangsil-gwisin/)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "採録原頁、語りの成立、先行する伝達、書籍・新聞との本文の異同、公開日と保存日、および臨床上の観察と著者の因果解釈の区別が保たれている。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0002",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-006",
+        "EVD-064",
+        "EVD-066",
+        "EVD-067"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "固定版の宇都宮段落と脚注4を独立のEvidenceとして採録し、カードとの差を明記する。採録原頁への遡及は保留する。",
+      "impact": "出典が同定できる比較再話で、場所の条件、戸の状態と操作、放水の反復がどう変わったかを再構成できない。",
+      "rationale": "固定版の宇都宮段落は脚注4でカード0970081を参照し、三階で戸を開ける行為を加え、紙を流す回数を指定しない。カード要約では戸を開けたまま名を三回呼び、紙を落として、回数を三回と読める放水を行う。 [2011年固定版](https://de.wikipedia.org/w/index.php?title=Toire_no_Hanako-san&oldid=92692513) [カード0970081](https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0970081)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-005",
+        "SRC-027"
+      ],
+      "summary": "2011年固定版の宇都宮の手の話がEvidence化されていない。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-048",
+        "EVD-066"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "固定版の綴りと別称としての提示をEVD-066に追記し、カード末尾の別記と照合する。原採録での同一性は保留する。",
+      "impact": "同じ出典を掲げた再話が人物名と人物間の関係を具体化したことを追跡できない。",
+      "rationale": "EVD-066は呼びかけの方向と周回対象の変化を採録する。固定版はさらに、ヨースケが別の場所ではTarōまたはShirōとも呼ばれると記す。EVD-048が伝えるカード末尾のタローさん・ジローさんにはヨースケとの同一性も場所も示されていない。 [2011年固定版の横浜段落](https://de.wikipedia.org/w/index.php?title=Toire_no_Hanako-san&oldid=92692513#Inhalt)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-012",
+        "SRC-027"
+      ],
+      "summary": "2011年固定版が横浜の別名をヨースケの別称に結び付けた箇所が欠けている。"
+    }
+  ],
+  "review_notes": "公開照合は本文を取得できた資料、カードの検索表示、書誌・採録の再引用に依拠した。1983年・1987年・1999年の採録原頁と2014年の保存HTMLは独立に再確認できなかった。Research suggestion — 1983年報告書の該当原頁と前後、松谷1987年版の掛け合いへの言及、久野1999年版の該当頁、日文研第14回の新聞・書籍本文を照合する。 [松谷の考察を引く公開記事](https://samatsutei.hatenablog.com/entry/20140418/1397830997)",
+  "review_seq": 11,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0002_toire_no_hanako_san/0002_00_sources.json",
+    "blob_sha": "735c35a686822114aed26e80a958a1480839bbe7",
+    "commit_sha": "e13336c10a0e7e82bca88a9adc7a04ffd60a3dc5",
+    "reviewed_at": "2026-12-06T01:26:28Z"
+  },
+  "verdict": "Moderate"
+}
