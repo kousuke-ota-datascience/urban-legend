@@ -1,0 +1,61 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "1979年の名称への言及、1983年刊の具体的な呼びかけと応答、別型に付された1948年という回顧年代を区別している。1960年代後半の出現の噂を紹介する資料も、指定位置で名を呼ぶと声が返るという一連の条件までは提示していない。[よみタイ対談](https://yomitai.jp/special/yoshidahirota-01/) [朝里樹の記事](https://web-mu.jp/history/44684/)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "各記述は要約として扱われ、返事の短い再掲と採録本文全体の実見が区別されている。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "1983年の本文は対談中の引用、1979年の言及は廣田の報告、地域例は採録索引の要約。白い手の例も後年採録を介した紹介として扱われている。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜007について人物、場所、発動、作用、終端、異伝を区別する情報、来歴上の留保を照合した。SRC-004の要約冒頭にある、指定場所に花子さんがいるという留保付きの伝聞がEVD-005から落ちている。栃木の比較異伝の導入部と応答者の位置づけに影響する。[日文研0970079](https://www.nichibun.ac.jp/YoukaiCard/0970079.html)",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "専門家対談、書誌、採録索引、後代の解説の用途は妥当。1983年3月刊と報告書番号は別書誌でも確認できる。[CiNii Books『生活に関する俗信』](https://ci.nii.ac.jp/ncid/BN09256869)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "和賀の発話と応答、1979年の名称への言及、山形市の作法、栃木の応答と出現、白い手、トカゲの捕食、雑誌特集と外見定着説には対応する記載がある。[よみタイ対談](https://yomitai.jp/special/yoshidahirota-01/) [日文研1140615](https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1140615) [日文研0970079](https://www.nichibun.ac.jp/YoukaiCard/0970079.html) [日文研1140575](https://www.nichibun.ac.jp/YoukaiCard/1140575.html) [朝里樹の記事](https://web-mu.jp/history/44684/) [廣田龍平の公開抜粋](https://www.hayakawabooks.com/n/n31867e9b8061)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "採録本文の未実見、和賀の便所の所属、栃木の『3番目』が指す対象、白い手の型との系譜、外見定着の説明に関する留保は妥当。栃木例の欠落は別途完全性で判定した。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0002",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-005"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "EVD-005に、指定場所に花子さんがいると伝聞で語られることを、返事と出現に先立つ情報として記録する。",
+      "impact": "比較異伝の主体と条件を再構成する際、なぜその扉が選ばれるのか、所在がどの確度で語られるのかが失われる。和賀・山形市の共有核の判定への影響は確認されない。",
+      "rationale": "日文研カードでは、学校の三階の三番目のトイレに花子さんがいるらしいという導入に続いて、ノック、誘いかけ、返答と出現が記される。EVD-005は発動手順から始まるため、所在についての事前の伝聞と、儀式後の展開の両方を再構成できない。[日文研0970079](https://www.nichibun.ac.jp/YoukaiCard/0970079.html)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-004"
+      ],
+      "summary": "栃木異伝の冒頭にある、花子さんが指定場所にいるらしいという伝聞が欠落している。"
+    }
+  ],
+  "review_notes": "Research suggestion — 1979年報告書と1983年採録の該当紙面、および廣田の2022年の調査で挙げられた早期事例を照合し、名称、具体的な発動条件、採録年と回顧年代を確認する。1990年山形の退出時に呼ぶ型と、1997年の症例報告も比較候補。症例報告には花子さんの噂を怖がって学校の便所を避けた例があるが、患者が聞いた型の作法は特定できず、凍結Scopeへの帰属は未確認。掲載誌・採録本文の照合には未確認の箇所が残る。[彩図社の書籍情報](https://saiz.co.jp/saizhtml/bookisbn.php?i=4-8013-0635-6) [日文研1140574](https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/simsearch.cgi?ID=1140574) [1997年症例報告](https://cir.nii.ac.jp/crid/1050001202300408576)",
+  "review_seq": 2,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0002_toire_no_hanako_san/0002_00_sources.json",
+    "blob_sha": "ecbf5559f9cf88e203243716d41d68ab811e6974",
+    "commit_sha": "9f6ac4202233812b320543608b8606220f46a020",
+    "reviewed_at": "2026-12-06T03:20:24Z"
+  },
+  "verdict": "Minor"
+}
