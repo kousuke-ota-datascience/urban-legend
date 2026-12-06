@@ -1,0 +1,373 @@
+{
+  "schema_version": "1.0",
+  "entry_id": "0002",
+  "macro_category": "学校怪談",
+  "entry_type": "命題型（呼び出しの条件規則）",
+  "version_scope": {
+    "description": "便所の指定位置で人が花子さんを名指しで呼ぶと、声で返事があるという早期記載と地域採録の共有核。学校という場面は学校での採録例で裏づけられる。和賀の早期記載は呼びかけと応答の裏づけとして用いる。",
+    "included_variants": [
+      "VAR-001"
+    ],
+    "excluded_variants": [
+      "VAR-002",
+      "VAR-003",
+      "VAR-004"
+    ],
+    "content_refs": [
+      "CNT-001",
+      "CNT-002",
+      "CNT-003"
+    ],
+    "notes": "成立時点のまとまった原資料を確認できないため、1983年刊の和賀の例と1992年刊の山形市の例に共通する関係に絞る。個室の番号・数える方向は局所差。栃木例は共通する呼びかけと返事のみの補強で、三回のノックや姿の出現は採用しない。白い手の例は呼びかけの向きと発動条件、トカゲの例は因果源と帰結が異なる。容姿や死因の説明、創作翻案は範囲外。"
+  },
+  "dimensions": [
+    {
+      "dimension_id": "D01",
+      "status": "U",
+      "primary": null,
+      "secondary": [],
+      "rationale": "1983年刊の記載は成立時期の上限を与える。1979年の名称だけでは共有核まで遡れるか決まらないため、年代帯を選べない。",
+      "manifestation": "和賀の記載では、すでに指定位置で呼べば返事があるという形で現れる。",
+      "content_refs": [
+        "CNT-002"
+      ],
+      "evidence_refs": [
+        "EVD-001",
+        "EVD-002",
+        "EVD-003"
+      ]
+    },
+    {
+      "dimension_id": "D02",
+      "status": "U",
+      "primary": null,
+      "secondary": [],
+      "rationale": "名称への早い言及と内容の採録は確認できるが、今回の共有核を伝えた最古の回路を示す証拠が不足する。",
+      "manifestation": "1979年の報告書への名称の出現と1983年の採録からは、書き手や話者が呼び出し規則をどの媒体で知ったか判別できない。",
+      "content_refs": [
+        "CNT-002"
+      ],
+      "evidence_refs": [
+        "EVD-001",
+        "EVD-002",
+        "EVD-003"
+      ]
+    },
+    {
+      "dimension_id": "D03",
+      "status": "U",
+      "primary": null,
+      "secondary": [],
+      "rationale": "児童・生徒が語り手として記録されるが、当該型を受け渡した具体的な回路は分からない。雑誌での再提示は伝承群についての記録で、掲載された型は特定できない。",
+      "manifestation": "学校の個室で名前を呼ぶと返事がある話は地域採録から確認できる。採録を公開した媒体と、話を受け渡した媒体は資料上区別される。",
+      "content_refs": [
+        "CNT-001",
+        "CNT-003"
+      ],
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-005",
+        "EVD-008"
+      ]
+    },
+    {
+      "dimension_id": "D04",
+      "status": "I",
+      "primary": {
+        "code_id": "D04.VAR.RETELLING",
+        "parent_id": "D04.VAR"
+      },
+      "secondary": [],
+      "rationale": "採録ごとに個室の指定が置き換わる一方、名を呼ぶと答える関係が保たれる。異なる語りとして確認できるが、どの例からどの例へ変わったかは追えない。",
+      "manifestation": "和賀では右から三番目、山形市の学校では西側のトイレの左から二番目で返事がある。",
+      "content_refs": [
+        "CNT-002",
+        "CNT-003"
+      ],
+      "evidence_refs": [
+        "EVD-001",
+        "EVD-003",
+        "EVD-004"
+      ]
+    },
+    {
+      "dimension_id": "D05",
+      "status": "I",
+      "primary": {
+        "code_id": "D05.PRP.PREDICTIVE_CLAIM",
+        "parent_id": "D05.PRP"
+      },
+      "secondary": [],
+      "rationale": "引用と採録要約に共通する提示は、ある条件を満たすと何が起こるかを伝える形式。個人の一回の体験や、その一致を証明する記録を提示する形は確認できない。",
+      "manifestation": "所定の個室で花子さんと呼んだ場合に返事が聞こえると述べる。",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-003"
+      ]
+    },
+    {
+      "dimension_id": "D06",
+      "status": "I",
+      "primary": {
+        "code_id": "D06.T5"
+      },
+      "secondary": [],
+      "rationale": "返事が生じるという主張を場所と呼びかけの条件に結びつけて受け取らせる。提示された条件規則からの判定で、怪異が実在するかは判定材料にならない。",
+      "manifestation": "どのトイレでも起こると語るのではなく、指定された個室で名を呼ぶと応じるという。",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-003"
+      ]
+    },
+    {
+      "dimension_id": "D07",
+      "status": "I",
+      "primary": {
+        "code_id": "D07.ANO.ANOMALOUS_PERCEPTION",
+        "parent_id": "D07.ANO"
+      },
+      "secondary": [],
+      "rationale": "この伝承がなければ、便所の決まった個室で名を呼ぶと、中から誰かが答えるような声が聞こえるという不可解さが説明されないまま残る。",
+      "manifestation": "個室からの返事が、花子さんとの遭遇として理解される。",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-003"
+      ]
+    },
+    {
+      "dimension_id": "D08",
+      "status": "I",
+      "primary": {
+        "code_id": "D08.DEX.PERCEPTUAL_ANOMALY",
+        "parent_id": "D08.DEX"
+      },
+      "secondary": [],
+      "rationale": "伝承が花子さんの応答を感じ取る徴候として提示するのは、呼んだ後に聞こえる声である。形成史上の最初の目撃・聴取については資料がない。",
+      "manifestation": "聞き手にとっての徴候は個室から返ってくる「ハイ」「ハーイ」。",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-003"
+      ]
+    },
+    {
+      "dimension_id": "D09",
+      "status": "I",
+      "primary": {
+        "code_id": "D09.AGN.AGENCY_ATTRIBUTION",
+        "parent_id": "D09.AGN"
+      },
+      "secondary": [
+        {
+          "code_id": "D09.CTL.RITUAL_RULE",
+          "parent_id": "D09.CTL"
+        }
+      ],
+      "rationale": "声を花子さんという呼びかけに応じる主体のものとして理解させる。同時に、どこで何と呼べば応答に接触できるかという実行規則を示す。",
+      "manifestation": "返事が特定の名を持つ相手の応答になり、指定の個室で名を呼ぶとその応答を引き出せるという形になる。",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-003"
+      ]
+    },
+    {
+      "dimension_id": "D10",
+      "status": "I",
+      "primary": {
+        "code_id": "D10.SUP.YOKAI_ENTITY",
+        "parent_id": "D10.SUP"
+      },
+      "secondary": [],
+      "rationale": "規則に応じて名指しの声に答える、場所に結びついた人格的怪異として読める。死者霊、通常の人間、便所そのものの作用と確定できる設定はない。",
+      "manifestation": "花子さんと呼んだ声に答える相手は立てられるが、生前の人物や死因を語る要素は共有核にない。",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-003"
+      ]
+    },
+    {
+      "dimension_id": "D11",
+      "status": "I",
+      "primary": {
+        "code_id": "D11.INF.SAY_NAME_REMEMBER",
+        "parent_id": "D11.INF"
+      },
+      "secondary": [
+        {
+          "code_id": "D11.CON.LOCATION_STATE",
+          "parent_id": "D11.CON"
+        }
+      ],
+      "rationale": "共有する操作は特定の名を声にすること。発話が効く場所も限定され、個室番号の違いにかかわらず位置条件が残る。",
+      "manifestation": "それぞれの話が定める個室で花子さんと呼ぶ。",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-003"
+      ]
+    },
+    {
+      "dimension_id": "D12",
+      "status": "I",
+      "primary": {
+        "code_id": "D12.FOC.PRACTITIONER",
+        "parent_id": "D12.FOC"
+      },
+      "secondary": [],
+      "rationale": "主作用は発話に対する声での応答であり、呼ぶ作法を行った人物が直接これを受ける。",
+      "manifestation": "個室で花子さんの名を呼んだ人に対して中から声が返る。",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-003"
+      ]
+    },
+    {
+      "dimension_id": "D13",
+      "status": "I",
+      "primary": {
+        "code_id": "D13.MAN.MANIFEST_ONLY",
+        "parent_id": "D13.MAN"
+      },
+      "secondary": [],
+      "rationale": "共有核は名への具体的な返事までで完結し、声で存在を認識させる。声に加えて命令や身体作用が必要となる構造は確認されない。",
+      "manifestation": "花子さんは呼び手に「ハイ」「ハーイ」と声を返し、聴覚的に認識される。",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-003"
+      ]
+    },
+    {
+      "dimension_id": "D14",
+      "status": "I",
+      "primary": {
+        "code_id": "D14.NEU"
+      },
+      "secondary": [],
+      "rationale": "共有核で確認できる主帰結は応答を聞くこと。呼び手の損害や利益、恐怖反応は帰結として記されていない。",
+      "manifestation": "呼びかけへの返事が聞こえた段階で、この型の主張は満たされる。",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-003"
+      ]
+    },
+    {
+      "dimension_id": "D15",
+      "status": "I",
+      "primary": {
+        "code_id": "D15.KNW.REVELATION_KNOWLEDGE",
+        "parent_id": "D15.KNW"
+      },
+      "secondary": [],
+      "rationale": "呼び手には、その場で名を呼ぶと応答があるという聴取結果が加わる。応答者の素性の解明や呼び手の信念の持続的な変化までは含めない。",
+      "manifestation": "呼ぶ前には聞いていなかった花子さんの返事を、その場で得る。",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-003"
+      ]
+    },
+    {
+      "dimension_id": "D16",
+      "status": "I",
+      "primary": {
+        "code_id": "D16.EVT.SINGLE_EPISODE",
+        "parent_id": "D16.EVT"
+      },
+      "secondary": [],
+      "rationale": "形式は条件文でも、作用は発話を受けた返事であり、順序が成立に必要。同じ遭遇内で完結し、一定時間待つことや再発は条件に含まれない。",
+      "manifestation": "指定個室でまず名を呼び、その呼びかけを受けて声が返る。",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-003"
+      ]
+    },
+    {
+      "dimension_id": "D17",
+      "status": "I",
+      "primary": {
+        "code_id": "D17.USE.DELIBERATE_INVOCATION",
+        "parent_id": "D17.USE"
+      },
+      "secondary": [],
+      "rationale": "応答を望む側は、場所を選び名を呼ぶことで意図的に遭遇を起こせる。遭遇後に追い払う作法の有無は未確認。",
+      "manifestation": "指定位置で花子さんと呼んで返事を引き出す。",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-003"
+      ]
+    },
+    {
+      "dimension_id": "D18",
+      "status": "I",
+      "primary": {
+        "code_id": "D18.L1"
+      },
+      "secondary": [],
+      "rationale": "語られる作用は便所で呼び手が声の応答を受けること。話を聞くだけで受容者に作用する条件は示されず、流通後の現実の行動変化を示す資料もない。",
+      "manifestation": "伝承内の発話に、同じ場面で返事が返る。",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-003"
+      ]
+    },
+    {
+      "dimension_id": "D19",
+      "status": "I",
+      "primary": {
+        "code_id": "D19.KIN.SCHOOL_YOUTH",
+        "parent_id": "D19.KIN"
+      },
+      "secondary": [],
+      "rationale": "学校を場とする呼びかけと応答の核は、別の地域の児童・生徒から得た採録にまたがる。各地域の受容者全体や、具体的な個室・作法で一致する全国範囲までは確定できない。",
+      "manifestation": "山形の小学生の話と栃木の女子生徒の話に、学校の個室で名を呼ぶと返事があるという共有部分が現れる。",
+      "content_refs": [
+        "CNT-001",
+        "CNT-003"
+      ],
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-005"
+      ]
+    },
+    {
+      "dimension_id": "D20",
+      "status": "U",
+      "primary": null,
+      "secondary": [],
+      "rationale": "呼び出しの条件は話の中で提示されるが、その条件を独占する者や、正体・別の対処法を知る者を特定する記述がない。",
+      "manifestation": "呼び手は作法を実行できる。応答者の素性を知る人物への照会や、隠れた手順の開示はない。",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-003"
+      ]
+    },
+    {
+      "dimension_id": "D21",
+      "status": "I",
+      "primary": {
+        "code_id": "D21.A1"
+      },
+      "secondary": [],
+      "rationale": "学校と位置を数えられる便所の個室が一般的な現実背景を与える。採録地は来歴として追跡できるが、特定の校名、事件、学校制度は共有する作動条件ではない。",
+      "manifestation": "学校のトイレで指定の個室を探し、名を呼ぶという身近な場所と行為に結びつく。",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-003"
+      ]
+    }
+  ],
+  "analysis_notes": "引用・採録要約から独立に判定した。伝承の条件と語りの中の作用を、採録・再流通の履歴や実際の社会的効果から区別した。"
+}
