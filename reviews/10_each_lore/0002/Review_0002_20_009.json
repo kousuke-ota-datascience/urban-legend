@@ -1,0 +1,138 @@
+{
+  "artifact": "20",
+  "checks": {
+    "analysis_invariance": {
+      "notes": "Contentと要約から共有型の分析構造と同じ来歴の限界を復元できる。最早確認媒体の問題は要約化による差ではなく、根拠の不足と順位判断にある。",
+      "status": "PASS"
+    },
+    "causality": {
+      "notes": "指定位置での版別手順、呼び手への声の応答、共有部分の終端が連続する。資料から分からない危害や回避法を因果列に足していない。",
+      "status": "PASS"
+    },
+    "content_layer_bypass": {
+      "notes": "応答・作用・来歴の判断材料は凍結Contentに記述されている。今回発見した2011年の証跡は上流Findingに記録し、凍結版の新しいD02コードを正当化するContentとしては使用していない。",
+      "status": "PASS"
+    },
+    "d12_d13_d15_causal_chain": {
+      "notes": "手順を行う呼び手に肯定の声が届き、共有部分は聴取で区切られる。D15のNAは、この作用から独立した帰結領域が共有規則にないことを表す。知覚機能の変調や謎の持続を終端とする描写は確認できない。",
+      "status": "PASS"
+    },
+    "d18_scope_independent_x_evidence": {
+      "notes": "選択はL1。試行・恐怖・症例には現実側の記録があるが、採用二例と対応する手順および応答を同定できず、症例の説明にも因果上の留保がある。",
+      "status": "PASS"
+    },
+    "d19_publicability_vs_national_distribution": {
+      "notes": "和賀の文を取得して再引用した公開Web上の受け手を確認できる。公開Web圏という限定した推定で、全国分布、引用者の所在地、韓国での伝承の定着に広げていない。",
+      "status": "PASS"
+    },
+    "d20_missing_info_vs_no_one_knows": {
+      "notes": "優位な知識を持つ主体が描かれず、探索や照会の結果として誰も知らないという構造もない。Uが妥当。",
+      "status": "PASS"
+    },
+    "d21_reality_anchor": {
+      "notes": "一般的な便所の配置が三番目という条件を具体化する。採録地や資料の実在性、後年の空襲死説にはアンカーの強度を依存させていない。",
+      "status": "PASS"
+    },
+    "dimension_semantics": {
+      "notes": "D02は和賀側の取得を確認できるが、石橋町側も含むScope全体で最も早い媒体とする根拠が不足する。D03とD04のWeb再提示・形式変換自体は確認できる。",
+      "status": "FINDING"
+    },
+    "entry_classification": {
+      "notes": "石橋町の舞台と伝承の系統は学校の怪談に整合する。和賀の便所が学校かどうかは未確定のまま保持される。Entry Typeは実行可能な条件付き呼び出し規則を表す命題型が妥当。",
+      "status": "PASS"
+    },
+    "evidence_confidence_ceiling": {
+      "notes": "D02の最早順位が、資料提供開始日と閲覧日の区別および石橋町側のWeb経路の年代未確定という支持限界を超える。",
+      "status": "FINDING"
+    },
+    "semantic_traceability": {
+      "notes": "D02の参照Contentは廣田の取得を支持する。石橋町側との順位を決める時系列は凍結Contentに不足する。",
+      "status": "FINDING"
+    },
+    "status_reasoning": {
+      "notes": "D02のIは制度的記録からの取得経路の分類には妥当だが、最早の媒体を決める時系列上の不足を埋めない。D01・D10・D20のUはそれぞれの不足を反映する。",
+      "status": "FINDING"
+    },
+    "taxonomy_gap": {
+      "notes": "応答の帰属は記述できるが、花子さんの存在類型を固定する材料は不足する。D10のUはこの区別を保つ。D13には声が現れて応じる作用に対応するChildがある。",
+      "status": "PASS"
+    },
+    "version_scope": {
+      "notes": "和賀・石橋町の二採録に共通する肯定の声までが対象。石橋町固有の前置手順は保持し、応答後の姿や後代の危害は比較に限る。出典に結び付く再提示は採用型の来歴を扱う材料になる。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0002",
+  "findings": [
+    {
+      "category": "status_reasoning",
+      "content_refs": [
+        "CNT-012",
+        "CNT-038",
+        "CNT-039",
+        "CNT-052",
+        "CNT-061",
+        "CNT-062"
+      ],
+      "dimension_refs": [
+        "D02",
+        "D03"
+      ],
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-036",
+        "EVD-038",
+        "EVD-051",
+        "EVD-060",
+        "EVD-061"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "まず2011年の出典利用と再提示をEvidenceとContentに反映する。採用二例を同じ基準で比べ、Webと制度的記録の確認順を再評価する。凍結Contentのまま判定する場合は、廣田への制度的記録を介した取得をD03に残し、D02の順位は未確定とする。",
+      "impact": "最古確認流通媒体が制度的記録に固定され、石橋町側で先行するWeb伝達が年代判定から外れる。D01の生成年代や共有核の作用には波及しないが、D02とD03を合わせて読む媒体史が変わる。",
+      "notes": "影響する必須判定はdimension_semantics、semantic_traceability、status_reasoning、evidence_confidence_ceiling。",
+      "rationale": "CNT-062が裏づけるのは廣田のデジタル資料での取得と、書誌上の提供開始日である。CNT-038・039には、採用範囲のもう一方である石橋町について、第14回のWeb再提示と当該カードへの参照があり、凍結Contentではその経路の年代順を決められない。閲覧日時の分かる候補だけを順位付けすることでは、両方を含むScopeの最早媒体を確定できない。Review 00のF001で確認した2011年の固定版は、この不足が実際に順位を変えることを示す。新しい証跡は上流に登録してからコード判定に用いる。",
+      "severity": "Moderate",
+      "summary": "D02は和賀側で確認できる取得経路を、採用範囲全体の最早媒体と判定している。"
+    }
+  ],
+  "review_notes": "Research suggestion — 日文研第14回の新聞掲載本文と久野の原採録を比較すると、2011年より前の確認可能な流通媒体と、初期の語り手の取得経路をさらに検討できる。提示されたtaxonomyはコードIDと階層の一覧で、別冊の全文定義は未提示。Childの評価は埋め込みの操作規則とカタログから確認できる範囲で行った。",
+  "review_seq": 9,
+  "schema_version": "1.1",
+  "sensemaking_reconstruction": {
+    "content_refs": [
+      "CNT-001",
+      "CNT-002",
+      "CNT-003",
+      "CNT-004",
+      "CNT-013",
+      "CNT-050"
+    ],
+    "dimension_refs": [
+      "D07",
+      "D08",
+      "D09",
+      "D10",
+      "D11",
+      "D12",
+      "D13",
+      "D15",
+      "D16",
+      "D17",
+      "D18"
+    ],
+    "evidence_refs": [
+      "EVD-002",
+      "EVD-004"
+    ],
+    "model": "日常の便所で指定された三番目に向けて呼ぶと、相手がいるか分からない状況で肯定の声を聞くとされる。その位置でなぜ返事が聞こえるのかが意味形成の対象である。受け手に示される契機は、この応答が起きるという条件付きの言い分で、体験証言や物証は添えられていない。名指しは伝承内で接触を起こす行為である。和賀は名を呼び、石橋町は三回叩いて名を含む誘いをする。話は位置・手順・声の結び付きを規則として提示し、返事を花子さんのものとして理解させる。その帰属から応答者の存在類型までは決まらない。所定の手順を行った人が同じ場面で声を聞くところまでが共有部分になる。",
+    "notes": "異常知覚、条件付きの言い分、規則化と主体帰属、存在類型の不明という順にD07〜D10を再構成でき、凍結版と整合する。",
+    "status": "PASS"
+  },
+  "target": {
+    "artifact_path": "docs/10_each_lore/0002_toire_no_hanako_san/0002_20_analysis.json",
+    "blob_sha": "b0d6587c7d5eb9f5fcaaebfd83795b0ad9609b51",
+    "commit_sha": "b3b7e11c48778b8987fdad58156b9d2b0aacf0f8",
+    "reviewed_at": "2026-12-06T00:39:40Z"
+  },
+  "verdict": "Moderate"
+}

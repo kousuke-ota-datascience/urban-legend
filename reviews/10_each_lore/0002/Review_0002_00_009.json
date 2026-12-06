@@ -1,0 +1,99 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "1948年頃と1977年は後年の資料に記された事例年、1979年は名称用例、1983年は共有三要素に対応する最早の確認刊行記録である。今回確認した2011年のWeb再話は流通媒体の判断を変えるが、1983年の刊行記録に先行するものではない。",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "確認済みの引用範囲、要約、刊行日、公開日、更新日、回想上の事例年を区別している。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "和賀の本文は廣田による直接の再引用、石橋町は久野採録のカード要約、韓国語ページはよみタイを経由した孫引きとして追跡できる。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "採用二例とその再提示、前史、比較異伝、受容、臨床の証拠を監査した。石橋町のWeb受容を遡らせる日付付き証跡と、採録済みの比較資料にある版識別上の具体的描写が欠ける。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "採録、再引用、書誌、受容調査、症例報告、後年の再話を用途に応じて評価できる。公開ブログや翻訳ページの直接性は、そのページの掲載内容と利用の証跡に限られる。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "和賀の位置・名指し・肯定応答、石橋町のノック・誘い・返事・出現、韓国語ページによる出典付き再引用を照合した。[よみタイ](https://yomitai.jp/special/yoshidahirota-01/) [日文研カード0970079](https://www.nichibun.ac.jp/YoukaiCard/0970079.html) [도깨비위키](https://dokkaebi.in-9.com/hakgyo-hwajangsil-gwisin/)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "原頁未照合、語りの起源、掲載時期と閲覧時期、系譜、読者の到達範囲、臨床上の因果の留保が保持される。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0002",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-036",
+        "EVD-038",
+        "EVD-061"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "2011年固定版の再話と脚注、2014年保存版の本文と参照リンクを来歴証拠に加える。再話の追加描写、元ページの初掲載日、読者の地理的範囲は個別に扱う。",
+      "impact": "第14回の初掲載日が不明でも、採用した石橋町側の出典付きWeb再提示と受容を、和賀側のデジタル化資料の2023年提供開始より前に置ける。欠落によりD02の媒体順位が変わる。",
+      "rationale": "2011年8月21日のドイツ語版Wikipedia初版は、栃木の三階・三番目・三回ノック・名を含む誘い・肯定の声・出現を再話し、当該カードと日文研第14回を出典に挙げる。2014年3月30日の第14回保存版でも、栃木の手順・返事と当該カードへの参照を確認できる。初版は伝承史の権威資料としてではなく、その時点の出典利用とWeb再提示の記録として使える。[2011年8月21日版](https://de.wikipedia.org/w/index.php?title=Toire_no_Hanako-san&oldid=92692513) [日文研第14回の2014年保存版](https://web.archive.org/web/20140330175838/http://www.nichibun.ac.jp/youkaidb/ikai/report.html)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-003",
+        "SRC-015",
+        "SRC-017",
+        "SRC-026"
+      ],
+      "summary": "石橋町採録に結び付くWebでの取得と再提示が、2011年まで遡る証跡を欠く。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-054",
+        "EVD-063"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "各説、保護の話、英語の事前回避、日本語の個室からの離脱を、同じ場面への適用が確認できる範囲を明記して採録する。",
+      "impact": "同じページの出自・保護・離脱に関する比較情報が復元できず、他の再話にある空襲死や離脱の記述との違いを検証しにくい。",
+      "rationale": "EVD-054は英語本文の隠れ場所を避ける説明を保持する。同じ資料には、親に追われ便所で見つかる説、女子便所での自殺説、かくれんぼ中の空襲死説が並ぶ。日本語本文は潜む個室を出れば憑かれなくなるとも述べ、英語本文の事前回避と介入時点が異なる。著者は子どもを他の便所の怪異から守る話にも触れる。[Meyerの英語・日本語本文](https://matthewmeyer.net/blog/2010/10/27/a-yokai-a-day-hanako-san-or-hanako-of-the-toilet/)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-022"
+      ],
+      "summary": "Meyerの比較再話で、出自の分岐と日本語本文の対処条件が抽出されていない。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-056",
+        "EVD-057"
+      ],
+      "finding_id": "F003",
+      "fix_direction": "答案の提示と花子さんが逃げる帰結を記録し、どの呼び出し分岐に適用されるかは未確認とする。",
+      "impact": "同資料で対処により生じる変化を復元できず、青森テレビが列挙する撃退法との具体的な比較が弱くなる。",
+      "rationale": "EVD-056の補足は答案を弱点・対処法の一覧に含める。解説本文は満点の答案を見せると花子さんが逃げると述べ、嫌いな物の列挙より具体的な対処と帰結を示す。[新版TYZの解説](https://tyz-yokai.blog.jp/archives/1069892119.html)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-024"
+      ],
+      "summary": "新版TYZの対処記述は、満点の答案を見せたときの作用が落ちている。"
+    }
+  ],
+  "review_notes": "Research suggestion — 和賀1983年と久野1999年の原頁、主要児童書の該当本文、日文研第14回の新聞掲載紙面を照合すると、採録以前の文脈と各媒体の初出をさらに絞れる。和賀と久野の採録原頁は今回の公開照合でも確認できなかった。",
+  "review_seq": 9,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0002_toire_no_hanako_san/0002_00_sources.json",
+    "blob_sha": "3772fd62358d6302a50d51a7417c39a58c932121",
+    "commit_sha": "84069f096a4934a20382e067e8c4562dae39c668",
+    "reviewed_at": "2026-12-06T00:39:40Z"
+  },
+  "verdict": "Moderate"
+}
