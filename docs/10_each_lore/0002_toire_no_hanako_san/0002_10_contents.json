@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "entry_id": "0002",
+  "lore_name": "トイレの花子さん",
+  "summary": {
+    "narrative": "学校のトイレの決まった個室で「花子さん」と名を呼ぶと、中から返事があるという。左から二番目の個室に入って呼ぶ話では「ハーイ」と声が返る。右から三番目で呼ぶ別の話でも、中から「ハイ」と答える。三階の三番目の扉を三回たたいて遊びに誘うように呼ぶ話では、「はーい」と答えた花子さんが姿を現す。その姿の細部や呼んだ人のその後は示されない。これとは別に、体育館の便所の奥から三番目に入った人の方が「三番目の花子さん」と呼ばれ、下から白い手が出る話がある。花子さんが頭を三つ持つ約三メートルのトカゲで、女の子の声で相手を安心させたあと、飛び出して食べてしまう話もある。",
+    "structure": {
+      "primary_actors": {"status": "known", "value": ["個室で花子さんを呼ぶ人", "花子さんとして応じる存在"]},
+      "affected_targets": {"status": "known", "value": "個室で呼びかけ、返事を受ける人。別の捕食型では女の子の声を聞いた相手。"},
+      "entry_trigger": {"status": "known", "value": "指定の個室で名を呼ぶ。三階の例ではその扉を三回たたいてから呼ぶ。"},
+      "causal_agent": {"status": "known", "value": "返事をする花子さん。返事をする型では声の主の素性は分からない。"},
+      "mechanism": {"status": "known", "value": "名を呼ぶ声に、個室から声が返る。扉を三回たたく例では返事に続いて出現する。"},
+      "state_transition": {"status": "known", "value": "呼びかけた人が応答を得る。出現まで語る例では花子さんが姿を見せる。"},
+      "temporal_structure": {"status": "known", "value": "呼びかけと返事は同じ場面で続く。三階の例ではノックが先、出現が返事の後。"},
+      "rules_and_taboos": {"status": "known", "value": "個室の位置や必要な作法は話によって異なる。"},
+      "avoidance_control": {"status": "known", "value": "呼びかけは応答を引き出す作法。応答後に怪異を退ける手順は確認できない。"},
+      "terminal_state": {"status": "known", "value": "返事、または返事と出現まで。白い手の話では手の出現、トカゲの話では捕食で区切られる。"},
+      "uncertainties": {"status": "known", "value": "返事をする型では素性・容姿や接触後の出来事が共通して語られていない。"},
+      "variant_boundaries": {"status": "known", "value": ["指定個室で人が名を呼び、返事を受ける型", "人への声かけと白い手の出現の型", "女の子の声で誘い、トカゲが捕食する型"]}
+    },
+    "coverage_refs": ["CNT-001", "CNT-002", "CNT-003", "CNT-004", "CNT-005", "CNT-006"]
+  },
+  "content_units": [
+    {
+      "content_id": "CNT-001", "type": "rule",
+      "text": "学校の便所の指定された個室で花子さんを名指しで呼ぶと、声が返るという。",
+      "evidence_refs": ["EVD-004", "EVD-005"],
+      "notes": "位置、ノック、呼びかけの文句、姿が現れるかは例によって異なる。"
+    },
+    {
+      "content_id": "CNT-002", "type": "claim",
+      "text": "便所の右から三番目で花子さんと呼ぶと、中から「ハイ」と答える。",
+      "evidence_refs": ["EVD-001"],
+      "notes": "便所が学校に属するかは引用箇所から分からない。"
+    },
+    {
+      "content_id": "CNT-003", "type": "claim",
+      "text": "学校の西側の便所で左から二番目の個室に入り、花子さんと呼ぶと「ハーイ」と返ってくる。",
+      "evidence_refs": ["EVD-004"]
+    },
+    {
+      "content_id": "CNT-004", "type": "outcome",
+      "text": "学校の三階の三番目の個室の扉を三回たたき、花子さんを遊びに誘うように声をかけると、「はーい」と応じて姿を現す。",
+      "evidence_refs": ["EVD-005"]
+    },
+    {
+      "content_id": "CNT-005", "type": "event",
+      "text": "体育館の便所の奥から三番目に入ると、入った人が「三番目の花子さん」と呼ばれ、下から白い手が出る。",
+      "evidence_refs": ["EVD-006"]
+    },
+    {
+      "content_id": "CNT-006", "type": "outcome",
+      "text": "頭が三つある約三メートルのトカゲ姿の花子さんが、女の子の声で相手を安心させ、突然姿を現して相手を食べる。",
+      "evidence_refs": ["EVD-007"]
+    }
+  ],
+  "variants": [
+    {
+      "variant_id": "VAR-001", "kind": "major",
+      "description": "便所の指定位置で花子さんを呼び、声の返事を得る型。右から三番目と、学校の左から二番目の例がある。",
+      "attestation": "和賀（1983年刊の採録からの引用）、山形市（1992年刊の採録要約、小学二年生）",
+      "content_refs": ["CNT-001", "CNT-002", "CNT-003"],
+      "evidence_refs": ["EVD-001", "EVD-003", "EVD-004"]
+    },
+    {
+      "variant_id": "VAR-002", "kind": "major",
+      "description": "三階の三番目の扉を三回たたき、遊びに誘う呼びかけに返事をして、姿も現す型。",
+      "attestation": "栃木県石橋町（1999年刊の採録要約、女子生徒）",
+      "content_refs": ["CNT-001", "CNT-004"],
+      "evidence_refs": ["EVD-005"]
+    },
+    {
+      "variant_id": "VAR-003", "kind": "other",
+      "description": "入った人が呼びかけられ、白い手が出る関連型。",
+      "attestation": "岩手の例。後年の採録を紹介する記事で1948年とされる。",
+      "content_refs": ["CNT-005"],
+      "evidence_refs": ["EVD-006"],
+      "notes": "呼ぶ側と応答のおき方が異なる。呼び出し型との系譜は不明。"
+    },
+    {
+      "variant_id": "VAR-004", "kind": "other",
+      "description": "女の子の声で安心させてからトカゲ姿を現し、相手を食べる型。",
+      "attestation": "山形県（1990年刊の採録要約）",
+      "content_refs": ["CNT-006"],
+      "evidence_refs": ["EVD-007"]
+    }
+  ],
+  "uncertainties": [
+    {
+      "text": "呼び出し型で、応答者の素性、容姿、出現後の行為や呼んだ人のその後は、この資料から確定できない。",
+      "evidence_refs": ["EVD-001", "EVD-004", "EVD-005", "EVD-009"],
+      "content_refs": ["CNT-001", "CNT-002", "CNT-003", "CNT-004"]
+    },
+    {
+      "text": "1979年の名称への言及からは手順や帰結が分からない。1983年は呼称と応答を伴う記載の刊行年で、呼び出し型の成立時期・最初の流通媒体は確定できない。",
+      "evidence_refs": ["EVD-001", "EVD-002", "EVD-003"],
+      "content_refs": ["CNT-002"]
+    },
+    {
+      "text": "花子さん一般の雑誌での再紹介は報告されているが、どの型がどの掲載記事で流通したかは確定できない。",
+      "evidence_refs": ["EVD-008"]
+    }
+  ]
+}
