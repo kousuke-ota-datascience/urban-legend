@@ -1,0 +1,166 @@
+{
+  "artifact": "20",
+  "checks": {
+    "analysis_invariance": {
+      "notes": "凍結Contentとsummaryのいずれからも、意味形成と危害の系列、回避、終端、公開圏、情報保持と背景、初期・後代の境界を再構成できる。D03とD09の指摘はsummaryからの情報損失に起因しない。",
+      "status": "PASS"
+    },
+    "causality": {
+      "notes": "警告付き乗車、座席順による標的化と直接攻撃、重傷と語り手の未確定終端を区別している。4年後の再開から周期や必然的な再発を導いていない。",
+      "status": "PASS"
+    },
+    "content_layer_bypass": {
+      "notes": "主要な判定事実は凍結Scoped Contentにある。D03の問題は既存Contentからの優先順位付け、D09の問題は既存Contentにある操作の未反映。Review 00で新たに確認した事実は判定根拠に補入していない。",
+      "status": "PASS"
+    },
+    "d12_d13_d15_causal_chain": {
+      "notes": "語り手への標的化は予告と直接の接近で支持され、その先の身体処理は未確定。別の対象である先行乗客には、身体攻撃による重傷が描かれる。二つの系列で対象・機構・帰結が対応する。",
+      "status": "PASS"
+    },
+    "d18_scope_independent_x_evidence": {
+      "notes": "L1のみ。覚醒移行時の声も物語内の本人申告。学校での伝達申告と比較異伝の読後体験から独立した社会効果を立てる根拠はなく、L3は選択されていない。",
+      "status": "PASS"
+    },
+    "d19_publicability_vs_national_distribution": {
+      "notes": "公開掲示板・独立Webサイトでの提示を公開圏として扱い、全国、読者規模、地理的到達は認定していない。",
+      "status": "PASS"
+    },
+    "d20_missing_info_vs_no_one_knows": {
+      "notes": "警告はあるが、真相や反復条件、その情報を偏って保持する主体は確定しない。保持者の不在を立証する探索構造も成立せず、Uは妥当。",
+      "status": "PASS"
+    },
+    "d21_reality_anchor": {
+      "notes": "内容内の駅、列車、自室、学校は一般的な現実背景。公開元の実在や現実知覚の自己申告を具体的実在対象への固定に用いていない。",
+      "status": "PASS"
+    },
+    "dimension_semantics": {
+      "notes": "D03のPrimary選択理由とD09の意味付与操作に修正が必要。D01–D02、D04–D08、D10–D21の現行判定は凍結Scopeで許容できる。",
+      "status": "FINDING"
+    },
+    "entry_classification": {
+      "notes": "公開Webで確認される一人称回想の怪談で、ネット怪談／物語・伝説が整合する。ネット上での真の起源まで含意しない。",
+      "status": "PASS"
+    },
+    "evidence_confidence_ceiling": {
+      "notes": "IとUを用い、転載表示から投稿時刻や媒体順位を確定せず、夢の真偽・声の実在・次回死亡を確認済みと扱わない。D03の欠陥は確信度の表記より選択根拠にある。",
+      "status": "PASS"
+    },
+    "semantic_traceability": {
+      "notes": "D03で引用されるContentは掲示板投稿と再掲を支持するが、Primary選択のために必要な媒体間の優先関係を立証しない。D09ではScopeに入れたCNT-012に対応する解釈操作が分析から消えている。",
+      "status": "FINDING"
+    },
+    "status_reasoning": {
+      "notes": "D01とD02のUは、年代帯と適格な媒体順位の資料不足に対応する。D20のUは保持者を確定できないことに対応し、D17は資料不足と分類体系上の不足を区別する。D03の修正はまずPrimaryの選択規則を適用し直す必要がある。",
+      "status": "PASS"
+    },
+    "taxonomy_gap": {
+      "notes": "D17の意図的な覚醒は支持される。物理的逃走、定型手順、不可避の定義は当てはまらず、Iとtaxonomy_gapの併用が妥当。",
+      "status": "PASS"
+    },
+    "version_scope": {
+      "notes": "先後未確定の二掲載形から反復夢の共有核を取り、Alpha-web固有の前置きを来歴に限定する。読後の別人の類似夢は比較異伝。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0178",
+  "findings": [
+    {
+      "category": "dimension_semantics",
+      "content_refs": [
+        "CNT-011",
+        "CNT-014"
+      ],
+      "dimension_refs": [
+        "D03"
+      ],
+      "evidence_refs": [
+        "EVD-009",
+        "EVD-012",
+        "EVD-013",
+        "EVD-014"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "両媒体の確認を保持し、§9.2の順でPrimaryを選べるScoped Content上の根拠を示す。順位を確定できない場合はtaxonomy §6.2と競合・証拠不足の規則に即して理由を記録する。",
+      "impact": "確認済み媒体の集合は妥当でも、掲示板をPrimaryとする比較値が、転載の追跡しやすさによって決まってしまう。",
+      "rationale": "CNT-011とCNT-014から、公開掲示板と独立Webサイトの両方が反復夢の核を提示したと判断できる。付与規則§9.2がPrimary選択に求めるのは、成立への構造的不可欠性、主な拡散回路の明示、または最も早い直接確認である。凍結Content上で掲示板本文から後年の転載へつながる一経路を追えることだけでは、いずれの条件を満たすか分からない。",
+      "severity": "Moderate",
+      "summary": "D03が追跡できる転載経路を理由に掲示板をPrimaryにしている。"
+    },
+    {
+      "category": "dimension_semantics",
+      "content_refs": [
+        "CNT-003",
+        "CNT-005",
+        "CNT-007",
+        "CNT-010",
+        "CNT-012"
+      ],
+      "dimension_refs": [
+        "D09"
+      ],
+      "evidence_refs": [
+        "EVD-003",
+        "EVD-005",
+        "EVD-006",
+        "EVD-008",
+        "EVD-010"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "D09に、記憶に由来するという本人の局所的な原因帰属を明示し、規則§6・§15に従って独立したSecondaryを評価する。夢全体や再発の原因としてD10に拡張する根拠はScopeに示されていない。",
+      "impact": "分析からは、語り手が最初に不可解な光景を既知の記憶で説明したことを復元できない。その結果、危険予測だけを行う話と、身近な説明から危険予測へ進む本話の比較ができなくなる。",
+      "rationale": "Scopeが明示的に採用したCNT-012では、語り手が見知らぬ光景を過去の記憶から来たものとして説明し、その時点の安全感を得る。座席順による標的の予測や終端の警告からの予想とは独立した意味付与操作である。現行D09のmanifestation・rationale・Secondaryのどこにもこの操作が反映されていない。",
+      "severity": "Moderate",
+      "summary": "D09が語り手による夢内光景の記憶への帰属を落としている。"
+    }
+  ],
+  "review_seq": 9,
+  "schema_version": "1.1",
+  "sensemaking_reconstruction": {
+    "content_refs": [
+      "CNT-001",
+      "CNT-002",
+      "CNT-003",
+      "CNT-004",
+      "CNT-005",
+      "CNT-006",
+      "CNT-007",
+      "CNT-008",
+      "CNT-010",
+      "CNT-012"
+    ],
+    "dimension_refs": [
+      "D07",
+      "D08",
+      "D09",
+      "D10",
+      "D11",
+      "D12",
+      "D13",
+      "D14",
+      "D15",
+      "D16",
+      "D17",
+      "D18"
+    ],
+    "evidence_refs": [
+      "EVD-001",
+      "EVD-002",
+      "EVD-003",
+      "EVD-004",
+      "EVD-005",
+      "EVD-006",
+      "EVD-008",
+      "EVD-010"
+    ],
+    "model": "説明を要するのは、いったん覚めて離れた夢が4年後に同じ危害場面から続き、離脱時の声まで夢と覚醒の境界に及ぶと語られること。語り手は初め、車両とトンネルを自分の過去の記憶に由来する光景として理解する。車内の放送と後方から進む危害を手掛かりに、次は自分に何が起きるかを予測する。終端の警告からは次回の夢内処理と現実側の死を見込む。危害は反復夢の中に置かれ、小人が実行する。夢の反復と声の原因は残る。警告付きの乗車で危害系列に入り、語り手は標的化され、先行乗客は直接攻撃で重傷を負う。覚醒を念じることで二度離脱するが、二度目は効きにくく、次回の成否は未確定で終わる。",
+    "notes": "D07・D08・D10の区別とD09の順序規則・将来予測は支持される。D09には、先行する記憶による局所的説明も必要。",
+    "status": "FINDING"
+  },
+  "target": {
+    "artifact_path": "docs/10_each_lore/0178_saruyume/0178_20_analysis.json",
+    "blob_sha": "c2501b8dbd78cf4e251feb5db1e9d16bedb96730",
+    "commit_sha": "a380e9a5cac1520cccb41dc731afb8724470436c",
+    "reviewed_at": "2026-12-07T15:10:37Z"
+  },
+  "verdict": "Moderate"
+}

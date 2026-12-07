@@ -1,0 +1,116 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "表示日・保存日・起源の区別は妥当。掲示板本文の直後にある先行閲読・転載元候補の証言が、最古確認媒体と転載方向を比較する証拠から抜けている。F001参照。",
+      "status": "FINDING"
+    },
+    "evidence_integrity": {
+      "notes": "既存のEvidenceは要約として表示され、投稿者の発言、転載のヘッダー、保存日、後代記事の整理を識別できる。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "掲示板保存ログと本文転載は直接派生資料として扱われ、後代記事は間接派生資料として区別される。現在の保存ログでは個別時刻が表示されず、転載の時刻はそのログから独立確認できない。[掲示板保存ログ](https://kako.5ch.io/test/read.cgi/occult/965152644) [日時付き転載](https://obake.cc/entry/saruyume)",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "対象は初期型のレス9・12・13と来歴に直接関係する続く返信、Alpha-webの保存本文・目録、比較異伝の読後体験を識別する記述。来歴の証言、危険認識から覚醒を選ぶ経過、終端における車内放送の反復、比較異伝が示す因果の留保に欠落がある。F001–F004参照。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "保存転載、掲示板保存ログ、Alpha-webの保存本文と目録、後代の解説は区別されている。Alpha-webのWayback保存2件は今回の閲覧環境で直接再取得できず、日付表示と目録の掲載行は同じ保存版を明示する二次資料で照合した。[未確認生物研究所の資料照合](https://uma.earth/read/saru-yume)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "EVD-007は比較異伝の語り手を2003年の掲示板投稿者と同一視できる書き方になっている。保存転載の投稿者名欄にはコピペとあり、体験を語る人物と掲載者の同一性は確定しない。F004参照。",
+      "status": "FINDING"
+    },
+    "uncertainty_preservation": {
+      "notes": "初期型の体験の真偽、声を聞いた時点の覚醒状態、未再発、次回の死亡予想は適切に留保される。比較異伝については語り手と掲載者の関係および読書と夢の因果の留保が不十分。F004参照。",
+      "status": "FINDING"
+    }
+  },
+  "entry_id": "0178",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-012",
+        "EVD-013",
+        "EVD-014"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "レス20・21・24を本文投稿と区別したH証拠として採録し、既読の申告、転載元の推測、別スレッドの記憶をそれぞれ帰属させる。掲載順、書き手の同一性、転載方向には引き続き留保を付ける。",
+      "impact": "現状ではAlpha-web先行仮説が表示日の比較だけに基づくように見える。D02とD04で、対象本文に結び付く早期の閲読証言と別経路の候補を評価できない。",
+      "rationale": "最古確認媒体と掲載形間の方向を評価するには、表示日の比較に加え、対象本文に対する当時の反応も必要となる。保存ログのレス20は既読のホームページからの転載ではないかと問い、レス21はAlpha-webを候補として挙げる。レス24には別の悪夢スレッドで読んだという記憶もある。各返信は参加者の証言や推測であり、原掲載や転載方向を直接確定する証拠ではない。[掲示板保存ログ](https://kako.5ch.io/test/read.cgi/occult/965152644)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-003",
+        "SRC-004",
+        "SRC-005"
+      ],
+      "summary": "掲示板の直後の返信に残る先行閲読と転載元候補が未採録。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-006",
+        "EVD-014"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "EVD-006に放送の声としての本人の認識を加える。話者の正体、知覚時の完全覚醒、現実で聞いたという申告の確度は別々に留保する。",
+      "impact": "終端が単に出所不明の声を聞く場面として復元され、夢内で危害を予告した声が覚醒の境界で再び聞こえたとする具体的な展開が失われる。",
+      "rationale": "EVD-006は警告の内容と聞いた順序を残す。レス13では投稿者がその声を先ほどまでの放送の声と認識し、最後に聞いたものも放送として語る。これは話者の正体の同定とは別の、本文に明示された終端のつながりである。[掲示板保存ログ](https://kako.5ch.io/test/read.cgi/occult/965152644) [本文転載](https://obake.cc/entry/saruyume)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-001",
+        "SRC-005"
+      ],
+      "summary": "終端の警告が車内放送の声として認識されたことが抜けている。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-003",
+        "EVD-004",
+        "EVD-005",
+        "EVD-010"
+      ],
+      "finding_id": "F003",
+      "fix_direction": "記憶による説明が最初の危害で揺らぐことと、初回は自分の予告を確かめてから覚醒を試すことを、二度目の即時の試行と区別して採録する。",
+      "impact": "二度の違いが覚醒のしやすさだけに見える。必要な出来事の順序と、放送による予測が語り手の対処の選択にどう関わったかが失われる。",
+      "rationale": "レス12では、記憶で説明できると思っていた語り手が最初の危害を見て夢かどうかを疑い、恐怖を覚える。自分が次だと判断した後も、自分への放送を確かめてから離脱すると決める。レス13の再開時には認識と同時に覚醒を試みる。EVD-003・004・010からは、初回と二度目で異なる対処のタイミングとその理由を十分に復元できない。[本文転載のレス12・13](https://obake.cc/entry/saruyume)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-001",
+        "SRC-005"
+      ],
+      "summary": "初回の恐怖への転換と、覚醒を試す時点を自ら遅らせた判断が抜けている。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-007"
+      ],
+      "finding_id": "F004",
+      "fix_direction": "保存転載の来歴を明示し、読後の夢を語る文章が2003年の掲示板に掲載されたと記す。語り手が挙げる二つの可能性を比較に必要な範囲で残し、一般則・絶対的初出・掲載者の同一性は保留する。",
+      "impact": "単なる読後の類似夢と、読書が夢への入口になり得ると示唆する派生とを区別できない。比較異伝が本人による直接投稿だったという誤読も生じる。",
+      "rationale": "SRC-002の比較節と転載されたレス76・81では、語り手が強い印象で似た夢を見たという説明と、読むことが夢への入口だったかもしれないという可能性を示す。転載の投稿名欄はコピペで、本文の一人称と2003年の掲載者の同一性は不明である。EVD-007は時系列だけを保存し、読書の因果的な位置付けと証言の帰属を落としている。[玄徴録の比較節](https://peperoncino-y.com/saruyume-origin/) [レス76–81の転載](https://nazolog.com/blog-entry-3149.html)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-002"
+      ],
+      "summary": "「猿夢＋」で読書を発動条件とみなす仮説と、掲載者の帰属が十分に保存されていない。"
+    }
+  ],
+  "review_notes": "Research suggestion: Alpha-webの2001年3月7日保存を挙げる二次資料がある。該当URLと保存内容は直接確認できず、今回の最古確認判定には採用していない。[異常事象アーカイブの来歴整理](https://anomaly.nekomessy.com/entry/saruyume)",
+  "review_seq": 9,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0178_saruyume/0178_00_sources.json",
+    "blob_sha": "4e65ab6b8e98713ed0276cd9ab82865431b9b257",
+    "commit_sha": "e4fc578c6644be512258de2ce88988015519bcc9",
+    "reviewed_at": "2026-12-07T15:10:37Z"
+  },
+  "verdict": "Moderate"
+}
