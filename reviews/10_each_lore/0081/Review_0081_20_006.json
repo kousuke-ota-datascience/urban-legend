@@ -1,0 +1,131 @@
+{
+  "artifact": "20",
+  "checks": {
+    "analysis_invariance": {
+      "notes": "要約とScoped Contentは、意味形成、作用、帰結、時間・制御、分布の留保に関する同じ判断材料を提供する。D19の過剰な一般化は要約とContentの差から生じたものではない。",
+      "status": "PASS"
+    },
+    "causality": {
+      "notes": "身体上の異常を説明する原因帰属、糸への操作、視覚喪失が接続し、視神経による説明は1989年形に限定される。",
+      "status": "PASS"
+    },
+    "content_layer_bypass": {
+      "notes": "D19で問題となる流通史自体はCNT-012に存在し、その適用範囲に問題がある。典拠・Evidenceにだけある具体情報を分析の正当化に取り込んだ例は確認できない。",
+      "status": "PASS"
+    },
+    "d12_d13_d15_causal_chain": {
+      "notes": "牽引・切断を直接受ける糸状物、そこへの物理操作、穿孔した人物の視覚喪失という連鎖がCNT-001〜003・009〜010から復元できる。人物を別個の直接作用対象に加える根拠は得られていない。",
+      "status": "PASS"
+    },
+    "d18_scope_independent_x_evidence": {
+      "notes": "D18は伝承内のL1のみを選んでいる。L3を選ぶ場合に必要な独立X証拠の要件は発動しない。外部での認知や検証は社会的効果として符号化されていない。",
+      "status": "NOT_APPLICABLE"
+    },
+    "d19_publicability_vs_national_distribution": {
+      "notes": "全国流通は付与されておらず、雑誌の想定読者と実際の到達も区別している。同系統全般の分布を共有核へ帰属させた問題はD19の一般判定に記録した。",
+      "status": "PASS"
+    },
+    "d20_missing_info_vs_no_one_knows": {
+      "notes": "語り手と当事者は確認できる。特権情報の保持者や、候補への照会が失敗する構造は示されず、Uが妥当。",
+      "status": "PASS"
+    },
+    "d21_reality_anchor": {
+      "notes": "内容上の現実との接点は一般的なピアシングの慣行で、雑誌の実在、採録地、語り手の出身地を伝承内の強い現実アンカーに用いていない。",
+      "status": "PASS"
+    },
+    "dimension_semantics": {
+      "notes": "D19が同系統全般について報告された初期の中心層と後続の他世代認知を、早期共有核の流通範囲として符号化している。",
+      "status": "FINDING"
+    },
+    "entry_classification": {
+      "notes": "身体加工に伴う糸状物の操作から身体機能の喪失を説明する共有核は「身体・医療・食品」の「身体俗信」に適合する。1989年形の身近な人を介した語りはその形の提示上の特徴である。",
+      "status": "PASS"
+    },
+    "evidence_confidence_ceiling": {
+      "notes": "D19の型別到達の割り当ては、Iを用いていてもEvidenceとContentの支持範囲を超える。他の符号は二次報告または要約を根拠とするIと、確認不能を表すUの範囲で表されている。",
+      "status": "FINDING"
+    },
+    "semantic_traceability": {
+      "notes": "D19の引用先は追跡できるが、CNT-012の同系統全般に関する認知報告から、Scoped Entryの具体的な到達層までは追跡できない。",
+      "status": "FINDING"
+    },
+    "status_reasoning": {
+      "notes": "D19のIには、同系統全般で確認された範囲が早期共有核にも当てはまるという推論が必要で、その根拠が不足する。他のU判断は資料の不足を具体的に説明している。",
+      "status": "FINDING"
+    },
+    "taxonomy_gap": {
+      "notes": "未確定の因果源、提示、時間、制御などはUで扱われている。確認済みの構造を表す既存Childが欠ける事例は認められない。",
+      "status": "PASS"
+    },
+    "version_scope": {
+      "notes": "最古のまとまった原文が確認できない条件で、切断型と牽引型に共通する糸状物の操作から失明への因果に絞っている。視神経同定、出現条件、提示形式を形別に保持し、比較記事と2021年解説を除外している。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0081",
+  "findings": [
+    {
+      "category": "dimension_semantics",
+      "content_refs": [
+        "CNT-008",
+        "CNT-009",
+        "CNT-010",
+        "CNT-012"
+      ],
+      "dimension_refs": [
+        "D19"
+      ],
+      "evidence_refs": [
+        "EVD-008",
+        "EVD-009",
+        "EVD-010",
+        "EVD-011"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "CNT-012の知見を同系統の来歴として維持する。D19では共有核が届いた層をScoped Contentから再判定し、実到達を裏付けられないChildを外す。有効な根拠が残らない場合はUとする。",
+      "impact": "若年層での実流通と世代横断的な実到達が、凍結Scopeの観測値として集計されてしまう。同系統全般について得られた流通史と、当該Entryについて得られた範囲を横断比較で区別できなくなる。",
+      "notes": "dimension_semantics、semantic_traceability、status_reasoning、evidence_confidence_ceilingに影響する。",
+      "rationale": "CNT-012は女子中高生を中心とした広がりと他世代の認知を、穿孔と失明をめぐる同系統の噂について報告する。糸の操作を含む形ごとの到達は同単元で留保される。CNT-009が確認するのは1989年記事の想定読者と引用された女性の属性であり、実際の受容層は未確認である。D19の二つのChildをScoped Entryの到達として採るには、これらの層に当該共有核が届いたと推定できる追加の接続が要る。",
+      "severity": "Moderate",
+      "summary": "D19が、同系統全般の流通史を早期共有核の到達範囲へ広げている。"
+    }
+  ],
+  "review_notes": "次元の意味は、提供されたコーディング規則、taxonomyカタログ、凍結Contentの範囲で審査した。カタログに記載のない値境界は補っていない。",
+  "review_seq": 6,
+  "schema_version": "1.1",
+  "sensemaking_reconstruction": {
+    "content_refs": [
+      "CNT-001",
+      "CNT-002",
+      "CNT-003",
+      "CNT-009",
+      "CNT-010",
+      "CNT-011"
+    ],
+    "dimension_refs": [
+      "D07",
+      "D08",
+      "D09",
+      "D10",
+      "D11",
+      "D12",
+      "D13",
+      "D15"
+    ],
+    "evidence_refs": [
+      "EVD-002",
+      "EVD-003",
+      "EVD-008"
+    ],
+    "model": "耳たぶの穿孔に結び付く白い糸と視覚喪失の関係が、説明を要する身体上の異常である。何がその説明を促すかは形で異なる。1989年形は身近な人が失明したという報告から入り、白い糸を視神経とみなして切断を原因に置く。牽引型では穴に現れる糸状物が具体的な徴候となり、それを引くという行為に失明を帰属させる。牽引型の糸の解剖学的な正体と視覚への経路は確認できない。両形に共通する説明は、糸状物への物理操作が身体機能の喪失を招くという因果帰属である。糸が操作を直接受け、穿孔した人物に失明が生じる。",
+    "notes": "D08の説明の手掛かりとD11の発動条件を区別できる。D08とD10の形別の情報は残り、共有核で一意に選べる値を確定できないというUの判断に整合する。",
+    "status": "PASS"
+  },
+  "target": {
+    "artifact_path": "docs/10_each_lore/0081_pierce_white_thread/0081_20_analysis.json",
+    "blob_sha": "5e3cebdcc70311da6a1fff92ed3bf8e117d9f879",
+    "commit_sha": "e4d84641ab13eeb497e37acbe017613e90c1ad86",
+    "reviewed_at": "2026-12-06T22:54:39Z"
+  },
+  "verdict": "Moderate"
+}

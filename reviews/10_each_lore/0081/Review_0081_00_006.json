@@ -1,0 +1,78 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "1989年5月4日号を確認範囲内の最古の同系公刊記録とし、牽引を明記する出版社紹介の掲載時点や発祥は留保している。公開検索で1989年号より前の公刊記録を裏付ける資料は得られなかった。[雪村論文87頁](https://www.jstage.jst.go.jp/article/nichifutsusocio/28/0/28_75/_pdf#page=14) [ジャパンサーチの巻号記録](https://jpsearch.go.jp/item/dignl-1826413)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "既存Evidenceは要約として記録され、確認できた資料との照合で逐語引用の誤表示や出所の取り違えは見つからなかった。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "出版社紹介と目次、採録カード、雪村による旧記事の報告を、それぞれ章本文、採録論文本文、旧記事本文から区別している。三好の記述は後年の噂紹介と著者自身の医学説明を含む。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "登録6資料のうち公開確認できた書誌・本文・要約について、役割、発動条件、作用、帰結、異伝境界、流通および検証の扱いを監査した。1997年のツボ説に付く複数事例の伝聞と、雪村が記述する雑誌の検証から読者向けの安全上の助言への展開がEvidence層に欠ける。1989年の目次の詳細と原記事本文は公開閲覧で確認できた範囲に含まれない。[雪村論文87–89頁](https://www.jstage.jst.go.jp/article/nichifutsusocio/28/0/28_75/_pdf#page=14)",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "刊行書の書誌、出版社紹介、採録カード、後年の研究、医師の解説は、それぞれが立証できる範囲で用いられている。1989年号の巻号と号日はジャパンサーチで再確認した。目次の開始頁と原記事本文は今回の公開閲覧では再確認できなかった。[国立国会図書館の図書書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000002374465) [ジャパンサーチの巻号記録](https://jpsearch.go.jp/item/dignl-1826413)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "出版社紹介の疑問形、静岡県の採録カードの条件則、雪村が報告する1989年形の視神経切断、三好が紹介する比較形と外部医学説明を照合した。既存Evidenceの主張は確認できた資料の記述に沿う。[紀伊國屋書店の出版社内容情報と目次](https://www.kinokuniya.co.jp/f/dsg-01-9784560040447) [日文研の採録カード](https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0890012_009) [雪村論文87–88頁](https://www.jstage.jst.go.jp/article/nichifutsusocio/28/0/28_75/_pdf#page=14) [三好の解説第4節](https://www.3443.or.jp/news/?c=18142)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "原記事未実見、切断と牽引の関係、採録の独立性、型別分布、実際の失明の検証を区別している。既存Evidenceは研究者や医師の説明を伝承内の事実として扱っていない。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0081",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-016"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "複数の被害を聞いたという話者の発言をEVD-016に追記し、個々の被害の確認状況は不明と明記する。",
+      "impact": "比較形を再構成すると、ツボ説が複数の先行被害を引き合いに出して因果関係に説得力を持たせている点が消える。1997年形の提示を、単独の失明談や一般的な条件則と比較しにくくなる。",
+      "rationale": "雪村が引く『クォーク』の第二の語りでは、耳たぶのツボを穿孔すると目が悪くなるという説明に加え、これまでに何人も目を悪くしたと聞いたという語り手の発言がある。EVD-016は条件と帰結を保持するが、この伝聞を落としている。[雪村論文87–88頁](https://www.jstage.jst.go.jp/article/nichifutsusocio/28/0/28_75/_pdf#page=14)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-005"
+      ],
+      "summary": "1997年のツボ説を補強する複数被害の伝聞が抽出されていない。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-013",
+        "EVD-015",
+        "EVD-017"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "雪村の複数誌に関する整理として、検証と読者向け助言の併置を別Evidenceに記録する。各助言の掲載先、読者への効果、白い糸の共有核への適用範囲は確認できた範囲で記す。",
+      "impact": "比較資料の誌面を否定と検証だけで再構成すると、読者の行為に向けた助言を伴う再提示が見えなくなる。誌面上の働きかけと、読者が実際に行動を変えたという主張を評価するためにも、この区別が必要になる。",
+      "rationale": "雪村は88頁で、雑誌が失明説への不安を打ち消す内容へと話を組み替え、医療機関や専用器具を例として安全面の留意点も伝えたと整理する。EVD-013、015、017は専門家の説明と否定を記録しており、この伝え方の変化を保持していない。同論文89頁は、紹介した投書から噂との関連は読み取れないとしたうえで、普及への影響を推論している。[雪村論文88–89頁](https://www.jstage.jst.go.jp/article/nichifutsusocio/28/0/28_75/_pdf#page=15)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-005"
+      ],
+      "summary": "関連する噂を再提示した誌面の読者向け助言がEvidence層に欠ける。"
+    }
+  ],
+  "review_notes": "Research suggestion — 1989年号217頁以降、1994年書の表題章、1998年採録論文を実見し、切断と牽引の関係、語り手、初期の提示形式を確認する。番組公式ページには、2010年の放送で安全ピンによる牽引型が再提示された記録がある。後代の媒体史を調べる場合の候補となる。[朝日放送テレビの番組記録](https://www.asahi.co.jp/be-bop_old/backnumber/100121.html)",
+  "review_seq": 6,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0081_pierce_white_thread/0081_00_sources.json",
+    "blob_sha": "bb03eb0c344bde561b452a8d3b4a1bc3119b34fd",
+    "commit_sha": "093451156c59f0cdfca281c41bd40eca32ba09da",
+    "reviewed_at": "2026-12-06T22:54:39Z"
+  },
+  "verdict": "Minor"
+}

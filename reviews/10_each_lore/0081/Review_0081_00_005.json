@@ -1,0 +1,79 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "最古の同系統の公刊確認は1989年5月4日号とする整理を維持できる。牽引を明記する証跡を1994年刊書に結び付ける記述には、出版社紹介自体の公開時期が未確認という留保がある。先行する口承の可能性と絶対的な初出も留保されている。[雪村論文77・87頁](https://www.jstage.jst.go.jp/article/nichifutsusocio/28/0/28_75/_pdf) [1994年刊書の国立国会図書館書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000002374465)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "照合できた書誌・要約・研究・解説は要約記述として扱われている。EVD-005で動きの具体性が失われた点は、証拠抽出の完全性で判定した。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "1989年と1991年の語りは原記事を参照した研究による二次報告である。1994年刊書の出版社紹介と1998年刊論文のデータベース要約も、各原資料の本文に代わる逐語記録として扱われていない。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜006について、早期の語りと比較形を区別する発動・作用・帰結、流通と外部検証、本文へのアクセス限界を照合した。SRC-004の別帰結の具体的な動きと、SRC-005の早期比較記録にある失明説の再提示および視力低下への分岐が証拠層に欠ける。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "書誌、出版社紹介、採録要約、後年の研究、医師の回顧的解説は、それぞれの役割に見合う使い方をしている。1989年号の巻号と号日付はジャパンサーチで再確認した。目次の該当行と記事本文は公開ウェブで再確認できなかった。[ジャパンサーチの巻号書誌](https://jpsearch.go.jp/item/dignl-1826413)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "出版社紹介と採録カードは牽引後の失明を、雪村87頁は1989年掲載形の体験談風の導入と視神経切断による説明を支える。1991年形の白っぽい神経と皮膚科医による脂肪説も雪村88頁で確認した。[出版社紹介](https://www.kinokuniya.co.jp/f/dsg-01-9784560040447) [採録カード](https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0890012_009) [雪村論文](https://www.jstage.jst.go.jp/article/nichifutsusocio/28/0/28_75/_pdf#page=14)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "1989年形の牽引の有無、1994年と1998年の資料間の依存、採集時期、1991年記事の失明までの筋を未確定としている。対人伝達に関する研究上の推定から、個別の伝達経路や全国分布を確定していない。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0081",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-005"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "EVD-005の別帰結に回転を明記し、医師による生理学的解釈と噂に語られる帰結の区別を維持する。",
+      "impact": "比較形を識別する終端の具体像が失われ、CNT-006が保持する回転を凍結Evidenceから追跡できない。",
+      "rationale": "SRC-004第4節は眼球が回ると語られる形を挙げる。EVD-005の眼球が動くという要約では、動きの種類を復元できない。[三好の解説第4節](https://www.3443.or.jp/news/?c=18142)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-004"
+      ],
+      "summary": "2021年比較形で眼球が回るという具体的帰結が証拠層で一般化されている。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-010",
+        "EVD-012",
+        "EVD-013"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "各記事について雪村が実際に報告する語りと外部検証を区別して採録する。白い糸への操作の有無、実読者、読後の行動は報告から確認できる範囲に留める。",
+      "impact": "現状では、白い物を神経とする部分の再提示と、穿孔による視覚被害を再提示して検証する経路を比較できない。失明を含む再提示、視力低下という異なる帰結、他世代を想定した出版上の提示を区別して、D04とD19への関連を評価する材料が欠ける。",
+      "notes": "この二次報告の追加によって1989年の公刊確認や、操作から失明までの共有核の再流通が直ちに確定するわけではない。",
+      "rationale": "雪村87〜88頁は、1997年の『クォーク』が穿孔後の視力低下や耳たぶのツボに帰属させる語りを専門家による検証とともに紹介したこと、1990年の『婦人公論』が40代以上の女性向けの文脈でピアスと失明を結ぶ噂を再提示してその根拠を否定したことを報告する。現在のEVD-012・013は白っぽい神経を再提示した1991年記事のみを記録している。[雪村論文87〜88頁](https://www.jstage.jst.go.jp/article/nichifutsusocio/28/0/28_75/_pdf#page=14)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-005"
+      ],
+      "summary": "雪村が報告する1990年と1997年の比較記録が、早期の雑誌再提示を判断する証拠層から欠けている。"
+    }
+  ],
+  "review_notes": "Research suggestion — 『週刊明星』217頁以降と1994年刊書の表題章を現物で照合し、牽引と切断の関係、記事の編集上の立場、表題章の語り口を確認する。",
+  "review_seq": 5,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0081_pierce_white_thread/0081_00_sources.json",
+    "blob_sha": "ec17cb780cabaa08e7b28b0b653cd2994490f4d0",
+    "commit_sha": "11708a2f35dcd14421f801d5447b00b47846e01c",
+    "reviewed_at": "2026-12-06T22:44:03Z"
+  },
+  "verdict": "Moderate"
+}

@@ -1,0 +1,62 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "1989年5月4日号は今回確認できた最古の同系統の公刊記録である。同号の切断が牽引を含むかは未確認で、牽引を明記する証跡は1994年刊書に結び付く出版社紹介と1998年刊論文の要約にある。紹介文自体の公表時期は不明。 [雪村論文87頁](https://www.jstage.jst.go.jp/article/nichifutsusocio/28/0/28_75/_pdf#page=14)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "既存Evidenceは要約として識別され、出版社の疑問形、採録カードの条件文、研究による掲載形の報告、医師の事後説明の出所を追跡できる。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "NDL書誌は刊行資料の書誌、書店ページは出版社紹介の転載、採録カードは論文の要約、雪村論文は1989年記事の直接の二次記述として扱われる。三好の解説は後代の比較資料である。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜006の書誌、紹介、採録要約、比較形、初期記事報告を点検した。登録済みSRC-005に、1989年形の語り手と受容層についての記述、および1991年の白い糸系の再提示・反証についての記述があり、Evidenceに抽出されていない。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "1994年刊書の書誌・出版社紹介、1998年刊論文に由来する採録カード、2021年の医師の解説、雪村論文を公開資料で照合した。1989年号の巻号と号日付はジャパンサーチで照合できた。記事本文と目次の開始頁表示は今回の公開閲覧では再確認できず、掲載内容は雪村の報告に依拠する。 [ジャパンサーチ](https://jpsearch.go.jp/item/dignl-1826413)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "既存要約の中心的な記述は公開資料に対応する。1989年記事が引用した複数の語り手と流通史の抽出不足はF001で扱う。 [紀伊國屋書店の出版社内容情報](https://www.kinokuniya.co.jp/f/dsg-01-9784560040447) [日文研の採録カード](https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0890012_009) [三好の解説](https://www.3443.or.jp/news/?c=18142)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "発祥、公刊以前の厳密な時期と経路、牽引と切断の同一性、資料間の依存、原文の語り口を留保している。より具体的な流通史の二次報告が存在する点はF001で扱う。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0081",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-007",
+        "EVD-008"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "研究者による流通史の整理、1989年記事の引用者と想定読者、1991年記事の噂部分と医師による説明を個別に証拠化する。女子中高生への広がりと厳密な最古媒体の確定を区別し、1991年形は失明までの筋が確認できる範囲を明示して比較する。",
+      "impact": "対人伝達、若年層での受容、早期のメディアによる再提示と反証を検討できず、D02〜D04・D19の判断材料が減る。1989年の公刊確認日は維持される。1991年の報告から牽引後の失明全体は確定できない。",
+      "rationale": "雪村は77・87頁で、1980年代頃の語り、女子中高生を中心とする広がり、人づてとマスメディアを介した認知を記述する。1989年記事については、新潟県や茨城県などから進学で上京した複数の女性の語りを引用したと報告する。88頁では、『ショッピング』1991年9月号が穴をいじると白っぽい神経が出たという噂を再提示し、皮膚科医の脂肪説を添えたと報告する。EVD-007・008は1989年の掲載と筋を保持しているが、この流通情報と1991年の提示を収録していない。 [雪村論文77頁](https://www.jstage.jst.go.jp/article/nichifutsusocio/28/0/28_75/_pdf#page=4) [同87頁](https://www.jstage.jst.go.jp/article/nichifutsusocio/28/0/28_75/_pdf#page=14) [同88頁](https://www.jstage.jst.go.jp/article/nichifutsusocio/28/0/28_75/_pdf#page=15)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-005"
+      ],
+      "summary": "雪村論文にある初期の対人伝達と、白い糸系の早期検証記事がEvidenceから欠けている。"
+    }
+  ],
+  "review_notes": "Research suggestion — 1989年『週刊明星』の217頁以降、1991年『ショッピング』の10–11頁、1994年刊書の表題章、1998年刊論文本文を閲覧し、誰が何を語ったか、牽引と切断の関係、記事の編集上の立場を確認する。日文研の隣接カード0890012_010にある穿孔後に目が開かなくなる俗信は、原論文で白い糸型との関係を確認する候補となる。 [日文研の隣接事例](https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/simsearch.cgi?ID=0890012_010)",
+  "review_seq": 4,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0081_pierce_white_thread/0081_00_sources.json",
+    "blob_sha": "bcc20c5e7b86c4dec40f7e5740ef1602029f90fa",
+    "commit_sha": "435a0f52df4eb333226813befbe2b69f1b420d6a",
+    "reviewed_at": "2026-12-06T22:33:18Z"
+  },
+  "verdict": "Moderate"
+}

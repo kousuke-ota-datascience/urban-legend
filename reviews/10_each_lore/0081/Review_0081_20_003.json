@@ -1,0 +1,244 @@
+{
+  "artifact": "20",
+  "checks": {
+    "analysis_invariance": {
+      "notes": "身体的異常から失明に至る構造と主要な留保は保持される。summaryだけを使うと、一回の連続した出来事という読みに寄り、二資料の独立性を前提としたScope評価にもなりうる。",
+      "status": "FINDING"
+    },
+    "causality": {
+      "notes": "糸状物の出現、牽引、視覚喪失の因果順序がある。D11は観察のみで発動しないと断定し、D16はこの順序の必要性を静的規則の分類で落としている。",
+      "status": "FINDING"
+    },
+    "content_layer_bypass": {
+      "notes": "analysis_notesは『後代の「白い糸=視神経」同定』を除外根拠として用いる。Contentが表現するのは早期共有核で同定できないことまでであり、同定が後代に属するという根拠はScoped Contentにない。",
+      "status": "FINDING"
+    },
+    "d12_d13_d15_causal_chain": {
+      "notes": "D11で糸状物への牽引、D12で直接影響を受ける当事者、D13で視覚機能の変化、D15で重い身体機能障害を表現できる。D13は機能水準での作用の記述で、解剖学的機序は不明である。",
+      "status": "PASS"
+    },
+    "d18_scope_independent_x_evidence": {
+      "notes": "Scoped Contentの作用はL1で説明できる。L3の独立X証拠となる社会的効果は記録されていない。2021年解説の実例未確認と外部医学説明には、噂による社会的効果の実証がない。",
+      "status": "PASS"
+    },
+    "d19_publicability_vs_national_distribution": {
+      "notes": "1994年の公刊と静岡県の採録地は確認できる。全国流通や地域内の分布を裏づける情報がなく、D19のUは妥当である。",
+      "status": "PASS"
+    },
+    "d20_missing_info_vs_no_one_knows": {
+      "notes": "特権情報保持者を特定する情報も、候補を照会して知識が得られないという構造も確認できない。D20のUは妥当である。",
+      "status": "PASS"
+    },
+    "d21_reality_anchor": {
+      "notes": "一般的な身体加工としてのピアシングが伝承内の前提であり、A1が妥当である。刊行物の実在や静岡県での採録を伝承内の具体的アンカーに数えていない。",
+      "status": "PASS"
+    },
+    "dimension_semantics": {
+      "notes": "D08は具体的徴候と主張形式の区別を欠く。D16は時間順序を要する身体的変化を静的関係に分類している。D05・D06の提示形式と認識論的立場にも裏づけの不足がある。",
+      "status": "FINDING"
+    },
+    "entry_classification": {
+      "notes": "ピアス穴と視覚喪失を結ぶ身体についての俗信であり、現行Scopeでは『身体・医療・食品』『身体俗信』と整合する。",
+      "status": "PASS"
+    },
+    "evidence_confidence_ceiling": {
+      "notes": "派生資料に対するIの上限は守られている。D05・D06の提示上の特定と、D11の排他的な否定命題には、Iとしても現行Contentから必要な根拠が得られない。",
+      "status": "FINDING"
+    },
+    "semantic_traceability": {
+      "notes": "D08は徴候を記録するCNT-001を参照せず、D11の否定命題はCNT-002〜003から導けない。analysis_notesは視神経同定を後代とする判断のContent上の根拠を欠く。",
+      "status": "FINDING"
+    },
+    "status_reasoning": {
+      "notes": "D01・D04・D10・D17・D19・D20のUは現行Scopeに即している。D05・D06では、要約にある条件付きの筋から実際の提示と受容者に求めるスタンスまでIで特定する根拠が不足する。",
+      "status": "FINDING"
+    },
+    "taxonomy_gap": {
+      "notes": "現行Contentにより把握できる構造に既存の候補がある。情報が足りない次元はUで表現できる。",
+      "status": "PASS"
+    },
+    "version_scope": {
+      "notes": "CNT-001〜004から1994年・1998年資料の共有核を切り出すことは可能。既定の早期Scopeとしては、Review 00で特定した1989年の記録との因果規則・提示形式の比較が必要である。",
+      "status": "FINDING"
+    }
+  },
+  "entry_id": "0081",
+  "findings": [
+    {
+      "category": "version_scope",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-003",
+        "CNT-004"
+      ],
+      "dimension_refs": [
+        "D02",
+        "D03",
+        "D05",
+        "D06",
+        "D10",
+        "D11",
+        "D13"
+      ],
+      "evidence_refs": [
+        "EVD-001",
+        "EVD-002",
+        "EVD-003"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "上流で先行記録を出所と確度付きでEvidence化し、比較に必要な意味をContentへ反映する。発動条件と機序が同じかを検討したうえでScopeと関連次元を再判定する。",
+      "impact": "書籍を最古確認流通媒体とするD02と、提示形式や因果源・作用についての初期Scope内の解釈が変わりうる。",
+      "notes": "外部資料の内容を現行Scopeのコード値の正当化には使用していない。",
+      "rationale": "CNT-004は凍結Contentにおける共有核の資料を示す。Review 00のF001・F002で、先行する公刊層と異なる機序を伝える資料が上流から欠落していると分かった。現行Contentでは、その層とVAR-001の関係を判定できない。",
+      "severity": "Major",
+      "summary": "1994年・1998年の共有核を既定の早期Scopeとする判断が未確定である。"
+    },
+    {
+      "category": "content_layer_bypass",
+      "content_refs": [
+        "CNT-001",
+        "CNT-003",
+        "CNT-005",
+        "CNT-006"
+      ],
+      "dimension_refs": [
+        "D10"
+      ],
+      "evidence_refs": [
+        "EVD-002",
+        "EVD-003",
+        "EVD-004",
+        "EVD-005"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "除外理由を現行Contentで同定を確定できないことに限定する。同定の時期が分析に必要な場合は上流に根拠を記録する。",
+      "impact": "選んだ資料では未確認という証拠上の制約が、初期には存在しなかったという異伝史の判断として読まれる。D10やScopeの再現性が損なわれる。",
+      "notes": "analysis_notesに局在するFindingであり、現行Scoped Contentに対するD10のUは維持できる。",
+      "rationale": "CNT-001・CNT-003と対応するuncertaintyは、白い糸状物の解剖学的同定を早期共有核で確認できないとする。CNT-005・CNT-006にも視神経同定の時期を示す記述はない。",
+      "severity": "Moderate",
+      "summary": "視神経同定を後代とする除外理由にContent上の根拠がない。"
+    },
+    {
+      "category": "dimension_semantics",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-003"
+      ],
+      "dimension_refs": [
+        "D05",
+        "D07",
+        "D08",
+        "D11"
+      ],
+      "evidence_refs": [
+        "EVD-002",
+        "EVD-003"
+      ],
+      "finding_id": "F003",
+      "fix_direction": "CNT-001を参照し、知覚された異常に対応するD08.DEX.PERCEPTUAL_ANOMALYを主候補として比較する。主張自体を契機とする形を残す場合は、その形を支持する提示上の根拠を示す。",
+      "impact": "何が伝承内で不可解さを生じさせるかがコードに反映されず、D05の命題形式との区別が弱まる。",
+      "rationale": "CNT-001は身体から通常と異なるものが現れるという具体的な徴候を提示する。canonicalのD08はCNT-002・003の危険命題に依拠し、徴候の役割と、語りの外部的な裏づけが薄いことを区別していない。",
+      "severity": "Moderate",
+      "summary": "D08が白い糸状物の出現を意味形成の徴候として検討していない。"
+    },
+    {
+      "category": "causality",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-003"
+      ],
+      "dimension_refs": [
+        "D11",
+        "D16"
+      ],
+      "evidence_refs": [
+        "EVD-002",
+        "EVD-003"
+      ],
+      "finding_id": "F004",
+      "fix_direction": "時間構造を順序のある出来事として再評価し、EVT系の適切なChildを検討する。即時性や特定の一回としての提示を仮定せず、Childを確定できる根拠が不足する場合はUを検討する。",
+      "impact": "時間進行の要らない関係と、行為によって状態が変わる動的な関係が同じコードに集約される。",
+      "rationale": "CNT-001〜003は、先行する糸状物の出現、操作、操作後の身体変化を示す。待ち時間や反復が記されていなくても、牽引が視覚喪失に先行することには因果上の意味がある。特定の一回の出来事や即時性はContentから確定できない。",
+      "severity": "Moderate",
+      "summary": "D16のSTATIC_RULEは、牽引に続く視覚喪失という順序を説明できない。"
+    },
+    {
+      "category": "status_reasoning",
+      "content_refs": [
+        "CNT-002",
+        "CNT-003",
+        "CNT-004"
+      ],
+      "dimension_refs": [
+        "D05",
+        "D06"
+      ],
+      "evidence_refs": [
+        "EVD-002",
+        "EVD-003"
+      ],
+      "finding_id": "F005",
+      "fix_direction": "どの層の提示形式を判定するかを明記し、原話・採録本文に裏づけられる形式とスタンスを先にContent化する。必要な区別を確定できない次元はUとする。",
+      "impact": "語りの出来事を保存していても、実話風の経験談、予測命題、警告を区別する分析が下流で再現できない。",
+      "rationale": "CNT-002・CNT-003が支えるのは行為と帰結である。D05の予測命題は採録要約の書き方からも生じうる。D06の『らしい』という態度やT5を決めるには、受容者にどの程度の真実性を求めるかを示す情報が必要であり、研究者が科学的事実として認めるかどうかは判定根拠にならない。",
+      "severity": "Moderate",
+      "summary": "D05とD06が、条件付き因果の要約から伝承の提示形式と認識論的立場を特定している。"
+    },
+    {
+      "category": "semantic_traceability",
+      "content_refs": [
+        "CNT-002",
+        "CNT-003"
+      ],
+      "dimension_refs": [
+        "D11",
+        "D17"
+      ],
+      "evidence_refs": [
+        "EVD-002",
+        "EVD-003"
+      ],
+      "finding_id": "F006",
+      "fix_direction": "牽引を確認できる発動条件として記述し、観察・認知だけの場合の帰結は保留する。",
+      "impact": "確認された発動条件が排他的な条件へ変わり、回避可能性を過大に推定する余地が生じる。",
+      "notes": "牽引を表すD11のPrimary自体は支持される。",
+      "rationale": "CNT-002・CNT-003は牽引すると失明するという条件を示す。観察・認知だけの場合の帰結や、牽引が唯一の発動条件であることは示していない。",
+      "severity": "Minor",
+      "summary": "D11のrationaleが、観察・認知だけでは発動しないと断定する。"
+    }
+  ],
+  "review_notes": "D06の各T値とD21の各A値について、提示されたカタログは値IDを列挙する形式である。値の完全な定義との照合にはこの制約がある。Analysis Invarianceの差分はReview 10のF001・F002に対応する。",
+  "review_seq": 3,
+  "schema_version": "1.1",
+  "sensemaking_reconstruction": {
+    "content_refs": [
+      "CNT-001",
+      "CNT-002",
+      "CNT-003"
+    ],
+    "dimension_refs": [
+      "D07",
+      "D08",
+      "D09",
+      "D10",
+      "D11"
+    ],
+    "evidence_refs": [
+      "EVD-002",
+      "EVD-003"
+    ],
+    "model": "ピアス穴から出る白い糸状物と、そこへの操作が視覚に影響するという身体上の不可解さがD07の対象となる。穴から白い糸状物が現れることがD08の具体的な徴候であり、糸を引く操作はD11の発動条件である。伝承は牽引に失明を帰属させることで、徴候を伴う身体上の危険を理解可能にする。この直接原因化がD09に対応する。D10について、糸状物が因果列に関与することは分かるが、正体と牽引が視覚へ作用する仕組みは定まらない。Scoped Contentから因果源の存在論を特定するには根拠が足りない。",
+    "notes": "D07・D09・D10は現行Scopeにおける再構成と整合する。D08では糸状物の出現が検討されず、D11では牽引後の帰結から観察・認知だけの場合まで推論している。",
+    "status": "FINDING"
+  },
+  "target": {
+    "artifact_path": "docs/10_each_lore/0081_pierce_white_thread/0081_20_analysis.json",
+    "blob_sha": "448aa9c259e499196541c25e49341840812bf17d",
+    "commit_sha": "43063488dd7fd8dc85dc6fc3834258b1bbb29683",
+    "reviewed_at": "2026-12-06T21:03:47Z"
+  },
+  "verdict": "Major"
+}

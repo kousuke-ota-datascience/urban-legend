@@ -18,7 +18,9 @@ from pathlib import Path
 import shutil
 import signal
 import subprocess
+import sys
 import tempfile
+import tomllib
 from typing import Any, Mapping, Protocol
 from uuid import uuid4
 
@@ -32,6 +34,10 @@ WORKFLOW_20 = TUTORIAL_ROOT / "0000_workflow_20_review.md"
 SCHEMA_ROOT = TUTORIAL_ROOT / "schemas"
 TAXONOMY = ARTICLE_ROOT / "docs/00_research_overview/taxonomy_catalog.json"
 CODING_RULES = ARTICLE_ROOT / "docs/00_research_overview/30_urban_legend_analysis_coding_rules.md"
+THEORETICAL_DESIGN = ARTICLE_ROOT / "docs/00_research_overview/10_urban_legend_analysis_axes_theoretical_design.md"
+PARENT_CHILD_CODE_SYSTEM = ARTICLE_ROOT / "docs/00_research_overview/20_urban_legend_parent_child_code_system.md"
+SENSE_MAKING = ARTICLE_ROOT / "docs/00_research_overview/80_appendix/20_what_is_sense_making.md"
+CODEX_CONFIG = ARTICLE_ROOT / "conf/orchestration/codex.toml"
 DEFAULT_CODEX_TIMEOUT_SECONDS = 1200
 LOGIN_TIMEOUT_SECONDS = 30
 
@@ -153,7 +159,8 @@ def build_reviewer_context(
             "mutable_working_tree_artifacts": "FORBIDDEN",
             "instruction": (
                 "Reconstruct the Review independently from the frozen canonical target, "
-                "Workflow 20, schemas, taxonomy/coding rules, and external evidence only."
+                "Workflow 20, schemas, theoretical design, taxonomy/code system, "
+                "coding rules, sense-making lens, and external evidence only."
             ),
         },
         "workflow_20": _read_text(WORKFLOW_20),
@@ -161,6 +168,9 @@ def build_reviewer_context(
         "schemas": schemas,
         "taxonomy_catalog": json.loads(_read_text(TAXONOMY)),
         "coding_rules": _read_text(CODING_RULES),
+        "theoretical_design": _read_text(THEORETICAL_DESIGN),
+        "parent_child_code_system": _read_text(PARENT_CHILD_CODE_SYSTEM),
+        "sense_making": _read_text(SENSE_MAKING),
     }
 
 
@@ -198,6 +208,38 @@ def _parse_codex_jsonl(stdout: str) -> tuple[str, str]:
     return thread_id, messages[-1]
 
 
+def _load_codex_config(path: Path) -> dict[str, Any]:
+    """Load repository-owned role settings; fail explicitly on invalid configuration."""
+    try:
+        with path.open("rb") as stream:
+            config = tomllib.load(stream)
+    except (OSError, ValueError) as exc:
+        raise CodexCLIExecutionError(f"Cannot load Codex config {path}: {exc}") from exc
+    roles = {"creator", "reviewer"}
+    fields = {"model", "reasoning_effort"}
+    if set(config) - roles:
+        raise CodexCLIExecutionError(f"Unknown Codex config section in {path}: {sorted(set(config) - roles)}")
+    for role, settings in config.items():
+        if not isinstance(settings, dict) or set(settings) - fields:
+            raise CodexCLIExecutionError(f"Invalid Codex config section {role} in {path}")
+        for key, value in settings.items():
+            if not isinstance(value, str) or not value.strip() or value != value.strip():
+                raise CodexCLIExecutionError(f"Codex config {role}.{key} must be a non-empty string in {path}")
+    return config
+
+
+def _resolve_setting(
+    explicit: str | None, env_name: str, configured: str | None
+) -> tuple[str | None, str]:
+    if explicit:
+        return explicit, "constructor"
+    if value := os.environ.get(env_name):
+        return value, "environment"
+    if configured is not None:
+        return configured, "config_file"
+    return None, "cli_config_unresolved"
+
+
 class CodexCLIRuntime:
     """Production Workflow 00 runtime backed by the locally authenticated Codex CLI."""
 
@@ -206,6 +248,8 @@ class CodexCLIRuntime:
         *,
         binary: str | None = None,
         model: str | None = None,
+        reasoning_effort: str | None = None,
+        config_path: Path | None = None,
         timeout_seconds: int | None = None,
     ) -> None:
         configured = binary or os.environ.get("WORKFLOW_CODEX_BIN") or "codex"
@@ -216,7 +260,19 @@ class CodexCLIRuntime:
                 "then verify with 'codex login status'."
             )
         self.binary = resolved
-        self.model = model or os.environ.get("WORKFLOW_CODEX_MODEL")
+        self.config_path = config_path if config_path is not None else CODEX_CONFIG
+        config = _load_codex_config(self.config_path)
+        # Resolve once per pipeline runtime, including before isolated Reviewer cwd.
+        self._role_settings = {
+            role: {
+                "model": _resolve_setting(model, "WORKFLOW_CODEX_MODEL", config.get(role, {}).get("model")),
+                "reasoning_effort": _resolve_setting(
+                    reasoning_effort, "WORKFLOW_CODEX_REASONING_EFFORT",
+                    config.get(role, {}).get("reasoning_effort"),
+                ),
+            }
+            for role in ("creator", "reviewer")
+        }
         value = timeout_seconds if timeout_seconds is not None else os.environ.get(
             "WORKFLOW_CODEX_TIMEOUT_SECONDS", DEFAULT_CODEX_TIMEOUT_SECONDS,
         )
@@ -257,6 +313,7 @@ class CodexCLIRuntime:
     def _common_exec_args(
         self,
         *,
+        role: str,
         sandbox_mode: str,
         approval_policy: str | None = None,
     ) -> list[str]:
@@ -273,9 +330,29 @@ class CodexCLIRuntime:
         ]
         if approval_policy:
             args += ["-c", f'approval_policy="{approval_policy}"']
-        if self.model:
-            args += ["--model", self.model]
+        model, _ = self._role_settings[role]["model"]
+        effort, _ = self._role_settings[role]["reasoning_effort"]
+        if model:
+            args += ["--model", model]
+        if effort:
+            args += ["-c", "model_reasoning_effort=" + json.dumps(effort)]
         return args
+
+    def _log_execution_settings(self, session: RuntimeSession) -> None:
+        """Record resolved Workflow settings, never guess CLI-resolved defaults."""
+        model, model_source = self._role_settings[session.role]["model"]
+        effort, effort_source = self._role_settings[session.role]["reasoning_effort"]
+        print(json.dumps({
+            "event": "workflow_codex_execution_settings",
+            "role": session.role,
+            "session_id": session.session_id,
+            "thread_id": session.thread_id,
+            "model": model,
+            "model_source": model_source,
+            "model_reasoning_effort": effort,
+            "reasoning_effort_source": effort_source,
+            "config_path": str(self.config_path),
+        }, ensure_ascii=False), file=sys.stderr, flush=True)
 
     def _invoke(
         self,
@@ -334,10 +411,12 @@ class CodexCLIRuntime:
         # protects .git, so the Creator needs full repository access for this
         # unattended orchestration. Run the pipeline only on its dedicated branch.
         args = self._common_exec_args(
+            role=session.role,
             sandbox_mode="danger-full-access",
             approval_policy="never",
         )
 
+        self._log_execution_settings(session)
         if session.thread_id is None:
             workflow_10 = _read_text(WORKFLOW_10)
             creator_prompt = f"""You are the Workflow 10 Creator.
@@ -388,8 +467,10 @@ Isolation contract:
 - Do not execute local shell commands or inspect paths outside the supplied context.
 - Do not read the repository working tree and do not modify canonical artifacts.
 - Reconstruct the Review independently from the frozen target.
-- For each Finding, identify the affected required judgment, its evidence, and the material impact.
-- Record additional research suggestions in review_notes as `Research suggestion`. They do not change checks or Verdict.
+- Apply Workflow 20 §8.0 materiality and layer-responsibility rules before creating any Finding, including Minor. Name the required judgment, evidence, and concrete impact if left unfixed. Do not require redundant bibliographic locators or immaterial detail in summary; preserve all required narrative meanings and uncertainties.
+- Review all three frozen artifacts independently under the same scope and criteria. Do not expand research simply because this is a re-review; verify material omissions and counterevidence.
+- Record nonblocking improvements or additional research in review_notes as `Research suggestion` only when useful. They do not change checks or Verdict. Keep audit evidence concise without omitting mandatory checks.
+- Apply the supplied theoretical design, parent/child code system and coding rules as normative references in their respective roles; use the sense-making supplement only as a theoretical lens.
 
 Return one JSON object only:
 {{"reviews":{{"00":{{...}},"10":{{...}},"20":{{...}}}}}}
@@ -407,6 +488,7 @@ Task:
 """
 
         args = self._common_exec_args(
+            role=session.role,
             sandbox_mode="read-only",
             approval_policy="never",
         )
@@ -433,6 +515,7 @@ Task:
                     "failed to initialize isolated Reviewer repository: "
                     + git_init.stderr.strip()
                 )
+            self._log_execution_settings(session)
             thread_id, output = self._invoke(args, reviewer_prompt, cwd=review_cwd)
         session.thread_id = thread_id
         try:

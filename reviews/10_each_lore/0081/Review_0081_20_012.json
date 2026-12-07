@@ -1,0 +1,164 @@
+{
+  "artifact": "20",
+  "checks": {
+    "analysis_invariance": {
+      "notes": "要約とScoped Contentの両方から、D07〜D10、D11〜D18、D19〜D21、版境界および同じ根拠限界を復元できる。下記のコーディング上の欠陥はどちらを読んでも検出できる。",
+      "status": "PASS"
+    },
+    "causality": {
+      "notes": "D13の生理変化はD15の失明を言い換えている。Contentで確認できる主作用は糸状物への物理操作である。",
+      "status": "FINDING"
+    },
+    "content_layer_bypass": {
+      "notes": "判定に用いられた事実はScoped Contentから辿れる。D03とD12・D13の問題は、Contentにある事実からの推論と次元への配分にある。比較資料への言及は後代要素や外部効果を採用しない理由として機能する。",
+      "status": "PASS"
+    },
+    "d12_d13_d15_causal_chain": {
+      "notes": "CNT-002・003・010が支える列は、白い糸状物への牽引または切断から、穿孔当事者の視覚喪失へ至る。直接の作用対象、操作、身体帰結をそれぞれ表現する必要がある。",
+      "status": "FINDING"
+    },
+    "d18_scope_independent_x_evidence": {
+      "notes": "L1はScoped Contentにある。L2の受容者発動条件は示されず、誌面の否定・助言、投書、著者の普及促進仮説からは、Scoped Contentに反映できる独立したX証拠は得られない。L3を付与しない判断は妥当。",
+      "status": "PASS"
+    },
+    "d19_publicability_vs_national_distribution": {
+      "notes": "雑誌の公刊、想定読者、採録地、語り手の出身地は、早期共有核の全国到達を示さない。同系統の他世代認知と個別の聴取回顧を確認しても、型別の範囲は決まらない。",
+      "status": "PASS"
+    },
+    "d20_missing_info_vs_no_one_knows": {
+      "notes": "語り手と被害当事者の存在から特権的な真相保持は決まらない。候補の探索・照会が不首尾に終わる構造もなく、Uが妥当。",
+      "status": "PASS"
+    },
+    "d21_reality_anchor": {
+      "notes": "一般的なピアシングが因果モデルの背景にあり、A1を支持する。採録地、出版社、雑誌は記録の来歴に属する。",
+      "status": "PASS"
+    },
+    "dimension_semantics": {
+      "notes": "D12・D13は直接対象と機構を終端の視覚喪失から逆算している。D03の同世代口承は、Scoped Contentで確認できる流通回路より具体的である。",
+      "status": "FINDING"
+    },
+    "entry_classification": {
+      "notes": "耳の身体加工と視覚喪失を結ぶ条件付き因果が核であり、身体・医療・食品の身体俗信と整合する。近接人物の体験談風導入は1989年形の提示情報として残る。",
+      "status": "PASS"
+    },
+    "evidence_confidence_ceiling": {
+      "notes": "D03のSecondaryは、同系統の口承史と型・相手関係が未確定の回顧から、Scoped Contentの同世代口承を認定している。Iでも、この具体度の推定には追加の接続根拠が要る。",
+      "status": "FINDING"
+    },
+    "semantic_traceability": {
+      "notes": "参照先から操作と失明は追える。D03のScoped peer流通と、D13の独立した視覚機能への主作用までは追えない。",
+      "status": "FINDING"
+    },
+    "status_reasoning": {
+      "notes": "D01は最古公刊を成立年にせず、D05・D06・D08・D10は形による提示・手掛かり・同定の違いを保持する。D16は条件順序を記録しており、演出された一続きの出来事や時間差をScoped Contentから決められないためUを許容できる。D17・D19・D20のUも欠けている情報を明示している。D03とD12・D13の問題は具体的な値の支持にある。",
+      "status": "PASS"
+    },
+    "taxonomy_gap": {
+      "notes": "現行Scopeで確定した分類不能は確認できない。糸状物を直接対象とする再判定では、1989年形で視神経とされる対象を既存の物体Childが包含するかを確認できる。",
+      "status": "PASS"
+    },
+    "version_scope": {
+      "notes": "成立時のまとまった原本文が確認されていないため、VAR-001とVAR-003の操作と失明の共有核は妥当。切断と牽引の同一性を保留し、2024年再話の具体的演出と別帰結を持つ比較形を除外している。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0081",
+  "findings": [
+    {
+      "category": "causality",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-003",
+        "CNT-010"
+      ],
+      "dimension_refs": [
+        "D11",
+        "D12",
+        "D13",
+        "D15"
+      ],
+      "evidence_refs": [
+        "EVD-002",
+        "EVD-003",
+        "EVD-008"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "D12は糸状物を直接対象とし、D13は牽引・切断という物理的操作から再判定する。D12.OTD.OBJECT_PRODUCTとD13.PHY.ENV_OBJECT_MANIPULATIONの定義を照合し、視神経とされる対象の扱いに実質的な分類不足があればtaxonomy gapを明示する。D15には失明を、D11には発動条件としての操作を保持する。",
+      "impact": "現行コードでは、糸を介して身体帰結に至る伝承が、体験者へ直接生理変化を起こす伝承と同じ作用構造として集計される。",
+      "rationale": "必須のD12→D13→D15判定では、主作用が直接向かう対象を先に特定する。CNT-002・003・010から確認できる作用は糸状物の牽引または切断で、失明はその結果として語られる。D13の『視覚機能を損なう』は、この資料では失明と独立に確認できる身体作用を示していない。",
+      "severity": "Moderate",
+      "summary": "糸状物への作用が、穿孔当事者への生理変化としてコードされている。"
+    },
+    {
+      "category": "dimension_semantics",
+      "content_refs": [
+        "CNT-008",
+        "CNT-009",
+        "CNT-010",
+        "CNT-012",
+        "CNT-024",
+        "CNT-026"
+      ],
+      "dimension_refs": [
+        "D03"
+      ],
+      "evidence_refs": [
+        "EVD-008",
+        "EVD-009",
+        "EVD-010",
+        "EVD-011",
+        "EVD-022",
+        "EVD-024"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "D03の雑誌Primaryを維持し、同世代口承のSecondaryは、早期共有核と同輩間伝達を結ぶContent上の根拠が得られるまで外す。人づての伝達に関する研究・回顧は来歴として留保付きで保持する。",
+      "impact": "雑誌掲載に加え、指定した共有核が友人・同世代間の口承でも確認されたものとして媒体ポートフォリオに計上される。",
+      "rationale": "D03の必須判定は指定Scopeで実際に流通した媒体である。CNT-012は白い糸の噂の人づての伝達を報告するが、女子中高生を中心とする広がりは穿孔と失明をめぐる同系統の概括である。CNT-009の友人・先輩は語られる被害者との関係を示す。CNT-024・026の回顧からは個々の語りの構造や同輩間の伝達を特定できない。",
+      "severity": "Moderate",
+      "summary": "D03のSecondaryが、早期共有核の同世代口承を認定している。"
+    }
+  ],
+  "review_notes": "D02は最古確認媒体についての同系統の来歴推定として評価した。D04は同系統の語りが誌面にも展開したという推定として支持できる。型別の口頭経路や牽引型への変容順序は未確認である。",
+  "review_seq": 12,
+  "schema_version": "1.1",
+  "sensemaking_reconstruction": {
+    "content_refs": [
+      "CNT-001",
+      "CNT-002",
+      "CNT-003",
+      "CNT-009",
+      "CNT-010",
+      "CNT-011"
+    ],
+    "dimension_refs": [
+      "D07",
+      "D08",
+      "D09",
+      "D10",
+      "D11",
+      "D12",
+      "D13",
+      "D14",
+      "D15",
+      "D16",
+      "D17",
+      "D18"
+    ],
+    "evidence_refs": [
+      "EVD-002",
+      "EVD-003",
+      "EVD-008"
+    ],
+    "model": "耳の穿孔にまつわる糸状物が視覚喪失とどう結び付くかが説明対象になる。牽引型では穴に現れた糸状物が具体的な手掛かりとなり、1989年形では身近な人物の失明談が説明を始める手掛かりになる。両形は、糸に加えた物理操作に失明を直接帰属させる。1989年形は視神経とする身体的説明を置く。牽引型では糸の種類や身体への経路は未確認で、共有核の因果源の存在論には留保が残る。操作が直接及ぶのは糸状物で、穿孔当事者に視覚喪失という負の身体帰結が生じる。明示的対処、無操作時の帰結、時間間隔は分からない。",
+    "notes": "D07〜D10の区別はcanonicalと整合する。D12〜D15のうち直接対象と主作用の配分に差がある。",
+    "status": "FINDING"
+  },
+  "target": {
+    "artifact_path": "docs/10_each_lore/0081_pierce_white_thread/0081_20_analysis.json",
+    "blob_sha": "5e73a7bbeddb4211b7ed5358dc65d633842f1db6",
+    "commit_sha": "b4a0def77615a1f10b77a0765da969175ff1ad28",
+    "reviewed_at": "2026-12-07T11:28:37Z"
+  },
+  "verdict": "Moderate"
+}

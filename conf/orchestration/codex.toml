@@ -1,0 +1,13 @@
+# Codex CLI settings for Workflow 00 (Git-managed).
+# Set model and reasoning_effort independently for Creator and Reviewer.
+# Unset fields inherit the Codex CLI configuration.
+# Precedence: constructor > WORKFLOW_CODEX_* environment > this file > CLI.
+# Do not store credentials here.
+
+[creator]
+model = "gpt-6.2-sol"
+reasoning_effort = "medium"
+
+[reviewer]
+model = "gpt-6.2-sol"
+reasoning_effort = "medium"

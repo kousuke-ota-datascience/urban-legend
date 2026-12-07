@@ -132,6 +132,14 @@ def test_reviewer_context_is_frozen_and_creator_context_is_absent(
     monkeypatch.setattr(codex_cli, "WORKFLOW_20", workflow20)
     monkeypatch.setattr(codex_cli, "TAXONOMY", taxonomy)
     monkeypatch.setattr(codex_cli, "CODING_RULES", coding)
+    for constant, payload in (
+        ("THEORETICAL_DESIGN", "theoretical-design"),
+        ("PARENT_CHILD_CODE_SYSTEM", "parent-child-code-system"),
+        ("SENSE_MAKING", "sense-making-lens"),
+    ):
+        path = tmp_path / f"{constant}.md"
+        path.write_text(payload, encoding="utf-8")
+        monkeypatch.setattr(codex_cli, constant, path)
     monkeypatch.setattr(codex_cli, "SCHEMA_ROOT", schemas)
     monkeypatch.setattr(codex_cli, "repository_root", lambda: tmp_path)
 
@@ -160,6 +168,9 @@ def test_reviewer_context_is_frozen_and_creator_context_is_absent(
 
     assert len(calls) == 3
     assert set(context["frozen_canonical"]) == {"00", "10", "20"}
+    assert context["theoretical_design"] == "theoretical-design"
+    assert context["parent_child_code_system"] == "parent-child-code-system"
+    assert context["sense_making"] == "sense-making-lens"
     assert context["context_contract"]["creator_conversation_history"] == "FORBIDDEN"
     assert context["context_contract"]["creator_rationale"] == "FORBIDDEN"
     assert context["context_contract"]["creator_intermediate_notes"] == "FORBIDDEN"
@@ -465,9 +476,13 @@ def test_parse_codex_jsonl_extracts_thread_and_last_agent_message():
     assert output == "final"
 
 
-def test_codex_creator_resumes_the_same_thread(monkeypatch):
+def test_codex_creator_resumes_the_same_thread(monkeypatch, tmp_path):
     monkeypatch.setattr(codex_cli.shutil, "which", lambda _binary: "/usr/bin/codex")
-    runtime = codex_cli.CodexCLIRuntime()
+    monkeypatch.delenv("WORKFLOW_CODEX_MODEL", raising=False)
+    monkeypatch.delenv("WORKFLOW_CODEX_REASONING_EFFORT", raising=False)
+    config = tmp_path / "codex.toml"
+    config.write_text('[creator]\nmodel = "creator-model"\nreasoning_effort = "high"\n', encoding="utf-8")
+    runtime = codex_cli.CodexCLIRuntime(config_path=config)
     monkeypatch.setattr(runtime, "_ensure_chatgpt_login", lambda: None)
     monkeypatch.setattr(codex_cli, "_read_text", lambda _path: "workflow-10")
 
@@ -490,13 +505,24 @@ def test_codex_creator_resumes_the_same_thread(monkeypatch):
     assert "--search" not in calls[0][0]
     assert "--ask-for-approval" not in calls[0][0]
     assert "resume" not in calls[0][0]
+    for args, _, _ in calls:
+        assert args[args.index("--model") + 1] == "creator-model"
+        assert 'model_reasoning_effort="high"' in args
     resume_index = calls[1][0].index("resume")
     assert calls[1][0][resume_index + 1] == "thread-creator"
 
 
-def test_codex_reviewer_is_fresh_read_only_and_isolated(monkeypatch):
+def test_codex_reviewer_is_fresh_read_only_and_isolated(monkeypatch, tmp_path):
     monkeypatch.setattr(codex_cli.shutil, "which", lambda _binary: "/usr/bin/codex")
-    runtime = codex_cli.CodexCLIRuntime()
+    monkeypatch.delenv("WORKFLOW_CODEX_MODEL", raising=False)
+    monkeypatch.delenv("WORKFLOW_CODEX_REASONING_EFFORT", raising=False)
+    config = tmp_path / "codex.toml"
+    config.write_text(
+        '[creator]\nmodel = "creator-model"\n'
+        '[reviewer]\nmodel = "reviewer-model"\nreasoning_effort = "medium"\n',
+        encoding="utf-8",
+    )
+    runtime = codex_cli.CodexCLIRuntime(config_path=config)
     monkeypatch.setattr(runtime, "_ensure_chatgpt_login", lambda: None)
 
     calls = []
@@ -531,6 +557,8 @@ def test_codex_reviewer_is_fresh_read_only_and_isolated(monkeypatch):
     assert "--ask-for-approval" not in args
     assert "resume" not in args
     assert cwd != codex_cli.ARTICLE_ROOT
+    assert args[args.index("--model") + 1] == "reviewer-model"
+    assert 'model_reasoning_effort="medium"' in args
     assert "Creator conversation" in prompt
 
     monkeypatch.setattr(runtime, "_invoke", lambda *_args, **_kwargs: ("thread-invalid", '{"reviews":'))
@@ -655,3 +683,76 @@ def test_resolve_push_remote_requires_override_when_ambiguous(monkeypatch, tmp_p
 
     with pytest.raises(RuntimeError, match="WORKFLOW_GIT_REMOTE"):
         pipeline._resolve_push_remote(tmp_path)
+
+
+def test_codex_explicit_execution_settings_and_logging(monkeypatch, capsys, tmp_path):
+    monkeypatch.setattr(codex_cli.shutil, "which", lambda _binary: "/usr/bin/codex")
+    config = tmp_path / "codex.toml"
+    config.write_text(
+        '[creator]\nmodel = "creator-model"\nreasoning_effort = "high"\n'
+        '[reviewer]\nmodel = "reviewer-model"\nreasoning_effort = "medium"\n',
+        encoding="utf-8",
+    )
+    monkeypatch.delenv("WORKFLOW_CODEX_MODEL", raising=False)
+    monkeypatch.delenv("WORKFLOW_CODEX_REASONING_EFFORT", raising=False)
+
+    def assert_settings(runtime, role, model, effort, model_source, effort_source):
+        args = runtime._common_exec_args(role=role, sandbox_mode="read-only")
+        if model is None:
+            assert "--model" not in args
+        else:
+            assert args[args.index("--model") + 1] == model
+        if effort is None:
+            assert not any(x.startswith("model_reasoning_effort=") for x in args)
+        else:
+            assert f'model_reasoning_effort="{effort}"' in args
+        runtime._log_execution_settings(RuntimeSession(role, f"session-{role}"))
+        log = json.loads(capsys.readouterr().err)
+        assert log["role"] == role
+        assert log["session_id"] == f"session-{role}"
+        assert log["model"] == model
+        assert log["model_reasoning_effort"] == effort
+        assert log["model_source"] == model_source
+        assert log["reasoning_effort_source"] == effort_source
+        assert log["config_path"] == str(config)
+
+    runtime = codex_cli.CodexCLIRuntime(config_path=config)
+    assert_settings(runtime, "creator", "creator-model", "high", "config_file", "config_file")
+    assert_settings(runtime, "reviewer", "reviewer-model", "medium", "config_file", "config_file")
+
+    monkeypatch.setenv("WORKFLOW_CODEX_MODEL", "env-model")
+    monkeypatch.setenv("WORKFLOW_CODEX_REASONING_EFFORT", "low")
+    runtime = codex_cli.CodexCLIRuntime(config_path=config, model="override-model")
+    for role in ("creator", "reviewer"):
+        assert_settings(runtime, role, "override-model", "low", "constructor", "environment")
+    runtime = codex_cli.CodexCLIRuntime(config_path=config, reasoning_effort="high")
+    for role in ("creator", "reviewer"):
+        assert_settings(runtime, role, "env-model", "high", "environment", "constructor")
+
+    monkeypatch.delenv("WORKFLOW_CODEX_MODEL")
+    monkeypatch.delenv("WORKFLOW_CODEX_REASONING_EFFORT")
+    config.write_text('[creator]\nmodel = "creator-model"\n[reviewer]\n', encoding="utf-8")
+    runtime = codex_cli.CodexCLIRuntime(config_path=config)
+    assert_settings(runtime, "creator", "creator-model", None, "config_file", "cli_config_unresolved")
+    assert_settings(runtime, "reviewer", None, None, "cli_config_unresolved", "cli_config_unresolved")
+
+
+@pytest.mark.parametrize("content", [
+    "[creator",
+    '[unknown]\nmodel = "x"\n',
+    '[reviewer]\nmodle = "x"\n',
+    '[reviewer]\nmodel = 42\n',
+    '[reviewer]\nreasoning_effort = ""\n',
+])
+def test_codex_invalid_configuration_fails(monkeypatch, tmp_path, content):
+    monkeypatch.setattr(codex_cli.shutil, "which", lambda _binary: "/usr/bin/codex")
+    config = tmp_path / "codex.toml"
+    config.write_text(content, encoding="utf-8")
+    with pytest.raises(codex_cli.CodexCLIExecutionError, match="config"):
+        codex_cli.CodexCLIRuntime(config_path=config)
+
+
+def test_codex_missing_configuration_fails(monkeypatch, tmp_path):
+    monkeypatch.setattr(codex_cli.shutil, "which", lambda _binary: "/usr/bin/codex")
+    with pytest.raises(codex_cli.CodexCLIExecutionError, match="Cannot load Codex config"):
+        codex_cli.CodexCLIRuntime(config_path=tmp_path / "missing.toml")

@@ -1,0 +1,45 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "1989年5月4日号は切断と失明を含む同系統の確認済み公刊記録。1994年刊書に結び付く牽引型の証跡は後年閲覧できる出版社紹介で、紹介文の発表時点は未確定。照合範囲ではこれらの順位を覆す、筋と時期を特定できる証拠は確認できなかった。",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "要約表現は、伝承内の主張、出典の報告、医師の説明、著者の推測を識別できる。医学的な説明や普及仮説を実証済みの伝承史として扱う箇所は見当たらない。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "目次による1989年記事の掲載確認と雪村による内容報告、1994年刊書の出版社紹介と章本文、1998年刊論文とデータベース要約を区別している。宇佐の回顧は本人の聴取についての証言であり、聴取当時の文面や再話全体を証明する資料としては扱われていない。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜008の公開確認範囲で、共有核、各形を分ける帰結・操作、誌面の検証、聴取回顧と公表時点を監査した。1989年原記事と1994年刊書の章本文は未実見。確認できた範囲で、現行Scopeの再構成・異伝識別・留保を変える未抽出事項は見当たらない。",
+      "status": "PASS"
+    },
+    "source_assessment": {
+      "notes": "書誌、出版社紹介、採録カード、後年の研究、医師の解説、再話と聴取回顧の用途は妥当。1989年号の巻号・日付は公開書誌で再確認した。目次の開始頁はライブ閲覧で独立に再確認できず、掲載内容は雪村87頁で照合した。[ジャパンサーチ](https://jpsearch.go.jp/item/dignl-1826413) [雪村論文](https://www.jstage.jst.go.jp/article/nichifutsusocio/28/0/28_75/_pdf#page=14)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "EVD-001〜003・025の書誌と二つの異なる採録要約、EVD-004〜006・020の比較形と医学的説明、EVD-007〜019の誌面報告とその限界、EVD-021〜024の再話と回顧を照合した。SRC-008の要約は日文研の関連検索結果でも確認できる。[国立国会図書館書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000002374465) [出版社内容情報](https://www.kinokuniya.co.jp/f/dsg-01-9784560040447) [日文研の関連検索](https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/simsearch.cgi?ID=0890012_009) [三好のウェブ版](https://www.3443.or.jp/news/?c=18142) [雪村論文](https://www.jstage.jst.go.jp/article/nichifutsusocio/28/0/28_75/_pdf) [宇佐の再話](https://web-mu.jp/history/41281/)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "発祥、版どうしの依存、1989年形の牽引、採集日、到達範囲、現実の行動変化、2010年会報とウェブ版の一致を留保している。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0081",
+  "findings": [],
+  "review_notes": "Research suggestion — 1993年刊の常光徹『学校の怪談（４）』には同系統と紹介される「白い糸」がある。紹介記事はその具体的な操作と帰結を示さないため、本文を照合できれば牽引型の公刊史を絞れる。[講談社書誌](https://www.kodansha.co.jp/book/products/0000169444) [収録話を紹介する記事](https://note.com/ct_note/n/n79223234c64d)",
+  "review_seq": 14,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0081_pierce_white_thread/0081_00_sources.json",
+    "blob_sha": "021894a42f9586d2555c2198d804f63ff962ce3f",
+    "commit_sha": "da50b13485fca8fb2a5058b1daaffc9e4a511c9e",
+    "reviewed_at": "2026-12-07T14:01:10Z"
+  },
+  "verdict": "Pass"
+}

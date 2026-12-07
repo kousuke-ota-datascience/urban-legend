@@ -1,0 +1,45 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "1989年号は確認済みの最古の同系統公刊記録として扱える。牽引の明記は刊行年を確認した1994年書籍に結び付く出版社紹介と1998年刊行の採録要約で確認できる。紹介文の公表時点、先行口承の具体的な経路、発祥は未確定である。限定検索で1989年号に先行する同系統の公刊記録は確認できなかった。 [国会図書館の1994年書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000002374465) [雪村論文87頁](https://www.jstage.jst.go.jp/article/nichifutsusocio/28/0/28_75/_pdf#page=14)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "確認した記述は要約として扱われている。誌面、出版社紹介、採録カード、再話、聴取回顧の区別があり、伝承中の被害を実被害の確認として扱っていない。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "雪村による記事内容の報告、書籍の紹介、採録の要約はいずれも原本文と区別されている。宇佐自身の回顧を確認できる公表抜粋も、聴取当時の記録とは区別されている。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜008とEVD-001〜025を対象に、早期二形の因果、比較形を分ける帰結、語り手と被害者の役割、再話の終端、編集上の検証・助言、歴史仮説と受容の留保を照合した。公開資料から、必須判定を変える抽出漏れは確認できなかった。",
+      "status": "PASS"
+    },
+    "source_assessment": {
+      "notes": "書誌・目次、後年の研究、出版社紹介、採録要約、医師の解説、著書抜粋は、それぞれが支えられる主張に対応している。今回、1989年号の巻号・日付はジャパンサーチ、記事内容は雪村の報告で照合した。目次の開始頁と比較カード0890012_010は公開ウェブで独立再確認できなかった。 [ジャパンサーチ](https://jpsearch.go.jp/item/dignl-1826413) [雪村論文87頁](https://www.jstage.jst.go.jp/article/nichifutsusocio/28/0/28_75/_pdf#page=14)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "雪村の報告は切断形と各比較記事を、出版社紹介と0890012_009は牽引と失明の結び付きを支持する。三好の医学説明と起源仮説、宇佐の再話と聴取回顧も、それぞれ原掲載で照合した。 [雪村論文87–89頁](https://www.jstage.jst.go.jp/article/nichifutsusocio/28/0/28_75/_pdf#page=14) [紀伊國屋書店の出版社内容情報](https://www.kinokuniya.co.jp/f/dsg-01-9784560040447) [日文研0890012_009](https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0890012_009) [三好の解説](https://www.3443.or.jp/news/?c=18142) [宇佐の著書抜粋](https://web-mu.jp/history/41281/)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "初期資料の本文未実見、牽引と切断の関係、採集時点と依存関係、会報版との一致、回顧と再話の時間差、普及効果の未立証が保持されている。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0081",
+  "findings": [],
+  "review_notes": "Research suggestion — 1989年記事と1994年表題章の本文を閲覧できれば、切断と牽引の関係、語りの提示形式、誌面の編集上の立場を検証できる。",
+  "review_seq": 12,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0081_pierce_white_thread/0081_00_sources.json",
+    "blob_sha": "021894a42f9586d2555c2198d804f63ff962ce3f",
+    "commit_sha": "da50b13485fca8fb2a5058b1daaffc9e4a511c9e",
+    "reviewed_at": "2026-12-07T11:28:37Z"
+  },
+  "verdict": "Pass"
+}

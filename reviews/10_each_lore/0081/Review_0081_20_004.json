@@ -1,0 +1,182 @@
+{
+  "artifact": "20",
+  "checks": {
+    "analysis_invariance": {
+      "notes": "凍結Contentとsummaryの双方から糸への操作、失明、提示形式と時間の不確実性、作用レイヤーと異伝境界を導ける。引用者の来歴の要約欠落は現行の主要判定を変えない。上流で欠落した流通史は双方に加えていない。",
+      "status": "PASS"
+    },
+    "causality": {
+      "notes": "直接確認できる操作は糸状物に向かう。D13の発現説明が視覚喪失を繰り返し、D12がその帰結を受ける人に設定されている。",
+      "status": "FINDING"
+    },
+    "content_layer_bypass": {
+      "notes": "検出した問題はScoped Contentからの推論と次元境界にある。2021年の医学説明、雪村論文から新たに確認した流通史や早期検証記事は、凍結20の判定根拠に加えていない。",
+      "status": "PASS"
+    },
+    "d12_d13_d15_causal_chain": {
+      "notes": "糸状物への牽引または切断が具体的な作用で、失明はその結果として人物に生じる。現行D13の視覚機能喪失はD15の失明と実質的に同じ段階を記述する。",
+      "status": "FINDING"
+    },
+    "d18_scope_independent_x_evidence": {
+      "notes": "D18はL1のみ。公刊・採録は伝達の証跡で、独立した社会的効果を示すX証拠はScoped Contentにない。",
+      "status": "PASS"
+    },
+    "d19_publicability_vs_national_distribution": {
+      "notes": "雑誌・書籍の公刊、単一県の採録、身近な人物への言及から全国や特定の社会範囲を確定せず、Uとしている。",
+      "status": "PASS"
+    },
+    "d20_missing_info_vs_no_one_knows": {
+      "notes": "語り手や失明当事者に特権情報の保持を帰属させる記述も、候補を照会して知識が得られない構造も確認できず、Uが妥当。",
+      "status": "PASS"
+    },
+    "d21_reality_anchor": {
+      "notes": "A1の根拠は一般的な身体加工としてのピアシング。出版社、雑誌、採録地の実在を因果上のアンカーに転用していない。",
+      "status": "PASS"
+    },
+    "dimension_semantics": {
+      "notes": "D03は書籍への収録から再流通を推定している。D08は糸の視覚的異様さを共有の契機として扱う。D12・D13は糸への直接作用と当事者の失明を分けていない。",
+      "status": "FINDING"
+    },
+    "entry_classification": {
+      "notes": "ピアス穴に関連する糸への操作から失明へ至るとする身体上の因果俗信であり、「身体・医療・食品／身体俗信」と整合する。1989年形には身近な人の体験談風の導入がある。",
+      "status": "PASS"
+    },
+    "evidence_confidence_ceiling": {
+      "notes": "D03の書籍再流通とD08の共有契機は、Iであっても各主張を支える材料が不足する。D02の雑誌へのIは、目次での掲載確認と記事内容の二次的照合に即している。",
+      "status": "FINDING"
+    },
+    "semantic_traceability": {
+      "notes": "D03の書籍再流通と、D08の1989年形における視覚的契機を、参照Contentから確立できない。D12・D13の記述からは糸への操作と失明の因果段階を追跡しにくい。",
+      "status": "FINDING"
+    },
+    "status_reasoning": {
+      "notes": "D08のIには共有核で同じ契機が働く根拠が足りない。D01、D04〜D06、D10、D16〜D17、D19〜D20のUは凍結Scopeの留保と整合する。",
+      "status": "FINDING"
+    },
+    "taxonomy_gap": {
+      "notes": "現段階で体系の欠落を確定する根拠はない。D12は糸状物に適用できる対象Childの定義を照合して決める。",
+      "status": "PASS"
+    },
+    "version_scope": {
+      "notes": "凍結Contentでは成立時のまとまった形を直接照合できない。VAR-003とVAR-001から糸への操作と失明の共有核を取り、切断・視神経同定と牽引を各形に帰属させ、VAR-002を除外する判断は妥当。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0081",
+  "findings": [
+    {
+      "category": "causality",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-003",
+        "CNT-009",
+        "CNT-010"
+      ],
+      "dimension_refs": [
+        "D11",
+        "D12",
+        "D13",
+        "D15"
+      ],
+      "evidence_refs": [
+        "EVD-002",
+        "EVD-003",
+        "EVD-008"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "糸状物を直接対象としてD12を再判定し、D13は牽引・切断に対応する物理的操作のChildを照合する。D15には当事者の失明を保持する。1989年形の組織同定と切断を牽引型へ適用するには追加のContentが必要。",
+      "impact": "d12_d13_d15_causal_chain、causality、dimension_semantics、semantic_traceabilityに影響する。糸への物理的作用を介した身体被害が、当事者への直接的な生理作用として集計される。",
+      "rationale": "CNT-002・CNT-010で具体的に操作される対象は糸状物である。1989年形では糸が切断され、牽引型では糸状物が引かれる。現行D13のmanifestationは『見る機能が失われる』という終端を記述し、D12はその損失を受ける人物を主対象とする。コーディング規則§18〜21に照らし、直接対象、操作、最終帰結の接続が崩れている。",
+      "severity": "Major",
+      "summary": "D12・D13が糸状物への直接作用を捉えず、D13とD15に同じ視覚喪失を置いている。"
+    },
+    {
+      "category": "dimension_semantics",
+      "content_refs": [
+        "CNT-001",
+        "CNT-009",
+        "CNT-010"
+      ],
+      "dimension_refs": [
+        "D07",
+        "D08",
+        "D09"
+      ],
+      "evidence_refs": [
+        "EVD-002",
+        "EVD-003",
+        "EVD-008"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "各形で意味形成を促す手掛かりを記述したうえで、共有核に適用できるChildを再判定する。共通の契機を立証できない場合はUとし、牽引型の知覚徴候と1989年形の報告による導入を根拠欄に残す。",
+      "impact": "D08のdimension_semantics、status_reasoning、semantic_traceability、evidence_confidence_ceilingおよびsensemaking_reconstructionに影響する。二形で何が説明を促すかという違いが、一つの知覚契機にまとめられる。",
+      "rationale": "CNT-001には穴からの糸状物の出現がある。CNT-009・010で確認できる1989年形は、身近な人物の失明を導入に置き、白い糸を視神経として説明に使う。糸が現れる場面は未確認で、説明材料としての糸と、意味形成を開始させる視覚的徴候は別の役割である。",
+      "severity": "Moderate",
+      "summary": "D08が牽引型で確認できる糸状物の出現を、共有核の意味形成契機に拡張している。"
+    },
+    {
+      "category": "dimension_semantics",
+      "content_refs": [
+        "CNT-004",
+        "CNT-008",
+        "CNT-009",
+        "CNT-010",
+        "CNT-011"
+      ],
+      "dimension_refs": [
+        "D03"
+      ],
+      "evidence_refs": [
+        "EVD-001",
+        "EVD-002",
+        "EVD-007",
+        "EVD-008",
+        "EVD-009"
+      ],
+      "finding_id": "F003",
+      "fix_direction": "現行Contentでは雑誌をPrimaryとして維持し、書籍のSecondaryを外す。書籍による再流通の裏付けを得た場合は、EvidenceとScoped Contentを更新してから再評価する。",
+      "impact": "D03のdimension_semantics、semantic_traceability、evidence_confidence_ceilingに影響する。収録媒体が確認流通媒体として計上され、同じVersion Scopeの媒体ポートフォリオが広がる。",
+      "rationale": "CNT-004・CNT-011から分かるのは伝説集に結び付く出版社紹介と収録の証跡である。D03のコーディング規則§9.3は、書籍について伝承を実際に再流通させたことを資料で確認するよう求める。CNT-008〜010は雑誌が具体的な語りを読者に再提示したことを支える。書籍については再流通を示す同等の記述がScoped Contentにない。",
+      "severity": "Moderate",
+      "summary": "D03の書籍Secondaryは、収録の確認だけで再流通を認定している。"
+    }
+  ],
+  "review_notes": "D02〜D04・D19は、Review 00で確認した流通史の欠落がEvidenceとContentに反映された後に再評価する。現行Scopeでは1989年の公刊確認を発祥年に写像せず、原話の提示と外部記事の立場を区別し、順序のある身体上の因果を単一場面や静的属性と断定しない判断を維持できる。",
+  "review_seq": 4,
+  "schema_version": "1.1",
+  "sensemaking_reconstruction": {
+    "content_refs": [
+      "CNT-001",
+      "CNT-002",
+      "CNT-003",
+      "CNT-009",
+      "CNT-010"
+    ],
+    "dimension_refs": [
+      "D07",
+      "D08",
+      "D09",
+      "D10",
+      "D11",
+      "D12",
+      "D13",
+      "D15"
+    ],
+    "evidence_refs": [
+      "EVD-002",
+      "EVD-003",
+      "EVD-008"
+    ],
+    "model": "ピアス穴に関わる糸状物と視覚喪失がなぜ結び付くかが説明対象となる。牽引型では穴から出る糸状物が説明を要する徴候になる。1989年形は身近な人物の失明の報告から始まり、糸を視神経とみなして切断に失明を帰属させる。糸が視覚的に現れる場面は同形では確認できない。共有する意味付与は、糸状物への操作を視覚喪失の原因とすること。視神経という因果源の同定は1989年形に限られ、共有できる存在論は未確定。切断または牽引が直接向かうのは糸状物で、その結果としてピアシング当事者が失明すると語られる。",
+    "notes": "D07・D09とD10の留保は再構成と整合する。D08には形ごとの契機の証拠差があり、D12・D13には直接操作から身体的帰結までの段階差がある。",
+    "status": "FINDING"
+  },
+  "target": {
+    "artifact_path": "docs/10_each_lore/0081_pierce_white_thread/0081_20_analysis.json",
+    "blob_sha": "c876b5e0c389a151e123dd93057f1a147826e9b4",
+    "commit_sha": "11b77bf2c301172caad021a7a5415644f701a3c0",
+    "reviewed_at": "2026-12-06T22:33:18Z"
+  },
+  "verdict": "Major"
+}

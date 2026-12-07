@@ -130,7 +130,7 @@ Blind Decode固定後、`00_sources.json` のEvidenceと `10_contents.json` のC
 
 - `summary.coverage_refs` や既存 `content_units` の個数を監査母集団の上限としてはならない。
 - 母集団は、Version Scope内のEvidenceに存在し、伝承の再構成・variant識別・不確実性保持・後続Analysisの意味論に必要なsalient informationとする。
-- 少なくとも次をsalient候補として確認する。
+- 少なくとも次をsalient候補として確認する。候補に該当するだけではsalientとは限らない。§8.0の実質的影響の基準で選別し、現行Scopeの必要な具体的意味を保持する。比較異伝は識別に必要な差異と留保を対象とし、別の伝承・資料を網羅する義務にはしない。
   - 人物・主体の役割、対象
   - 具体的イベント列・順序・反復・遅延・継続
   - 識別に必要な名称・形態・固有の物
@@ -151,7 +151,7 @@ Blind Decode固定後、`00_sources.json` のEvidenceと `10_contents.json` のC
 
 - Population completeness監査後に `summary.coverage_refs` を読む。
 - 各 `coverage_ref` が指すContent unitを1件ずつ確認し、そのsalient meaningがBlind Decodeから復元できたかを監査する。
-- 各refについて `content_ref / salient_meaning / blind_reconstruction / difference` を記録する。
+- 各refについて `content_ref / salient_meaning / blind_reconstruction / difference` を記録する。判定対象はunitのsalient meaningであり、書誌ページ番号・参照位置等の付随情報が適切なlayerに保持され、要約に必要な意味を変えない場合はLOSSとしない。既存coverage refに要約で保持すべき意味がない場合も監査行を省略せず、その理由を記録して `NONE` とする。実質的な意味欠落があれば `LOSS / CONFLICT` とする。
 - `difference` は `NONE / LOSS / CONFLICT` とする。
 - **Analysisを再構成できるかどうかとは独立に判定する。** 分析コードが同じでも、具体的終端、transformation、identity、motif echo、variantを決める出来事がsummaryから失われていれば `LOSS` とする。
 - Evidence上の留保がsummaryで強められた場合は `CONFLICT` とする。
@@ -304,17 +304,25 @@ D07〜D10を中心とするsense-making Reviewでは、参照文書の責務を�
 ## 8.0. 今回の審査対象と追加調査
 
 - 審査対象は凍結された3成果物、そこで扱う Version Scope と比較異伝、および判定に必要な典拠とする。外部資料の探索は、主張の裏付けを検証する場合や、必須判定を左右しうる欠落・反証を確かめる場合に絞る。
-- 合格を止める欠陥は Finding とし、どの必須判定に影響するか、対象箇所と根拠、修正しない場合の具体的な影響を示す。たとえば、採録された異伝の発動条件を取り違えた場合は、伝承の再構成に影響するため Finding とする。
-- 既存主張の妥当性や必要な再構成・分析の結論に影響しない追加資料、周辺の比較事例、調査の候補は `review_notes` に「追加調査提案」として記録する。提案だけで check を `FINDING` にしたり、Verdict を変えたりしない。
+- **Findingの成立要件（materiality gate）**: 現行Scopeの既存主張の妥当性、必要な伝承再構成、variant境界、実質的な不確実性保持、必須分析判定のいずれかに影響する欠陥であること。対象箇所、根拠、影響する必須判定、修正しない場合の具体的な意味の差を示せる場合に限りFindingとする。発動条件・帰結・必要なvariant差・実質的な留保の欠落や誤りは、Analysis codeが同じでもFindingとなりうる。単なる記述の充実、言い換え、記載可能な細部の存在は成立根拠としない。
+- **layer責務と最小記載**: 書誌・参照位置等がSource / Evidenceに保持され、必要な伝承再構成や来歴・分析判定に影響しないなら、Content / summaryへの再掲を要求しない。必要な意味は該当layerに残し、上流にあるだけで必要な下流意味の欠落を許容しない。比較異伝の詳細は識別・必要な比較・留保に必要な範囲に限定する。
+- **re-reviewの範囲**: 独立した全3artifact監査と同一の合格基準を維持する。明示的なScope変更がない限り修正を契機に審査範囲を広げない。新たなFindingも同じmateriality gateを満たす場合に限る。重大な反証や必要な欠落を新たに確認した場合は、独立Reviewとして記録する。
+- 既存主張の妥当性や必要な再構成・分析の結論に影響しない追加資料、周辺の比較事例、調査の候補、任意の改善は、必要な場合のみ `review_notes` に「追加調査提案（Research suggestion）」として簡潔に記録する。提案だけで check を `FINDING` にしたり、Verdict を変えたりしない。Minorを含む全Findingはblockingであるため、重要度が低いことと任意改善であることを混同しない。Findingが必要な欠陥の見逃しを許容せず、追加調査の完全網羅も求めない。
 - 凍結版の主張を覆す根拠や必須判定に必要な欠落が確認できた場合は、未登録の典拠から判明した場合も Finding とする。史料上確定できないことは、適切な留保とともに記録されていれば、その不確実性だけで Finding としない。
 
 ## 8.1. Finding
+
+コード判定に関するmateriality gateでは、次を区別する。
+
+- **実質的欠陥**: 現行判定がScope、証拠、操作規則、必要な意味情報のいずれかに照らして許容できない理由を示す。該当規則・Content、現行判定の誤り／欠落と比較・再構成への具体的影響、必要な修正を記録してFindingとする。真の欠落・反証を検出する既存semantic completeness gateは維持する。
+- **合理的な代替判定**: 別のChildや表現も妥当というだけではFindingにしない。現行判定も操作規則と証拠に照らして許容でき、必要な意味が保存されるなら、任意の提案は既存`review_notes`へ分離する。checks / Verdictを変えない。
+- **規則自体の曖昧性**: 証拠の競合・不足と、定義やtie-breakの不足を区別する。比較可能性に影響する分類体系上の曖昧さはコードブック改訂候補として`review_notes`に該当規則、未解決の区別、判断への影響を記録する。既存の規則で解消できるかを先に確認する。実質的に必須判定が成立しない場合は、その欠陥と必要な判断を明示しFindingとする。資料不足・構造上非該当・証拠競合という本来の要件を満たさないU/NA/Cを便宜的に用いない。
 
 - Findingは対象artifactのReview Schemaに従う。
 - Review 00は `review_00_sources.schema.json`、Review 10は `review_10_contents.schema.json`、Review 20は `review_20_analysis.schema.json` を正とする。
 - 各Findingは対象箇所、根拠、影響、修正方向を持つ。
 - Finding severityは `Minor / Moderate / Major` とする。
-- checks / reconstructionの全内容をFindingへ複製せず、修正が必要な単位だけをFinding化する。
+- checks / reconstructionの全内容をFindingへ複製せず、修正が必要な単位だけをFinding化する。同一根本欠陥を複数checkで検出しても、既存Schema上必要な対応を保持しつつ重複説明を避け、根拠・影響・修正方向は必要十分に簡潔に記録する。必須check・監査証跡は省略しない。
 
 ## 8.2. Verdict
 
@@ -328,6 +336,17 @@ VerdictはFinding集合から決定論的に再計算可能でなければなら
 ReviewerはFindingの意味論的内容を記述し、独自ルールでVerdictを手計算しない。
 
 # 9. Review保存と再Review
+
+## 9.1. 再Reviewの意味論的整合性照合（手動）
+
+1. 新しいReviewerは§3.1に従い凍結された全3artifactを過去Reviewの結論を参照せず独立監査する。Blind Decodeを固定し、初回のchecks・Finding候補と根拠を確定してから履歴照合へ進む。
+2. 履歴照合は独立判定後に、直前の完全なReview cycleと必要に応じ関連する過去cycleを用い、対象箇所・Dimension・根拠・修正内容で対応付ける（Finding IDはcycle内の識別子であり、cycle間の同一性を保証しない）。全3artifactの対象commit / blob SHA、Scope、関連Content・Evidence、適用規則、新たに確認した反証の変化を確認する。個別blobが同じでも入力全体が同じとはみなさない。
+3. 解消済みFindingは同じ実質的欠陥が残存・再発していない限り再要求しない。過去Passも無条件継承しない。逆転・再発・新規Findingでは§8の成立要件に加えて、何が変わったか、または前回見逃した実質的欠陥・誤判定をどの証拠と規則で確認したかを示す。履歴と異なること自体はFindingでも棄却理由でもない。代替判定にすぎない場合は非blockingとする。
+4. 照合によって必要な欠陥を確認・解消した場合は、現行cycleの対応checkとFinding候補を整合させ、理由を既存`review_notes`またはFindingの根拠に簡潔に記録する。過去のJSON・Verdict、凍結target、固定したBlind Decodeは変更しない。最終Verdictは既存writer契約に従う。
+
+現段階ではこの照合を、履歴を後から参照できる手動のReview実行で保存前に行う。Workflow 00の既存Codex CLIはfresh Reviewerのwhitelistに過去Reviewを渡さず、独立Review後の照合フェーズも提供していないため、自動実行で照合済みとは主張しない。自動実行の保存済み結果は手動で比較・監査できるが、既存JSONを遡及改変せず、必要なら正規の新cycleで再評価する。新規自動化・whitelist拡張・Verdict上書き・強制Passは本変更の対象外とする。
+
+## 9.2. 保存手順
 
 - Review開始時はSection 3に従って `review_writer prepare` 後に `review_started: [00, 10, 20]` を発行し、Review対象3artifactを `レビュー中` へ遷移させる。
 - 00 / 10 / 20のsemantic Reviewが完了したら、prepareで得た `cycle` と3 artifactのsemantic bodyを1つのJSON bundleとして `python -m src.reviewing.review_writer write <Entry_ID>` のstdinへ渡す。

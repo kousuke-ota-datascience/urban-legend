@@ -1,0 +1,64 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "同系統の1989年公刊、1994年刊書に結び付く牽引型の紹介、1998年刊採録に由来する牽引型の要約が区別される。1989年より早い公刊本文は限定検索で確認できなかった。[ジャパンサーチの1989年号書誌](https://jpsearch.go.jp/item/dignl-1826413) [雪村論文87頁](https://www.jstage.jst.go.jp/article/nichifutsusocio/28/0/28_75/_pdf#page=14) [1994年刊書のNDL書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000002374465)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "確認した範囲で、掲載書誌、内容の要約、著者の回顧、医学解説と起源仮説が区別されている。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "公刊号とその書誌、原記事と雪村の二次報告、採録本文とカード要約、宇佐の再話と聴取回顧で証明できる範囲が区別されている。SRC-004の会報とウェブ掲載の年代はF001に集約した。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "公開照合できた早期資料の紹介・要約、雪村77・87–89頁の早期形・比較記事・流通と普及の論述、三好第4節、宇佐の国内再話と聴取回顧を監査した。比較形を区別する因果・帰結と必要な留保について、別個の実質的な抽出漏れは確認できなかった。三好の会報掲載年は資料同定上の欠陥としてF001に記録した。",
+      "status": "PASS"
+    },
+    "source_assessment": {
+      "notes": "SRC-004は2021年5月のウェブ掲載を確認できる。著者の業績目録では同題の会報掲載は2010年であり、比較資料の掲載史に両時点を区別する必要がある。",
+      "status": "FINDING"
+    },
+    "source_evidence_support": {
+      "notes": "研究論文は1989年の切断型と1990・1991・1997年の各比較記事の記述を支持する。牽引型は出版社紹介と日文研の009関連検索の対象事例欄で照合した。三好の比較形・仮説、宇佐の再話・聴取回顧も公開本文で確認した。1989年誌の目次明細と日文研010は今回の公開取得では独立に再確認できなかった。[雪村論文](https://www.jstage.jst.go.jp/article/nichifutsusocio/28/0/28_75/_pdf#page=14) [出版社内容情報](https://www.kinokuniya.co.jp/f/dsg-01-9784560040447) [日文研009関連検索](https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/simsearch.cgi?ID=0890012_009) [三好のウェブ掲載](https://www.3443.or.jp/news/?c=18142) [宇佐の再話](https://web-mu.jp/history/41281/)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "公刊以前の伝達、切断と牽引の一致、採録の独立性、医学的説明と伝承の発祥、読者の行動への効果の限界が保持される。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0081",
+  "findings": [
+    {
+      "category": "source_assessment",
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-005",
+        "EVD-006",
+        "EVD-020"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "2010年の会報掲載と2021年の閲覧版を区別する。会報本文との照合状況を明記し、ウェブで確認した個々の記述の掲載年を原文未照合のまま遡らせない。",
+      "impact": "比較資料の来歴に11年のずれが生じ、2021年が当該解説の公刊時点として読まれる。1989年の最古確認公刊記録と早期共有核の範囲はこの書誌訂正で変わらない。",
+      "rationale": "SRC-004は会報62号を挙げるが、書誌の年は2021年5月のみで、EVD-004も2021年の後代解説とする。必要な判定は、安全ピンによる牽引型と別帰結を伝える比較資料の公刊時点である。著者の業績目録は同題の会報掲載を62号50–56頁、2010年と特定し、確認した公開本文は2021年5月号として同じ会報62号を掲げる。[著者の業績目録](https://www.3443.or.jp/news/?c=19005&vmode=t) [2021年のウェブ掲載](https://www.3443.or.jp/news/?c=18142)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-004"
+      ],
+      "summary": "三好の比較資料で2010年の会報掲載と2021年のウェブ掲載が区別されていない。"
+    }
+  ],
+  "review_notes": "1989年の原記事、1994年刊書の表題章、1998年採録本文は未実見。1989年号の存在・日付は公開書誌、語りの内容は雪村の論文まで確認した。",
+  "review_seq": 10,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0081_pierce_white_thread/0081_00_sources.json",
+    "blob_sha": "867b937edb318b86dde60a1ecfb617e8cb2e3a8f",
+    "commit_sha": "3f180d59e4de7a5d17b4fd8ae7a669d0941814e4",
+    "reviewed_at": "2026-12-07T11:10:31Z"
+  },
+  "verdict": "Minor"
+}
