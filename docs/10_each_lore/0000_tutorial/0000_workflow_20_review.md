@@ -312,6 +312,12 @@ D07〜D10を中心とするsense-making Reviewでは、参照文書の責務を�
 
 ## 8.1. Finding
 
+コード判定に関するmateriality gateでは、次を区別する。
+
+- **実質的欠陥**: 現行判定がScope、証拠、操作規則、必要な意味情報のいずれかに照らして許容できない理由を示す。該当規則・Content、現行判定の誤り／欠落と比較・再構成への具体的影響、必要な修正を記録してFindingとする。真の欠落・反証を検出する既存semantic completeness gateは維持する。
+- **合理的な代替判定**: 別のChildや表現も妥当というだけではFindingにしない。現行判定も操作規則と証拠に照らして許容でき、必要な意味が保存されるなら、任意の提案は既存`review_notes`へ分離する。checks / Verdictを変えない。
+- **規則自体の曖昧性**: 証拠の競合・不足と、定義やtie-breakの不足を区別する。比較可能性に影響する分類体系上の曖昧さはコードブック改訂候補として`review_notes`に該当規則、未解決の区別、判断への影響を記録する。既存の規則で解消できるかを先に確認する。実質的に必須判定が成立しない場合は、その欠陥と必要な判断を明示しFindingとする。資料不足・構造上非該当・証拠競合という本来の要件を満たさないU/NA/Cを便宜的に用いない。
+
 - Findingは対象artifactのReview Schemaに従う。
 - Review 00は `review_00_sources.schema.json`、Review 10は `review_10_contents.schema.json`、Review 20は `review_20_analysis.schema.json` を正とする。
 - 各Findingは対象箇所、根拠、影響、修正方向を持つ。
@@ -330,6 +336,17 @@ VerdictはFinding集合から決定論的に再計算可能でなければなら
 ReviewerはFindingの意味論的内容を記述し、独自ルールでVerdictを手計算しない。
 
 # 9. Review保存と再Review
+
+## 9.1. 再Reviewの意味論的整合性照合（手動）
+
+1. 新しいReviewerは§3.1に従い凍結された全3artifactを過去Reviewの結論を参照せず独立監査する。Blind Decodeを固定し、初回のchecks・Finding候補と根拠を確定してから履歴照合へ進む。
+2. 履歴照合は独立判定後に、直前の完全なReview cycleと必要に応じ関連する過去cycleを用い、対象箇所・Dimension・根拠・修正内容で対応付ける（Finding IDはcycle内の識別子であり、cycle間の同一性を保証しない）。全3artifactの対象commit / blob SHA、Scope、関連Content・Evidence、適用規則、新たに確認した反証の変化を確認する。個別blobが同じでも入力全体が同じとはみなさない。
+3. 解消済みFindingは同じ実質的欠陥が残存・再発していない限り再要求しない。過去Passも無条件継承しない。逆転・再発・新規Findingでは§8の成立要件に加えて、何が変わったか、または前回見逃した実質的欠陥・誤判定をどの証拠と規則で確認したかを示す。履歴と異なること自体はFindingでも棄却理由でもない。代替判定にすぎない場合は非blockingとする。
+4. 照合によって必要な欠陥を確認・解消した場合は、現行cycleの対応checkとFinding候補を整合させ、理由を既存`review_notes`またはFindingの根拠に簡潔に記録する。過去のJSON・Verdict、凍結target、固定したBlind Decodeは変更しない。最終Verdictは既存writer契約に従う。
+
+現段階ではこの照合を、履歴を後から参照できる手動のReview実行で保存前に行う。Workflow 00の既存Codex CLIはfresh Reviewerのwhitelistに過去Reviewを渡さず、独立Review後の照合フェーズも提供していないため、自動実行で照合済みとは主張しない。自動実行の保存済み結果は手動で比較・監査できるが、既存JSONを遡及改変せず、必要なら正規の新cycleで再評価する。新規自動化・whitelist拡張・Verdict上書き・強制Passは本変更の対象外とする。
+
+## 9.2. 保存手順
 
 - Review開始時はSection 3に従って `review_writer prepare` 後に `review_started: [00, 10, 20]` を発行し、Review対象3artifactを `レビュー中` へ遷移させる。
 - 00 / 10 / 20のsemantic Reviewが完了したら、prepareで得た `cycle` と3 artifactのsemantic bodyを1つのJSON bundleとして `python -m src.reviewing.review_writer write <Entry_ID>` のstdinへ渡す。
