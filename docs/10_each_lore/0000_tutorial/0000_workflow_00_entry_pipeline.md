@@ -28,6 +28,8 @@ Workflow 00自身は、Evidence収集、Content再構成、D01〜D21判定、Rev
 
 へ責務を委譲し、Workflow 00は**実行順序、反復、停止、完了判定**だけを統括する。
 
+Codex CLI runtimeの通常運用設定はGit管理下の [conf/orchestration/codex.toml](../../../conf/orchestration/codex.toml) を正とし、Creator / Reviewerの `model` と `reasoning_effort` を独立して設定する。設定の優先順位はフィールドごとに (1) runtime constructor引数、(2) 既存の共通環境変数 `WORKFLOW_CODEX_MODEL` / `WORKFLOW_CODEX_REASONING_EFFORT`、(3) role別TOML、(4) Codex CLI設定（未指定時のみ）とする。設定はruntime生成時に一度読み込み、Creatorのresumeや隔離Reviewerにも同じ解決済み設定を適用する。不正・欠損設定ファイルは明示的にエラーとし、CLIが指定モデルを拒否した場合にruntimeは別モデルへ自動Fallbackしない。設定の値が未指定ならCLIに委譲し、実行ログの標準エラーにsession ID・role・設定値・設定元・config pathをJSONで記録する。委譲時の実効値はruntimeで未確定である。比較実験では両値を明示し、CLI version・対象SHA・実行条件を記録する。モデル選択は本Workflowの意味論やVerdictを変更しない。
+
 ## 0.2. 設計原則
 
 - Workflow 00は、Workflow 10と同様に**Markdown WorkflowをLLMへ与えて実行するオーケストレーション仕様**であり、Workflow 00専用のPythonランナーを前提としない。
@@ -799,7 +801,7 @@ Runtime prerequisites are:
 - Codex CLI with `codex exec --output-schema` support installed on the execution host.
 - Codex CLI authenticated with **ChatGPT login**, verified by
   `codex login status` returning `Logged in using ChatGPT`.
-- Python with `jsonschema` installed. Use the same Python environment for Creator commands.
+- Python 3.11+ (standard-library `tomllib`) with `jsonschema` installed. Use the same Python environment for Creator commands.
 - Existing Workflow 90 Notion credentials in `NOTION_TOKEN` or `NOTION_API_TOKEN`.
 - Git credentials that can commit/push the execution branch.
 - The push remote is resolved dynamically; the remote name does not have to be `origin`.

@@ -297,7 +297,9 @@ def _creator_prompt(entry_id: str, classification: EntryClassification) -> str:
 Applicable current Review Finding bundle:
 {json.dumps(findings, ensure_ascii=False, sort_keys=True)}
 
-Address the Findings. Treat research suggestions in review_notes as optional follow-up.
+Address the Findings with the minimum changes necessary to resolve material defects.
+Preserve necessary salient meaning and layer responsibilities. Treat research
+suggestions in review_notes as optional follow-up, not correction requirements.
 Determine the highest-upstream semantic root cause yourself. Do not use fixed
 artifact mapping from Review severity/artifact. Re-evaluate all invalidated
 downstream artifacts. Immediately before actual work on each artifact, emit the
