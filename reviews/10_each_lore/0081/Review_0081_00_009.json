@@ -1,0 +1,45 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "限定検索で1989年5月4日号に先行する同系統の公刊記録は確認できなかった。1980年代頃の人づての流通は雪村の後年の整理であり、牽引を明記する出版社紹介の掲載時期と書籍刊行年も区別されている。[雪村2017年77頁](https://www.jstage.jst.go.jp/article/nichifutsusocio/28/0/28_75/_pdf#page=4) [NDLの1994年刊書書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000002374465)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "EVD-001〜025は要約として出所を追跡できる。伝承内の発言、記事が報じた内容、著者の解釈にそれぞれ帰属が付く。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "1989年の掲載確認と語りの二次報告、1994年刊書の書誌・出版社紹介と章本文、1998年の採録要約と原論文を区別している。宇佐の記事は2024年の再話と本人の聴取回顧の証跡として扱われる。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜008について、早期二形の発動・機構・終端、比較形の差、口頭流通と公刊の証跡、専門家の説明・起源仮説、実際の受容効果の証拠を照合した。必須判定を変える追加の源泉情報や反証は確認できなかった。公開ウェブで確認できた範囲は三好の第4節、宇佐の再話と回顧、雪村の研究、公開書誌・要約まで。[三好の解説](https://www.3443.or.jp/news/?c=18142) [宇佐の再話と回顧](https://web-mu.jp/history/41281/)",
+      "status": "PASS"
+    },
+    "source_assessment": {
+      "notes": "書誌、出版社紹介、採録要約、研究論文、医師の解説、後年の再話を用途に応じて評価した。1989年号は連携書誌と雪村の報告で照合した。今回の公開ウェブ照合ではNDL目次の開始頁と原記事本文を独立に再閲覧できなかった。[ジャパンサーチの巻号記録](https://jpsearch.go.jp/item/dignl-1826413) [雪村2017年87頁](https://www.jstage.jst.go.jp/article/nichifutsusocio/28/0/28_75/_pdf#page=14)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "出版社紹介と採録要約は牽引と失明を、雪村は1989年形の視神経同定と切断を支える。1998年の開眼不能は検索対象事例の公開索引で照合した。[出版社内容情報](https://www.kinokuniya.co.jp/f/dsg-01-9784560040447) [牽引型カード](https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0890012_009) [開眼不能の検索対象事例](https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/simsearch.cgi?ID=0890012_010)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "初期資料の本文未実見、切断型における牽引、採録の独立性、誌面の反証と実際の読者効果、再話の細部を聴取時点へ遡れる範囲を留保している。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0081",
+  "findings": [],
+  "review_notes": "Research suggestion — 1989年号の本文を閲覧できる機会があれば、切断の具体的な場面、牽引の有無、誌面の検証と引用された語りの境界を確認する。",
+  "review_seq": 9,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0081_pierce_white_thread/0081_00_sources.json",
+    "blob_sha": "867b937edb318b86dde60a1ecfb617e8cb2e3a8f",
+    "commit_sha": "3f180d59e4de7a5d17b4fd8ae7a669d0941814e4",
+    "reviewed_at": "2026-12-07T11:02:56Z"
+  },
+  "verdict": "Pass"
+}

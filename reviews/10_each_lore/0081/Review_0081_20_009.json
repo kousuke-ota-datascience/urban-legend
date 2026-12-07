@@ -1,0 +1,131 @@
+{
+  "artifact": "20",
+  "checks": {
+    "analysis_invariance": {
+      "notes": "要約とScoped Contentの双方から条件則、因果の前後、時間間隔と場面構成の限界を得られる。身体の異常、手掛かりと因果帰属、作用対象・機構・帰結、回避、作用層、社会的範囲、情報保持、現実アンカーとScope境界も同様に復元できる。",
+      "status": "PASS"
+    },
+    "causality": {
+      "notes": "糸への操作が因果系への条件かつ糸への物理的な働きかけとなり、その帰結として人体側の視覚が失われる。各形で語られる説明の範囲を保っている。",
+      "status": "PASS"
+    },
+    "content_layer_bypass": {
+      "notes": "実質的な分析根拠はScoped Contentから得られる。比較誌や医師の説明は採用しない判断の説明に現れ、早期形の機序・回避やL3の正当化に使われていない。",
+      "status": "PASS"
+    },
+    "d12_d13_d15_causal_chain": {
+      "notes": "CNT-001〜003・010は、糸状物が直接の操作対象であり、切断または牽引が加わり、当事者の視覚喪失に至る列を支える。視神経同定は1989年形の説明として保たれる。",
+      "status": "PASS"
+    },
+    "d18_scope_independent_x_evidence": {
+      "notes": "L1のみ。記事の呼びかけ、専門家の助言、報道による普及についての推論は、Scoped Contentで確認された読者行動・制度・市場の変化を示さない。L3を付与する独立したX証拠は確認できない。",
+      "status": "PASS"
+    },
+    "d19_publicability_vs_national_distribution": {
+      "notes": "誌面の想定読者、語り手の属性、書籍の収録、個人の聴取回顧から全国・世代横断の実到達を推定していない。女子中高生を中心とする報告は関連する噂の範囲に留まる。",
+      "status": "PASS"
+    },
+    "d20_missing_info_vs_no_one_knows": {
+      "notes": "真相や回避情報を偏って持つ人物は未確認。候補を照会しても知識が得られないという物語構造を仮定せず、Uを維持している。",
+      "status": "PASS"
+    },
+    "d21_reality_anchor": {
+      "notes": "一般的な身体加工としてのピアシングが因果の前提となるためA1が妥当。刊行物、採録地、語り手の出身地には伝承内の原因としての役割がない。",
+      "status": "PASS"
+    },
+    "dimension_semantics": {
+      "notes": "D16は因果上の先後を時間進行の重要性と同一視している。共有核は経過や進行を特定せず、操作を失明に結び付ける条件則として成立する。",
+      "status": "FINDING"
+    },
+    "entry_classification": {
+      "notes": "身体加工と失明の因果規則が共有核をなすため「身体・医療・食品／身体俗信」は妥当。1989年形の体験談風の導入は提示上の特徴として扱える。",
+      "status": "PASS"
+    },
+    "evidence_confidence_ceiling": {
+      "notes": "確定値を付した次元はIに留め、二次報告・紹介・要約の限界を保つ。口頭流通の具体的な型や経路、医学的機序、効果の実証を断定していない。",
+      "status": "PASS"
+    },
+    "semantic_traceability": {
+      "notes": "Dimensionsの主要な事実はScoped Contentへ追跡できる。D16の問題は記録された事実から時間コードへの写像にある。",
+      "status": "PASS"
+    },
+    "status_reasoning": {
+      "notes": "D16のUはEVTに必要な情報が足りないことを示すが、Scoped Contentが支えるSTATIC_RULEを取り逃がす。D01、D05–D06、D08、D10、D17、D19–D20のUには該当する情報限界がある。",
+      "status": "FINDING"
+    },
+    "taxonomy_gap": {
+      "notes": "確認できる共有構造には既存のChildが対応する。D16は既存のSTATIC_RULEを適用できるため、体系上の空白ではない。",
+      "status": "PASS"
+    },
+    "version_scope": {
+      "notes": "直接読める成立時のまとまった本文がないため、VAR-001とVAR-003が共有する操作と失明の関係までに絞る。各形の操作と説明の差が残り、回顧は来歴の補助に限定される。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0081",
+  "findings": [
+    {
+      "category": "status_reasoning",
+      "content_refs": [
+        "CNT-002",
+        "CNT-003",
+        "CNT-010",
+        "CNT-011"
+      ],
+      "dimension_refs": [
+        "D16"
+      ],
+      "evidence_refs": [
+        "EVD-002",
+        "EVD-003",
+        "EVD-008"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "D16はD16.STA.STATIC_RULEをIで採り、作中順序、間隔の未確認、原話が一続きの場面だったかの未確認を根拠記述に残す。",
+      "impact": "条件則として復元可能なモデルが動的時間構造の資料不足として集計され、静的条件則と時間的に構成された伝承の比較が歪む。",
+      "rationale": "必須の因果時間構造判定では、Coding Rules §22とコード体系§19.1に従い、待ち時間や進行過程が意味上必要かを評価する。CNT-002〜003・010〜011の早期共有核は糸の牽引または切断を条件として失明を帰属させる。因果の先後は分かるが、経過時間はこの共有規則の成立に必要ない。1989年形の体験談風の導入から一続きの出来事を積極的に確定する根拠も得られない。",
+      "severity": "Moderate",
+      "summary": "D16が時間進行を要しない俗信規則をUとしている。"
+    }
+  ],
+  "review_seq": 9,
+  "schema_version": "1.1",
+  "sensemaking_reconstruction": {
+    "content_refs": [
+      "CNT-001",
+      "CNT-002",
+      "CNT-003",
+      "CNT-009",
+      "CNT-010",
+      "CNT-011"
+    ],
+    "dimension_refs": [
+      "D07",
+      "D08",
+      "D09",
+      "D10",
+      "D11",
+      "D12",
+      "D13",
+      "D14",
+      "D15",
+      "D16",
+      "D17"
+    ],
+    "evidence_refs": [
+      "EVD-002",
+      "EVD-003",
+      "EVD-008"
+    ],
+    "model": "耳への穿孔や穴に現れる糸状物が、なぜ視覚喪失と結び付くのかが問題になる。牽引型では出現した糸状物が具体的な手掛かりとなり、1989年形では身近な人の失明談から説明が立ち上がる。二形とも糸に加えた操作を失明の直接原因として提示する。1989年形は糸を視神経と同定して切断で説明し、早期牽引型は糸の正体を確定できる資料を欠く。操作を条件として予期される帰結は身体機能の喪失で、条件則に待ち時間や進行過程は組み込まれていない。明示的な回避法や回復法は確認できない。",
+    "notes": "D07〜D10の対象、手掛かり、原因帰属、因果源の確度は凍結版と一致する。共有核の条件則をD16のUにする判断は再構成と一致しない。",
+    "status": "FINDING"
+  },
+  "target": {
+    "artifact_path": "docs/10_each_lore/0081_pierce_white_thread/0081_20_analysis.json",
+    "blob_sha": "2af866206fd9d022b1a9806857e36705ef3f7611",
+    "commit_sha": "8acd3de43321020d72ece17e4095380a9b52f7e2",
+    "reviewed_at": "2026-12-07T11:02:56Z"
+  },
+  "verdict": "Moderate"
+}
