@@ -229,6 +229,7 @@ Workflow 00経由の場合、Workflow 00のstate classification / finalization�
 - research-start同期が `PASS / UPDATED` の場合だけ修正へ進む。対象artifactのStatusはこの時点で `調査中` でなければならない。
 - research-start同期が `BLOCKED / ERROR` の場合はartifactを編集せず停止する。
 - 適用可能なFindingについてcanonical artifactを修正する。Workflow 20 §8.0に従い、対象の実質的欠陥を解消する最小限の変更と必要な下流再評価に限定する。`review_notes` の追加調査提案・非blockingな改善は修正必須項目にしない。既存の意味情報を削減して合格を目指すことも禁止する。旧ReviewのFindingに実質的影響がないと判断した場合も、Review履歴やVerdictを改変せず、必要なら正規の再評価・停止手順で扱う。
+- 修正前に確定したFindingを対象SHA・Scope・規則・根拠に結び付け、§5.6の独立判定とWorkflow 20 §8・§9.1の実質的欠陥の区別に従って必要な変更を決める。過去の修正方向を正解として機械的にコードを反転させない。解消済みの欠陥を理由に再修正せず、新たな実質的影響があれば必要な範囲だけ再評価する。合理的な代替判定や規則自体の曖昧性は根拠を整理し、必要に応じ正規の再Reviewで判断する。
 - Review結果そのものをCoderが遡及改変しない。
 - `00_sources.json` を修正した場合、`10_contents.json` と `20_analysis.json` への影響を再評価する。下流を実際に変更・再調査する場合、その下流artifactについても作業開始直前に `research_started` を発行する。直前ReviewがPassでStatusが `完了` のartifactでも、current artifact / control plane post-SHA / Pass Review targetがexact一致する場合は `完了 -> 調査中` として再オープンできる。
 - `10_contents.json` を修正した場合、Version Scopeと `20_analysis.json` への影響を再評価する。20を実際に変更・再調査する場合は同じ条件で `research_started: [20]` を発行する。
