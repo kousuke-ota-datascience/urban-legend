@@ -1,0 +1,45 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "同系統の最古確認公刊記録である1989年誌、牽引と失明の両方を明記する1994年刊書に結び付く出版社紹介、1998年刊論文に由来する採録要約の区別は維持される。今回確認できた資料から、より早い牽引型の本文や発祥年は確定できない。",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "要約としての表現と帰属は妥当。三好の医学的説明・系譜仮説、宇佐の再話・聴取回顧、誌面の助言・読後の効果は区別されている。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "1989年誌面の本文と雪村による内容報告、1994年刊書本文と出版社紹介、1998年採録論文本文とデータベース要約の関係が明示されている。三好の2010年会報掲載は業績目録で確認でき、閲覧できた本文は2021年ウェブ版である。[三好の業績目録](https://www.3443.or.jp/news/?c=19005&vmode=t)",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜008について、早期二形の因果と提示、1998年の開眼不能の比較形、雑誌による検証・助言、投書と効果推論、三好の別帰結と説明、宇佐の再話と来歴を照合した。必須判定を変更できる確度で確認された欠落はない。宇佐の米国派生形や自己穿孔一般の調査は早期共有核の判定を左右しない。[三好の解説](https://www.3443.or.jp/news/?c=18142) [宇佐の再話](https://web-mu.jp/history/41281/) [日文研の開眼不能例](https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/simsearch.cgi?ID=0890012_010)",
+      "status": "PASS"
+    },
+    "source_assessment": {
+      "notes": "刊行書の書誌、出版社紹介、採録カード、雪村の研究、三好の解説、宇佐の再話と回顧は、それぞれの資料で確認できる範囲に応じて使用されている。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "1989年形の失明談と視神経切断は雪村の報告、牽引型は出版社紹介と日文研の採録要約が支持する。1989年号の巻号・号日付はジャパンサーチで照合した。今回の公開ウェブ照合では国会図書館サーチの該当号目次を再表示できず、217頁と見出しの完全表記は独立再確認できなかった。[雪村論文](https://www.jstage.jst.go.jp/article/nichifutsusocio/28/0/28_75/_pdf) [1989年号書誌](https://jpsearch.go.jp/item/dignl-1826413) [出版社紹介](https://www.kinokuniya.co.jp/f/dsg-01-9784560040447) [日文研の採録要約](https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/simsearch.cgi?ID=0890012_009)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "発祥、正確な初期伝達経路、型別到達、切断と牽引の同一性、原記事・原書の詳細、三好の系譜仮説、報道への反応・行動変化の留保が維持される。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0081",
+  "findings": [],
+  "review_notes": "Research suggestion — 常光徹『学校の怪談（４）』（講談社、1993年）について、読書記録が収録作「白い糸」を同系統と同定している。本文は今回確認できず、牽引・切断・帰結の組み合わせは未確認。牽引型の最古確認と書籍による再提示を絞り込む候補になる。[講談社書誌](https://www.kodansha.co.jp/book/products/0000169444) [収録作への言及](https://note.com/ct_note/n/n79223234c64d)",
+  "review_seq": 11,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0081_pierce_white_thread/0081_00_sources.json",
+    "blob_sha": "021894a42f9586d2555c2198d804f63ff962ce3f",
+    "commit_sha": "da50b13485fca8fb2a5058b1daaffc9e4a511c9e",
+    "reviewed_at": "2026-12-07T11:21:06Z"
+  },
+  "verdict": "Pass"
+}

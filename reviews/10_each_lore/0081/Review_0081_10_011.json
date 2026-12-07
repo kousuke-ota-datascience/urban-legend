@@ -1,0 +1,291 @@
+{
+  "artifact": "10",
+  "checks": {
+    "evidence_content_support": {
+      "notes": "早期二形、周辺の雑誌記録、1998年の比較カード、三好と宇佐の記述は、参照Evidenceの範囲で帰属と内容を保持する。",
+      "status": "PASS"
+    },
+    "narrative_reconstruction": {
+      "notes": "2024年再話の段階的な牽引、切断様の音、暗転の誤認、照明・停電の排除、視神経の全摘出という説明まで復元できる。",
+      "status": "PASS"
+    },
+    "salient_content_completeness": {
+      "notes": "EVD-001〜025を監査した。早期二形の人物・条件・操作・帰結・留保に加え、比較形の識別と外部検証・来歴の判定に必要な意味がContentにある。",
+      "status": "PASS"
+    },
+    "structural_probe": {
+      "notes": "P01〜P12の全件で分析判断に先立つ構造上の意味が一致する。",
+      "status": "PASS"
+    },
+    "summary_reconstruction": {
+      "notes": "要約から具体的な出来事、話者と当事者の役割、異伝境界、主要な留保を復元できる。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "原文未実見、実被害の未確認、特定の語り手や読者に関する限界、型別伝達、時間・回避・系譜の不明が保たれる。",
+      "status": "PASS"
+    },
+    "variant_boundary": {
+      "notes": "切断型と牽引型の共通部分と操作差が保たれ、開眼不能・視力低下・別帰結・後代再話はそれぞれ出所を区別できる。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0081",
+  "findings": [],
+  "reconstruction": {
+    "analysis_invariance": {
+      "notes": "D07〜D10の問題・徴候・原因帰属と存在論の版差、D11〜D17の発動・作用・失明・時間と対処の留保、D18〜D21の作用層・到達・情報保持・現実背景について、要約とContentから同じ判断材料が得られる。Version Scope候補間の境界も復元できる。",
+      "status": "PASS"
+    },
+    "blind_decode": "1989年の『週刊明星』は、上京した女性たちの語りを引用した。典型的には話し手の友人や先輩が耳たぶに穴を開けて失明したという導入で、白い糸は視神経であり、切断で失明すると説明する。糸の出方、誰がどう切ったか、牽引の有無は不明で、見出しの呼びかけから記事全体の立場や読者の反応は分からない。1994年刊書の出版社紹介は糸状物の牽引後の失明を疑問形で示し、1998年の静岡の採録要約は穿孔、白い糸状物の出現、牽引、失明を条件則として記す。正体、経過時間、明示的対処、両資料の依存関係は不明。同じ採録の別カードは穿孔後の開眼不能を記す。1980年代頃の口頭伝達と若年層から他世代への認知は雪村の整理で、各型の到達は不明。1990年誌は穿孔と失明、1991年誌は穴をいじった際の白い神経と脂肪説、1997年誌は一時見えなくなった後の視力低下と耳たぶのツボ説を扱う。検証や安全上の助言を行った誌面があったが、報道で着用層が広がったという推論は投書から確かめられない。三好は安全ピンを使う牽引型、眼球の回転、顔面神経麻痺の語りを紹介し、上皮化後にはがれた皮膚が糸に見える場合と、閉眼障害から失明説に至った可能性を述べる。宇佐の2024年再話では、女子大学生を友人が穿孔し、出た糸を引き、再び抵抗したとき強く引くと切れるような音がして、直後に本人が見えなくなる。照明操作と停電は退けられ、視神経を全部引き出したと説明される。1990年代初めの聴取回顧や街頭聴取、1994年刊書への言及から、当初の語りの細部や資料間の依存は確定できない。",
+    "coverage_audit": [
+      {
+        "blind_reconstruction": "穿孔と糸状物の出現を復元。",
+        "content_ref": "CNT-001",
+        "difference": "NONE",
+        "salient_meaning": "穴から糸状物。1998年要約では穿孔で出現。"
+      },
+      {
+        "blind_reconstruction": "糸を引く。観察だけの帰結は不明。",
+        "content_ref": "CNT-002",
+        "difference": "NONE",
+        "salient_meaning": "出た糸状物への牽引。"
+      },
+      {
+        "blind_reconstruction": "牽引が先行し失明する。所要時間は不明。",
+        "content_ref": "CNT-003",
+        "difference": "NONE",
+        "salient_meaning": "牽引後に失明。間隔と場面の連続性は不明。"
+      },
+      {
+        "blind_reconstruction": "両資料の媒体、年、依存の留保を復元。",
+        "content_ref": "CNT-004",
+        "difference": "NONE",
+        "salient_meaning": "1994年刊書紹介と1998年静岡の採録要約の記録。"
+      },
+      {
+        "blind_reconstruction": "三好の安全ピンを使う若者の話。",
+        "content_ref": "CNT-005",
+        "difference": "NONE",
+        "salient_meaning": "2021年版の安全ピン、若者同士、牽引後の視覚喪失。"
+      },
+      {
+        "blind_reconstruction": "両帰結と年代・頻度・分布の留保。",
+        "content_ref": "CNT-006",
+        "difference": "NONE",
+        "salient_meaning": "眼球回転と顔面神経麻痺の別帰結。"
+      },
+      {
+        "blind_reconstruction": "別の時間条件に属する上皮剥離と実被害の未確認。",
+        "content_ref": "CNT-007",
+        "difference": "NONE",
+        "salient_meaning": "噂の被害例は未確認。上皮化後に皮膚が糸に見えるという説明。"
+      },
+      {
+        "blind_reconstruction": "同号と起源未確認を復元。",
+        "content_ref": "CNT-008",
+        "difference": "NONE",
+        "salient_meaning": "1989年5月4日号が最古確認公刊記録。"
+      },
+      {
+        "blind_reconstruction": "引用話者、失明談の当事者、想定読者を区別。",
+        "content_ref": "CNT-009",
+        "difference": "NONE",
+        "salient_meaning": "雑誌が引用した女性たちと、語りに登場する友人・先輩。"
+      },
+      {
+        "blind_reconstruction": "同定と切断の因果、手順と牽引の不明。",
+        "content_ref": "CNT-010",
+        "difference": "NONE",
+        "salient_meaning": "糸を視神経とみなし、切断で失明する。"
+      },
+      {
+        "blind_reconstruction": "両方の表現と原話の提示形式の不明。",
+        "content_ref": "CNT-011",
+        "difference": "NONE",
+        "salient_meaning": "出版社紹介の疑問形とカードの条件則。"
+      },
+      {
+        "blind_reconstruction": "雪村の整理と各型の到達の限界。",
+        "content_ref": "CNT-012",
+        "difference": "NONE",
+        "salient_meaning": "1980年代頃の対人伝達、女子中高生中心の同系噂と他世代の認知。"
+      },
+      {
+        "blind_reconstruction": "穴をいじると出たという形。失明までの筋は未確認。",
+        "content_ref": "CNT-013",
+        "difference": "NONE",
+        "salient_meaning": "1991年誌の白っぽい神経の出現。"
+      },
+      {
+        "blind_reconstruction": "しこりにたまった脂肪とする外部説明。",
+        "content_ref": "CNT-014",
+        "difference": "NONE",
+        "salient_meaning": "1991年誌が否定と皮膚科医の脂肪説を添える。"
+      },
+      {
+        "blind_reconstruction": "誌面の対象と噂の筋。実読者への到達は不明。",
+        "content_ref": "CNT-015",
+        "difference": "NONE",
+        "salient_meaning": "1990年誌が40代以上のおしゃれの文脈で失明説を紹介。"
+      },
+      {
+        "blind_reconstruction": "記事が根拠を否定したという雪村の報告。",
+        "content_ref": "CNT-016",
+        "difference": "NONE",
+        "salient_meaning": "1990年誌による失明説の否定。"
+      },
+      {
+        "blind_reconstruction": "一時の視覚喪失、1.2から0.5への低下、ツボと複数被害の伝聞。",
+        "content_ref": "CNT-017",
+        "difference": "NONE",
+        "salient_meaning": "1997年誌の近接伝聞による視力低下とツボ説。"
+      },
+      {
+        "blind_reconstruction": "1997年誌の外部検証。",
+        "content_ref": "CNT-018",
+        "difference": "NONE",
+        "salient_meaning": "東洋医学の専門家と眼科医が裏づけなしと扱う。"
+      },
+      {
+        "blind_reconstruction": "医療機関・専用器具への助言と読者への効果の不明。",
+        "content_ref": "CNT-019",
+        "difference": "NONE",
+        "salient_meaning": "複数誌が失明説を否定し、安全上の留意点を伝えた。"
+      },
+      {
+        "blind_reconstruction": "40〜50代の投書から報道との因果は確認できない。",
+        "content_ref": "CNT-020",
+        "difference": "NONE",
+        "salient_meaning": "投書と普及効果の仮説は別。"
+      },
+      {
+        "blind_reconstruction": "見出しの呼びかけ、本文の反証・実際の受容は未確認。",
+        "content_ref": "CNT-021",
+        "difference": "NONE",
+        "salient_meaning": "1989年誌の見出しに読者への呼びかけ。"
+      },
+      {
+        "blind_reconstruction": "顔面神経、皮膚、罪悪感、伝言による変容、眼球上転の解釈を仮説として復元。",
+        "content_ref": "CNT-022",
+        "difference": "NONE",
+        "salient_meaning": "三好の閉眼障害から失明へ至る起源・変容仮説。"
+      },
+      {
+        "blind_reconstruction": "役割、順序、誤認の排除、説明、持続の留保を復元。",
+        "content_ref": "CNT-023",
+        "difference": "NONE",
+        "salient_meaning": "2024年再話の役割、牽引の経過、切断様の音、暗転、視神経の全摘出。"
+      },
+      {
+        "blind_reconstruction": "コミック誌編集者から聞いたという回顧と細部の留保。",
+        "content_ref": "CNT-024",
+        "difference": "NONE",
+        "salient_meaning": "宇佐の1990年代初めの初回聴取回顧。"
+      },
+      {
+        "blind_reconstruction": "収録の指摘と、口頭の語りとの依存関係の不明。",
+        "content_ref": "CNT-025",
+        "difference": "NONE",
+        "salient_meaning": "宇佐による1994年刊書への収録の言及。"
+      },
+      {
+        "blind_reconstruction": "街頭でよく聞いたが他の取材先での聴取や各型は不明。",
+        "content_ref": "CNT-026",
+        "difference": "NONE",
+        "salient_meaning": "1990年代の街頭聴取と販売店・美容外科の取材。"
+      },
+      {
+        "blind_reconstruction": "糸や操作は要約に現れず、系譜・採集時期は不明。",
+        "content_ref": "CNT-027",
+        "difference": "NONE",
+        "salient_meaning": "1998年の別カードは穿孔後の開眼不能。"
+      }
+    ],
+    "probes": [
+      {
+        "blind": "引用された女性、失明を語られる友人・先輩、再話の友人と女子大学生を区別できる。",
+        "difference": "NONE",
+        "probe_id": "P01",
+        "reference": "引用話者、伝承内の当事者、穿孔・牽引する者、後年の採録者・語り手は別の役割。"
+      },
+      {
+        "blind": "操作される糸状物と視力を失う穿孔当事者。",
+        "difference": "NONE",
+        "probe_id": "P02",
+        "reference": "白い糸への切断・牽引と当事者の視覚喪失。"
+      },
+      {
+        "blind": "切断または牽引が失明に先行し、1998年要約では穿孔が出現条件。",
+        "difference": "NONE",
+        "probe_id": "P03",
+        "reference": "1989年の切断、牽引型の糸を引く行為、1998年カードの穿孔条件。"
+      },
+      {
+        "blind": "1989年形と2024年再話には視神経同定があり、早期牽引型の資料では正体不明。",
+        "difference": "NONE",
+        "probe_id": "P04",
+        "reference": "視神経は版に帰属する説明。皮膚、脂肪、顔面神経仮説には外部の出所がある。"
+      },
+      {
+        "blind": "糸を引くか切ると視覚を失う。2024年再話ではすべて引き出したと説明される。",
+        "difference": "NONE",
+        "probe_id": "P05",
+        "reference": "1989年の切断と牽引型の操作は区別され、全摘出は2024年再話に帰属する。"
+      },
+      {
+        "blind": "穿孔から糸の出現、操作、失明へ。2024年では照明の変化と取り違える。",
+        "difference": "NONE",
+        "probe_id": "P06",
+        "reference": "早期資料が示す範囲の状態変化と、後代再話の暗転の誤認。"
+      },
+      {
+        "blind": "早期形は順序のみ確認でき、2024年再話では繰り返し引いたあと直ちに見えなくなる。",
+        "difference": "NONE",
+        "probe_id": "P07",
+        "reference": "早期形の間隔・一続きの場面かは不明。後代再話に抵抗の反復と直後の帰結がある。"
+      },
+      {
+        "blind": "操作条件はある。見るだけの帰結や禁忌は不明。",
+        "difference": "NONE",
+        "probe_id": "P08",
+        "reference": "1998年要約の条件則、1989年形の因果説明、観察のみの結果・明示的禁止の未確認。"
+      },
+      {
+        "blind": "伝承内の対処は不明。誌面の安全助言は外部の対応。",
+        "difference": "NONE",
+        "probe_id": "P09",
+        "reference": "医療機関や専用器具への言及は誌面上の助言。作中の回避や回復は未確認。"
+      },
+      {
+        "blind": "早期二形は失明。比較形には開眼不能、視力低下、眼球回転、顔面神経麻痺。2024年形の喪失持続は不明。",
+        "difference": "NONE",
+        "probe_id": "P10",
+        "reference": "帰結の違いと2024年再話の視覚喪失の持続の留保。"
+      },
+      {
+        "blind": "発祥、早期本文・型別経路、失明の事実性、対処、社会的効果、回顧の詳細が不明。",
+        "difference": "NONE",
+        "probe_id": "P11",
+        "reference": "原資料・因果詳細・流通や受容・回顧の限界をそれぞれ保持する。"
+      },
+      {
+        "blind": "1989年切断形、1994年刊書紹介と1998年カードの牽引形、比較記録、後代再話を区別できる。",
+        "difference": "NONE",
+        "probe_id": "P12",
+        "reference": "早期二形の一致と差、比較形の除外理由、再話と聴取時点の区別。"
+      }
+    ],
+    "reference_story": "最古の確認済み公刊層では、雑誌が複数の女性の語りを紹介する。身近な友人・先輩の耳たぶの穿孔と失明が典型的導入で、白い糸を視神経とし、切断で失明すると語る。出現場面や切断の実行者・方法、牽引の有無、本文の反証は不明。続く牽引型は、穴から出る糸状物を引くと失明するという筋で、出版社紹介と採録カードの表現を原話の語り口から区別する。1998年のもう一つのカードは穿孔と開眼不能を結ぶ。雪村は対人伝達と世代を越えた認知を記述する。1990年の失明説、1991年の白っぽい神経と脂肪説、1997年の視力低下とツボ説は外部の検証を伴う比較記録である。安全上の助言は誌面の対応で、投書は報道の普及効果を立証しない。三好の比較形には眼球の回転と顔面神経麻痺があり、皮膚の上皮剥離の説明や閉眼障害から失明説への変容仮説は別に扱う。宇佐の再話では二人の役割、糸を引く過程の抵抗、切れるような音、直後の視覚喪失、消灯・停電の排除、視神経の全摘出が揃う。視力喪失の持続と、1990年代の聴取内容への細部の遡及は未確認。",
+    "verdict": "PASS"
+  },
+  "review_seq": 11,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0081_pierce_white_thread/0081_10_contents.json",
+    "blob_sha": "ea09f07d099564ab0d140dff6a99785d3dd858c3",
+    "commit_sha": "d5c2ffd66514e7d47ab2340b3606db9d72a706cb",
+    "reviewed_at": "2026-12-07T11:21:06Z"
+  },
+  "verdict": "Pass"
+}
