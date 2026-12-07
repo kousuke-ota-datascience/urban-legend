@@ -28,6 +28,8 @@ Workflow 00自身は、Evidence収集、Content再構成、D01〜D21判定、Rev
 
 へ責務を委譲し、Workflow 00は**実行順序、反復、停止、完了判定**だけを統括する。
 
+Codex CLI runtimeではCreator / Reviewer共通の `WORKFLOW_CODEX_MODEL` と `WORKFLOW_CODEX_REASONING_EFFORT`（またはruntime constructor引数）で明示設定できる。未指定は従来どおりCLI設定へ委譲し、実行ログの標準エラーにsession ID・role・指定値と委譲有無をJSONで記録する。委譲時の実効値はruntimeが確定した値ではない。比較実験では両値を明示し、CLI version・対象SHA・実行条件を記録する。モデル選択は本Workflowの意味論やVerdictを変更しない。
+
 ## 0.2. 設計原則
 
 - Workflow 00は、Workflow 10と同様に**Markdown WorkflowをLLMへ与えて実行するオーケストレーション仕様**であり、Workflow 00専用のPythonランナーを前提としない。

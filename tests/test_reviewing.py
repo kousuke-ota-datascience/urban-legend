@@ -311,3 +311,43 @@ def test_review10_population_finding_blocks_pass_with_clean_coverage(
     review_writer._validate_semantic_gate("10", body)
     assert body["reconstruction"]["verdict"] == "PASS"
     assert review_writer.aggregate_verdict(body["findings"]) == "Major"
+
+
+def test_review10_nonblocking_locator_suggestion_does_not_change_verdict(
+    tmp_path, monkeypatch, review_bodies
+):
+    path = tmp_path / "0001_10_contents.json"
+    _write_json(path, {"summary": {"coverage_refs": ["CNT-001"]}})
+    monkeypatch.setattr(
+        review_writer, "load_entry_git_state",
+        lambda entry_id: SimpleNamespace(artifacts={"10": SimpleNamespace(path=path)}),
+    )
+    body = copy.deepcopy(review_bodies["10"])
+    body["review_notes"] = (
+        "Research suggestion: bibliographic page locator is retained in Source; "
+        "repeating it in summary does not alter the narrative meaning."
+    )
+    assert body["reconstruction"]["coverage_audit"][0]["difference"] == "NONE"
+    review_writer._validate_review10_coverage_contract("0001", body)
+    review_writer._validate_semantic_gate("10", body)
+    assert review_writer.aggregate_verdict(body["findings"]) == "Pass"
+
+
+@pytest.mark.parametrize("missing_meaning", [
+    "trigger condition", "consequence", "required variant boundary",
+    "material uncertainty",
+])
+def test_review10_material_meaning_loss_cannot_pass(
+    tmp_path, monkeypatch, review_bodies, missing_meaning
+):
+    path = tmp_path / "0001_10_contents.json"
+    _write_json(path, {"summary": {"coverage_refs": ["CNT-001"]}})
+    monkeypatch.setattr(
+        review_writer, "load_entry_git_state",
+        lambda entry_id: SimpleNamespace(artifacts={"10": SimpleNamespace(path=path)}),
+    )
+    body = copy.deepcopy(review_bodies["10"])
+    body["reconstruction"]["coverage_audit"][0]["difference"] = "LOSS"
+    body["reconstruction"]["coverage_audit"][0]["salient_meaning"] = missing_meaning
+    with pytest.raises(ValueError, match="requires reconstruction.verdict=FINDING"):
+        review_writer._validate_review10_coverage_contract("0001", body)

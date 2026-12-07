@@ -132,6 +132,14 @@ def test_reviewer_context_is_frozen_and_creator_context_is_absent(
     monkeypatch.setattr(codex_cli, "WORKFLOW_20", workflow20)
     monkeypatch.setattr(codex_cli, "TAXONOMY", taxonomy)
     monkeypatch.setattr(codex_cli, "CODING_RULES", coding)
+    for constant, payload in (
+        ("THEORETICAL_DESIGN", "theoretical-design"),
+        ("PARENT_CHILD_CODE_SYSTEM", "parent-child-code-system"),
+        ("SENSE_MAKING", "sense-making-lens"),
+    ):
+        path = tmp_path / f"{constant}.md"
+        path.write_text(payload, encoding="utf-8")
+        monkeypatch.setattr(codex_cli, constant, path)
     monkeypatch.setattr(codex_cli, "SCHEMA_ROOT", schemas)
     monkeypatch.setattr(codex_cli, "repository_root", lambda: tmp_path)
 
@@ -160,6 +168,9 @@ def test_reviewer_context_is_frozen_and_creator_context_is_absent(
 
     assert len(calls) == 3
     assert set(context["frozen_canonical"]) == {"00", "10", "20"}
+    assert context["theoretical_design"] == "theoretical-design"
+    assert context["parent_child_code_system"] == "parent-child-code-system"
+    assert context["sense_making"] == "sense-making-lens"
     assert context["context_contract"]["creator_conversation_history"] == "FORBIDDEN"
     assert context["context_contract"]["creator_rationale"] == "FORBIDDEN"
     assert context["context_contract"]["creator_intermediate_notes"] == "FORBIDDEN"
@@ -655,3 +666,36 @@ def test_resolve_push_remote_requires_override_when_ambiguous(monkeypatch, tmp_p
 
     with pytest.raises(RuntimeError, match="WORKFLOW_GIT_REMOTE"):
         pipeline._resolve_push_remote(tmp_path)
+
+
+def test_codex_explicit_execution_settings_and_logging(monkeypatch, capsys):
+    monkeypatch.setattr(codex_cli.shutil, "which", lambda _binary: "/usr/bin/codex")
+    monkeypatch.setenv("WORKFLOW_CODEX_MODEL", "configured-model")
+    monkeypatch.setenv("WORKFLOW_CODEX_REASONING_EFFORT", "high")
+    runtime = codex_cli.CodexCLIRuntime(model="override-model", reasoning_effort="medium")
+    for role, mode in (("creator", "danger-full-access"), ("reviewer", "read-only")):
+        args = runtime._common_exec_args(sandbox_mode=mode)
+        assert args[args.index("--model") + 1] == "override-model"
+        assert 'model_reasoning_effort="medium"' in args
+        runtime._log_execution_settings(RuntimeSession(role, f"session-{role}"))
+        log = json.loads(capsys.readouterr().err)
+        assert log["role"] == role
+        assert log["session_id"] == f"session-{role}"
+        assert log["model"] == "override-model"
+        assert log["model_reasoning_effort"] == "medium"
+        assert log["model_source"] == log["reasoning_effort_source"] == "explicit_override"
+
+    from_env = codex_cli.CodexCLIRuntime()
+    assert from_env.model == "configured-model"
+    assert from_env.reasoning_effort == "high"
+
+    monkeypatch.delenv("WORKFLOW_CODEX_MODEL")
+    monkeypatch.delenv("WORKFLOW_CODEX_REASONING_EFFORT")
+    delegated = codex_cli.CodexCLIRuntime()
+    args = delegated._common_exec_args(sandbox_mode="read-only")
+    assert "--model" not in args
+    assert not any(x.startswith("model_reasoning_effort=") for x in args)
+    delegated._log_execution_settings(RuntimeSession("reviewer", "session-default"))
+    log = json.loads(capsys.readouterr().err)
+    assert log["model"] is None and log["model_reasoning_effort"] is None
+    assert log["model_source"] == log["reasoning_effort_source"] == "cli_config_unresolved"
