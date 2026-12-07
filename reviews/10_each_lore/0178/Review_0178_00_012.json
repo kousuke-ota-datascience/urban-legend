@@ -1,0 +1,104 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "同じ初代スレを調査した論文の期間を保存本文と組み合わせると、掲示板掲載は遅くとも2000年10月までと推定できる。この年代上限が来歴比較に欠ける。",
+      "status": "FINDING"
+    },
+    "evidence_integrity": {
+      "notes": "確認した証拠は要旨として記録され、投稿者の経験談、返信者の記憶・推測、研究者による集計報告の帰属が追跡できる。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "保存ログ・再掲と当時の原表示を区別している。転載間の日時一致を原投稿時刻の独立確認として扱っていない。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "初期型の乗車前から終端、掲示板返信、再掲・受容記録、読後型の識別に必要な証拠を監査した。意図的覚醒の従来の能力と限界、および二度目に逃げ切れたと思ってから警告が割り込む順序の記録に不足がある。来歴上の別件は earliest_attestation に記録した。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "掲示板保存ログ、本文転載、後代の起源検討記事、研究論文の証拠力を用途別に確認した。Waybackの4件は今回のWeb経由では直接再閲覧できず、保存本文・目録・早期再掲・投票所については凍結記録と照合可能な公開資料を用いた。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "保存ログと転載で乗車から終端までの筋、返信20・21・24、比較異伝の読後報告を照合した。廣田論文は2002年7月と10月の首位および各得票を支持する。7月の個別コメントは今回直接再確認できなかった。[初代スレ保存ログ](https://kako.5ch.io/test/read.cgi/occult/965152644) [猿夢＋転載](https://nazolog.com/blog-entry-3149.html) [廣田論文108頁](https://ko-sho.org/download/k_041/SFNRJ_K_041_10.pdf#page=5)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "実夢か創作か、掲載の先後と転載方向、声を聞いた時点の覚醒状態、次回の帰結、比較異伝の読書因果は適切に保留される。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0178",
+  "findings": [
+    {
+      "category": "earliest_attestation",
+      "evidence_refs": [
+        "EVD-012",
+        "EVD-013",
+        "EVD-014",
+        "EVD-019"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "論文をH証拠として登録し、スレッド期間、個別投稿の転載表示、Alpha-webの掲載表示と保存日を区別する。この年代上限だけで初期二形の実際の先後や転載方向を確定しない。",
+      "impact": "最古確認層とD02の比較で、掲示板本文をAlpha-webの2001年目録保存より前に置ける根拠が、個別日時を独立確認できないという留保に埋もれる。",
+      "rationale": "押見皓介の論文24–25頁注5は、SRC-005と同じスレッドキー965152644の初代スレを2000年8月2日から10月7日までと報告する。EVD-014で本文はそのレス9・12・13に確認できる。両資料を照合すると、再掲ヘッダーに依存せず、遅くとも同年10月には当該本文が掲示板に出ていたと推定できる。[押見論文・注5](https://seijo.repo.nii.ac.jp/record/6228/files/jpn-045-01.pdf#page=24) [初代スレ保存ログ](https://kako.5ch.io/test/read.cgi/occult/965152644)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-003",
+        "SRC-004",
+        "SRC-005",
+        "SRC-007"
+      ],
+      "summary": "掲示板掲載を2000年内に置く独立した年代上限が証拠表にない。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-002",
+        "EVD-004",
+        "EVD-005",
+        "EVD-007"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "初期型では本人が語る従来の能力、その条件と通常の成功を記録する。比較異伝では任意覚醒の可否と実際の離脱だけを記録する。いずれも読者や夢一般の規則に一般化しない。",
+      "impact": "必要な回避・制御の再構成で、慣れた方法が再発時に効きにくくなる変化と、比較異伝の語り手がその能力を当初から持たないという境界差が弱まる。",
+      "rationale": "初代スレのレス9・13で、語り手は夢と自覚している時に限って自由に覚められ、強く念じる方法は普段成功すると述べる。EVD-002とEVD-004はその場の見込みと初回の実行を記録する。「猿夢＋」のレス79・81では別の語り手が自由に覚められないと明言し、同乗者の話を聞く途中に目覚める。[初代スレ保存ログ](https://kako.5ch.io/test/read.cgi/occult/965152644) [猿夢＋転載](https://nazolog.com/blog-entry-3149.html)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-001",
+        "SRC-005",
+        "SRC-006"
+      ],
+      "summary": "覚醒による制御の従来の実績と、比較異伝での制御条件の差が抽出されていない。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-005",
+        "EVD-006"
+      ],
+      "finding_id": "F003",
+      "fix_direction": "逃げ切れたという本人の判断と、開眼しようとした時点で警告が入る順序を、完全覚醒の確認と区別して記録する。",
+      "impact": "終端を再構成すると、危険が去ったという本人の判断を車内放送と認識した声が覆す転換が失われる。完全覚醒を確認したのは声の後であるという留保にも関わる。",
+      "rationale": "EVD-005には静寂、EVD-006には声と開眼がある。レス13では静寂を受けて本人が逃げ切れたと思い、目を開けようとした時点で声を聞く。[初代スレ保存ログ](https://kako.5ch.io/test/read.cgi/occult/965152644)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-001",
+        "SRC-005"
+      ],
+      "summary": "語り手が二度目も逃げ切ったと思ったところに警告が割り込む展開が欠ける。"
+    }
+  ],
+  "review_notes": "Research suggestion — Alpha-webの2001年3月7日保存を報告する解説がある一方、本文確認用のリンク先は2003年2月のスナップショットを指す。2001年の実物と収録内容は今回確認できず、確定した年代証拠には算入していない。[保存日を報告する解説](https://www.toshidensetsu-labo.net/saru-yume-urban-legend-2026/)",
+  "review_seq": 12,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0178_saruyume/0178_00_sources.json",
+    "blob_sha": "772141002c3c025e591237439c16f0a618e7a3f2",
+    "commit_sha": "086084b16ed3ce1302a5362f1dfe33264f7d5735",
+    "reviewed_at": "2026-12-07T23:47:40Z"
+  },
+  "verdict": "Moderate"
+}
