@@ -1,0 +1,45 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "Alpha-webの1999年表示、目録と本文の保存日、掲示板のスレッド期間から得る2000年10月7日の掲載上限、個別レスの転載日時は別々に支持される。先行閲読の記憶に媒体と全文を確定する情報はない。Alpha-web先行を唱える外部記事も、掲示板掲載上限より前の対象本文の保存を示していない。[Alpha-web先行説の根拠と留保](https://uma.earth/read/saru-yume)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "Evidenceは要約として記録され、本文、転載ヘッダー、返信、募集文、研究報告をそれぞれの話者・資料へ帰属させている。現行の掲示板保存表示には対象レスの日時がない。[初代スレ保存ログ](https://kako.5ch.io/test/read.cgi/occult/965152644)",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "原発信に由来する保存資料・再掲と、そこから来歴を整理した研究・解説を区別している。掲示板本文の系統内一致から著者の同一性やAlpha-webとの転載方向は導いていない。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜010を対象に、初期型の接触・順次危害・覚醒と再開・終端の留保、比較形の読後体験・停車単位の危害・座席の消失と帰属、二形の来歴・募集文・再掲・受容を監査した。本文の追加描写や返信は、既存Evidenceから復元できる構造・必要な異伝差・来歴判断を変えない。SRC-003・004・007・008の保存原画面は直接再照合できず、本文の細部、転載ヘッダー、投票コメントの独立検証には制約が残る。",
+      "status": "PASS"
+    },
+    "source_assessment": {
+      "notes": "保存ログ・本文再掲・目録・投票記録・研究・後代解説の証拠能力は区別されている。SRC-010の注5は検索索引収録本文でスレッドキーと期間を確認した。Waybackの4件は直接取得に制約があり、傍証の範囲をreview_notesに記録した。[押見論文注5](https://seijo.repo.nii.ac.jp/record/6228/files/jpn-045-01.pdf#page=24)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "初期型の本文は保存ログとブログ再掲で、比較形と投票所への案内は再掲レス76〜81で照合した。廣田の研究は7月40票と10月57票の首位、および順位から過去話を選ぶ利用についての記述を支持する。個々の閲読経路は未確定である。[初期型再掲](https://obake.cc/entry/saruyume) [猿夢＋再掲](https://nazolog.com/blog-entry-3149.html) [廣田論文108頁](https://ko-sho.org/download/k_041/SFNRJ_K_041_10.pdf#page=5)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "著者・執筆元・初期二形の先後、夢の真偽、開眼前の覚醒状態、次回の帰結、読書と類似夢の因果、投票者の閲読先と到達規模について、各資料が支持する範囲を保っている。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0178",
+  "findings": [],
+  "review_notes": "Waybackの直接取得に制約があったSRC-003・004・007・008は、同じ保存資料を扱う外部調査と、本文再掲・研究報告が重なる範囲で照合した。別の解説がいう2001年3月の保存は該当ページを特定できず、掲示板の推定上限にも先行しない。後代の転載・全国流通の記述から初期型の媒体順位や到達規模を更新する根拠は得られなかった。[保存資料を扱った外部調査](https://uma.earth/read/saru-yume) [2001年3月の保存に言及する解説](https://anomaly.nekomessy.com/entry/saruyume)",
+  "review_seq": 22,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0178_saruyume/0178_00_sources.json",
+    "blob_sha": "ad1d0c3a6f837e8caa710cf65ee2253dd057ddb8",
+    "commit_sha": "799e3a9bb3897bac4ffd74b870aea7bc8f3df1da",
+    "reviewed_at": "2026-12-08T12:22:01Z"
+  },
+  "verdict": "Pass"
+}

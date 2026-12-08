@@ -1,0 +1,97 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "Alpha-webの表示、目録保存、本文保存と、掲示板本文、転載上の日時、参加者による先行閲読申告を区別している。Alpha-web先行を推す後代の調査も掲示板掲載前の当該本文の保存を確認していない。 [Alpha-webと掲示板の史料比較](https://uma.earth/read/saru-yume)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "証拠は要約として記録され、掲示板本文、同スレッドの返信、後代の起源検討、比較異伝の転載を区別できる。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "掲示板保存ログと本文再掲は掲載形の直接派生資料、起源検討記事は間接資料として扱われる。いずれも語られた夢の発生を認証する資料ではない。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "掲示板レス9・12・13と直後の来歴関連返信、Alpha-webの本文・目録に関する凍結証跡、2003年形の冒頭と終端を監査した。乗車から警告付きの終端までの骨格は採録されている。初回の語り手への直接接触と、初回覚醒後に語り手が自分を落ち着かせ、夢と捉え直す局面が証拠化されていない。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "SRC-001は本文を再流通させたブログであり、D03の媒体Child判定に必要な媒体種別が資料記述に明示されていない。",
+      "status": "FINDING"
+    },
+    "source_evidence_support": {
+      "notes": "EVD-005は二度目にも機械様の物体が接近したと記す。保存ログが二度目に直接描写する手掛かりは接近音である。",
+      "status": "FINDING"
+    },
+    "uncertainty_preservation": {
+      "notes": "起源・筆者・終端の声・将来予想・読後因果の留保を保持している。EVD-005では、接近音の観察と同じ機械が迫ったという解釈の確度差が落ちている。",
+      "status": "FINDING"
+    }
+  },
+  "entry_id": "0178",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-003",
+        "EVD-004",
+        "EVD-014"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "初回の身体接触、処理前の離脱、覚醒後の動揺と夢としての再解釈を採録する。身体処理は未描写のまま保持し、Alpha-web形との共有性は確認できた範囲で帰属させる。",
+      "impact": "必要な作用・状態遷移の再構成で、初回が物体の接近だけに見え、語り手への直接接触が失われる。初回は覚醒後に夢として扱い直せたことと、二度目は覚醒移行時の声を現実の知覚としたことの差も弱まる。",
+      "rationale": "レス13は、小人が語り手の膝に乗って道具を近づけ、語り手が顔に風圧を感じたことを描く。初回覚醒直後には汗と涙があり、語り手は時間をおいて落ち着き、夢だったと自分に言い聞かせる。EVD-003・004は接近と離脱に圧縮している。 [掲示板保存ログのレス13](https://kako.5ch.io/test/read.cgi/occult/965152644#13)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-001",
+        "SRC-005"
+      ],
+      "summary": "初回に小人が語り手へ直接接触する描写と、覚醒後の語り手の状態が抜けている。"
+    },
+    {
+      "category": "source_evidence_support",
+      "evidence_refs": [
+        "EVD-005",
+        "EVD-014"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "二度目は同じ告知と機械を思わせる接近音が反復すると記し、初回の描写からの同定は推論として扱う。",
+      "impact": "初回に確認できる具体作用と二度目に音から分かる脅威を同じ強さの観察として扱うため、反復時に何が直接描かれたかを誤って再構成する。",
+      "rationale": "レス13では初回の機械様の物体を具体的に描く一方、再開後の同じ告知に続く接近は先の機械音を思わせる音で示す。これは同じ危害が迫ることを示す反復モチーフであり、二度目の物体の視認は明示されない。 [掲示板保存ログのレス13](https://kako.5ch.io/test/read.cgi/occult/965152644#13)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-001",
+        "SRC-005"
+      ],
+      "summary": "二度目に直接描写される接近音を、機械様の物体の接近として確定している。"
+    },
+    {
+      "category": "source_assessment",
+      "evidence_refs": [
+        "EVD-009",
+        "EVD-014"
+      ],
+      "finding_id": "F003",
+      "fix_direction": "直接派生の再掲資料という分類を維持し、後年のブログ記事が掲示板掲載形の本文を再提示していることを来歴証拠として明示する。",
+      "impact": "D03が要求する媒体ポートフォリオで、Alpha-webの独立Webサイトと後年のブログ再掲を同じChildとして扱い、確認済みの媒体差を失う。",
+      "rationale": "対象ページはブログとして提示され、記事として掲示板本文を再掲し、独自の感想・解説を添えている。再掲という一次資料との関係と、ブログという流通媒体は別の判定である。 [「猿夢」再掲記事](https://obake.cc/entry/saruyume)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-001"
+      ],
+      "summary": "SRC-001の再流通媒体をブログとして識別できる資料情報が欠けている。"
+    }
+  ],
+  "review_notes": "SRC-001・002・005・006は公開ページで照合した。SRC-003・004のWayback保存ページは今回直接取得できず、表示と保存の区別および照合範囲は凍結証跡と後代の史料比較で確認した。掲示板レス19の既聞申告は伝達経路や対象形を特定できない。Research suggestion — 2002年の投票記録は読者による受容を補強できる。全国規模の到達や初出の判定までは支えない。 [廣田龍平「疑似的な声の非人間的転回試論」](https://ko-sho.org/download/k_041/SFNRJ_K_041_10.pdf)",
+  "review_seq": 10,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0178_saruyume/0178_00_sources.json",
+    "blob_sha": "30e2fce2a5618c226e3cb87fc39a755ae460852f",
+    "commit_sha": "e4427311bddce2d08309301b84329a0864cb3314",
+    "reviewed_at": "2026-12-07T15:21:11Z"
+  },
+  "verdict": "Moderate"
+}

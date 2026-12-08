@@ -1,0 +1,80 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "同じスレッドキーの保存ログと押見の注5は掲示板掲載を遅くとも2000年10月7日までと推定する根拠になる。Alpha-webの1999年表示と返信の候補提示は先行説を支えるが、掲載順や転載方向には留保が必要である。[掲示板保存ログ](https://kako.5ch.io/test/read.cgi/occult/965152644) [押見論文](https://seijo.repo.nii.ac.jp/record/6228/files/jpn-045-01.pdf#page=24)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "既存Evidenceは要約として扱われ、伝承本文、投稿者の推測、返信者の記憶、研究による報告を区別している。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "保存ログと再掲は本文に直接由来する資料として扱われる。研究が報告するスレ期間と投票結果には、それぞれの確認範囲が示されている。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "初期本文、比較異伝、年代資料、来歴返信、投票・再掲を監査した。初回と再開時を結ぶ接近音と静寂の反復、および比較異伝で覚醒が残りの乗客の順番を変えるという追加規則が、Evidenceに保持されていない。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "掲示板保存ログ、本文再掲、保存目録、投票記録、後代研究は、本文・掲載時期・受容を裏付ける範囲に応じて使われている。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "レス9・12・13と来歴に関する返信、比較異伝の転載、投票集計を報告した研究、初代スレの期間を照合した。Waybackの保存ページには今回のWeb取得で直接到達できず、保存情報の確認には公開記事と研究の記述を併用した。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "投稿日時表示、スレ期間、保存日、成立時期を区別している。実体験かどうか、先行乗客の生死、覚醒移行時の声、予想された死亡、比較異伝の読書因果にも留保がある。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0178",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-003",
+        "EVD-004",
+        "EVD-005",
+        "EVD-006"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "初回の接近音、その増大と急な静寂を、風圧と処理前の覚醒との順序が分かる形でEvidenceに残す。二度目の音源の同一性には留保を置く。",
+      "impact": "初回の離脱と二度目の終端を比較する際、同じ音の推移の後に、二度目だけ警告が続くという具体的な展開が失われる。",
+      "rationale": "レス13では、初回も覚めようと念じる間に機械様の音が大きくなり、危害が迫ったところで急に静かになって離脱する。二度目にも接近音と静寂が続き、語り手はいったん逃げ切れたと思う。EVD-005は初回との音の類似を示すが、EVD-003・004は初回の音の増大と途切れを保持していない。[掲示板保存ログのレス13](https://kako.5ch.io/test/read.cgi/occult/965152644) [本文再掲](https://obake.cc/entry/saruyume)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-001",
+        "SRC-005"
+      ],
+      "summary": "初回と二度目を結ぶ接近音と静寂の反復がEvidenceから復元できない。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-007"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "乗客と席の消失、および覚醒すると席が消えるという作中人物の説明を比較異伝のEvidenceに追加する。説明の真偽と、最後に語り手自身が覚醒した原因は保留する。",
+      "impact": "異伝境界の判断で、覚醒が本人の離脱に加えて残った乗客の順番にも関わるという、初期型との作用・制御上の差を確認できない。",
+      "rationale": "SRC-006のレス80では、後方の乗客と座席が消え、同乗者が覚醒による消失だと説明し、語り手の番も近づくと告げる。EVD-007は語り手自身の覚醒と同乗者との会話を収録するが、その説明が示す車内の規則を省いている。[「猿夢＋」のレス80・81](https://nazolog.com/blog-entry-3149.html)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-006"
+      ],
+      "summary": "「猿夢＋」で他の乗客の離脱が標的順を動かすという異伝差が欠けている。"
+    }
+  ],
+  "review_notes": "Research suggestion: Alpha-web本文の2001年3月7日保存を報告する記事があるが、記事から辿れる保存リンクは別日付で、当該保存の本文は今回確認できなかった。照合できれば同サイトの掲載時期の上限を更新できる。報告どおりの日付でも掲示板の掲載上限より後である。[初出年表](https://www.toshidensetsu-labo.net/sharekowa-shoshutsu-nenpyo/) [参照リンクを掲載する記事](https://www.toshidensetsu-labo.net/saru-yume-urban-legend-2026/)",
+  "review_seq": 13,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0178_saruyume/0178_00_sources.json",
+    "blob_sha": "a1746731de81240df8dceef66c3fd6e4c20bc190",
+    "commit_sha": "12662f3c3d78c818381e9c60dfbb99685acef591",
+    "reviewed_at": "2026-12-07T23:58:41Z"
+  },
+  "verdict": "Moderate"
+}

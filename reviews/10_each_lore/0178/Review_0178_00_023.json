@@ -1,0 +1,45 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "初代スレの本文と書き込み期間から掲示板掲載を遅くとも2000年10月7日までと推定できる。8月2日の各時刻は転載表示に由来する。Alpha-webの1999年表示、2001年の目録保存、2004年の本文保存にはそれぞれ異なる証拠能力がある。先行閲読の申告とAlpha-webへの言及は先行の具体的な手掛かりであり、該当本文の掲載時期や転載方向を確定できる記録は確認できなかった。",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "取得できた原文と照合し、既存の要約表現は、語り手による知覚・推測、掲示板返信者の記憶、研究者による来歴の判断を区別している。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "保存ログと再掲を当時の原表示から区別している。EVD-009は転載ヘッダーに基づく後代整理で、EVD-022は同じスレッドの期間による独立の上限根拠である。EVD-007は転載の名欄と文章の語り手を区別している。[後代の起源検討](https://peperoncino-y.com/saruyume-origin/)",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜005とSRC-007〜010について初期形、掲載順、本文再提示、受容を、SRC-006とSRC-002について比較形の同定、読後の接触仮説、停車ごとの危害、席の消失と覚醒に関する帰属を監査した。照合できた本文の追加描写や最終投票集計を加えても、必要な状態遷移、比較形の境界、来歴判断は変わらない。取得制約のある資料は凍結記録と公開された照合報告から評価し、資料固有の全描写を独立に確認したとは扱っていない。",
+      "status": "PASS"
+    },
+    "source_assessment": {
+      "notes": "掲示板の保存ログ、本文の再掲、後代の解説、研究論文を区別できる。押見論文のスレッドキーと期間は保存ログに対応し、廣田論文の投票集計は対象話の受容を裏づける。[掲示板保存ログ](https://kako.5ch.io/test/read.cgi/occult/965152644) [押見論文](https://seijo.repo.nii.ac.jp/record/6228/files/jpn-045-01.pdf#page=1) [廣田論文](https://ko-sho.org/download/k_041/SFNRJ_K_041_10.pdf)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "初期形の筋、募集文、来歴に触れる返信、2003年形の本文と投票所への案内を照合した。押見論文はスレッド全体の期間を、廣田論文は7月40票・10月57票の首位と投票所の一般的な使われ方を支持する。再取得できなかったWayback資料の照合範囲はreview_notesに記録した。[初期形のブログ再掲](https://obake.cc/entry/saruyume) [2003年形の再掲](https://nazolog.com/blog-entry-3149.html) [保存資料を参照する来歴調査](https://uma.earth/read/saru-yume)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "実夢体験か創作か、先行乗客の最終状態、終端の声を聞いた時点の覚醒状態、次回の帰結、比較形での読書と夢の関係が留保される。掲載時点、掲載者と語り手の同一性、閲読経路にも対応する留保がある。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0178",
+  "findings": [],
+  "review_notes": "SRC-003・004・007・008のWayback原画面は今回のWeb取得で再表示できなかった。保存日時、Alpha-webの筋の一致、まとめ転載の表示、投票結果は公開された照合報告で間接確認し、投票数と順位は廣田論文でも確認した。Alpha-web本文の細部と投票コメントの逐次照合にはこの制約が残る。[保存資料を参照する来歴調査](https://uma.earth/read/saru-yume) [廣田論文](https://ko-sho.org/download/k_041/SFNRJ_K_041_10.pdf)",
+  "review_seq": 23,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0178_saruyume/0178_00_sources.json",
+    "blob_sha": "ad1d0c3a6f837e8caa710cf65ee2253dd057ddb8",
+    "commit_sha": "799e3a9bb3897bac4ffd74b870aea7bc8f3df1da",
+    "reviewed_at": "2026-12-08T12:32:01Z"
+  },
+  "verdict": "Pass"
+}

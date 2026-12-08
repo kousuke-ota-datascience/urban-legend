@@ -1,0 +1,131 @@
+{
+  "artifact": "20",
+  "checks": {
+    "analysis_invariance": {
+      "notes": "D07〜D21の主要判断とScope境界はsummaryで保たれる。D03の第3順位に必要な媒体別確認時点の相対順序はCNT-014まで読めば成立する。summaryでの欠落はReview 10 F001と同じであり、20のコード自体の修正を要しない。",
+      "status": "FINDING"
+    },
+    "causality": {
+      "notes": "初回は乗車後に座席順で標的化と攻撃が進む。再開には新たな乗車・想起という発動規則を置かず、四年間隔を周期化していない。",
+      "status": "PASS"
+    },
+    "content_layer_bypass": {
+      "notes": "主張はScoped Content全体から再構成できる。保存資料は支持強度の照合に用い、SourceやEvidenceで新たに見つけた物語情報をコードの根拠へ加えていない。",
+      "status": "PASS"
+    },
+    "d12_d13_d15_causal_chain": {
+      "notes": "語り手は告知と接近による標的化を直接受け、切迫した恐怖を覚える。先行乗客は身体攻撃を直接受けて重傷となる。語り手の次回の処理・死は予想に留まり、主系列の終端は脅威が解消されたか不明のままである。",
+      "status": "PASS"
+    },
+    "d18_scope_independent_x_evidence": {
+      "notes": "L1のみ。開眼前の警告は語り手自身の経験として語られ、読後夢は別の比較形に属する。投票、感想、読者への案内は流通と受容を示す。L3の社会的帰結を認定できる独立X証拠は確認できない。",
+      "status": "PASS"
+    },
+    "d19_publicability_vs_national_distribution": {
+      "notes": "公開形の存在に加え、同じ話の早期投票・反応が公開Web圏での受容を支持する。全国規模は推定していない。",
+      "status": "PASS"
+    },
+    "d20_missing_info_vs_no_one_knows": {
+      "notes": "警告の声には危険についての情報があるが、話者も知識の範囲も未特定。真相の保持者をUとする判断を支持する。",
+      "status": "PASS"
+    },
+    "d21_reality_anchor": {
+      "notes": "駅・列車・自室・学校・遊園地の記憶は一般背景でありA1を支持する。掲載媒体や、現実で声を聞いたという自己申告から高いアンカーを導いていない。",
+      "status": "PASS"
+    },
+    "dimension_semantics": {
+      "notes": "D01〜D06は成立・確認媒体・移行・回想形式・真実性提示を区別する。D07〜D10は反復夢の問題化、感覚的徴候、座席順による規則化、現象としての夢を区別する。D11〜D17は接触、直接作用、終端と回避を分け、D18〜D21は別個の社会・情報・現実接続の判断として成立する。",
+      "status": "PASS"
+    },
+    "entry_classification": {
+      "notes": "起源媒体には留保があるが、公開Webで流通した一人称の怪談で、複数の場面を持つ一つの筋として提示される。ネット怪談／物語・伝説は整合する。",
+      "status": "PASS"
+    },
+    "evidence_confidence_ceiling": {
+      "notes": "掲示板の個別時刻、初期二形の先後、夢の真偽、声の現実知覚、今後の死を確認済みの事実に昇格させていない。",
+      "status": "PASS"
+    },
+    "semantic_traceability": {
+      "notes": "D03の配列はCNT-011・014の時点比較、D04の移行はCNT-011の同一掲示板本文の外部再掲からたどれる。因果・終端の判断も各Scoped Contentの出来事と留保に対応する。",
+      "status": "PASS"
+    },
+    "status_reasoning": {
+      "notes": "D01は成立年代帯を特定できず、D02は具体的な先行候補があって適格媒体の順序を決められず、D20は保持者を固定できないためU。D03のIは確認できる流通時点の比較に限られる。",
+      "status": "PASS"
+    },
+    "taxonomy_gap": {
+      "notes": "D17の中心は意図的に夢状態を終える回避である。物理的逃走や規定手順を当てはめる根拠はなく、 I のgapとする判断は妥当。",
+      "status": "PASS"
+    },
+    "version_scope": {
+      "notes": "先後未確定の初期二形を共有核で固定する。読後の別話者、停車ごとの危害、覚醒をめぐる別規則があるVAR-002の除外は妥当。比較形からの投票所案内は元話に関する来歴として使用できる。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0178",
+  "findings": [
+    {
+      "category": "analysis_invariance",
+      "content_refs": [
+        "CNT-011",
+        "CNT-014"
+      ],
+      "dimension_refs": [
+        "D03"
+      ],
+      "evidence_refs": [
+        "EVD-012",
+        "EVD-013",
+        "EVD-014",
+        "EVD-022"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "Review 10 F001の修正で相対順序をsummaryに戻し、D03の再構成可能性を確認する。",
+      "impact": "Scoped Contentを読んだ場合とsummaryだけを読んだ場合で、FORUMとWEBSITEのどちらをPrimaryに置くかを同じ根拠で検証できない。",
+      "notes": "修正箇所は10のsummary。Scoped Contentに基づく現行D03判定は許容できる。",
+      "rationale": "D03は§9.2の第3順位を適用し、保存ログとスレ期間から推定した掲示板掲載上限を、Alpha-webの名称を確認できる目録と本文の保存時点と比較している。CNT-011・014は双方を支えるが、summaryにはAlpha-web側がその上限より後に保存されたという必要な順序がない。",
+      "severity": "Minor",
+      "summary": "D03のPrimaryを支える確認時点の比較がsummaryでは再現できない。"
+    }
+  ],
+  "review_seq": 17,
+  "schema_version": "1.1",
+  "sensemaking_reconstruction": {
+    "content_refs": [
+      "CNT-001",
+      "CNT-002",
+      "CNT-003",
+      "CNT-004",
+      "CNT-005",
+      "CNT-006",
+      "CNT-007",
+      "CNT-008",
+      "CNT-010",
+      "CNT-012"
+    ],
+    "dimension_refs": [
+      "D07",
+      "D08",
+      "D09",
+      "D10",
+      "D11",
+      "D12",
+      "D13",
+      "D14",
+      "D15",
+      "D16",
+      "D17",
+      "D18"
+    ],
+    "model": "説明を要するのは、一度離脱した夢が何年も後に同じ場面から続き、離脱時の声まで夢の外に届いたように感じられることだ。車内の現実味が最初の疑いを生み、車両とトンネルは昔の記憶を手掛かりにいったん説明される。危害を目撃するとその安心は崩れるが、座席順と放送を対応づけると、自分の番と内容を予測できる。危険が告知された車両に乗ると、小人が先行する乗客を傷つけ、次に語り手が告知と接近の対象になる。語り手は覚醒を念じて離脱し、最初は覚醒後の動揺から落ち着く。四年後の再開では同じ方法が効きにくく、開眼前の警告が次回への脅威を残す。反復する夢・睡眠現象としてまとまるが、反復や声の原因、次回の再発と帰結は閉じられない。",
+    "notes": "Scoped Contentから組み立てたモデルは凍結版の意味形成・因果判断と整合する。",
+    "status": "PASS"
+  },
+  "target": {
+    "artifact_path": "docs/10_each_lore/0178_saruyume/0178_20_analysis.json",
+    "blob_sha": "2b653281263b15cd95aa9cc5c7ce315c5bf3275d",
+    "commit_sha": "433079a864a732c7e15ac0efcb90dc40f6aacd32",
+    "reviewed_at": "2026-12-08T06:39:30Z"
+  },
+  "verdict": "Minor"
+}

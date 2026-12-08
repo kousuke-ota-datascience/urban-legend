@@ -1,0 +1,61 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "掲示板本文の推定掲載上限は2000年10月7日。Alpha-webの1999年は掲載表示で、2001年の目録保存や2004年の本文保存と確度が異なる。先行閲読の返信は順序を確定しない。別の解説が挙げる2001年3月保存も直接照合できず、提示された日付自体は掲示板掲載の推定上限より後である。[押見論文](https://seijo.repo.nii.ac.jp/record/6228/files/jpn-045-01.pdf#page=24) [初出年表](https://www.toshidensetsu-labo.net/sharekowa-shoshutsu-nenpyo/)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "照合できた本文・返信・転載ヘッダーは要約として扱われ、表示日時、発言者の推測、研究による報告が区別されている。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "本文を伝えるログ・転載と、来歴や受容を論じる後代資料の関係は妥当。複数の転載で日時表示が一致することは、個別投稿時刻を独立に確認した扱いになっていない。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "初期二形の具体的展開、終端、比較形の識別差、流通と受容の記録を監査した。初代掲示板の投稿募集方針がEvidenceに抽出されておらず、一人称の実話らしい提示を受容者が読む際の同時代の文脈を復元できない。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "掲示板保存ログ、本文転載、外部投票記録、後代研究の役割は区別されている。Waybackの凍結版リンク4件は今回のWeb環境では本文を直接取得できず、凍結記録と取得できた裏付けの範囲で評価した。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "SRC-005は掲示板本文と先行閲読等の返信、SRC-001は転載日時表示、SRC-006は比較形と投票所への案内を支持する。廣田は2002年7月と10月の首位、押見は同じキーの初代スレ全体の期間を支持する。[掲示板保存ログ](https://kako.5ch.io/test/read.cgi/occult/965152644) [猿夢の転載](https://obake.cc/entry/saruyume) [猿夢＋の転載](https://nazolog.com/blog-entry-3149.html) [廣田論文](https://ko-sho.org/download/k_041/SFNRJ_K_041_10.pdf#page=5) [押見論文](https://seijo.repo.nii.ac.jp/record/6228/files/jpn-045-01.pdf#page=24)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "成立と掲載の先後、転載方向、話者の同一性、覚醒移行時の知覚、乗客の生死、次回予想、比較形の読書因果の留保を保持する。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0178",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-001",
+        "EVD-014"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "SRC-005のレス1を参照する短いEvidenceを追加し、創作も応募可能だったことを掲示板の提示文脈として記録する。個別本文の真偽は引き続き保留する。",
+      "impact": "掲示板掲載形の真実性提示を比較するとき、本文の一人称体験談という形式と、公開時の募集が事実性を条件にしていなかったことを証拠に基づいて区別できない。",
+      "rationale": "SRC-005のレス1は、聞いた話や体験談を募り、実話以外も認めている。直後のレス14も、創作だった場合を明示的に想定して評している。EVD-001は実夢か創作かを保留し、EVD-014は本文とヘッダー、EVD-015〜017は先行閲読を記録する。どれからも掲示板が提示した募集条件は復元できない。[初代スレのレス1・14](https://kako.5ch.io/test/read.cgi/occult/965152644)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-005"
+      ],
+      "summary": "初代掲示板の実話に限定しない募集方針がEvidenceから欠けている。"
+    }
+  ],
+  "review_seq": 20,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0178_saruyume/0178_00_sources.json",
+    "blob_sha": "e1a44411bb3c775bdaba20f5495a355e3a8242c2",
+    "commit_sha": "78235424fe1aa020cc17b596f1e278d134fe37a4",
+    "reviewed_at": "2026-12-08T07:05:43Z"
+  },
+  "verdict": "Minor"
+}

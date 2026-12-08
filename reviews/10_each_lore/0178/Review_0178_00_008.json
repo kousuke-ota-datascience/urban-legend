@@ -1,0 +1,98 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "同じ反復夢の構造を持つAlpha-web「恐怖のアナウンス」に1999年5月15日の掲載表示があり、2001年の保存目録と後年の保存本文で追跡できる。サイト表示、第三者保存、掲示板転載に表示された日時は確度が異なり、先後と転載方向は確定しない。 [保存本文](https://web.archive.org/web/20041214112915/http://www.alpha-web.ne.jp/fun/kowai/kowai_340.htm) [保存目録](https://web.archive.org/web/20011129162900/http://www.alpha-web.ne.jp/alpha/forum/Fun/Kowai/0front/0250.htm) [比較調査](https://uma.earth/read/saru-yume)",
+      "status": "FINDING"
+    },
+    "evidence_integrity": {
+      "notes": "EVD-010の記憶解釈は発車・トンネル進入後のレス12、EVD-011の友人への伝達は初回覚醒後のレス13にある。EVD-010のロケータは、解釈が乗車判断に先行したと読ませる。 [本文転載](https://obake.cc/entry/saruyume)",
+      "status": "FINDING"
+    },
+    "primary_source_relation": {
+      "notes": "SRC-001は本文を再掲する直接派生、SRC-002は保存転載を介して歴史を整理する間接派生として妥当。掲示板の保存ログも本文を裏付けるが、レス9・12・13の個別投稿時刻はその表示からは確認できない。 [掲示板保存ログ](https://kako.5ch.io/test/read.cgi/occult/965152644)",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "レス9・12・13と2003年型の識別箇所を監査した。初期形の放送と各攻撃の対応、念じる覚醒手段と二度目の効きにくさ、終端警告と夢内・現実側の対応を含む死亡予想に抽出漏れがある。2003年型を区別する読後の類似夢と初出の留保は保存されている。 [本文転載](https://obake.cc/entry/saruyume) [2003年型の整理](https://peperoncino-y.com/saruyume-origin/#toc11)",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "SRC-001の月別索引から本文転載を確認した。SRC-002は後代の起源検討記事で、2000年型と2003年型の区別に使用できる。 [本文転載](https://obake.cc/entry/saruyume) [起源検討記事](https://peperoncino-y.com/saruyume-origin/)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "既存Evidenceの主要な肯定命題は本文または後代記事で確認できる。ロケータの誤りと意味の抽出漏れは対応するチェックに記録した。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "凍結版が採用した資料の範囲では、原ページの未固定、体験か創作かの不明、音声の自己申告、死亡予想、2003年型の絶対初出未確定を区別している。媒体間の先後に関する追加証拠は最古確認のFindingに記録した。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0178",
+  "findings": [
+    {
+      "category": "earliest_attestation",
+      "evidence_refs": [
+        "EVD-009"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "対応する本文、サイト表示日、確認できた保存日、掲示板の時刻根拠をH証拠として分記し、順位と転載方向の未確定を明示する。",
+      "impact": "最古確認とD02の判定でWebサイトと掲示板を比較できず、同じ核の早期流通が掲示板だけで確認されるという誤った根拠が残る。",
+      "rationale": "Alpha-webの保存本文と比較調査は、無人駅、乗車、順次危害、4年後の再開、終端の声まで対応する掲載形を示す。1999年5月15日はサイト上の表示で、確認した保存コピーは掲示板投稿に付された2000年の日付より後である。掲示板の保存ログには本文があるが、個別投稿時刻は表示されない。 [Alpha-web保存本文](https://web.archive.org/web/20041214112915/http://www.alpha-web.ne.jp/fun/kowai/kowai_340.htm) [掲示板保存ログ](https://kako.5ch.io/test/read.cgi/occult/965152644) [比較調査](https://uma.earth/read/saru-yume)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-001",
+        "SRC-002"
+      ],
+      "summary": "掲示板投稿と先後を比較すべき同内容の掲載記録が欠けている"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-003",
+        "EVD-004",
+        "EVD-005",
+        "EVD-006",
+        "EVD-008"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "放送と攻撃の対応、初回と再開時の覚醒試行の差、最後の声と投稿者の二層の予想を、投稿内の叙述としてEvidence化する。",
+      "impact": "放送が次に起きる作用を具体的に示す構造、再発時に低下する制御可能性、夢内の脅威を現実側の身体的帰結に結びつける未実現の予想が復元できない。D09・D17と終端の解釈に影響する。",
+      "rationale": "SRC-001で、最初の二つの放送はそれぞれ男性と女性に実行される異なる攻撃に対応する。投稿者の対処は強く念じることで、再開時は先に試すもののすぐには覚醒できない。最後の声は前回と同じ逃走を指摘し、投稿者は次回の夢内での処理と現実側の死を対応させて想像する。 [本文転載](https://obake.cc/entry/saruyume)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-001"
+      ],
+      "summary": "攻撃の予告、覚醒による対処の限界、終端の予想に必要な意味が欠けている"
+    },
+    {
+      "category": "evidence_integrity",
+      "evidence_refs": [
+        "EVD-002",
+        "EVD-010",
+        "EVD-011"
+      ],
+      "finding_id": "F003",
+      "fix_direction": "EVD-010で発車後の場面を明示し、対応するレス12を指す。EVD-011の参照位置も、本文対照に合わせてレス13に揃える。",
+      "impact": "恐怖を試すための乗車判断と、乗車後に奇妙な光景を既知の記憶で説明する操作の前後が逆転しうる。",
+      "rationale": "EVD-010は乗車前のレス9を指すが、投稿者が車両とトンネルを過去の記憶で説明するのは、発車してトンネルに入った後、最初の攻撃予告の前である。 [本文転載](https://obake.cc/entry/saruyume)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-001"
+      ],
+      "summary": "EVD-010の参照位置が記憶による解釈の時点を誤らせる"
+    }
+  ],
+  "review_notes": "照合できた保存本文と目録に基づいて判定した。2001年3月7日の保存を報告する資料もあるが、その日付の本文コピーは今回直接確認できなかった。 [保存日の調査](https://www.toshidensetsu-labo.net/sharekowa-shoshutsu-nenpyo/)",
+  "review_seq": 8,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0178_saruyume/0178_00_sources.json",
+    "blob_sha": "14b043f2a5ff94709f2d3f1b6d712d817640c32a",
+    "commit_sha": "7106d70967d14205e7a66c289e6ee26db8ea8ce3",
+    "reviewed_at": "2026-12-07T14:55:00Z"
+  },
+  "verdict": "Moderate"
+}

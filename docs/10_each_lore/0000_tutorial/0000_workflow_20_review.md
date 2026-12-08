@@ -129,8 +129,8 @@ Blind Decodeへの情報漏洩とlayer bypassを避けるため、同一cycleは
 Blind Decode固定後、`00_sources.json` のEvidenceと `10_contents.json` のContent層を比較し、**coverage_refsに入った集合の正しさではなく、Content母集団そのものの完全性**を監査する。
 
 - `summary.coverage_refs` や既存 `content_units` の個数を監査母集団の上限としてはならない。
-- 母集団は、Version Scope内のEvidenceに存在し、伝承の再構成・variant識別・不確実性保持・後続Analysisの意味論に必要なsalient informationとする。
-- 少なくとも次をsalient候補として確認する。候補に該当するだけではsalientとは限らない。§8.0の実質的影響の基準で選別し、現行Scopeの必要な具体的意味を保持する。比較異伝は識別に必要な差異と留保を対象とし、別の伝承・資料を網羅する義務にはしない。
+- 母集団は、Evidenceに存在し、§8.0の保存目的別基準に照らして必要なsalient informationとする。Scoped Contentに加え、Scope外の比較異伝の同定・共有核・必要な差異・根拠帰属、および対象Scopeに実質的に関わる周辺・来歴情報も含む。
+- 少なくとも次をsalient候補として確認する。候補に該当するだけではsalientとは限らない。§8.0の保存目的と実質的影響の基準で選別する。Scoped Contentの具体的意味と、比較異伝・周辺来歴情報の必要な比較・判断根拠をそれぞれ保持する。
   - 人物・主体の役割、対象
   - 具体的イベント列・順序・反復・遅延・継続
   - 識別に必要な名称・形態・固有の物
@@ -151,7 +151,7 @@ Blind Decode固定後、`00_sources.json` のEvidenceと `10_contents.json` のC
 
 - Population completeness監査後に `summary.coverage_refs` を読む。
 - 各 `coverage_ref` が指すContent unitを1件ずつ確認し、そのsalient meaningがBlind Decodeから復元できたかを監査する。
-- 各refについて `content_ref / salient_meaning / blind_reconstruction / difference` を記録する。判定対象はunitのsalient meaningであり、書誌ページ番号・参照位置等の付随情報が適切なlayerに保持され、要約に必要な意味を変えない場合はLOSSとしない。既存coverage refに要約で保持すべき意味がない場合も監査行を省略せず、その理由を記録して `NONE` とする。実質的な意味欠落があれば `LOSS / CONFLICT` とする。
+- 各refについて `content_ref / salient_meaning / blind_reconstruction / difference` を記録する。判定対象はunitの§8.0の保存目的に必要なsalient meaningであり、書誌ページ番号・参照位置等の付随情報が適切なlayerに保持され、要約に必要な意味を変えない場合はLOSSとしない。既存coverage refに要約で保持すべき意味がない場合も監査行を省略せず、その理由を記録して `NONE` とする。実質的な意味欠落があれば `LOSS / CONFLICT` とする。
 - `difference` は `NONE / LOSS / CONFLICT` とする。
 - **Analysisを再構成できるかどうかとは独立に判定する。** 分析コードが同じでも、具体的終端、transformation、identity、motif echo、variantを決める出来事がsummaryから失われていれば `LOSS` とする。
 - Evidence上の留保がsummaryで強められた場合は `CONFLICT` とする。
@@ -161,7 +161,7 @@ Blind Decode固定後、`00_sources.json` のEvidenceと `10_contents.json` のC
 ## 4.4. Reference Story
 
 - Coverage Audit後に `content_units / variants / uncertainties` を参照し、基準となるReference Storyを再構成する。
-- Reference Storyは現行Content layerで表現されるsalient meaningを含み、必要な不確実性・variant境界も保持する。
+- Reference Storyは現行Content layerで表現されるsalient meaningを含み、必要な不確実性・variant境界も保持する。比較異伝・周辺来歴情報は§8.0の目的に必要な比較・来歴の意味を再構成し、Scoped Contentと同じ全展開の再構成を一律には求めない。
 - Evidence / Sourceにしか存在しないdetailをReference Storyへ直接再導入してContent欠落を隠してはならない。必要なら4.2のFindingとして上流修正へ戻す。
 
 ## 4.5. Structural Probe
@@ -181,6 +181,8 @@ Blind Decode固定後、`00_sources.json` のEvidenceと `10_contents.json` のC
 - P11 unresolved / unknown
 - P12 initial / later / major variant boundaries
 
+P01〜P12の全件監査は維持する。比較異伝・周辺来歴情報について各Probeで欠落を指摘する際は、§8.0の保存目的と、既存記述から復元できない必要な意味を示す。比較異伝の全場面や周辺資料の全情報をProbeごとに再現する義務にはしない。
+
 ## 4.6. 二層判定
 
 Review 10では次を独立判定する。
@@ -190,13 +192,14 @@ Review 10では次を独立判定する。
 
 - Narrative Reconstructionでsalient unitに `LOSS / CONFLICT` がある場合、Analysis ReconstructionがPASSでもsummary reconstructionはPASSにしない。
 - 「重大な異変」「危害」「変容」等の抽象語だけでAnalysis codeを再構成できても、Contentで重要な具体的終端・identity変化・怪異との類似が消えている場合はFindingとする。
+- 比較異伝・周辺来歴情報についても、§8.0の目的に必要な意味のLOSS / CONFLICTはFindingとするが、必要な意味が復元可能な場合の任意の具体化はLOSSとしない。Analysis InvarianceのPASSだけで必要な具体的意味の欠落を許容しない。
 - 4.2のpopulation completenessはこの二層判定より上流のgateであり、ここがFINDINGならcoverage集合内部が完全でもReview 10全体はPassにならない。
 
 ## 4.7. 比較と保存
 
 - Blind DecodeとReference Storyを比較する。
 - `Review_*_10_*.json` には `blind_decode / reference_story / probes[P01-P12] / analysis_invariance / coverage_audit / verdict` を保存する。
-- schema v1.1では `checks.salient_content_completeness` を必須とし、notesに監査したEvidence母集団と欠落有無の根拠を残す。
+- schema v1.1では `checks.salient_content_completeness` を必須とし、notesに監査したEvidence母集団と欠落有無の根拠を残す。比較異伝・周辺来歴情報の必須性は§8.0に従い、必要な意味が既存記述で足りる場合はその根拠を記録する。
 - `checks.narrative_reconstruction` は具体的伝承再構成、`checks.summary_reconstruction` はsummary全体の再構成性、`checks.structural_probe` はP01〜P12の状態を表す。
 - `summary.coverage_refs` を持つ対象では、`coverage_audit` はcoverage refsと完全一致しなければならない。
 - `coverage_audit` に `LOSS / CONFLICT` が1件でもある場合、`reconstruction.verdict` は `FINDING` とし、対応Findingを残す。
@@ -213,14 +216,19 @@ Review 10では次を独立判定する。
 - 「最古確認」と「実際の起源」を混同していないか。
 - 一次未発見、二次のみ、競合、後代付加可能性、確認不能等の不確実性を保持しているか。
 - **既存Evidenceの正しさだけでなく、Source上のsalient informationがEvidence層から脱落していないかを監査する。**
-- Source上salientなのにEvidence化されていない情報がある場合、schema v1.1の `checks.salient_evidence_completeness=FINDING` とし、`salient_evidence_completeness` Findingを作成する。
-- salientnessは4.2の候補群を用い、伝承の具体的再構成、variant境界、不確実性、後続Content / Analysisの意味を変えうるかで判断する。
+- 全Sourceについて既存Evidenceの支持・帰属・確度と未抽出情報を独立に監査する。salient候補は4.2、必須性は§8.0の保存目的別基準に従う。候補であること、未抽出であること、追加すれば有益であることは、いずれも単独ではFindingの成立を意味しない。
+- **未抽出情報の必須性判定**: 候補ごとに次の順序で照合する。
+  1. Sourceの該当箇所と意味・帰属・確度を特定し、凍結された既存Evidence全体（関連する別unitを含む）から復元できる意味・帰属・確度を確認する。単一unitの文言一致や逐語再現を要求しない。Source本文または下流artifactにあるだけではEvidenceの代用としない。
+  2. 当該情報に適用される保存目的を特定する。Scoped Contentでは具体的な事象・因果・作用・順序・帰結・重要な状態遷移・留保、比較異伝では同定・共有核・識別に必要な差異・Scope境界・帰属と確度、周辺来歴では対象Scopeの成立・流通・解釈等に必要な評価を対象とする。
+  3. 未抽出のまま既存Evidenceだけを用いる場合、どの必要な再構成・比較・主張の検証・必須判断・留保が成立しない、または誤って成立するかを具体的に示す。追加した場合の理解の深化ではなく、追加しない場合の必要な意味の損失を既存記述との対比で立証する。追加情報そのものを復元できないという循環的な説明だけでは足りない。Analysis codeが不変でも、Scoped Contentの必要な具体的意味、必要な異伝差、帰属・確度等が失われればFindingとする。
+  4. 必要な欠落が確認できた場合は、その損失を解消する最小修正と必要な下流再評価を示し、schema v1.1の `checks.salient_evidence_completeness=FINDING` とし、`salient_evidence_completeness` Findingを作成する。§8.1の既存フィールドに根拠、既存記述との対比、損失、修正方向を記録する。
+- 既存Evidenceで保存目的を満たす場合、または追加情報の必須性を立証できない場合は、その候補だけを理由にcheckをFINDINGにしない。任意の描写・中間段階・比較形の追加場面・周辺文脈は、必要に応じて `review_notes` に分離する。ただし、資料取得不能は意味保存の確認と同一視しない。監査範囲・取得制約を記録し、根拠不足・新たな反証・誤帰属・過剰な確度は対応する既存checkで独立に判定する。過去のPassやFindingを自動継承せず、再Reviewでも全件監査と同じ基準を維持する。
 - 原投稿、追加報告・追加聴取、参加者推論、後続再話・検証は、同時期資料であっても出所と認識論的地位が異なる場合に一括化しない。
 
 ## 5.2. Review 10: Evidence → Content
 
 - Content主張が参照Evidenceによって実際に支持されるか。
-- 4.2に従い、Evidence上salientな情報のContent化漏れを独立監査する。
+- 4.2および§8.0に従い、Evidence上salientな情報のContent化漏れを独立監査する。比較異伝の必要な差異・共有核・留保や、対象Scopeの来歴・解釈・必須判断に必要な情報を保持する。Source / Evidenceの付随情報をContentへ一律に再掲しない。
 - 後代設定を初期形へ遡及していないか。
 - 不明・資料間競合・確認不能を不当に閉じていないか。
 - Content層へAnalysis判断が混入していないか。
@@ -284,6 +292,7 @@ D07〜D10を中心とするsense-making Reviewでは、参照文書の責務を�
 # 7. Analysis Invarianceと判定順序
 
 - Analysis Invarianceは、**完全性監査済みのScoped Content**を基準に、Contentを読む場合とsummaryを読む場合で主要分析可能性が実質的に変化していないかを確認する。
+- 比較異伝・周辺来歴情報は§8.0に従って必要な比較・根拠を保持し、Scope外の意味をScoped ContentのAnalysis根拠に混入させない。InvarianceのPASSは必要な具体的意味の保存を代替しない。
 - Source / Evidenceにのみ存在する情報をsummary側・Analysis側へ補ってInvarianceを成立させてはならない。そこに必要情報がある場合は、先にReview 00 / 10のomissionとして扱う。
 - 少なくともD07〜D10、D11、D12、D13、D14、D15、D16、D17、D18、D19〜D20、D21、Version Scope / variant boundaryへの影響を確認する。
 - Review 10の `reconstruction.analysis_invariance` とReview 20の `checks.analysis_invariance` を監査証跡として残す。
@@ -304,10 +313,16 @@ D07〜D10を中心とするsense-making Reviewでは、参照文書の責務を�
 ## 8.0. 今回の審査対象と追加調査
 
 - 審査対象は凍結された3成果物、そこで扱う Version Scope と比較異伝、および判定に必要な典拠とする。外部資料の探索は、主張の裏付けを検証する場合や、必須判定を左右しうる欠落・反証を確かめる場合に絞る。
-- **Findingの成立要件（materiality gate）**: 現行Scopeの既存主張の妥当性、必要な伝承再構成、variant境界、実質的な不確実性保持、必須分析判定のいずれかに影響する欠陥であること。対象箇所、根拠、影響する必須判定、修正しない場合の具体的な意味の差を示せる場合に限りFindingとする。発動条件・帰結・必要なvariant差・実質的な留保の欠落や誤りは、Analysis codeが同じでもFindingとなりうる。単なる記述の充実、言い換え、記載可能な細部の存在は成立根拠としない。
-- **layer責務と最小記載**: 書誌・参照位置等がSource / Evidenceに保持され、必要な伝承再構成や来歴・分析判定に影響しないなら、Content / summaryへの再掲を要求しない。必要な意味は該当layerに残し、上流にあるだけで必要な下流意味の欠落を許容しない。比較異伝の詳細は識別・必要な比較・留保に必要な範囲に限定する。
+- **保存目的別のsalientness**: 情報の必要性は資料の年代・内外ではなく、現行Scopeと比較・判断における情報の役割で判定する。同じ資料が複数の役割を担う場合は情報ごとに区別する。
+  - Scoped Content: 意味形成核と、具体的な事象・構造・順序・作用・帰結・留保の再構成に必要な情報。Analysis codeに影響しなくても必要な具体的意味は保持する。
+  - 比較異伝: 異伝の同定、共有核、識別に必要な差異、Scope境界の判断、出所・話者・解釈の帰属と確度に必要な情報。比較目的を満たすなら異伝そのものの全展開・場面描写の再構成までは要求しない。
+  - 周辺・来歴情報: 対象Scopeの成立、流通、解釈、その他の必要な主張を評価するための情報。Family一般の知見や受容・案内・媒体の情報は、対象Scopeへの具体的な対応と何を支持するかを区別する。案内や受容の存在を主な拡散回路・媒体順位の証明と同一視しない。
+  - Scope外・後代という理由だけで棄却しない。比較・周辺情報でも対象Scopeの判断や必要な留保に実質的に影響すれば必須である。
+- **Findingの成立要件（materiality gate）**: ①対象layer・現行箇所と保存目的（または適用規則）を特定し、②根拠と既存記述を比較して、必要な意味・比較可能性・主張・必須判定・留保の何が復元できない／誤っているかを確認し、③未修正の場合の具体的な損失・誤読・判定上の影響と、④それを解消する最小限の修正方向を示す。既存の当該layerの記述全体で必要な意味が復元できるなら、任意の詳細化・別表現・完全逐語再現はFindingにしない。単にProbe候補に該当する、追加可能、より具体的、別解釈も可能というだけでは足りない。発動条件・帰結・必要なvariant差・実質的な留保の欠落や誤りは、Analysis codeが同じでもFindingとなる。
+- Review 00の未抽出情報は§5.1の操作規則により、既存Evidenceから成立する保存目的と成立しない保存目的を区別する。追加情報の有用性や未記載の事実を、必要性の立証に代用しない。既存主張への反証・根拠不足・必要な留保や意味の欠落は従来どおり検出する。
+- **layer責務と最小記載**: 書誌・参照位置等がSource / Evidenceに保持され、必要な伝承再構成や来歴・分析判定に影響しないなら、Content / summaryへの再掲を要求しない。必要な意味は該当layerに残し、上流にあるだけで必要な下流意味の欠落を許容しない。比較異伝の詳細は識別・必要な比較・留保に必要な範囲に限定する。既存coverage対象やContentを恣意的に削除して欠落を隠さず、同じ根本欠陥は各checkの責務と必要な修正を区別する。
 - **re-reviewの範囲**: 独立した全3artifact監査と同一の合格基準を維持する。明示的なScope変更がない限り修正を契機に審査範囲を広げない。新たなFindingも同じmateriality gateを満たす場合に限る。重大な反証や必要な欠落を新たに確認した場合は、独立Reviewとして記録する。
-- 既存主張の妥当性や必要な再構成・分析の結論に影響しない追加資料、周辺の比較事例、調査の候補、任意の改善は、必要な場合のみ `review_notes` に「追加調査提案（Research suggestion）」として簡潔に記録する。提案だけで check を `FINDING` にしたり、Verdict を変えたりしない。Minorを含む全Findingはblockingであるため、重要度が低いことと任意改善であることを混同しない。Findingが必要な欠陥の見逃しを許容せず、追加調査の完全網羅も求めない。
+- 既存主張の妥当性や必要な再構成・分析の結論に影響しない追加資料、周辺の比較事例、調査の候補、任意の改善は、必要な場合のみ `review_notes` に「追加調査提案（Research suggestion）」として簡潔に記録する。提案だけで check を `FINDING` にしたり、Verdict を変えたりしない。過去に提案したことや調査上有益であること自体を昇格理由とせず、新証拠による現行主張の反証、必須判断に必要な欠落の具体的立証など、同じmateriality gateを満たすときだけFinding化する。Minorを含む全Findingはblockingであるため、重要度が低いことと任意改善であることを混同しない。Findingが必要な欠陥の見逃しを許容せず、追加調査の完全網羅も求めない。
 - 凍結版の主張を覆す根拠や必須判定に必要な欠落が確認できた場合は、未登録の典拠から判明した場合も Finding とする。史料上確定できないことは、適切な留保とともに記録されていれば、その不確実性だけで Finding としない。
 
 ## 8.1. Finding
@@ -320,7 +335,8 @@ D07〜D10を中心とするsense-making Reviewでは、参照文書の責務を�
 
 - Findingは対象artifactのReview Schemaに従う。
 - Review 00は `review_00_sources.schema.json`、Review 10は `review_10_contents.schema.json`、Review 20は `review_20_analysis.schema.json` を正とする。
-- 各Findingは対象箇所、根拠、影響、修正方向を持つ。
+- 各Findingは§8.0に従い、対象箇所の具体的欠陥、根拠（既存記述との比較を含む）、保存目的または適用規則に照らした具体的な意味・比較・再構成・判断上の損失、最小限の修正方向を既存フィールドに記録する。任意の精密化は `review_notes` に分離する。
+- Review 00の `salient_evidence_completeness` Findingでは、既存の `rationale` にSourceの根拠・既存Evidenceで復元できる意味・適用する保存目的を、`impact` に未修正では成立しない必要な再構成等を、`fix_direction` に最小修正を記録する。既存の参照フィールドで根拠と関連Evidenceを特定する。任意の追加情報をそのままimpactと言い換えない。
 - Finding severityは `Minor / Moderate / Major` とする。
 - checks / reconstructionの全内容をFindingへ複製せず、修正が必要な単位だけをFinding化する。同一根本欠陥を複数checkで検出しても、既存Schema上必要な対応を保持しつつ重複説明を避け、根拠・影響・修正方向は必要十分に簡潔に記録する。必須check・監査証跡は省略しない。
 

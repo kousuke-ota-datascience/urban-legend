@@ -1,0 +1,291 @@
+{
+  "artifact": "10",
+  "checks": {
+    "evidence_content_support": {
+      "notes": "再開後の離脱はEVD-005の覚醒試行とEVD-006の完全覚醒を合わせて支持される。発生順と自己申告の扱いはsummary側でも別途監査した。",
+      "status": "PASS"
+    },
+    "narrative_reconstruction": {
+      "notes": "再開後の具体的な接近、投稿時点の未再発の自己申告、後代異伝の読後体験報告をsummaryから同じ具体性で復元できない。",
+      "status": "FINDING"
+    },
+    "salient_content_completeness": {
+      "notes": "凍結EVD-001〜011を全件照合した。二度目の覚醒試行はCNT-006・007の連続で、自己解釈と友人への伝達はCNT-012・013で追跡できる。00で確認した典拠上の抽出漏れはこの判定の母集団に追加していない。",
+      "status": "PASS"
+    },
+    "structural_probe": {
+      "notes": "P03・P05で、睡眠を前提、乗車を車内の危害系列への条件、標的化と攻撃を乗車後の作用として復元できるよう構造欄を整える必要がある。P10・P12にも要約上の欠落がある。",
+      "status": "FINDING"
+    },
+    "summary_reconstruction": {
+      "notes": "本文と構造欄を合わせても、危害への入口の役割分担、終端の未再発の自己申告、比較異伝における読後体験の報告形式に差が残る。",
+      "status": "FINDING"
+    },
+    "uncertainty_preservation": {
+      "notes": "原ページ未固定、実夢か創作かの不明、現実で聞いたという自己申告、死亡が予想であることは保持される。投稿時点の未再発の自己申告が薄まる点は終端の再構成Findingに記録した。",
+      "status": "PASS"
+    },
+    "variant_boundary": {
+      "notes": "Contentとvariant定義は2000年の投稿者自身の反復夢と2003年の読者による類似夢報告を分離し、後者の絶対初出を保留する。summaryでの比較異伝の意味の保存は別途判定した。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0178",
+  "findings": [
+    {
+      "category": "structural_probe",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-003",
+        "CNT-005"
+      ],
+      "evidence_refs": [
+        "EVD-001",
+        "EVD-002",
+        "EVD-003",
+        "EVD-005"
+      ],
+      "finding_id": "F004",
+      "fix_direction": "夢状態を前提、警告付き乗車を危害系列への接触条件、順次攻撃と接近を作用、同場面再開を時間関係として表す。",
+      "impact": "睡眠すれば危害が始まるという読みと、警告された列車への乗車で危害系列に入るという読みが併存し、D11とD13の構造を一意に復元できない。",
+      "probe_refs": [
+        "P03",
+        "P05"
+      ],
+      "rationale": "CNT-001〜003は夢状態、警告を受けた意図的乗車、乗車後の順次攻撃と標的化を区別する。summaryのentry_triggerは睡眠のみを挙げ、mechanismは乗車と4年後の再開を作用と同列に置く。",
+      "severity": "Moderate",
+      "summary": "構造欄で危害への接触条件と作用が混同される",
+      "variant_refs": [
+        "VAR-001"
+      ]
+    },
+    {
+      "category": "narrative_reconstruction",
+      "content_refs": [
+        "CNT-005",
+        "CNT-010"
+      ],
+      "evidence_refs": [
+        "EVD-005",
+        "EVD-008"
+      ],
+      "finding_id": "F005",
+      "fix_direction": "再開後にも放送と接近が繰り返されること、投稿時点まで本人は同じ夢を見ていないと述べたことを保持する。",
+      "impact": "夢が同じ危害を再現した具体的な範囲と、投稿時点で本人が述べた終端の状態を復元できない。",
+      "probe_refs": [
+        "P06",
+        "P10"
+      ],
+      "rationale": "CNT-005では機械様のものが二度目にも迫り、CNT-010では本人が投稿時点までの未再発を述べる。summaryは再開後を挽肉の局面と要約し、未再発について第三者による確認状況だけを表す。",
+      "severity": "Moderate",
+      "summary": "再開後の接近と投稿時点の未再発の申告が要約で薄まる",
+      "variant_refs": [
+        "VAR-001"
+      ]
+    },
+    {
+      "category": "narrative_reconstruction",
+      "content_refs": [
+        "CNT-009"
+      ],
+      "evidence_refs": [
+        "EVD-007"
+      ],
+      "finding_id": "F006",
+      "fix_direction": "元話を読んだ別の人物が後日見た類似夢を投稿した、という比較上必要な最小限の展開を残す。",
+      "impact": "読者が読むことを契機とする個別報告と、読者一般への感染規則を区別するための意味が弱まる。",
+      "probe_refs": [
+        "P12"
+      ],
+      "rationale": "CNT-009は元話を読んだ別人による後日の類似夢の申告という成立形を持つ。summaryの異伝記述は読者側に類似夢があることとScope除外だけを伝える。",
+      "severity": "Minor",
+      "summary": "比較異伝の読後体験報告が一般的な読者側類似夢に縮約される",
+      "variant_refs": [
+        "VAR-002"
+      ]
+    }
+  ],
+  "reconstruction": {
+    "analysis_invariance": {
+      "notes": "D07〜D10、D12、D14〜D21の主要判断と2000年型の境界は概ね復元できる。D11の条件とD13の作用は本文で判別できるものの構造欄が別の役割を付与し、summary全体として単一の因果読解を保証しない。後代異伝の読後という条件も薄まる。",
+      "status": "FINDING"
+    },
+    "blind_decode": "保存転載で知られる2000年の匿名掲示板怪談。投稿者は夢と自覚して薄暗い無人駅にいる。車両やトンネルを遊園地などの過去の記憶で説明し、まだ怖くないと考える。列車に乗ると怖い目に遭うと警告されるが、自力で覚醒できると思い、恐怖を試すため猿の電車に似た乗り物に乗る。小人が後方から男性と女性に異なる危害を加え、後ろから3番目の投稿者に挽肉の順番が回り、小人と機械様のものが迫る。投稿者は覚醒し、翌日には学校で会う友人全員に話すが、友人は面白がるだけだったという。4年後、女性が襲われた場面から夢が再開し、再び挽肉の局面に至る。投稿者は再度覚醒を試み、次回は最後だという声を聞いて自室で完全に覚醒していたと語る。現実で聞いたとする点は本人の申告で、後続の再発は確認されず、死は予想のまま残る。夢、再発、声の由来は不明で、実夢か創作かも未確定。2003年の後代派生では読者側に類似夢が及ぶ。",
+    "coverage_audit": [
+      {
+        "blind_reconstruction": "夢と自覚した無人駅。",
+        "content_ref": "CNT-001",
+        "difference": "NONE",
+        "salient_meaning": "自覚夢の薄暗い無人駅。"
+      },
+      {
+        "blind_reconstruction": "本文には一連の判断があるが、入口欄には睡眠のみ、乗車は機構に入る。",
+        "content_ref": "CNT-002",
+        "difference": "CONFLICT",
+        "notes": "役割の矛盾であり、乗車場面自体は残る。",
+        "salient_meaning": "警告を承知のうえで、覚醒できると考えて恐怖を試すために乗る。"
+      },
+      {
+        "blind_reconstruction": "相異なる先行危害と本人への挽肉の順番および接近。",
+        "content_ref": "CNT-003",
+        "difference": "NONE",
+        "salient_meaning": "後ろから順次二人が攻撃され、3番目の本人に放送と接近が及ぶ。"
+      },
+      {
+        "blind_reconstruction": "覚醒して離脱する。",
+        "content_ref": "CNT-004",
+        "difference": "NONE",
+        "salient_meaning": "本人が覚醒して初回の危害場面を離脱する。"
+      },
+      {
+        "blind_reconstruction": "女性への攻撃から再開し、挽肉の局面に至る。",
+        "content_ref": "CNT-005",
+        "difference": "LOSS",
+        "notes": "再開後に再び具体的な接近を受ける点が曖昧。",
+        "salient_meaning": "4年後に女性への攻撃場面から再開し、放送と機械様のものの接近まで反復する。"
+      },
+      {
+        "blind_reconstruction": "再覚醒を試み、自室で完全に覚醒している。",
+        "content_ref": "CNT-006",
+        "difference": "NONE",
+        "salient_meaning": "再び覚醒を試み、二度目も離脱する。"
+      },
+      {
+        "blind_reconstruction": "警告の内容は構造欄にあり、本人の現実知覚の申告と独立確認の欠如も残る。",
+        "content_ref": "CNT-007",
+        "difference": "NONE",
+        "salient_meaning": "次回は最後との声、自室での覚醒、現実で聞いたという本人の主張。"
+      },
+      {
+        "blind_reconstruction": "直接行為と未説明の原因・声を区別できる。",
+        "content_ref": "CNT-008",
+        "difference": "NONE",
+        "salient_meaning": "夢の原因、反復理由、放送と警告の主体が未説明。"
+      },
+      {
+        "blind_reconstruction": "2003年に読者側の類似夢が及ぶ後代派生。",
+        "content_ref": "CNT-009",
+        "difference": "LOSS",
+        "notes": "重要なのは日数の精度より、読後に別人が経験を報告した順序と確度。",
+        "salient_meaning": "元話を読んだ別人が数日後に類似夢を見たという2003年の投稿。"
+      },
+      {
+        "blind_reconstruction": "再発が確認されず、次に死ぬかもしれないという本人の予想。",
+        "content_ref": "CNT-010",
+        "difference": "LOSS",
+        "notes": "投稿時点の未再発という自己申告が外部からの確認状況に置き換わる。",
+        "salient_meaning": "投稿時点まで本人は未再発と述べ、次回の心臓麻痺などによる死を予想する。"
+      },
+      {
+        "blind_reconstruction": "匿名Web掲示板への投稿を後代資料が整理し、本文は保存転載で確認する。",
+        "content_ref": "CNT-011",
+        "difference": "NONE",
+        "notes": "掲示板名やレス番号の再掲は要約に必須ではない。",
+        "salient_meaning": "匿名掲示板投稿と後年のWeb保存転載の区別。"
+      },
+      {
+        "blind_reconstruction": "記憶による説明とその限定、当時の恐怖の低さ。",
+        "content_ref": "CNT-012",
+        "difference": "NONE",
+        "salient_meaning": "本人は車両とトンネルのイメージを過去の記憶で説明し、一時的に安心する。"
+      },
+      {
+        "blind_reconstruction": "同じ時期、相手、反応を本人の叙述として復元できる。",
+        "content_ref": "CNT-013",
+        "difference": "NONE",
+        "salient_meaning": "初回翌日に学校で会う友人全員に話し、面白がられたと本人が述べる。"
+      }
+    ],
+    "probes": [
+      {
+        "blind": "投稿者、先行乗客、小人、正体不明の声。",
+        "difference": "NONE",
+        "probe_id": "P01",
+        "reference": "投稿者、先行乗客、小人、正体不明の声。"
+      },
+      {
+        "blind": "先行乗客は攻撃され、投稿者は次に狙われる。",
+        "difference": "NONE",
+        "probe_id": "P02",
+        "reference": "先行乗客は攻撃され、投稿者には処理前に機械様のものが迫る。"
+      },
+      {
+        "blind": "構造欄の入口は睡眠のみ。本文では警告を聞いて乗る。",
+        "difference": "CONFLICT",
+        "notes": "本文にある乗車条件の因果上の位置を構造欄が取り違えている。",
+        "probe_id": "P03",
+        "reference": "夢状態での警告付き乗車が車内の危害系列への入口。"
+      },
+      {
+        "blind": "小人は直接の行為主体。夢・反復・声の究極原因は不明。",
+        "difference": "NONE",
+        "probe_id": "P04",
+        "reference": "小人の直接行為と未説明の原因・声を区別する。"
+      },
+      {
+        "blind": "放送に沿う順次危害と接近。構造欄は乗車と4年後の再開も機構に含める。",
+        "difference": "CONFLICT",
+        "probe_id": "P05",
+        "reference": "乗車は接触条件、順次危害と標的への接近は作用、再開は時間関係。"
+      },
+      {
+        "blind": "初回の接近・離脱から、同じ攻撃場面の再開、再覚醒試行、声、自室へ至る。",
+        "difference": "LOSS",
+        "notes": "二度目の挽肉の局面が具体的な接近まで再現されたとは明示されない。",
+        "probe_id": "P06",
+        "reference": "再開後にも挽肉の放送に続いて機械様のものが近づく。"
+      },
+      {
+        "blind": "後方から順に危害。一度中断し、4年後に同場面から再開。",
+        "difference": "NONE",
+        "probe_id": "P07",
+        "reference": "同じ順序と4年後の同場面再開。周期や原因は不明。"
+      },
+      {
+        "blind": "乗車前の危険警告と、後方からの順番。読者向け禁忌は確認されない。",
+        "difference": "NONE",
+        "probe_id": "P08",
+        "reference": "乗車前の危険警告と座席順の接近。2000年型に読後発動条件はない。"
+      },
+      {
+        "blind": "夢と自覚して覚醒を試み、初回と再開時に離脱する。",
+        "difference": "NONE",
+        "notes": "覚醒手段の具体性と二度目の難しさは凍結Evidenceより上流の問題。",
+        "probe_id": "P09",
+        "reference": "本人は覚醒によって離脱し、一般的な確実性は確立しない。"
+      },
+      {
+        "blind": "次回は最後という声、現実で聞いたとの申告、後続再発未確認、死亡予想。",
+        "difference": "LOSS",
+        "notes": "後日の確認状況と本人が明示した投稿時の状態を区別できない。",
+        "probe_id": "P10",
+        "reference": "声と帰室に加え、投稿時点まで未再発という本人の申告と、次回の心臓麻痺等による死亡予想。"
+      },
+      {
+        "blind": "原ページ、実夢か創作か、反復や警告の原因、声の独立確認が未確定。",
+        "difference": "NONE",
+        "probe_id": "P11",
+        "reference": "同じ不確実性を保持し、予想された死も未確認。"
+      },
+      {
+        "blind": "2000年反復夢型と2003年の読者側類似夢を分離する。",
+        "difference": "LOSS",
+        "notes": "比較異伝の因果入口と報告形式の具体性に差がある。",
+        "probe_id": "P12",
+        "reference": "後者は元話を読んだ別人による数日後の類似夢の体験報告。"
+      }
+    ],
+    "reference_story": "後代資料が2000年の2ちゃんねる投稿として整理する一人称回想で、本文は保存転載で確認できる。夢と自覚した投稿者は無人駅にいて、乗車前の警告を聞きながら、自力で起きられると考えて恐怖を試すために乗る。車両とトンネルには昔の記憶という本人なりの説明を与える。後ろから3番目の席で、末尾の男性とすぐ後ろの女性が放送どおり異なる攻撃を受けるのを見て、自分の番の放送と接近を受けて覚醒する。翌日、学校で会う友人全員に話すが面白がられるだけだったという。4年後に女性への攻撃場面から再開し、挽肉の放送と機械様のものの接近が再現される。二度目の離脱時に次回は最後だと警告され、直後に自室で完全に覚醒していたと語る。音声を現実で聞いたという本人の申告に独立確認はない。投稿時点まで同じ夢を見ていないと述べ、次に見たら心臓麻痺などで死ぬかもしれないと予想する。原因や声の主体、実夢か創作かは未確定。2003年の比較異伝は、元話を読んだ別人が数日後に類似夢を見たという後代資料で確認される投稿で、絶対的初出は未確定。",
+    "verdict": "FINDING"
+  },
+  "review_seq": 8,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0178_saruyume/0178_10_contents.json",
+    "blob_sha": "328e7f3b6d8c0f7f0bde5e792830a0df2e48a9d7",
+    "commit_sha": "7106d70967d14205e7a66c289e6ee26db8ea8ce3",
+    "reviewed_at": "2026-12-07T14:55:00Z"
+  },
+  "verdict": "Moderate"
+}

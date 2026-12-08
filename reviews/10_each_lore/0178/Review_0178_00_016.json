@@ -1,0 +1,77 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "Alpha-webの1999年表示、2001年保存の目録、確認対象の2004年保存本文、掲示板掲載の推定上限、再掲上の個別時刻を区別している。2001年3月の保存を挙げる後代記事も確認したが、該当本文を直接照合できず、仮に保存日が確認できても掲示板掲載の推定上限より後である。起源・掲載順・転載方向の留保を覆す資料は確認できなかった。 [2001年3月保存に言及する記事](https://anomaly.nekomessy.com/entry/saruyume)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "確認できた本文と返信の要約は、話者、行為、発言の帰属を保持する。比較・来歴の記録も転載表示、保存時点、研究報告を区別している。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "保存ログ、転載、後代解説、研究論文の証拠上の位置づけは妥当。『猿夢＋』の転載名欄から執筆者は特定されていない。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "初期形の本文と直後の返信、比較形の本文、目録・再掲・投票・案内・研究の来歴を監査した。初期形では女性が直前の危害に反応しない状態から自分の番で反応する変化、比較形では覚醒を勧める同乗者自身の終端での選択が抽出されていない。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "本文の保存ログ・転載、目録、受容記録、後代の研究・解説は用途に応じて識別されている。今回の直接再確認に制約があった資料はreview_notesに記載した。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "保存ログのレス9・12・13と来歴に関する返信、『猿夢＋』転載のレス76〜81、廣田論文の2002年7月・10月の得票と順位を照合した。抽出済みの主張の支持と、未抽出の意味の監査は別に判定した。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "先行閲読と転載元候補、男性の所在と先行乗客の生死、二度目の道具の同定、警告を聞いた時点の覚醒、次回の死亡予想、比較形の読書因果を、それぞれの支持強度にとどめている。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0178",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-003"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "EVD-003に、最初の攻撃時の無反応と自分の番での反応を一文で追記する。無反応の理由は語られていない状態で保持する。",
+      "impact": "語り手のすぐ後ろにいる女性が、直前の攻撃に反応しない同乗者から、自分の番で苦痛を示す被害者へ変わる展開が失われる。",
+      "rationale": "初期形の具体的な状態遷移を保存する必要がある。掲示板保存ログのレス12では、女性は真後ろで男性が襲われても前を向いたままで、男性が見えなくなった後も無表情だが、自分が襲われると表情を変えて悲鳴を上げる。EVD-003は攻撃順と身体損傷を保存しているが、この対照は復元できない。 [掲示板保存ログのレス12](https://kako.5ch.io/test/read.cgi/occult/965152644/12)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-001",
+        "SRC-005"
+      ],
+      "summary": "女性が標的になる前後で反応が一変する場面がEvidenceにない。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-007"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "EVD-007に同乗者の発言を本人の意向として追記し、同乗者の覚醒能力や最終的な生死は確定しない。",
+      "impact": "覚醒を急いでも自由に覚められない語り手と、危害を前に覚醒を求めない同乗者との対照が消え、初期形との回避構造の比較が狭まる。",
+      "rationale": "比較形における覚醒への対処と登場人物の役割を保存する必要がある。転載のレス80〜81で同乗者は語り手に早く覚めるよう促すが、自分の番になると覚めなくてよいと述べる。EVD-007は促しと身の上話を収めるものの、本人の意向を落としている。 [『猿夢＋』転載のレス80〜81](https://nazolog.com/blog-entry-3149.html)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-006"
+      ],
+      "summary": "『猿夢＋』で覚醒を勧めた同乗者が、自分の番では覚めなくてよいと語る点が欠ける。"
+    }
+  ],
+  "review_notes": "Waybackの登録4ページと押見論文の該当ページは今回のWeb取得で直接再確認できなかった。保存日の一部と資料の同定は凍結記録、本文と再掲の対応が確認できる資料、廣田論文、国立国会図書館の書誌で照合した。 [保存版を列挙する出典一覧](https://uma.earth/read/saru-yume) [廣田論文](https://ko-sho.org/download/k_041/SFNRJ_K_041_10.pdf) [押見論文の書誌](https://ndlsearch.ndl.go.jp/books/R100000136-I1050292162820767104)",
+  "review_seq": 16,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0178_saruyume/0178_00_sources.json",
+    "blob_sha": "50c545d51ea4d14d51158fec408edc6df5a18495",
+    "commit_sha": "1ac610e11a3062a6c164cfc95b8eec698af086c3",
+    "reviewed_at": "2026-12-08T06:29:41Z"
+  },
+  "verdict": "Minor"
+}

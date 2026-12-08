@@ -1,0 +1,82 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "Alpha-webの1999年表示、目録・本文の保存日、掲示板転載の2000年表示を区別している。1998年の同時代紹介でAlpha-webの投稿欄の存在は確認できるが、対象の反復夢型の掲載は同記事から確認できない。Alpha-web先行を有力とする後代の整理にも、掲示板掲載より前に保存された該当本文は示されていない。[1998年のサイト紹介](https://internet.watch.impress.co.jp/www/article/980730/kaidan.htm) [掲載順の検討](https://uma.earth/read/saru-yume)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "確認した本文と返信の要約は、体験談、転載上の表示、返信者の記憶・推測を区別している。[掲示板保存ログ](https://kako.5ch.io/test/read.cgi/occult/965152644) [本文再掲](https://obake.cc/entry/saruyume)",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "保存ログと再掲を一次記録の直接的な派生として扱い、後代の起源整理を間接資料として扱っている。2003年掲載形の名欄から執筆者を確定していない。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "初期二形の共有筋、掲示板本文と返信、後年の再掲、読後派生の識別点を監査した。初回の被害者の場面終端と、初回を忘れてからの再開がEvidenceから脱落している。掲示板掲載形の早期のまとめサイト再提示と読者反応を結ぶ来歴証拠も欠ける。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "掲示板保存ログ、本文再掲、後代の起源整理を区別している。Alpha-webの保存本文と目録は今回のWeb取得では直接再取得できず、保存先・表示日・本文の主要な一致点を後代の典拠比較で照合した。[Alpha-webと掲示板の典拠比較](https://uma.earth/read/saru-yume)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "初回と再開時の攻撃・覚醒・警告、未再発と将来予想、読後派生の二つの説明を照合した。Alpha-web本文の細部は直接照合に制約がある。[初期型の本文再掲](https://obake.cc/entry/saruyume) [猿夢＋の再掲](https://nazolog.com/blog-entry-3149.html)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "書き手の同一性、転載方向、声を聞いた時の覚醒状態、機械の同定、実夢か創作か、将来予想、読後派生の因果と初出に留保がある。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0178",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-003",
+        "EVD-005",
+        "EVD-014"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "掲示板形の観察として二つの遷移を採録し、男性の移動・消失の機序と生死、夢が再開した原因には留保を付ける。共有核への帰属は両形の本文を照合して判断する。",
+      "impact": "最初の被害者について、負傷後に観察された状態と所在・生死の留保をともに再構成できない。また、忘れていた出来事が向こうから再開し、認識が再開に続くという時間順序が失われ、再発の接触条件を評価する根拠が薄くなる。",
+      "rationale": "掲示板本文のレス12では、最初の攻撃の後、男性の姿が見えなくなり、血肉の塊のようなものが残る。レス13では、語り手は4年後には初回を忘れており、女性への加害場面が突然再開してから前回を思い出す。EVD-003とEVD-005はそれぞれ負傷と再開位置を保存しているが、この二つの状態遷移を保存していない。[掲示板保存ログ](https://kako.5ch.io/test/read.cgi/occult/965152644) [本文再掲](https://obake.cc/entry/saruyume)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-001",
+        "SRC-005"
+      ],
+      "summary": "初回車内での男性の場面終端と、忘却後の夢の再開が採録されていない。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-009",
+        "EVD-014",
+        "EVD-018"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "早期の本文再掲と投票所の受容記録をH証拠として追加し、本文を伝えた媒体、投票で確認できる受容、保存日、転載に表示された投稿日時を区別する。転載方向と到達規模には引き続き留保を付ける。",
+      "impact": "D03の主な拡散回路の比較とD04の媒体移行について、初期型の本文再提示と同じ話への同時期の読者反応を結び付けて評価できない。2000年8月の日時表示が早期の転載にも残るという来歴上の裏付けも失われる。",
+      "notes": "旧まとめ本文は保存先と後代の照合報告まで確認した。今回の取得では本文と各時刻の直接再照合に制約があった。",
+      "rationale": "後代の典拠比較は、2003年6月保存の外部まとめサイトに掲示板レス9・12・13の本文と投稿日時表示があると報告する。廣田龍平は外部サイトの保存集計を用いて、2002年7月と10月に「猿夢」が投票で首位だったことを確認している。凍結版では掲示板本文の再提示を時期不詳のブログ再掲からしか評価できない。[保存本文と投票所の典拠比較](https://uma.earth/read/saru-yume) [廣田龍平『口承文藝研究』41号](https://ko-sho.org/download/k_041/SFNRJ_K_041_10.pdf)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-001",
+        "SRC-005"
+      ],
+      "summary": "初期型の掲示板本文が早期にまとめサイトで再提示され、投票所で受容された来歴が欠けている。"
+    }
+  ],
+  "review_seq": 11,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0178_saruyume/0178_00_sources.json",
+    "blob_sha": "5211f5a9ea59a923f39e22249f4f5227d047aa4e",
+    "commit_sha": "27ab9c01260f316a8e5d77081e2f83ac80e0b280",
+    "reviewed_at": "2026-12-07T23:34:59Z"
+  },
+  "verdict": "Moderate"
+}

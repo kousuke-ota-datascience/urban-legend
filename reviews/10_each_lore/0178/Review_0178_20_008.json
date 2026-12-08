@@ -1,0 +1,222 @@
+{
+  "artifact": "20",
+  "checks": {
+    "analysis_invariance": {
+      "notes": "D07〜D10、D12、D14〜D21とScopeの骨格はsummaryにも概ね残る。D11・D13の役割分担は本文と構造欄で食い違い、比較異伝の読後体験報告も縮約される。判定は後段コードの当否と独立している。",
+      "status": "FINDING"
+    },
+    "causality": {
+      "notes": "D11の乗車、D12の直接対象、D13の標的化と先行乗客への攻撃は区別される。D15は攻撃から先行乗客に生じる独立した帰結を保持していない。",
+      "status": "FINDING"
+    },
+    "content_layer_bypass": {
+      "notes": "D04の唯一の根拠が除外VAR-002のCNT-009である。比較史を保持することはできるが、現行Scopeの変容判定は同Scopeの形と関係を表すContentに基づく必要がある。",
+      "status": "FINDING"
+    },
+    "d12_d13_d15_causal_chain": {
+      "notes": "投稿者への標的化から未確定終端に至る主系列は妥当。先行乗客への直接攻撃をD12・D13で別系列として採用しつつ、その実行済み危害をD15で表していない。",
+      "status": "FINDING"
+    },
+    "d18_scope_independent_x_evidence": {
+      "notes": "L1のみ支持される。覚醒境界の声は体験談内部の出来事である。初回後の友人の反応は本人の報告で、受容者への異常作用や独立X証拠を提供しない。",
+      "status": "PASS"
+    },
+    "d19_publicability_vs_national_distribution": {
+      "notes": "公開掲示板・Web圏の判定に留まる。限定的な友人への自己申告上の伝達は初回エピソード単位であり、反復夢型全体の全国流通を支持しない。",
+      "status": "PASS"
+    },
+    "d20_missing_info_vs_no_one_knows": {
+      "notes": "投稿者の覚醒可能性についての自己認識と、声が提示する危険情報はある。誰かが真相や一般化可能な制御情報を偏って保持する構造は特定できず、Uが妥当。",
+      "status": "PASS"
+    },
+    "d21_reality_anchor": {
+      "notes": "駅・車両・学校・自室は一般的現実背景であり、A1はScope内の内容に即する。実在する掲示板は来歴の証拠である。",
+      "status": "PASS"
+    },
+    "dimension_semantics": {
+      "notes": "D09に、放送と座席順から次の対象と危害を予測できる操作が反映されない。D16に順次対象化がない。D10の覚醒境界の声はContent上、知覚された警告であり、追加の因果源としては立証されていない。",
+      "status": "FINDING"
+    },
+    "entry_classification": {
+      "notes": "匿名掲示板で示された一人称の怪異回想であり、ネット怪談／物語・伝説と整合する。",
+      "status": "PASS"
+    },
+    "evidence_confidence_ceiling": {
+      "notes": "Iの設定は概ね適切だが、D08・D10・D18の一部の文言は、現実で聞いたという主張に完全覚醒後という確定的な順序を加える。",
+      "status": "FINDING"
+    },
+    "semantic_traceability": {
+      "notes": "CNT-003にある座席順の予測と順次対象化がD09・D16の参照から脱落する。D08等はCNT-007の覚醒境界の叙述を、完全覚醒後だったと時間的に強める。",
+      "status": "FINDING"
+    },
+    "status_reasoning": {
+      "notes": "D01のUは記録年と成立年の差、D20のUは情報保持者の証拠不足に基づく。保存転載に依存する各Iと、D17のgap付きIは確度と分類可能性を区別している。",
+      "status": "PASS"
+    },
+    "taxonomy_gap": {
+      "notes": "D17の意図的覚醒は物理的逃走と異なる状態遷移である。接触回避は警告から推測できるが、実行された覚醒による離脱を分類できないため、Iで明示するgapは妥当。",
+      "status": "PASS"
+    },
+    "version_scope": {
+      "notes": "凍結ContentではVAR-001が一貫した意味形成核を持ち、VAR-002の読後類似夢は条件と対象を変える。Scope定義自体は妥当。D04の参照境界と、00で判明した来歴証拠はそれぞれ別に扱った。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0178",
+  "findings": [
+    {
+      "category": "content_layer_bypass",
+      "content_refs": [
+        "CNT-009",
+        "CNT-011"
+      ],
+      "dimension_refs": [
+        "D04"
+      ],
+      "evidence_refs": [
+        "EVD-007",
+        "EVD-009"
+      ],
+      "finding_id": "F007",
+      "fix_direction": "2003年型は比較来歴に保持する。D04はScoped Contentに戻し、本文を保った掲示板から独立サイトへの再提示が媒体移行の要件を満たすか判定する。",
+      "impact": "2000年型の変容比較に、対象外の読後発動ルールが増補として集計される。",
+      "rationale": "D04はVersion Scopeから明示的に除外したVAR-002のCNT-009だけを参照している。CNT-011には同Scopeの掲示板投稿と本文保存転載があり、こちらは対象の形を保った再提示として検討できる。",
+      "severity": "Moderate",
+      "summary": "D04の増補判定が除外異伝だけに依存する"
+    },
+    {
+      "category": "dimension_semantics",
+      "content_refs": [
+        "CNT-003",
+        "CNT-005",
+        "CNT-007",
+        "CNT-010"
+      ],
+      "dimension_refs": [
+        "D09",
+        "D16"
+      ],
+      "evidence_refs": [
+        "EVD-003",
+        "EVD-005",
+        "EVD-006",
+        "EVD-008"
+      ],
+      "finding_id": "F008",
+      "fix_direction": "D09で車内の順序から危害を予測可能にする操作を評価し、RECURRENCE_RULEの順序要件と既存の終端予測を比較する。D16にはRECURRENTと独立の順次対象化を反映する。",
+      "impact": "同じ夢の再発だけで、夢内に次の標的を予測できる規則を持たない怪談と区別できなくなる。",
+      "rationale": "CNT-003は、放送と先行二人の処理を見た本人が次は自分と分かる構造を示す。D09の次回危険予想だけでは車内の順序から導く予測を表せない。D16のRECURRENTは4年越しの再開を捉えるが、複数対象に順に作用するSUCCESSIVE_VICTIMSを表さない。",
+      "severity": "Moderate",
+      "summary": "座席順が持つ予測と時間編成の二つの役割が脱落する"
+    },
+    {
+      "category": "causality",
+      "content_refs": [
+        "CNT-003",
+        "CNT-007",
+        "CNT-010"
+      ],
+      "dimension_refs": [
+        "D12",
+        "D13",
+        "D15"
+      ],
+      "evidence_refs": [
+        "EVD-003",
+        "EVD-006",
+        "EVD-008"
+      ],
+      "finding_id": "F009",
+      "fix_direction": "投稿者の不確実性をPrimaryに保ちつつ、先行乗客の身体帰結をSecondaryとして評価し、傷害の程度はScoped Contentが支持する範囲で記述する。",
+      "impact": "副次の対象と作用から帰結への経路が切れ、帰結領域の比較では、脅威だけで終わる話と夢内で実際に身体危害が描かれる話を区別できない。",
+      "rationale": "CNT-003に基づきD12・D13は先行乗客への身体攻撃を投稿者への標的化と独立に採用している。D15は投稿者の未確定終端のみを評価し、先行乗客への実行済み危害を落としている。",
+      "severity": "Moderate",
+      "summary": "D15が先行乗客に実行された身体危害を保持していない"
+    },
+    {
+      "category": "semantic_traceability",
+      "content_refs": [
+        "CNT-005",
+        "CNT-007",
+        "CNT-008",
+        "CNT-010"
+      ],
+      "dimension_refs": [
+        "D08",
+        "D10",
+        "D18"
+      ],
+      "evidence_refs": [
+        "EVD-006",
+        "EVD-008"
+      ],
+      "finding_id": "F010",
+      "fix_direction": "声が覚醒移行時に聞かれ、本人が現実の知覚と解釈した順序を維持する。D08の手掛かりとD18の物語内位置を保持し、D10では原因としての独立した役割を示せる場合だけSecondaryを採用する。",
+      "impact": "夢と覚醒の境界にある自己申告が、覚醒後に成立した因果作用および二つ目の原因モデルとして比較される。",
+      "notes": "L1のみというレイヤー判定は維持できる。",
+      "rationale": "CNT-007で声は完全に覚醒していたと確認する直前に聞かれ、投稿者は現実で聞いたと主張する。D08・D10・D18の記述はこの順序を完全覚醒後の知覚へ強める。D10はさらに、声が異常な体験であることを根拠に因果源Secondaryに置くが、CNT-007・008は声を生じさせた原因や、声自体が危害を起こす構造を示さない。",
+      "severity": "Moderate",
+      "summary": "覚醒境界の警告が完全覚醒後の作用と追加の因果源に強められる"
+    },
+    {
+      "category": "analysis_invariance",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-003"
+      ],
+      "dimension_refs": [
+        "D11",
+        "D13"
+      ],
+      "finding_id": "F011",
+      "fix_direction": "10の入口と機構の構造欄を修正し、修正後にD11・D13の不変性を再確認する。",
+      "impact": "summaryに依存する分析で、D11のPrimaryまたはD13の作用記述がScoped Contentに基づく判断から変わりうる。",
+      "notes": "20のRIDE_BOARD自体は現行Scoped Contentで支持される。",
+      "rationale": "CNT-001〜003からは夢状態、乗車による危害系列への接触、乗車後の作用を区別できる。summary本文とD11はこの区別を概ね保持するが、summary.structureは入口を睡眠に限り乗車を機構に含める。",
+      "severity": "Moderate",
+      "summary": "Scoped Contentとsummaryで発動条件と作用の役割が一致しない"
+    }
+  ],
+  "review_notes": "D01〜D21は凍結Scoped Contentで再判定した。00で確認したAlpha-webの来歴候補は、凍結ContentにないためD02の代替コードを決める根拠に使っていない。来歴の更新後にD02・D03・D04を再評価できる。許可された資料に過去Review本文は含まれず、履歴照合は未実施。",
+  "review_seq": 8,
+  "schema_version": "1.1",
+  "sensemaking_reconstruction": {
+    "content_refs": [
+      "CNT-001",
+      "CNT-002",
+      "CNT-003",
+      "CNT-004",
+      "CNT-005",
+      "CNT-006",
+      "CNT-007",
+      "CNT-008",
+      "CNT-010",
+      "CNT-012"
+    ],
+    "dimension_refs": [
+      "D07",
+      "D08",
+      "D09",
+      "D10",
+      "D11",
+      "D12",
+      "D13",
+      "D14",
+      "D15",
+      "D16",
+      "D17",
+      "D18"
+    ],
+    "model": "不可解なのは、一度覚醒して離れた夢が4年後に同じ攻撃場面から続き、最後の声が現実でも聞こえたと語られることである。手掛かりは場面の一致、放送と座席順の対応、覚醒境界の声である。投稿者は当初、車両とトンネルを自分の記憶で説明する。夢全体の原因を残しつつ、放送と先行例により誰に次の処理が及ぶかを予測でき、最後の警告は次回の危険予想に結び付く。因果源として構成されるのは継続性のある夢現象で、小人は車内危害を実行する。夢状態のもとで警告された車両に乗ると、その順序に従って先行乗客が攻撃され、投稿者も次の対象になる。投稿者は覚醒して離脱し、再発の原因と次回の帰結は未確定のまま残る。",
+    "notes": "異常夢の対象化、夢・知覚の手掛かり、夢現象のPrimaryは再構成できる。D09の順序による予測とD10の因果源の境界に実質的な差がある。",
+    "status": "FINDING"
+  },
+  "target": {
+    "artifact_path": "docs/10_each_lore/0178_saruyume/0178_20_analysis.json",
+    "blob_sha": "d8c497bf6e90c29affefb2c736571f938b238b68",
+    "commit_sha": "7c7e31d65e9d12da6381cfe41c691412d353c5c7",
+    "reviewed_at": "2026-12-07T14:55:00Z"
+  },
+  "verdict": "Moderate"
+}

@@ -1,0 +1,215 @@
+{
+  "artifact": "10",
+  "checks": {
+    "evidence_content_support": {
+      "notes": "14件のContentは凍結Evidenceの範囲で支持される。初回の友人への伝達と現実で声を聞いたという記述はいずれも本人の申告として残される。",
+      "status": "PASS"
+    },
+    "narrative_reconstruction": {
+      "notes": "凍結Contentにある先行乗客ごとの危害、狙われる語り手、再開点、対処難化、終端と予想を具体的に復元できる。",
+      "status": "PASS"
+    },
+    "salient_content_completeness": {
+      "notes": "EVD-001–014を監査。初期型の行為・作用・結末、記憶への帰属と友人への伝達、掲載と保存に関する留保、比較異伝の識別差は凍結Contentで表現される。Review 00の典拠段階の欠落はこの判定に補入していない。",
+      "status": "PASS"
+    },
+    "structural_probe": {
+      "notes": "P01–P12の全項目で、凍結Contentにある必要な意味を復元できる。",
+      "status": "PASS"
+    },
+    "summary_reconstruction": {
+      "notes": "summaryの本文と構造から、初期型の具体的な出来事、来歴の留保、比較異伝との違いを再構成できる。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "声を聞いた後に完全覚醒を確認したという順序、現実で聞いたとの自己申告、次回への予想、掲載順と転載方向の未確定性が保たれる。",
+      "status": "PASS"
+    },
+    "variant_boundary": {
+      "notes": "凍結Evidenceが支持する範囲で、Alpha-web固有の回想は掲載形の差として扱われ、別人の読後体験は後代派生に隔離される。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0178",
+  "findings": [],
+  "reconstruction": {
+    "analysis_invariance": {
+      "notes": "凍結Contentとの比較では、D07–D10の夢・手掛かり・予測・原因、D11–D18の接触・作用・帰結・時間・制御・レイヤー、D19–D21の公開圏・情報の未確定・一般的背景、および派生の除外に必要な意味をsummaryから得られる。",
+      "status": "PASS"
+    },
+    "blind_decode": "1999年5月15日表示のAlpha-web「恐怖のアナウンス」と2000年8月2日付とされる匿名掲示板形が同じ初期の反復夢を語る。表示と保存は別で、掲載順と転載方向は不明。Alpha-web形には初回を十数年前の高校時代に置く前置きがある。語り手は夢だと知りながら薄暗い無人駅にいる。怖い目に遭うという放送を聞いても、自分なら覚められると思い、怖さを試すためお猿さん電車のような車両に乗る。トンネルと車両を過去の記憶で説明し、まだ怖くない。放送に続いて小人が最後尾の男性を裂いて内臓を取り出し、その前の女性の目をえぐる。死亡は描かれない。後ろから3番目の語り手は自分の番と察し、挽肉の放送に続いて小人と機械様のものが迫るところで強く念じて覚醒する。翌日、学校で会う友人全員に話し、面白がられたという。4年後、女性への危害から再開する。すぐ念じても覚めにくく、同じ放送と接近の中で念じ続けて二度目も離脱する。その際、また逃げるのか、次に来れば最後だと声が告げる。直後に目を開けて自室での完全覚醒を確認したと述べ、声を現実で聞いたと主張する。知覚時の覚醒状態と現実側での知覚は確定しない。投稿まで未再発と述べ、次回は夢で挽肉にされ、現実で心臓麻痺などで死ぬと予想する。原因や放送・警告の話者は不明で、実体験か創作かも未確定。2003年の『猿夢＋』は、読後数日に別人が類似夢を報告する派生で、読者一般への作用や絶対的初出は確定しない。",
+    "coverage_audit": [
+      {
+        "blind_reconstruction": "夢と自覚して薄暗い無人駅にいる。",
+        "content_ref": "CNT-001",
+        "difference": "NONE",
+        "salient_meaning": "自覚夢と薄暗い無人駅。"
+      },
+      {
+        "blind_reconstruction": "警告を承知し、覚められると考えて恐怖を試すため乗る。",
+        "content_ref": "CNT-002",
+        "difference": "NONE",
+        "salient_meaning": "乗車前警告、覚醒への自信、恐怖を試す乗車。"
+      },
+      {
+        "blind_reconstruction": "放送に続く二人の具体的な被害、次の予告と接近、被害・死亡の留保。",
+        "content_ref": "CNT-003",
+        "difference": "NONE",
+        "salient_meaning": "後方から二人に個別の重傷。次は語り手だが処理と死亡は未描写。"
+      },
+      {
+        "blind_reconstruction": "危害が迫るなか強く念じて覚醒。",
+        "content_ref": "CNT-004",
+        "difference": "NONE",
+        "salient_meaning": "初回は念じて覚醒・離脱。"
+      },
+      {
+        "blind_reconstruction": "4年後に女性の場面から再開し、放送と接近を繰り返す。",
+        "content_ref": "CNT-005",
+        "difference": "NONE",
+        "salient_meaning": "4年後、二人目の危害から再開し同じ予告と接近に至る。"
+      },
+      {
+        "blind_reconstruction": "すぐに念じても覚めにくく、接近の中で二度目も離脱。",
+        "content_ref": "CNT-006",
+        "difference": "NONE",
+        "salient_meaning": "再開に気付き直ちに試すが覚めにくく、念じ続けて離脱。"
+      },
+      {
+        "blind_reconstruction": "警告後に目を開けて完全覚醒を確認し、声を現実で聞いたと主張。",
+        "content_ref": "CNT-007",
+        "difference": "NONE",
+        "salient_meaning": "離脱時の声と覚醒確認の順序、現実知覚の本人申告。"
+      },
+      {
+        "blind_reconstruction": "夢や反復の理由と声の話者は不明。",
+        "content_ref": "CNT-008",
+        "difference": "NONE",
+        "salient_meaning": "夢・反復・放送・終端警告の原因主体は不明。"
+      },
+      {
+        "blind_reconstruction": "2003年の後代派生で読後数日に別人が報告する。",
+        "content_ref": "CNT-009",
+        "difference": "NONE",
+        "salient_meaning": "別人の読後の類似夢。一般則と絶対的初出は未確定。"
+      },
+      {
+        "blind_reconstruction": "未再発と述べ、次回の挽肉と心臓麻痺などを予想。",
+        "content_ref": "CNT-010",
+        "difference": "NONE",
+        "salient_meaning": "未再発の申告と、次回の夢内処理・現実の死亡予想。"
+      },
+      {
+        "blind_reconstruction": "掲示板保存ログと後年の本文転載を区別し、掲示板形は2000年8月2日付とされる。",
+        "content_ref": "CNT-011",
+        "difference": "NONE",
+        "salient_meaning": "初期型の掲示板保存本文と別サイト再掲。日時は転載表示の確度。"
+      },
+      {
+        "blind_reconstruction": "遊園地の記憶と過去の映像による本人の説明。",
+        "content_ref": "CNT-012",
+        "difference": "NONE",
+        "salient_meaning": "トンネルと車両を過去の記憶で解釈し、その段階では怖くない。"
+      },
+      {
+        "blind_reconstruction": "翌日学校で会う友人全員に話し、面白がられたという。",
+        "content_ref": "CNT-013",
+        "difference": "NONE",
+        "salient_meaning": "翌日の友人全員への語りと、面白がったという反応の自己申告。"
+      },
+      {
+        "blind_reconstruction": "1999年表示の別掲載形と前置きがあり、保存日と表示日を区別して掲載順・転載方向を保留。",
+        "content_ref": "CNT-014",
+        "difference": "NONE",
+        "notes": "目録と本文の具体的保存日は来歴の参照情報としてContentに残っている。",
+        "salient_meaning": "Alpha-webの1999年表示、保存で確認される共通の筋、固有の回想、掲載順・転載方向の留保。"
+      }
+    ],
+    "probes": [
+      {
+        "blind": "語り手、小人、先行乗客、話者不明の放送と警告。",
+        "difference": "NONE",
+        "probe_id": "P01",
+        "reference": "同じ主体と役割。"
+      },
+      {
+        "blind": "先行二人が負傷し、語り手は次の標的となる。",
+        "difference": "NONE",
+        "probe_id": "P02",
+        "reference": "同じ直接被害者と未処理の標的。"
+      },
+      {
+        "blind": "自覚夢の中で、警告を承知して乗車する。",
+        "difference": "NONE",
+        "probe_id": "P03",
+        "reference": "初回の車内危害系列への接触は警告付きの乗車。"
+      },
+      {
+        "blind": "小人は直接加害。夢・反復・放送の原因や話者は不明。",
+        "difference": "NONE",
+        "probe_id": "P04",
+        "reference": "直接加害者と夢・反復・声の原因主体を区別。"
+      },
+      {
+        "blind": "放送に沿い後方から順次攻撃され、語り手には機械様のものが迫る。",
+        "difference": "NONE",
+        "probe_id": "P05",
+        "reference": "同じ順次攻撃と語り手への接近。"
+      },
+      {
+        "blind": "駅から乗車、記憶解釈、危害、覚醒、途中再開、警告と覚醒確認。",
+        "difference": "NONE",
+        "probe_id": "P06",
+        "reference": "同じ主要な状態遷移。"
+      },
+      {
+        "blind": "覚醒を挟み4年後、二人目の危害から再開。",
+        "difference": "NONE",
+        "probe_id": "P07",
+        "reference": "同じ間隔と再開点。"
+      },
+      {
+        "blind": "乗車で危険に接し、放送と座席順で次の危害を見込む。初期型に読者条件は見えない。",
+        "difference": "NONE",
+        "probe_id": "P08",
+        "reference": "同じ車内規則。後代派生の読書は初期型から外れる。"
+      },
+      {
+        "blind": "念じて二度離脱し、二度目はすぐに効かない。",
+        "difference": "NONE",
+        "probe_id": "P09",
+        "reference": "同じ本人の試行と制御の難化。"
+      },
+      {
+        "blind": "警告後に自室で完全覚醒を確認。未再発と述べ、次回の処理と死を予想。",
+        "difference": "NONE",
+        "probe_id": "P10",
+        "reference": "同じ終端の順序と将来予想。"
+      },
+      {
+        "blind": "真偽、知覚時の覚醒、再発・死、原因、初期形の先後は未確定。",
+        "difference": "NONE",
+        "notes": "Blind Decodeは二掲載形を同一著者に帰属させていない。",
+        "probe_id": "P11",
+        "reference": "同じ実質的留保。書き手の同一性も確定しない。"
+      },
+      {
+        "blind": "同じ反復夢の初期二掲載形と、読後に別人が報告する後代派生。",
+        "difference": "NONE",
+        "probe_id": "P12",
+        "reference": "VAR-001とVAR-002の同じ境界。"
+      }
+    ],
+    "reference_story": "初期型の語り手は自覚夢で無人駅におり、乗車前に危険を告げられても覚醒できると考え、お猿さん電車に似た車両で恐怖を試す。発車後にトンネルを幼少期の遊園地、車両も過去の記憶で説明する。後部から3番目に座った語り手は、放送に従って最後尾の男性の内臓とその前の女性の目が小人によって取り出されるのを目撃する。自分への挽肉の予告と機械様のものの接近を受け、念じて覚醒する。二人の死亡と語り手への処理は明示されない。翌日の友人への口頭伝達と反応は本人申告。4年後に女性への攻撃から再開し、早くから念じてもすぐには覚めず、同じ予告を経て離脱する。警告の声を聞いた後で目を開け、完全覚醒を確認する。現実で声を聞いたとの主張に独立した確認はなく、知覚時の完全覚醒も未確定。投稿時まで未再発と述べ、次の夢での処理と現実側での死を予想する。夢、反復、放送と警告の原因主体は不明。初期型はAlpha-webと掲示板の両掲載形で確認される。Alpha-web形だけに高校時代を振り返る前置きがあり、表示日と保存を区別しても両者の順序、転載方向、書き手の同一性は決まらない。読後の別人の類似夢を報告する2003年『猿夢＋』は後代派生で、絶対的初出と一般化可能性は未確定。",
+    "verdict": "PASS"
+  },
+  "review_seq": 9,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0178_saruyume/0178_10_contents.json",
+    "blob_sha": "74f7fbe5cc3a4397d74b5d7265860d7072fa4da2",
+    "commit_sha": "0ce285e79a28a088dc3844237c3b20ad17a083a1",
+    "reviewed_at": "2026-12-07T15:10:37Z"
+  },
+  "verdict": "Pass"
+}

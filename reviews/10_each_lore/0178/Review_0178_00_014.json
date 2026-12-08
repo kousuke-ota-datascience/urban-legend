@@ -1,0 +1,97 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "Alpha-webの掲載表示・目録保存・本文保存と、同一スレッドの期間から推定される掲示板本文の掲載上限を区別している。後代の起源説も、1999年の同時代保存を示していない。",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "照合できた既存Evidenceの要約は、本文の叙述、返信者の記憶・推測、研究による報告を区別している。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "保存ログ、転載、後代研究を区別している。二つの転載に一致する個別日時は、原ログによる独立照合として扱われていない。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "初期形の場面・解釈の推移、比較形の接触・危害規則、初期Web流通の資料を監査した。最初の夢の現実味による疑い、比較形固有の車内進入と危害の進み方、同じ話への投票所経由の案内がEvidenceから欠落している。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "掲示板保存ログ・本文再掲・投票記録・後代研究は、それぞれ本文、流通、受容、来歴の異なる根拠として扱える。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "レス9・12・13、直後のレス20・21・24、比較形の再掲本文、廣田の集計報告、押見の注5を照合した。Waybackの4資料は直接再取得できなかったため、その保存表示とSRC-008の個別コメントは凍結記録に依存する。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "初期二形の先後・著者・転載方向、再掲上の日時、夢と覚醒の境界、比較形の読書因果と掲載者の同一性を留保している。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0178",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-003",
+        "EVD-010"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "レス12の順序に沿って、着席後の感覚と疑い、記憶による一時的な納得、危害の目撃による再度の疑いをEvidenceに残す。",
+      "impact": "具体的な物語再構成とD08・D09の評価で、感覚から生じた最初の疑いに対して記憶がいったん説明を与え、その説明が危害の目撃で崩れるという順序を復元できない。",
+      "rationale": "レス12では、着席直後の生暖かい空気と現実味で夢かと疑い、トンネルに入ってから過去の記憶で光景を説明し、最初の危害を見て再び夢かと疑う。EVD-010は記憶による納得とその後の疑いを保持するが、それに先立つ感覚と疑いを保持していない。[掲示板保存ログ・レス12](https://kako.5ch.io/test/read.cgi/occult/965152644) [本文再掲・レス12](https://obake.cc/entry/saruyume)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-001",
+        "SRC-005"
+      ],
+      "summary": "乗車直後に夢かどうかを疑う最初の契機が欠落している。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-007"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "比較異伝の識別に必要な範囲で、トンネル前後の乗り物の変化、停車と危害の対応、複数人が一度に標的になる進行を収録する。読書が夢を起こしたかどうかの留保を維持する。",
+      "impact": "比較異伝の境界を判断する際、初期形の警告付きの意図的乗車と座席順に一人ずつ進む危害が、比較形でもそのまま続くかのように読める。比較形では夢内で乗り物が変わり、席の消失に加えて一度の停車で番が大きく進む。",
+      "rationale": "レス77〜81では、語り手が夢の遊園地で乗っていた乗り物がトンネルの先で新幹線に変わる。車内では停車と危害が対応し、後方の席が消える場面の後、ある停車で複数人が一度に死亡して直後の同乗者の番になる。EVD-007は読書と発夢の関係、席の消失、覚醒を保持するが、この進入と危害の進行を保持していない。[「猿夢＋」転載・レス77〜81](https://nazolog.com/blog-entry-3149.html)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-006"
+      ],
+      "summary": "比較形「猿夢＋」で車内へ入る経過と、番が一度に進む仕組みが欠落している。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-007",
+        "EVD-020",
+        "EVD-021"
+      ],
+      "finding_id": "F003",
+      "fix_direction": "比較形の夢の叙述から独立した初期形の流通史Evidenceとして、投票所への案内を収録する。実際の閲読経路や媒体間の到達規模は留保する。",
+      "impact": "D03のPrimaryを比較する際、投票所がこの話の受容を記録した場に加え、この話を探す読者に明示的に案内された場でもあることを評価できない。",
+      "rationale": "2003年付のレス76は、元の話を知らない読者に、上位に入っている投票所で探すよう具体的に案内する。既存Evidenceにはこの話の得票・反応と投票所の一般的な利用があるが、この話を探す経路として投票所が明示された記録はない。[「猿夢＋」転載・レス76](https://nazolog.com/blog-entry-3149.html) [廣田論文・108頁](https://ko-sho.org/download/k_041/SFNRJ_K_041_10.pdf)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-006",
+        "SRC-008",
+        "SRC-009"
+      ],
+      "summary": "初期形を探す読者に、外部投票所の上位項目を案内した掲載記録が欠落している。"
+    }
+  ],
+  "review_notes": "押見論文の注5でスレッドキーと2000年8月2日から10月7日までの期間を確認した。Alpha-webの1999年表示を重視する外部記事も、同年の本文保存が見つかっていないと明記している。[押見論文・注5](https://seijo.repo.nii.ac.jp/record/6228/files/jpn-045-01.pdf#page=1) [Alpha-web掲載を検討した記事](https://uma.earth/read/saru-yume)",
+  "review_seq": 14,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0178_saruyume/0178_00_sources.json",
+    "blob_sha": "24616b211dd63f19ab2712df08a966d48bfa0dd2",
+    "commit_sha": "812d4607b3bba62c7329b16aec87be290952682d",
+    "reviewed_at": "2026-12-08T00:10:25Z"
+  },
+  "verdict": "Moderate"
+}
