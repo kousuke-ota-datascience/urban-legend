@@ -1,0 +1,62 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "掲示板本文の掲載上限は押見のスレッド期間との照合で2000年10月7日と推定できる。Alpha-webの1999年表示、保存時点、元の公開時点は別の主張であり、確認した追加資料からも初期二形の実際の掲載順や転載方向は確定しない。 [押見論文・注5](https://seijo.repo.nii.ac.jp/record/6228/files/jpn-045-01.pdf#page=24)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "照合できたパラフレーズは、語り手の申告、作中人物の説明、返信者の記憶、研究上の推定を帰属先ごとに保持する。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "保存ログと転載は本文への直接派生として扱える。押見の注5はスレッド全体の期間、廣田の集計は外部投票所での受容を支持する。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "初期型の本文と来歴、比較異伝の接触・作用・覚醒・結末、投票と閲読案内を監査した。比較異伝の冒頭で語り手が元話に読者向け警告がなかったと明示し、読み進めた判断を後から疑うという、読書を入口とみなす伏線が欠けている。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "保存ログ、本文転載、投票記録、研究論文、後代の解説を、それぞれが裏付ける主張に応じて評価した。掲示板本文、比較異伝の転載、押見のスレッド期間、廣田の投票集計は公開資料で照合した。Waybackの登録4件は直接取得できず、関連する公開資料との照合に限った。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "保存ログのレス9・12・13とレス20・21・24、比較異伝のレス76〜81の転載、および両論文の該当箇所は、既存Evidenceの主要な主張を支持する。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "個別投稿時刻、先行閲読の行き先、作者、夢の実体験性、二度目の声を聞いた時点の覚醒状態、次回の帰結、読書と類似夢の因果を保留している。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0178",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-007",
+        "EVD-023"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "EVD-007に、元話には読者向けの災難の警告がなかったと語り手が述べ、読み進めたことを後から疑う、と一文加える。読書の因果と一般化は引き続き保留する。",
+      "impact": "読者への危険が元話から引き継がれた設定なのか、後代の語り手が元話の警告の不在を踏まえて新たに疑ったのかを、比較異伝自身の語りに即して判別できない。",
+      "rationale": "SRC-006のレス76では、語り手が元話に読者向けの災難の注意書きがなかったと述べ、読み進めたことが間違いだったかもしれないと振り返る。EVD-007は読書後の夢と結末の入口仮説を、EVD-023は元話の探し方を保持している。現行Evidenceからは、比較異伝の語り手自身が元話とのルールの差を指摘し、読書時の判断を後から問い直す導入を復元できない。 [「猿夢＋」レス76](https://nazolog.com/blog-entry-3149.html)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-006"
+      ],
+      "summary": "「猿夢＋」が読者への警告の不在を読書の危険につなげる導入がEvidenceにない。"
+    }
+  ],
+  "review_notes": "直接取得できなかったのはSRC-003、SRC-004、SRC-007、SRC-008。Alpha-webの本文・目録と外部まとめは同じ保存資料を参照した記事、得票は廣田論文でも照合した。保存本文の細部、転載ヘッダー、投票コメントには直接再照合の限界が残る。 [資料比較記事](https://uma.earth/read/saru-yume) [廣田論文](https://ko-sho.org/download/k_041/SFNRJ_K_041_10.pdf) Research suggestion — Alpha-webの2001年3月保存という二次資料の記述は、リンク先に表示される2003年の指定と一致しない。差が対象本文の保存時点を動かすかは、本文を取得できた時点で確認できる。 [二次資料](https://www.toshidensetsu-labo.net/saru-yume-urban-legend-2026/)",
+  "review_seq": 19,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0178_saruyume/0178_00_sources.json",
+    "blob_sha": "bcae0f064eea2ed987543c8322c58cf93ef7ec4e",
+    "commit_sha": "20192e75e28d9c4e62c99079e2101d8a51f2e001",
+    "reviewed_at": "2026-12-08T06:57:43Z"
+  },
+  "verdict": "Minor"
+}
