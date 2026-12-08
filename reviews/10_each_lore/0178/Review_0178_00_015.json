@@ -1,0 +1,62 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "掲示板本文の掲載上限は2000年10月7日と推定できる。1999年のAlpha-web表示、後日の保存記録、掲示板で挙げられた先行閲読候補からは、初期二形の実際の先後や起源を確定できない。",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "照合できた証拠は要約として原文の主張の範囲を保つ。本文、転載ヘッダー、参加者の返信、研究者による集計報告を区別している。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "保存ログは発信本文と返信を伝える。転載ヘッダー、研究上のスレッド期間、後代掲載者と語り手の関係はそれぞれ別の証拠として扱われている。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "初期型の本文・返信・再掲と受容記録、および比較形の本文を監査した。比較形の危害告知の位置づけと、覚醒後に残る再発・死亡への恐れがEVD-007に欠ける。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "保存ログ・本文再掲、後代解説、研究論文の区別は妥当。押見の注5で初代スレのキーと期間を確認した。[押見論文](https://seijo.repo.nii.ac.jp/record/6228/files/jpn-045-01.pdf#page=24)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "初期型の展開、先行閲読への言及、比較形の既記載部分、投票順位、スレッド期間を確認した。Waybackの4件の照合限界はreview_notesに記載した。[掲示板保存ログ](https://kako.5ch.io/test/read.cgi/occult/965152644) [比較形の再掲](https://nazolog.com/blog-entry-3149.html) [廣田論文](https://ko-sho.org/download/k_041/SFNRJ_K_041_10.pdf)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "実夢か創作か、初期二形の先後と書き手、先行乗客の生死、警告を聞いた時点の覚醒状態、次回の予想、読書と類似夢の因果について、既記載の留保を確認した。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0178",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-007",
+        "EVD-008"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "EVD-007に駅名として聞いた告知、元話との照合から覚醒を急ぐ経過、覚醒後の再発回避の意向と心臓発作への懸念を追記する。死は本人の懸念として帰属させる。",
+      "impact": "必須の異伝比較で、駅名として現れる危害の告知が語り手の認識と対処を変える経過、および元話と比較形の双方が現実側の死への懸念を残すという共通点を復元できない。初期型の死の予想には声の警告が先行し、比較形では語り手が自ら恐怖から死を懸念するという差も失われる。",
+      "rationale": "SRC-006のレス79では語り手は危害の名称を次の駅名として聞き、停車時の危害を見て元話の夢かもしれないと判断し、覚醒を急ぐ。レス81では覚醒後も再び見ることを避けたいと述べ、恐怖による心臓発作で死ぬ可能性を考える。[猿夢＋の再掲](https://nazolog.com/blog-entry-3149.html)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-006"
+      ],
+      "summary": "EVD-007は「猿夢＋」の停車時の告知と覚醒後の終端を十分に保持していない。"
+    }
+  ],
+  "review_notes": "SRC-003・004・007・008のWayback保存ページは今回のWeb取得では本文を再取得できなかった。Alpha-webの表示・本文の共通性と初期再掲のヘッダーは公開調査報告、投票順位は廣田論文でも照合した。個々の保存ページ固有の表示とコメントは独立再確認が限られる。Research suggestion — Alpha-web本文について、公開解説間で異なる保存時期の報告があるため、保存一覧と該当本文を組み合わせて確認する。現時点の情報で初期二形の実際の掲載順は変わらない。[保存資料の調査報告](https://uma.earth/read/saru-yume) [別の保存時期の報告](https://www.toshidensetsu-labo.net/sharekowa-shoshutsu-nenpyo/) [廣田論文](https://ko-sho.org/download/k_041/SFNRJ_K_041_10.pdf)",
+  "review_seq": 15,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0178_saruyume/0178_00_sources.json",
+    "blob_sha": "072c3e2266727d4fdc0f65d8bfac3cc4891344bf",
+    "commit_sha": "08fb3d160cb90eb32cb560cd23201559b488fabe",
+    "reviewed_at": "2026-12-08T00:21:17Z"
+  },
+  "verdict": "Moderate"
+}
