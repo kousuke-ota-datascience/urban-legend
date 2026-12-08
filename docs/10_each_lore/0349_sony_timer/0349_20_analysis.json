@@ -4,18 +4,20 @@
   "macro_category": "企業・商品",
   "entry_type": "企業・製品故障俗説",
   "version_scope": {
-    "description": "一定期間後の製品故障をソニーの意図的な寿命設計へ帰属する共有核。",
+    "description": "ソニー製品が一定期間後に故障するよう、ソニーが意図的に仕込んだのではないかと疑う形（VAR-001）。2006年の否定の中に現れる具体形と、2007年に報じられた疑念の共通部分を対象とする。",
     "included_variants": [
       "VAR-001"
     ],
-    "excluded_variants": [],
+    "excluded_variants": [
+      "VAR-002"
+    ],
     "content_refs": [
       "CNT-001",
       "CNT-002",
-      "CNT-003",
-      "CNT-004"
+      "CNT-005",
+      "CNT-006"
     ],
-    "notes": "意図的設計の事実認定は含めない。"
+    "notes": "保証満了頃や購入から1年1カ月という時期は各資料の具体形に限る。2006年のパネル発言と2007年の広報回答は、この形への応答・再提示の来歴として用いる。"
   },
   "dimensions": [
     {
@@ -23,75 +25,94 @@
       "status": "U",
       "primary": null,
       "secondary": [],
-      "rationale": "2007年の株主総会で語が質問に用いられたことは確認できるが、成立年代を直接固定する資料は今回の範囲では確定していない。",
-      "manifestation": "生成年代不明。",
+      "rationale": "購入から1年1カ月で故障する仕掛けへの言及は2006年6月まで遡れる。成立年代を特定の年代帯に絞る根拠は不足する。",
+      "manifestation": "2006年6月はこの形の確認時点。成立年代は不明。",
       "content_refs": [
-        "CNT-001",
         "CNT-002",
-        "CNT-003",
-        "CNT-004"
+        "CNT-006"
+      ],
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-006"
       ]
     },
     {
       "dimension_id": "D02",
-      "status": "U",
-      "primary": null,
+      "status": "D",
+      "primary": {
+        "code_id": "D02.WEB.WEBSITE",
+        "parent_id": "D02.WEB"
+      },
       "secondary": [],
-      "rationale": "最初に流通した媒体は確定していない。",
-      "manifestation": "最古確認流通媒体不明。",
+      "rationale": "現存する採用資料のうち、同定可能な形を読者へ最も早く直接提示する媒体はITmediaのオンライン記事である。パネルでの否定も同記事が伝えるが、その伝言経路や先行する原投稿の媒体は特定できない。",
+      "manifestation": "2006年6月、ITmediaが購入から1年1カ月で壊れるという埋め込み説を否定の発言とともにWeb上で提示した。",
       "content_refs": [
-        "CNT-001",
-        "CNT-002",
-        "CNT-003",
-        "CNT-004"
+        "CNT-006"
+      ],
+      "evidence_refs": [
+        "EVD-006"
       ]
     },
     {
       "dimension_id": "D03",
-      "status": "U",
-      "primary": null,
+      "status": "D",
+      "primary": {
+        "code_id": "D03.WEB.WEBSITE",
+        "parent_id": "D03.WEB"
+      },
       "secondary": [],
-      "rationale": "current Scoped Contentは2007年株主総会で語が質問に用いられたことを示すが、伝承が受容者へ流通した媒体ポートフォリオを確定する情報はない。",
-      "manifestation": "確認流通媒体はcurrent Scoped Contentから未確定。",
+      "rationale": "同時代のオンライン記事が同一の因果核を、具体的な埋め込み説の否定とネット上の疑念の紹介という形で実際に再提示している。疑念の原投稿が載った個別媒体は特定できない。",
+      "manifestation": "ITmediaとJ-CASTニュースのWeb記事でこの形の再提示を確認できる。",
       "content_refs": [
-        "CNT-001",
         "CNT-002",
-        "CNT-003",
-        "CNT-004"
+        "CNT-005",
+        "CNT-006"
+      ],
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-005",
+        "EVD-006"
       ]
     },
     {
       "dimension_id": "D04",
-      "status": "U",
-      "primary": null,
+      "status": "D",
+      "primary": {
+        "code_id": "D04.CON.DEBUNK_RECIRCULATION",
+        "parent_id": "D04.CON"
+      },
       "secondary": [],
-      "rationale": "current Evidenceは2007年時点で俗称が公的に認知されていたことを示すが、多様な形から代表形が固定された生成・変容過程までは示さない。",
-      "manifestation": "生成・変容パターンはcurrent Evidenceから未確定。",
+      "rationale": "2006年の担当者の否定と2007年の広報取材を伝える別の報道が、一定期間後の故障を意図的な仕込みに帰す説を再提示している。否定による読者数や信奉の変化は不明。",
+      "manifestation": "仕掛けの埋め込みや意図的な故障設計の疑念が、企業側の否定を報じる記事で再び示される。",
       "content_refs": [
-        "CNT-001",
         "CNT-002",
-        "CNT-003",
-        "CNT-004"
+        "CNT-005",
+        "CNT-006"
+      ],
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-005",
+        "EVD-006"
       ]
     },
     {
       "dimension_id": "D05",
-      "status": "D",
+      "status": "I",
       "primary": {
         "code_id": "D05.PRP.EXPLANATORY_CLAIM",
         "parent_id": "D05.PRP"
       },
       "secondary": [],
-      "rationale": "製品故障の理由を隠れた設計意図で説明する命題。",
-      "manifestation": "説明命題。",
+      "rationale": "同時代記事が伝える疑念は、一定期間後の故障を設計意図で説明する命題として受容者に提示される。原投稿の具体的な形式は確認できず、報道上の再提示から判定した。",
+      "manifestation": "ソニーが一定期間後に壊れるよう仕込んだのではないか、という説明命題。",
       "content_refs": [
         "CNT-001",
         "CNT-002",
-        "CNT-003",
-        "CNT-004"
+        "CNT-006"
       ],
       "evidence_refs": [
-        "EVD-001"
+        "EVD-004",
+        "EVD-006"
       ]
     },
     {
@@ -101,17 +122,15 @@
         "code_id": "D06.T6"
       },
       "secondary": [],
-      "rationale": "公的質疑では語の存在は認められる一方、意図的設計の事実は確認されない。",
-      "manifestation": "真偽未確定の俗説。",
+      "rationale": "同時代報道は意図的な設計を疑念として紹介している。メーカー側の否定が報じられたことと、伝承がとる真偽の提示は区別する。",
+      "manifestation": "狙った時期に故障させているのではないか、という真偽を開いた疑念。",
       "content_refs": [
-        "CNT-001",
         "CNT-002",
-        "CNT-003",
-        "CNT-004"
+        "CNT-005"
       ],
       "evidence_refs": [
-        "EVD-001",
-        "EVD-002"
+        "EVD-004",
+        "EVD-005"
       ]
     },
     {
@@ -122,16 +141,16 @@
         "parent_id": "D07.TPS"
       },
       "secondary": [],
-      "rationale": "意味形成対象は製品故障とそのタイミング。",
-      "manifestation": "機器・製品故障。",
+      "rationale": "この伝承がなければ、ソニー製品がなぜ一定期間後に故障するとされるのかが説明されない。",
+      "manifestation": "製品の故障とその時期を説明の対象とする。",
       "content_refs": [
         "CNT-001",
         "CNT-002",
-        "CNT-003",
-        "CNT-004"
+        "CNT-006"
       ],
       "evidence_refs": [
-        "EVD-001"
+        "EVD-004",
+        "EVD-006"
       ]
     },
     {
@@ -142,13 +161,16 @@
         "parent_id": "D08.PAT"
       },
       "secondary": [],
-      "rationale": "一定期間経過と故障の時間的近接が根拠として扱われる。",
-      "manifestation": "時間相関パターン。",
+      "rationale": "一定期間の経過と故障が重なると語られることが、仕込みを疑う手掛かりになる。",
+      "manifestation": "保証が切れた頃や購入から1年1カ月という時期と故障が結び付けられる。",
       "content_refs": [
         "CNT-001",
         "CNT-002",
-        "CNT-003",
-        "CNT-004"
+        "CNT-006"
+      ],
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-006"
       ]
     },
     {
@@ -159,11 +181,16 @@
         "parent_id": "D09.CAU"
       },
       "secondary": [],
-      "rationale": "一定期間後の製品故障をメーカー側の意図的な設計・寿命設定が起こすものとして直接因果化する。",
-      "manifestation": "メーカーの意図的設計を製品故障の直接原因として置く。",
+      "rationale": "故障時期を、ソニーがその時期に壊れるよう仕込んだという疑念によって直接説明する。具体的な設計目的は資料から確定しない。",
+      "manifestation": "一定期間後の製品故障の直接原因として意図的な仕込みを仮定する。",
       "content_refs": [
         "CNT-001",
-        "CNT-002"
+        "CNT-002",
+        "CNT-006"
+      ],
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-006"
       ]
     },
     {
@@ -174,13 +201,15 @@
         "parent_id": "D10.HUM"
       },
       "secondary": [],
-      "rationale": "俗説上の因果主体は企業組織としてのソニー。",
-      "manifestation": "組織主体。",
+      "rationale": "報じられた疑念は、製品の製造元であるソニーを意図的な仕込みの主体に置く。",
+      "manifestation": "ソニーという企業組織を、疑われる故障設計の主体とする。",
       "content_refs": [
-        "CNT-001",
         "CNT-002",
-        "CNT-003",
-        "CNT-004"
+        "CNT-006"
+      ],
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-006"
       ]
     },
     {
@@ -191,13 +220,16 @@
         "parent_id": "D11.CON"
       },
       "secondary": [],
-      "rationale": "一定期間の経過が故障との結び付きの条件として語られる。",
-      "manifestation": "時間条件。",
+      "rationale": "購入後、故障するとされる時期に達することが条件として提示される。時期の具体値は形によって異なる。",
+      "manifestation": "保証期間を過ぎた頃、または購入から1年1カ月で故障すると語られる。",
       "content_refs": [
         "CNT-001",
         "CNT-002",
-        "CNT-003",
-        "CNT-004"
+        "CNT-006"
+      ],
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-006"
       ]
     },
     {
@@ -208,13 +240,16 @@
         "parent_id": "D12.OTD"
       },
       "secondary": [],
-      "rationale": "直接の作用対象はソニー製品。",
-      "manifestation": "製品対象。",
+      "rationale": "所定の時期に故障するよう仕込まれたとされる対象は、利用者が手にしたソニー製品である。",
+      "manifestation": "意図的な故障設計が向けられるのは製品そのもの。",
       "content_refs": [
         "CNT-001",
         "CNT-002",
-        "CNT-003",
-        "CNT-004"
+        "CNT-006"
+      ],
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-006"
       ]
     },
     {
@@ -222,18 +257,21 @@
       "status": "D",
       "primary": null,
       "secondary": [],
-      "rationale": "俗説は意図的寿命設計による製品故障を想定するが、現行D13の作用機序Childに直接対応するものがない。",
-      "manifestation": "設計された寿命による故障。",
+      "rationale": "疑念の内容は、製品を一定期間後に壊れるよう意図的に仕込むというもの。故障時期の設計という作用は明示されるが、作動時に製品へどう介入するかは示されない。",
+      "manifestation": "時期の到来で、あらかじめ仕込まれた設計によりソニー製品が故障するとされる。",
       "content_refs": [
         "CNT-001",
         "CNT-002",
-        "CNT-003",
-        "CNT-004"
+        "CNT-006"
       ],
       "taxonomy_gap": {
         "present": true,
-        "description": "意図的な製品寿命設計・計画的故障を直接表す作用機序ChildがD13にない。"
-      }
+        "description": "意図的に製品の故障時期を設計するという作用に直接対応するChildがない。機器異常を起こす物体操作に当てるには、故障という帰結と区別できる操作の記述が必要になる。"
+      },
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-006"
+      ]
     },
     {
       "dimension_id": "D14",
@@ -242,13 +280,14 @@
         "code_id": "D14.NEG"
       },
       "secondary": [],
-      "rationale": "製品故障は利用者に不利益を与える。",
-      "manifestation": "負。",
+      "rationale": "主帰結の機器故障は利用者の不利益である。",
+      "manifestation": "製品が故障し、保証期間後の形では有償修理が必要になるとされる。",
       "content_refs": [
         "CNT-001",
-        "CNT-002",
-        "CNT-003",
-        "CNT-004"
+        "CNT-002"
+      ],
+      "evidence_refs": [
+        "EVD-004"
       ]
     },
     {
@@ -259,13 +298,16 @@
         "parent_id": "D15.MAT"
       },
       "secondary": [],
-      "rationale": "俗説の主要帰結はソニー製品という機器の故障であり、current taxonomyの『機器故障、データ削除』に直接対応する。",
-      "manifestation": "機器故障。",
+      "rationale": "仕込みが作用したとされる結果、製品が故障状態になる。",
+      "manifestation": "ソニー製品が機器として正常に作動しなくなる。",
       "content_refs": [
         "CNT-001",
         "CNT-002",
-        "CNT-003",
-        "CNT-004"
+        "CNT-006"
+      ],
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-006"
       ]
     },
     {
@@ -276,13 +318,16 @@
         "parent_id": "D16.DLY"
       },
       "secondary": [],
-      "rationale": "購入直後ではなく一定期間後に生じるとされる。",
-      "manifestation": "遅延発現。",
+      "rationale": "仕込まれたとされる設計と故障の間に一定期間があり、この間隔が俗説の成立に必要である。",
+      "manifestation": "製品の購入から一定期間経過した頃に、故障が遅れて現れるとされる。",
       "content_refs": [
         "CNT-001",
         "CNT-002",
-        "CNT-003",
-        "CNT-004"
+        "CNT-006"
+      ],
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-006"
       ]
     },
     {
@@ -290,13 +335,16 @@
       "status": "U",
       "primary": null,
       "secondary": [],
-      "rationale": "俗説核に確立した回避・解除策はない。",
-      "manifestation": "制御法不明。",
+      "rationale": "資料は故障の時期と想定原因を示すが、故障を回避・解除する手順は示さない。修理の必要性は故障後の帰結である。",
+      "manifestation": "保証期間後の有償修理が語られる一方、故障を防ぐ手立ては不明。",
       "content_refs": [
         "CNT-001",
         "CNT-002",
-        "CNT-003",
-        "CNT-004"
+        "CNT-006"
+      ],
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-006"
       ]
     },
     {
@@ -306,13 +354,18 @@
         "code_id": "D18.L1"
       },
       "secondary": [],
-      "rationale": "俗説内部で企業の設計が製品故障へつながる因果として構成される。",
-      "manifestation": "伝承内因果層。",
+      "rationale": "意図的な仕込みによる製品故障は伝承内に置かれる。報道での取り上げや否定から、受容者への直接作用や独立した社会現実効果は確定できない。",
+      "manifestation": "伝承の因果モデルの内側で、企業によるとされる設計が製品故障につながる。",
       "content_refs": [
         "CNT-001",
         "CNT-002",
-        "CNT-003",
-        "CNT-004"
+        "CNT-005",
+        "CNT-006"
+      ],
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-005",
+        "EVD-006"
       ]
     },
     {
@@ -320,13 +373,15 @@
       "status": "U",
       "primary": null,
       "secondary": [],
-      "rationale": "current Scoped Contentは2007年株主総会で語が質問に用いられた事実を示すが、どの社会範囲まで流通していたかは確定できない。",
-      "manifestation": "社会的流通範囲はcurrent Scoped Contentから未確定。",
+      "rationale": "ネット上で疑念が表明され、公開記事でも再提示されたことは分かる。原投稿の公開範囲や受容者の範囲は確認できない。",
+      "manifestation": "オンラインでの表明・再提示を確認できるが、どの社会範囲に伝わったかは不明。",
       "content_refs": [
-        "CNT-001",
         "CNT-002",
-        "CNT-003",
-        "CNT-004"
+        "CNT-006"
+      ],
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-006"
       ]
     },
     {
@@ -334,13 +389,17 @@
       "status": "U",
       "primary": null,
       "secondary": [],
-      "rationale": "Scoped Contentはメーカーの意図的設計を俗説上の原因として置くが、真相・追加情報・回避情報を企業内部が偏って保持する構造は示さない。",
-      "manifestation": "特権情報保持者はcurrent Scoped Contentから確定できない。",
+      "rationale": "ソニーは疑念の中で設計主体とされるが、設計や回避の情報を誰が特権的に保持するかは示されない。",
+      "manifestation": "製品の故障時期を仕組んだとする疑念はあるが、誰が真相や回避法を知るかは不明。",
       "content_refs": [
-        "CNT-001",
         "CNT-002",
-        "CNT-003",
-        "CNT-004"
+        "CNT-005",
+        "CNT-006"
+      ],
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-005",
+        "EVD-006"
       ]
     },
     {
@@ -350,18 +409,18 @@
         "code_id": "D21.A2"
       },
       "secondary": [],
-      "rationale": "実在企業ソニーとその製品ブランドを直接アンカーにする。",
-      "manifestation": "具体的実在企業・商品。",
+      "rationale": "伝承は製造主体として実在のソニーを名指しし、その製品を故障の対象にしている。",
+      "manifestation": "実在企業ソニーと同社の製品が具体的な現実アンカーになる。",
       "content_refs": [
         "CNT-001",
         "CNT-002",
-        "CNT-003",
-        "CNT-004"
+        "CNT-006"
       ],
       "evidence_refs": [
-        "EVD-001"
+        "EVD-004",
+        "EVD-006"
       ]
     }
   ],
-  "analysis_notes": "俗説の存在と俗説内容の事実性を分離する。"
+  "analysis_notes": "意図的な仕込みを疑う形の流通と、実際の故障時期や設計意図の実証は区別する。"
 }
