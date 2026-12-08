@@ -1,0 +1,65 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "2000年10月7日という掲示板掲載上限、転載に表示された8月2日の個別日時、Alpha-webの1999年表示、後年の保存時点は区別されている。初期二形の掲載順と起源は未確定。",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "確認できた本文では、要約が語り手の申告、返信者の記憶・推測、研究者の判断を区別している。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "初代スレの保存ログは本文を保持する。個別時刻は転載ヘッダーに依存し、比較形の再掲者と語り手の同一性は保留されている。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "初期形の本文、直後の返信、比較形、早期流通・受容記録を監査した。初回の最初の攻撃直後に語り手が離脱を保留して観察を続ける判断が、EVD-003・004・010のいずれにも抽出されていない。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "掲示板保存ログ、本文転載、投票記録、後代研究を用途に応じて評価した。押見は初代スレの期間を、廣田は投票集計と外部サイトの利用を支持する。 [押見論文](https://seijo.repo.nii.ac.jp/record/6228/files/jpn-045-01.pdf#page=24) [廣田論文](https://ko-sho.org/download/k_041/SFNRJ_K_041_10.pdf#page=5)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "反復夢、終端の警告、初代スレ直後の先行閲読申告、比較形の読書と投票所への案内を照合した。 [掲示板保存ログ](https://kako.5ch.io/test/read.cgi/occult/965152644) [猿夢＋転載](https://nazolog.com/blog-entry-3149.html)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "完全覚醒を確認する前に聞いた声、本人による現実知覚の主張、将来の死亡予想、比較形での読書の因果仮説はいずれも確度を保っている。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0178",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-003",
+        "EVD-004",
+        "EVD-010",
+        "EVD-014"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "最初の危害を見た直後に観察を続けてから覚めようと考えたことを、確認できた掲載形に帰属させてEVD-010等へ短く加える。",
+      "impact": "最初の危害を見ても観察を続けた段階と、自分が次だと判断して確認すべき徴候を一つに絞った段階を区別できない。初回の意図的な遅延と再開時の即時の覚醒試行を比較する際に、初回の判断経過が一段失われる。",
+      "rationale": "レス12では、最後尾の男性への攻撃を見て夢かどうか再び疑い、恐怖を覚えた時点で、語り手はもう少し様子を見てから覚醒しようと考える。女性への攻撃後には、自分の番を告げる放送を確認するという具体的な理由で再度離脱を遅らせる。EVD-010は最初の疑いと恐怖までを、EVD-004は二度目の保留だけを収録している。 [掲示板保存ログ](https://kako.5ch.io/test/read.cgi/occult/965152644) [時刻付き本文転載](https://obake.cc/entry/saruyume)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-001",
+        "SRC-005"
+      ],
+      "summary": "初回の覚醒を先送りする最初の判断が証拠層から抜けている。"
+    }
+  ],
+  "review_notes": "Waybackの凍結版指定キャプチャは直接取得できず、Alpha-webの表示・保存と投票所は凍結記録、外部照合資料、廣田論文の範囲で評価した。Research suggestion — Alpha-web本文について2001年3月保存とする二次記述があるが、その記述がリンクする保存版は2003年2月付で、2001年3月の本文は確認できなかった。現行の先後判断を変える根拠は得られていない。 [Alpha-webの別途照合](https://uma.earth/read/saru-yume) [2001年3月保存に言及する記事](https://www.toshidensetsu-labo.net/saru-yume-urban-legend-2026/)",
+  "review_seq": 17,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0178_saruyume/0178_00_sources.json",
+    "blob_sha": "1a7fe945574659b46278ebab6b0a61dca6dbc7e0",
+    "commit_sha": "ebb081e734e3885a5346988471637418b0996a21",
+    "reviewed_at": "2026-12-08T06:39:30Z"
+  },
+  "verdict": "Minor"
+}
