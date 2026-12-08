@@ -1,0 +1,77 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "対象の短寿命設計説について、確認できた最も早い本文は2011年公開の転載にある2002年4月2日付の投稿。転載中の先行スレッドの表題や後代の起源説から、同じ因果核を持つ先行本文は確認できなかった。",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "EVD-001〜011の参照箇所を照合した。いずれも要約として追跡でき、発言者、出来事、記事の区別が保たれている。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "SRC-004は元ログと未照合の転載。SRC-005は掲載された考察の一次資料で、2003年は現存ページの表示日。SRC-001〜003の同時代性は各発言や取材に及び、噂の原発信者までは特定しない。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001の総会質疑、SRC-002の語義・ネット反応・別取材、SRC-003のパネル発言、SRC-004の初期投稿と反応、SRC-005の二仮説を確認した。SRC-004には、初期の短寿命設計説の真実性提示と、同日に現れる装置説との境界に必要な未抽出情報がある。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "総会とパネルの同時代報道、広報担当者への直接取材、掲示板転載、個人サイトの筆者自身の考察を、それぞれが直接確認できる範囲で評価した。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "総会での語の認識と品質施策、別取材での否定、2006年の埋め込み説の否定、転載上の投稿、個人サイトの二仮説は各典拠に対応する。投稿11の提示の仕方と投稿6の比較上の意味は完全性で指摘した。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "元ログとの未照合、表示公開日、初出の不明、設計と故障統計の未実証、広報による社長発言の解釈の留保を確認した。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0349",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-007"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "EVD-007に良品と不良品の反転を短く記録する。投稿者の真意には留保を付け、Contentの発話記述とD06を再評価する。",
+      "impact": "既存Evidenceだけでは、初期の説明を事実風の断定として読む場合と、断定を用いた皮肉として読む場合を比較できない。転載であるという留保だけでは、この発話上の不確実性は伝わらない。",
+      "rationale": "SRC-004の投稿11は、約1年で壊れる製品を設計どおりの良品、長持ちする製品を不良品と呼び、購入者が喜ぶべき場合と悲しむべき場合を逆転させる。EVD-007は装置の否定、意図的設計、俗称という命題を保存している。末尾の反転は、断定的な文面をどのような発話として読むかを評価するために必要である。 [パソコン情報局の転載・投稿11](https://pc-news.ldblog.jp/archives/51594581.html)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-004"
+      ],
+      "summary": "現存する最古層の短寿命設計説から、皮肉を示す結末が落ちている。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-006",
+        "EVD-007"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "投稿6の装置、不作動時の帰結、語り口を別のEvidenceとして記録する。転載上の単独投稿として扱い、比較形への位置付けとScope境界を再評価する。",
+      "impact": "初期層での装置説と短寿命設計説の同時併存、および長持ちする製品を両者がどう扱うかを比較できない。2006年の企業側の否定から初期の装置説を逆算することになる。",
+      "rationale": "SRC-004の投稿6は、タイマーが全製品に入ると述べ、装置自体が壊れれば製品は長く使えると説明する。EVD-007は同日の装置否定と短寿命設計を記録する。EVD-006は2006年に否定された埋め込み説を記録する。いずれからも、2002年の同一スレッド内に具体的な装置説があり、長寿命例をその装置の不作動で説明したことは復元できない。投稿6の末尾には冗談めいた留保がある。 [パソコン情報局の転載・投稿6](https://pc-news.ldblog.jp/archives/51594581.html)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-004"
+      ],
+      "summary": "同じ2002年4月2日付の転載にある、装置の故障によって製品が長持ちするという比較形が未抽出。"
+    }
+  ],
+  "review_notes": "採用典拠をライブ照合した。 [AV Watch](https://av.watch.impress.co.jp/docs/20070621/sony1.htm) [J-CASTニュース](https://www.j-cast.com/2007/06/22008664.html?p=all) [ITmedia](https://www.itmedia.co.jp/enterprise/articles/0606/16/news073.html) [掲示板転載](https://pc-news.ldblog.jp/archives/51594581.html) [創造の館](https://souzouno-yakata.com/2003/11/30/3362/)。Research suggestion：2006年の電池回収時の同時代報道と読売新聞原文は、広い用法の再流通史を調べる際の候補。今回確認した報道は主に用語と故障時期の語りを示し、意図的短寿命設計説の初出や、回収が噂によって生じたことは裏付けない。 [2006年8月のJ-CASTニュース](https://www.j-cast.com/2006/08/22002633.html)",
+  "review_seq": 6,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0349_sony_timer/0349_00_sources.json",
+    "blob_sha": "f7f544ad550280d89c462608c6e81f632ca20328",
+    "commit_sha": "0ffde816cb6b6ee438b138e3dda05c31168c2c01",
+    "reviewed_at": "2026-12-08T14:15:37Z"
+  },
+  "verdict": "Moderate"
+}

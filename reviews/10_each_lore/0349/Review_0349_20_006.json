@@ -1,0 +1,201 @@
+{
+  "artifact": "20",
+  "checks": {
+    "analysis_invariance": {
+      "notes": "summaryとScoped Contentで説明対象、手掛かり、企業への原因帰属、作用、帰結、遅延、回避法と特権情報の不明、流通範囲の下限、実在企業のアンカーが一致する。D03で必要なmixiへの個別帰属は、どちらからも確立できない。",
+      "status": "PASS"
+    },
+    "causality": {
+      "notes": "購入後の経過時間、設計による製品寿命の短縮、機器故障の関係は再構成できる。D11の問題は条件の分類であり、因果列そのものは保持される。",
+      "status": "PASS"
+    },
+    "content_layer_bypass": {
+      "notes": "主要な分析上の事実はScoped Contentにある。D03のmixi帰属はContentの集合記述からの過剰な推定で、Evidenceにも各反応の媒体別帰属はない。D02の先行リンクへの言及は未確認の照合先を示すもので、先行する対象Scopeの流通を認定していない。",
+      "status": "PASS"
+    },
+    "d12_d13_d15_causal_chain": {
+      "notes": "CNT-007とCNT-009は、製品に短い耐用寿命を与える設計を主張し、その実現として機器が機能を失う。D12は製品、D13は機器異常を起こす物的作用の推定、D15は製品故障。独立した装置の作動や利用者への直接作用を要しない。",
+      "status": "PASS"
+    },
+    "d18_scope_independent_x_evidence": {
+      "notes": "L1は伝承内の製品故障で支持される。L2の受容者への内容上の因果は確認できない。総会での品質施策の説明は広い用法の質疑に現れ、意図的設計説の流通による施策変更を示さない。別取材での否定とネット上の反論は確認できるが、独立した行動・制度・市場の帰結を認定する材料はない。",
+      "status": "PASS"
+    },
+    "d19_publicability_vs_national_distribution": {
+      "notes": "CNT-007の公開掲示板上のやり取りが実際の共有を支持する。D19は公開Web・掲示板の参加者の範囲に抑えられ、全国規模やSNSでの広域拡散を主張していない。",
+      "status": "PASS"
+    },
+    "d20_missing_info_vs_no_one_knows": {
+      "notes": "ソニーへの設計の帰属は明確だが、真相・回避情報を特権的に保持する主体は凍結Contentから確定できない。Uは適切。",
+      "status": "PASS"
+    },
+    "d21_reality_anchor": {
+      "notes": "A2は伝承が実在企業とその製品を具体的に指すことに基づく。保証制度や総会はScopeの因果核の成立条件に含まれない。",
+      "status": "PASS"
+    },
+    "dimension_semantics": {
+      "notes": "D03のSNSへのScope帰属とD11の時刻・日付への写像に欠陥がある。D06とD08の確信度はstatus_reasoningで扱う。",
+      "status": "FINDING"
+    },
+    "entry_classification": {
+      "notes": "「企業・商品」「企業・製品故障俗説」は、実在企業の設計で故障時期を説明する非物語型の伝承と整合する。",
+      "status": "PASS"
+    },
+    "evidence_confidence_ceiling": {
+      "notes": "D06では複数の提示を総合した代表判断、D08では経過時間と故障の関係を説明の手掛かりへ写像する判断を、直接明示されたものとしている。",
+      "status": "FINDING"
+    },
+    "semantic_traceability": {
+      "notes": "D03のmixiに関する根拠は総会発言の話題化までで、対象の因果核が再提示されたと媒体別に追跡できない。",
+      "status": "FINDING"
+    },
+    "status_reasoning": {
+      "notes": "D06の代表的な真実性提示とD08の共有される手掛かりは推論を含む。D01・D17・D20のU、D02のIは理由と整合する。",
+      "status": "FINDING"
+    },
+    "taxonomy_gap": {
+      "notes": "D11には起算点からの経過時間を直接扱うChildが見当たらない。D16は遅延を表せるが、D11の発動条件としての記録を代替しない。",
+      "status": "FINDING"
+    },
+    "version_scope": {
+      "notes": "凍結Contentでは、2002年付転載と2003年表示の考察に共通する意図的短寿命設計を採る判断が妥当。装置、保証切れ、特定の経過期間は各形の詳細で、後の企業側発言と報道は来歴に使える。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0349",
+  "findings": [
+    {
+      "category": "semantic_traceability",
+      "content_refs": [
+        "CNT-007",
+        "CNT-009",
+        "CNT-010"
+      ],
+      "dimension_refs": [
+        "D03"
+      ],
+      "evidence_refs": [
+        "EVD-007",
+        "EVD-009",
+        "EVD-010"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "対象の因果核をmixiに帰属できるContentがそろうまでSNS Secondaryを外し、総会発言の話題化は来歴に保持する。",
+      "impact": "SNSで広い用法や総会発言が話題になった事実が、短寿命設計説の確認済み流通として媒体ポートフォリオに計上される。",
+      "rationale": "コーディング規則§9は候補媒体ごとに、対象Scopeを同定できる内容と実際の発信の対応を要求する。CNT-010が媒体別に支持するのは総会での認識発言の話題化で、公認解釈や仕掛け説への反論は両媒体をまとめて紹介される。認識発言自体は広い故障俗説への応答であり、CNT-007の掲示板投稿とCNT-009の個人サイト記事が持つ意図的設計の因果核を含まない。",
+      "severity": "Moderate",
+      "summary": "D03のSNS Secondaryは、対象Scopeの因果核がmixiで再提示されたことを確認できていない。"
+    },
+    {
+      "category": "status_reasoning",
+      "content_refs": [
+        "CNT-002",
+        "CNT-007",
+        "CNT-009",
+        "CNT-010"
+      ],
+      "dimension_refs": [
+        "D06"
+      ],
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-007",
+        "EVD-009",
+        "EVD-010"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "T6を維持する場合はIとし、代表性を支えるContentと例外を明示する。初期投稿の提示の仕方がContentに反映された時点で、同一Scope内の競合の有無を再評価する。",
+      "impact": "一資料で直接確認できる提示形式と、複数資料から選んだ代表値が同じ確度で集計される。",
+      "rationale": "コーディング規則§4・§12では、伝承が提示するスタンスと、それが直接示されるかを判定する。CNT-009は仮説の併記を直接支持する。CNT-007は断定調の主張を伝え、CNT-002とCNT-010は報道上の疑念や反応を伝える。これらから真偽を開いた提示を共有核の代表とするには、提示の差を評価する推論が要る。",
+      "severity": "Minor",
+      "summary": "D06のT6を共有核の代表値とする判断にDを付けている。"
+    },
+    {
+      "category": "status_reasoning",
+      "content_refs": [
+        "CNT-002",
+        "CNT-007",
+        "CNT-008",
+        "CNT-009"
+      ],
+      "dimension_refs": [
+        "D08"
+      ],
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-007",
+        "EVD-008",
+        "EVD-009"
+      ],
+      "finding_id": "F003",
+      "fix_direction": "D08.PAT.TEMPORAL_ASSOCIATIONを維持する場合はIとし、故障時期の記述から手掛かりとしての役割を推定したと記す。",
+      "impact": "時間的関連が説明の手掛かりとして明示された事例と、主張に含まれる故障時期から推定した事例を区別できなくなる。",
+      "rationale": "規則§4・§14のD08は、説明を始める徴候を問う。CNT-007は約1年の部品寿命を原因として提示し、CNT-009は保証切れ頃への集中を仮説で説明し、CNT-002は意図的設計への疑念を紹介する。これらから時間的関連が問題を立ち上げる手掛かりだと読むのは妥当だが、共有核について各発信者がそれを根拠として採用したことは直接示されていない。保証内外の修理件数を根拠にするCNT-008は比較形の別投稿である。",
+      "severity": "Minor",
+      "summary": "D08は故障時期の時間的関連を手掛かりとする推論をDで記録している。"
+    },
+    {
+      "category": "taxonomy_gap",
+      "content_refs": [
+        "CNT-006",
+        "CNT-007",
+        "CNT-009"
+      ],
+      "dimension_refs": [
+        "D11",
+        "D16"
+      ],
+      "evidence_refs": [
+        "EVD-006",
+        "EVD-007",
+        "EVD-009"
+      ],
+      "finding_id": "F004",
+      "fix_direction": "D11のmanifestationに相対的な期間経過を保持し、適合するChildがないことをtaxonomy_gapとして記録する。D16の遅延は別の判断として保持する。",
+      "impact": "期間経過型の条件が時刻・暦日型として計上され、D11で異なる発動条件が同じChildに集約される。",
+      "rationale": "D11の中心質問は何が成立すると因果系に入るかである。CNT-006、CNT-007、CNT-009が支えるのは、購入後や保証との関係で定まる経過時間である。D11.CON.TIME_DATEは特定の時刻・曜日・日付を表す。購入行為だけを条件にする取引コードでは経過が消え、一般的な状態条件へ置くと時間条件としての識別が失われる。",
+      "severity": "Moderate",
+      "summary": "D11.TIME_DATEは、購入を起算点とする相対的な期間経過を表せない。"
+    }
+  ],
+  "review_notes": "D04のDは、否定を伝える同時代記事が具体形を再提示したという限定した意味で支持される。記事間の伝達経路と拡散規模は未確定。上流で初期投稿と比較形を追加した場合は、Scope境界とD06を再確認する。",
+  "review_seq": 6,
+  "schema_version": "1.1",
+  "sensemaking_reconstruction": {
+    "content_refs": [
+      "CNT-002",
+      "CNT-006",
+      "CNT-007",
+      "CNT-009"
+    ],
+    "dimension_refs": [
+      "D07",
+      "D08",
+      "D09",
+      "D10",
+      "D11",
+      "D12",
+      "D13",
+      "D14",
+      "D15",
+      "D16",
+      "D17"
+    ],
+    "evidence_refs": [
+      "EVD-004",
+      "EVD-006",
+      "EVD-007",
+      "EVD-009"
+    ],
+    "model": "説明を要するのは、なぜソニー製品が購入後のある時期に壊れるとされるのかである。経過時間と故障時期の重なりを手掛かりとして読める。これをソニーという意思を持つ製造組織が製品寿命を意図的に短くした結果として説明する。想定期間の経過を経て製品の機能が失われるため、故障時期を予測できるモデルになる。各説明に共通する実装、一定の保証条件、回避手段は確定しない。",
+    "notes": "説明対象、時間的関連への着目、原因帰属、企業主体、製品故障への因果列は復元できる。D08を直接明示とする確度、およびD11で相対的な経過条件を時刻・日付とする写像には修正が必要。",
+    "status": "FINDING"
+  },
+  "target": {
+    "artifact_path": "docs/10_each_lore/0349_sony_timer/0349_20_analysis.json",
+    "blob_sha": "b90da7effb73d8220578fe8396d998a1d6f98433",
+    "commit_sha": "d086e5714388d38f4fba8abf51d49607aeebbd9b",
+    "reviewed_at": "2026-12-08T14:15:37Z"
+  },
+  "verdict": "Moderate"
+}
