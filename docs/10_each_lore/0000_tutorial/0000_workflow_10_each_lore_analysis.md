@@ -141,14 +141,14 @@ Workflow 00経由の場合、Workflow 00のstate classification / finalization�
 - 後代資料にのみ現れる設定を、根拠なく初期形へ遡及しない。
 - 資料に存在しない流通経路、条件、規則、心理、因果関係、結末、真相を推測で補完しない。
 - 一次資料未発見、二次資料のみ、資料間競合、後代付加可能性、確認不能等の留保を保持する。
-- Entry境界、Content再構成、後続分析に必要なEvidenceが揃った時点で探索を終了する。比較異伝・後代資料は現行の調査目的に必要な差異と留保を保持し、周辺情報を網羅すること自体を目的にしない。
+- Entry境界、Content再構成、後続分析に必要なEvidenceが揃った時点で探索を終了する。Workflow 20 §8.0の保存目的別基準に従う。Scoped Contentの必要な具体的意味、比較異伝の同定・共有核・必要な差異・帰属と留保、対象Scopeの成立・流通・解釈等の評価に必要な周辺来歴情報を収集する。Scope外・後代であることのみで必要情報を除外せず、別資料・周辺情報の網羅を目的にしない。
 
 ## 5.3. Step 2: `00_sources.json` 作成
 
 - 00が今回の作業対象で、Step 0でまだ `research_started: [00]` が反映されていない場合は、編集開始直前に発行し `Status=調査中` を確認する。
 - Sourceと、そのSourceから実際に利用するEvidence unitを区別して記録する。
 - 短い原文引用は必要最小限とし、参照位置を保持する。
-- SourceのEvidence上の役割、一次資料との関係、不確実性を失わない。
+- SourceのEvidence上の役割、一次資料との関係、不確実性を失わない。Workflow 20 §8.0の目的別基準に照らして必要な情報をEvidence化し、同一資料内でも伝承内容・比較異伝・来歴の主張と帰属を区別する。
 - 作成後 `python -m src.validation.validate_entry <Entry_ID> --through 00` を実行する。
 - validation failure時はGit確定へ進まない.
 - validation通過後、`00_sources.json` だけを対象とするcommitを作成しpushする。
@@ -159,7 +159,7 @@ Workflow 00経由の場合、Workflow 00のstate classification / finalization�
 - 10が今回の作業対象なら、10の実作業開始直前にWorkflow 90へ `research_started: [10]` を発行し、`Status=調査中` を確認する。00作業時のeventを10へ流用しない。
 - `00_sources.json` のEvidenceのみを根拠として伝承内容を再構成する.
 - Evidence / Content層とAnalysis層を分離する。
-- 先に `content_units` をEvidence-faithfulに作成し、その後にsummaryへ残すべきsalient unitを選定する。
+- 先に `content_units` をEvidence-faithfulに作成し、その後にsummaryへ残すべきsalient unitを選定する。Workflow 20 §8.0の保存目的別基準に従い、比較異伝の共有核・必要な差異・Scope境界・帰属、対象Scopeの来歴等の必要な判断根拠を抽出する。比較異伝の全展開や周辺資料の全情報を一律にContent化しない。
 - salient unitは `summary.coverage_refs` に列挙する。全Contentを機械的に列挙せず、次のいずれかに該当し、欠落すると伝承の具体的意味・展開・境界が変わるunitを選ぶ。
   - 発動・遭遇・主要作用・主要転換・終端に必要な出来事／行動／帰結。
   - transformation、identity change、人物・対象の最終状態。
@@ -169,7 +169,7 @@ Workflow 00経由の場合、Workflow 00のstate classification / finalization�
   - variant境界を決める増補・脱落・再構成上の差。
   - 原因・正体・結末等について、断定可否を左右する主要な不確実性。
 - 書誌・参照位置はSource / Evidence層に保持する。伝承再構成、来歴・variant境界、不確実性、必須分析判定に必要な意味はContentへ反映するが、参照位置や資料の全文・付随情報の重複記載を要求しない。`coverage_refs` は意味保存に必要なunitを選び、unit内の付随情報すべての複製を要求しない。
-- summaryは**意味保存圧縮**であり、紹介文でもAnalysis用の概念要約でもない。`coverage_refs` の各Content unitについて、具体的に「何が起きるか」「何がどう変わるか」「どう終わるか」をsummaryだけから再構成できる密度を保つ。
+- summaryは**意味保存圧縮**であり、紹介文でもAnalysis用の概念要約でもない。`coverage_refs` の各Content unitについて、Scoped Contentでは具体的に「何が起きるか」「何がどう変わるか」「どう終わるか」をsummaryだけから再構成できる密度を保つ。比較異伝・周辺来歴情報はWorkflow 20 §8.0の目的に必要な意味と帰属・確度を再構成可能にする。必要な意味を落とさず、すでに復元可能な意味の任意の精密化は要求しない。
 - 分析コードに都合のよい抽象語へ置換して具体的意味を消してはならない。例えば「人格異変」「危害」「変容」とだけ要約して、怪異との類似、身体・行動の具体的変化、最終場面、identityの喪失表現等を落とさない。
 - 具体的描写を保持する際もEvidenceを超えて強い存在論・因果へ変換しない。「怪異そのものへ変身した」と確定できない場合は、「怪異と同様の動きをする状態になり、元の人物ではなくなったかのように描かれる」のように、**具体的描写＋認識論的留保**を同時に保持する。
 - `summary.narrative` と `summary.structure` は相互補完してよいが、重要な終端・transformation・identity・motif echoをstructureだけへ追いやってnarrativeから消さない。
@@ -228,7 +228,7 @@ Workflow 00経由の場合、Workflow 00のstate classification / finalization�
   - Workflow 00経由ですでに同一eventが反映済みでも、重複eventはidempotentなので `PASS` / NOOPを許容する。
 - research-start同期が `PASS / UPDATED` の場合だけ修正へ進む。対象artifactのStatusはこの時点で `調査中` でなければならない。
 - research-start同期が `BLOCKED / ERROR` の場合はartifactを編集せず停止する。
-- 適用可能なFindingについてcanonical artifactを修正する。Workflow 20 §8.0に従い、対象の実質的欠陥を解消する最小限の変更と必要な下流再評価に限定する。`review_notes` の追加調査提案・非blockingな改善は修正必須項目にしない。既存の意味情報を削減して合格を目指すことも禁止する。旧ReviewのFindingに実質的影響がないと判断した場合も、Review履歴やVerdictを改変せず、必要なら正規の再評価・停止手順で扱う。
+- 適用可能なFindingについてcanonical artifactを修正する。Workflow 20 §8.0に従い、対象の保存目的・具体的損失を確認し、実質的欠陥を解消する最小限の変更と必要な下流再評価に限定する。既存の帰属・確度・比較境界を維持し、任意の詳細化を追加の必須修正にしない。`review_notes` の追加調査提案・非blockingな改善は修正必須項目にしない。既存の意味情報を削減して合格を目指すことも禁止する。旧ReviewのFindingに実質的影響がないと判断した場合も、Review履歴やVerdictを改変せず、必要なら正規の再評価・停止手順で扱う。
 - 修正前に確定したFindingを対象SHA・Scope・規則・根拠に結び付け、§5.6の独立判定とWorkflow 20 §8・§9.1の実質的欠陥の区別に従って必要な変更を決める。過去の修正方向を正解として機械的にコードを反転させない。解消済みの欠陥を理由に再修正せず、新たな実質的影響があれば必要な範囲だけ再評価する。合理的な代替判定や規則自体の曖昧性は根拠を整理し、必要に応じ正規の再Reviewで判断する。
 - Review結果そのものをCoderが遡及改変しない。
 - `00_sources.json` を修正した場合、`10_contents.json` と `20_analysis.json` への影響を再評価する。下流を実際に変更・再調査する場合、その下流artifactについても作業開始直前に `research_started` を発行する。直前ReviewがPassでStatusが `完了` のartifactでも、current artifact / control plane post-SHA / Pass Review targetがexact一致する場合は `完了 -> 調査中` として再オープンできる。
