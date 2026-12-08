@@ -1,0 +1,144 @@
+{
+  "artifact": "20",
+  "checks": {
+    "analysis_invariance": {
+      "notes": "現行Contentとsummaryのどちらでも、D07〜D17の因果と留保、D18〜D21の作用・流通範囲・情報差・アンカー、Scope境界を同じ範囲で評価できる。D08のPrimaryを巡る問題は両方を入力とした場合に残る。",
+      "status": "PASS"
+    },
+    "causality": {
+      "notes": "一定期間に結び付く故障を、製品の耐用期間を意図的に短くする設計に帰す。保証切れと有償修理を共有核に取り込まず、回避方法も未確認としている。",
+      "status": "PASS"
+    },
+    "content_layer_bypass": {
+      "notes": "D02 rationaleはEVD-007だけにある先行スレッドへの明示的参照と、参照先で対象説を未確認という評価を用いる。CNT-007と現行の不確実性記録には、呼称を他の掲示板で目にしたことと、採用スレッド自体の元ログ未確認までが表現されている。",
+      "status": "FINDING"
+    },
+    "d12_d13_d15_causal_chain": {
+      "notes": "直接対象は製品。作用は意図的に短い寿命を与える設計により製品の正常機能を失わせることで、帰結は機器故障。低耐久部品や独立した装置の作動工程を共有機構として要求していない。",
+      "status": "PASS"
+    },
+    "d18_scope_independent_x_evidence": {
+      "notes": "L1は製品への伝承内作用で支持される。開設者の購買上の迷いは投稿11に先立ち、総会・取材・再掲は言及と応答を示す。凍結Scoped Contentから、対象の設計説に起因する購買行動や施策変更等の独立した社会現実の結果は確認できない。",
+      "status": "PASS"
+    },
+    "d19_publicability_vs_national_distribution": {
+      "notes": "掲示板上の実際の提示と議論を公開Web圏の根拠とし、報道や公開性から全国的受容やSNSでの広域拡散を推定していない。",
+      "status": "PASS"
+    },
+    "d20_missing_info_vs_no_one_knows": {
+      "notes": "投稿11の会社が認めないという予想は当該形の情報差を示唆する。共有核の特権保持者はUであり、誰も知らないという構造は付与されていない。",
+      "status": "PASS"
+    },
+    "d21_reality_anchor": {
+      "notes": "実在企業ソニーと同社製品への名指しがA2を支持する。報道や株主総会の実在性、個人記事に固有の保証条件を共有核の制度的アンカーに格上げしていない。",
+      "status": "PASS"
+    },
+    "dimension_semantics": {
+      "notes": "D08は個人記事の直接経験を共有核のPrimaryにしている。D05の説明命題、D06の提示上の競合、D07の製品故障、D09の原因帰属、D10の組織、D16の遅延は、現行Contentで支持される。",
+      "status": "FINDING"
+    },
+    "entry_classification": {
+      "notes": "実在企業の設計意図で製品の故障時期を説明する主張であり、「企業・商品」「企業・製品故障俗説」は内容に整合する。",
+      "status": "PASS"
+    },
+    "evidence_confidence_ceiling": {
+      "notes": "D08は、個人記事の筆者が語った直接経験を、掲示板の説明まで含めた共有核のPrimaryに一般化している。他方、転載に依存する最古媒体と公開掲示板での受容はIであり、2006年の直接追跡できる否定の再掲はDである。",
+      "status": "FINDING"
+    },
+    "semantic_traceability": {
+      "notes": "D02の先行スレッドへのリンクと、その本文の確認限界は参照CNT-007から追跡できない。共有核を同定できる最古の採用例を2002年付掲示板投稿とする判断自体は追跡できる。",
+      "status": "FINDING"
+    },
+    "status_reasoning": {
+      "notes": "D08のIは個人記事の事例に限れば支持されるが、共有する意味形成契機の推論には不足する。D01のU、D02・D03・D19のI、D06のC、D17・D20のUは現行Contentから説明できる。",
+      "status": "FINDING"
+    },
+    "taxonomy_gap": {
+      "notes": "D11の経過期間は、暦上の時刻・日付、購入行為、単なる保有属性のいずれでも表し切れない。明示された相対時間条件に対するtaxonomy gapは妥当。",
+      "status": "PASS"
+    },
+    "version_scope": {
+      "notes": "現行Contentでは、掲示板の部品寿命短縮説と個人記事の仕込み説に共通する因果核を採る根拠がある。原因を定めない用法と装置自体の故障による例外は除かれ、後続の否定と再掲は来歴に限定されている。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0349",
+  "findings": [
+    {
+      "category": "dimension_semantics",
+      "content_refs": [
+        "CNT-007",
+        "CNT-009"
+      ],
+      "dimension_refs": [
+        "D07",
+        "D08"
+      ],
+      "evidence_refs": [
+        "EVD-007",
+        "EVD-009"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "掲示板で問いが立ち上がる契機と、個人記事で耐久性が問題化され仕込み説が採用される過程を、それぞれmanifestationに残す。現行の共有Scopeで一つのPrimaryを支える根拠が得られなければD08をUとする。",
+      "impact": "故障という説明対象と、直接経験という特定の問題化経路が結び付いた形として集計され、他の伝承とのD07×D08比較で直接経験の位置づけが過大になる。",
+      "rationale": "D08の中心質問は、対象を何が説明すべき問題として浮かび上がらせたかである。CNT-009では、自己の故障経験が耐久性への当初の疑問を生み、既存の呼称を知ったことが仕込み説への納得につながる。CNT-007では既存の呼称が開設者の問いの手掛かりで、投稿11の説明を生んだ手掛かりは不明である。D08の現行rationaleもこの違いを認めるが、Scopeの一例からD08.DEX.DIRECT_EVENTを共有核のPrimaryへ上げる根拠を示していない。",
+      "severity": "Moderate",
+      "summary": "D08が個人記事に固有の故障経験を、共有核の意味形成契機として採用している。"
+    },
+    {
+      "category": "content_layer_bypass",
+      "content_refs": [
+        "CNT-007"
+      ],
+      "dimension_refs": [
+        "D02"
+      ],
+      "evidence_refs": [
+        "EVD-007"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "Review 10のF001に対応して明示的な参照と確認限界をContentに記録し、D02から参照する。現行Contentを使う間は、既存の呼称が他の掲示板で見られたことと、採用資料で設計説を確認できる最古の投稿を根拠とする。",
+      "impact": "先行候補を除外した理由の一部が、Contentから再現できない。最古確認媒体のコードが維持できる場合でも、採用例と先行候補を分けた根拠の監査に欠落が残る。",
+      "rationale": "D02のrationaleは、リンク先の先行スレッドに同じ因果核が掲載されていたか未確認と述べる。CNT-007が保持するのは開設者が他の掲示板で先に呼称を見たことまでで、リンク先を提示したことと、その本文確認の結果はEVD-007にある。Workflow 20 §6.2では最古媒体の判断に使う来歴上の事実もContentに必要である。",
+      "severity": "Minor",
+      "summary": "D02が先行スレッドの具体的な扱いをEvidenceから直接導入している。"
+    }
+  ],
+  "review_notes": "凍結Scoped Contentに基づく判定。Review 00の追加確認はAnalysisの根拠に補入していない。過去Reviewとの履歴照合は、今回のwhitelistに履歴が含まれないため未実施。",
+  "review_seq": 10,
+  "schema_version": "1.1",
+  "sensemaking_reconstruction": {
+    "content_refs": [
+      "CNT-002",
+      "CNT-007",
+      "CNT-009"
+    ],
+    "dimension_refs": [
+      "D07",
+      "D08",
+      "D09",
+      "D10",
+      "D11",
+      "D12",
+      "D13",
+      "D15",
+      "D16",
+      "D17"
+    ],
+    "evidence_refs": [
+      "EVD-004",
+      "EVD-007",
+      "EVD-009"
+    ],
+    "model": "説明を求める対象は、ソニー製品が一定期間を経て故障するとされることである。掲示板の開設者は既に流通していた呼称を手掛かりに問いを立て、返信者は意図的に部品寿命を短くしたという説明を出す。返信者がその説明に至った手掛かりは分からない。個人記事では筆者の故障経験が当初の耐久性の説明を促し、呼称を後から知ったことが仕込み説への納得を促す。共有される説明操作は、故障時期を企業の意図的な設計に結び付ける原因帰属であり、因果源は企業としてのソニーである。設計は製品の寿命を短く設定したとされ、購入後の経過時間に応じて故障として現れる。具体的な実装、企業の動機、当該設計の実在、共通の回避法は確定しない。",
+    "notes": "説明対象、原因帰属、組織主体、遅延故障は現行分析と一致する。直接遭遇を共有する意味形成契機とする根拠は成立しない。",
+    "status": "FINDING"
+  },
+  "target": {
+    "artifact_path": "docs/10_each_lore/0349_sony_timer/0349_20_analysis.json",
+    "blob_sha": "a2af6bdf2a81611df97a1c15b51c325936aeb62e",
+    "commit_sha": "cbd738bf1b98816aeb86576a06569c1361e9057a",
+    "reviewed_at": "2026-12-08T17:11:46Z"
+  },
+  "verdict": "Moderate"
+}
