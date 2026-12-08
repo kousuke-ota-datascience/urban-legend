@@ -1,0 +1,108 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "確認できた対象の短寿命設計説の最古表示はSRC-004の2002年4月2日付投稿11。先行候補は見出しやリンクまで確認できるが、本文に同じ因果核があるか確認できなかった。8月付投稿と一致する現存資料にも、4月より前の先行性を立証する日付は確認できなかった。",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "EVD-001〜015は要約として照合できる。転載公開日と投稿表示日、個人記事の表示公開日と同時代の公開状態は区別されている。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "SRC-004は2002年付の投稿を伝える2011年公開の転載で、元ログは照合できなかった。SRC-005は筆者自身の説明を載せ、SRC-006はSRC-003を明示的に参照している。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜006について既存抽出と未抽出箇所を照合した。SRC-004では、採用形の提示姿勢、故障前の買い替え助言、装置型の比較に必要な応答、噂に結び付く具体的行動の自己報告が未抽出。SRC-002の電池交換後の浸透や新聞掲載への言及は記事中の呼称一般の来歴で、対象となる意図的短寿命設計説の流通規模や媒体順位を確定しない。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "登録6資料の公開本文を確認した。同時代の報道、匿名掲示板の後年転載、個人サイト筆者自身の考察、報道を引用したブログの証拠能力は区別されている。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "社長による呼称の認識、広報担当者による社長発言の解釈、別取材での意図的故障説の否定に、それぞれ対応する記載がある。掲示板の数値・故障経験と個人記事の設計仮説も、各話者への帰属を保っている。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "掲載済みEvidenceは、投稿者の真意、語と説の起源、故障時期の統計、設計意図、企業側の知識、流通規模に関する留保を保っている。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0349",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-015"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "EVD-015に投稿379自身のジャンルづけと技術力・費用の説明の関係を加え、現存する一致本文を記録する場合は、2002年当時の参照先と区別する。内容層とD06を再評価する。",
+      "impact": "採用形の真実性提示を比較する際、8月の投稿が設計を自ら断定したのか、都市伝説として取り上げて技術力や費用の説明を添えたのかを、Evidenceから判別できない。",
+      "rationale": "SRC-004の投稿379は、民生用製品の保証終了直後の故障を都市伝説として紹介し、その時期を狙う技術を他社にはまねできないと評価したうえで、部品の製造費用からの別の読みを示す。EVD-015からは調査後の再提示、時期、費用説、業務用機の留保を復元できるが、投稿自身のジャンルづけと二つの説明の関係は復元できない。主要な言い回しが一致する現存資料も確認した。転載時点の参照先や転載方向は未確定。 [掲示板転載](https://pc-news.ldblog.jp/archives/51594581.html) [通信用語の基礎知識](https://www.wdic.org/w/TECH/%E3%82%BD%E3%83%8B%E3%83%BC%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-004"
+      ],
+      "summary": "8月の再提示が、都市伝説としての紹介と技術力の評価を併せ持つことが欠落している。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-007",
+        "EVD-014"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "投稿18から20への応答を証拠化し、開設者の質問、実行の有無、共有核への適用範囲を区別して内容層とD17を再評価する。",
+      "impact": "遅延を利用した対処が読者の質問にとどまったのか、同時期に故障前の買い替えが対処として提案されたのかを区別できず、採用形に付随する制御案の評価が変わる。",
+      "rationale": "SRC-004の4月3日付投稿18は1年後に故障するなら価格が高すぎると述べ、これを直接参照した投稿20は1年以内の買い替えを勧める。EVD-014にある開設者の半年ごとの買い替え案は別の投稿で、問いの形を取る。 [掲示板転載](https://pc-news.ldblog.jp/archives/51594581.html)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-004"
+      ],
+      "summary": "約1年で壊れるという主張から、故障前の買い替えを勧めた応答が欠落している。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-012"
+      ],
+      "finding_id": "F003",
+      "fix_direction": "投稿36の参照関係と適用の意味を採録する。皮肉を含みうる応答として扱い、真剣な支持やスレッド外の定着は未確認のまま比較異伝を再評価する。",
+      "impact": "比較形のScope境界を検討する際、単独の言明と、反例を退ける説明としてスレッド内で実際に引用・検討された形を区別できない。",
+      "rationale": "SRC-004の投稿36は投稿6を名指しし、自身と他の参加者の例もその説明ではタイマー故障と扱われると指摘する。EVD-012は投稿6の規則と冗談めいた語調を保存するが、他の参加者がその規則を反例に適用してみせた記録はない。 [掲示板転載](https://pc-news.ldblog.jp/archives/51594581.html)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-004"
+      ],
+      "summary": "実物タイマーの故障で長寿命例を説明する比較形が、別の返信で具体例に適用されている。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-007",
+        "EVD-014"
+      ],
+      "finding_id": "F004",
+      "fix_direction": "行動と噂の関係を本人がどう述べたかを個別に記録する。転載中の自己報告という確度と、接触した説明の特定限界を保持し、X候補として内容層とD18を再評価する。",
+      "impact": "D18のL3を検討する際に、実行前の考慮と、実行したとされる記録・回避行動を区別して吟味できない。どの形の受容に帰属するかも評価できない。",
+      "rationale": "SRC-004の2002年9月4日付投稿425は、呼称を耳にしていたため故障状況を記録したと述べ、観察結果を仕掛けの作動と解釈する。2006年1月7日付投稿682は、保証切れ直後の故障を報告し、その後はタイマー内蔵とみなす品を避けていると述べる。EVD-007・014が保存する購入上の迷い、情報募集、買い替えの質問からは、この二つの行動の自己報告を復元できない。 [掲示板転載](https://pc-news.ldblog.jp/archives/51594581.html)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-004"
+      ],
+      "summary": "噂と具体的な行動を本人が結び付けた記録が、作用レイヤーの判断材料から落ちている。"
+    }
+  ],
+  "review_notes": "Research suggestion — SRC-006が案内するスラッシュドットの旧記事は本文を取得できなかった。同系統の再提示が他にも確認できるため、流通経路の精査時に原記事の保存版を照合する余地がある。 [わぱのつれづれ日記](https://wapa.hatenablog.jp/entry/20060618/p1) [Cafe Tsumire](https://kiritani.blog4.fc2.com/blog-entry-664.html)",
+  "review_seq": 11,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0349_sony_timer/0349_00_sources.json",
+    "blob_sha": "b8fa957ad718d5c2cdb31bbbce711d3647058b7e",
+    "commit_sha": "e69c3f24aa998f8baaf94ffcc73d914c16a6624f",
+    "reviewed_at": "2026-12-08T17:22:05Z"
+  },
+  "verdict": "Moderate"
+}
