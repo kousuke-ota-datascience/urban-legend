@@ -1,0 +1,64 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "掲示板掲載の上限は保存ログと押見のスレッド期間から2000年10月7日と推定できる。Alpha-webの1999年表示、後日の目録・本文保存、スレッド参加者の先行閲読申告からは初期二形の公開順や起源を確定できない。[押見論文の注5](https://seijo.repo.nii.ac.jp/record/6228/files/jpn-045-01.pdf#page=24) [初代スレ保存ログ](https://kako.5ch.io/test/read.cgi/occult/965152644)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "確認できたEvidenceは要約として記録され、本文、転載ヘッダー、保存日、研究による報告の出所が区別されている。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "保存ログと再掲は直接派生資料として扱われ、後代の研究・解説と区別されている。2003年掲載形も転載に残る名欄と語り手の身元を区別する。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "初期本文の条件・作用・順序・対処・終端、比較形の識別差と帰属、初期流通の来歴を監査した。EVD-003とEVD-010からは、最初の被害者の悲鳴で語り手が振り向く一方、すぐ後ろの女性はその騒ぎにも無反応だったという、最初の危害を知る過程と乗客間の反応差を復元できない。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "掲示板の保存ログ、本文再掲、保存目録、受容記録、研究論文は判定に使える範囲が区別されている。SRC-002は後代の来歴整理として扱った。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "初期掲示板本文、直後の来歴言及、「猿夢＋」の転載本文、スレッド期間、投票順位の主要主張を照合した。Waybackの固定スナップショット4件には直接アクセスできず、保存内容の照合は下記の範囲に限られる。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "話者の同一性、転載方向、覚醒移行時の声の知覚時点、夢内の先行乗客の生死、次回の死亡予想、読後の夢の因果が保留されている。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0178",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-003",
+        "EVD-010",
+        "EVD-014"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "掲示板掲載形について、最初の告知、後方の悲鳴、振り向いての目撃、女性の無反応の順と関係を、レス12に対応するEvidenceに記録する。",
+      "impact": "最初の告知が意味不明な段階から、悲鳴によって注意が後方へ向き、告知に対応する危害を目撃する順序を復元できない。女性の無反応も、すぐ後ろで聞こえる騒ぎへの反応として再構成できなくなる。",
+      "rationale": "掲示板のレス12とSRC-001の再掲では、最初の車内告知の後、語り手は後方の悲鳴を聞いて振り向き、最後尾の男性への攻撃を見る。間にいる女性は騒ぎが続いても前を向き、自分が襲われて初めて悲鳴を上げる。EVD-003は攻撃、女性の無反応と後の悲鳴を採録し、EVD-010は目撃後の恐怖を採録するが、目撃に至る聴覚上のきっかけと、同じ騒ぎに対する二人の反応差が残らない。[初代スレ保存ログのレス12](https://kako.5ch.io/test/read.cgi/occult/965152644/12) [本文再掲](https://obake.cc/entry/saruyume)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-001",
+        "SRC-005"
+      ],
+      "summary": "初回の攻撃を知るきっかけと、同じ音に対する乗客間の反応差がEvidenceに欠ける。"
+    }
+  ],
+  "review_notes": "SRC-003・004・007・008の固定スナップショットは閲覧ツールで取得できなかった。Alpha-webの表示日と本文の対応、2003年まとめの転載ヘッダー、2002年7月の投票所の反応は後代の資料照合記事で間接確認した。順位と票数は廣田論文でも確認した。過去Reviewとの照合は提供された資料の範囲外。 [保存資料の照合記事](https://uma.earth/read/saru-yume) [廣田論文108頁](https://ko-sho.org/download/k_041/SFNRJ_K_041_10.pdf#page=5)",
+  "review_seq": 18,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0178_saruyume/0178_00_sources.json",
+    "blob_sha": "c58e462b2b05be9bc566db4f9ecc77e93dcadbb8",
+    "commit_sha": "850c98438ffce61d92300c41bae63089cf4cc3ec",
+    "reviewed_at": "2026-12-08T06:49:00Z"
+  },
+  "verdict": "Minor"
+}
