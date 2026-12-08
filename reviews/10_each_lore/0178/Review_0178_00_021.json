@@ -1,0 +1,64 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "掲示板掲載の推定上限は2000年10月7日。Alpha-webの1999年表示、第三者による保存日、初期返信中の先行閲読申告は証拠の性質が異なる。掲載順・転載方向を確定する反証は確認できなかった。",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "照合できた既存の要約は、語り手の叙述、返信者の回想・推測、転載の表示、研究者の報告として追跡できる。初期二形に共通する場面の証拠化漏れは完全性で扱った。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "保存ログと転載は元の掲載を伝える記録として扱われる。個別投稿時刻には転載ヘッダーが使われ、押見論文のスレッド期間は別個の支持として扱われる。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "初期二形の本文、比較形、受容と来歴、掲示板の募集・返信を監査した。Alpha-webの本文にも、最初の放送の受け取り方、女性の無反応から苦痛への変化、最初の危害を目撃した後の覚醒の先送りがある。その三点が両形に共通することを既存Evidenceから復元できない。SRC-004・007・008の直接取得制約は支持チェックに記録した。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "本文の保存・転載、掲載目録、投票記録、後代の研究・解説は、支える主張に応じて評価した。押見の注5で初代スレのキーと期間を、廣田の108頁で2002年の二つの集計を照合した。[押見論文](https://seijo.repo.nii.ac.jp/record/6228/files/jpn-045-01.pdf#page=24) [廣田論文](https://ko-sho.org/download/k_041/SFNRJ_K_041_10.pdf#page=5)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "本文、返信、比較形と研究で確認できた既存の主張は支持される。SRC-004・007・008は指定保存ページの直接再取得ができず、保存版を参照する外部記事と、投票集計については廣田論文でも照合した。SRC-008の個別コメントは今回直接再確認できていない。[掲示板保存ログ](https://kako.5ch.io/test/read.cgi/occult/965152644) [猿夢＋転載](https://nazolog.com/blog-entry-3149.html) [保存版を参照した来歴記事](https://uma.earth/read/saru-yume)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "実夢体験か創作か、先行乗客の生死、警告を聞いた時点の覚醒状態、次回の死亡予想、比較形の読書因果と掲載者の同一性には、それぞれ留保がある。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0178",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-003",
+        "EVD-010",
+        "EVD-012"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "EVD-012に該当箇所の要約と両形での確認を追記する。女性の無反応の理由は不明のまま保持する。修正後にCNT-003・012、summaryおよびD17の形別帰属を再照合する。",
+      "impact": "初期二形の比較で、最初の放送が日常語から危害の予告に転じる過程、女性の反応が標的化の前後で変わること、語り手が危険の認識後も観察を続けることを、両形に共通する具体的展開として再構成できない。最後に自分への放送を待つ判断だけを共通とすると、初回に覚醒を先送りする二つの場面が区別されにくい。",
+      "rationale": "SRC-003の発車後から女性への危害までの本文では、語り手が最初の放送を魚のことかと考えてから振り向く。女性は後方の悲鳴に反応せず、男性の姿が見えなくなった後も無表情で、自分の番で苦痛を表す。語り手は最初の危害で再び夢かと疑いながら、もう少し見てから覚めようと考える。EVD-003・010で具体的に復元できるのは掲示板形である。EVD-012はAlpha-web形について、再度の疑いと恐怖、および後段で自分への放送を待つ判断を保持するが、この三点の共通性を保持していない。[Alpha-web保存本文](https://web.archive.org/web/20041214112915/http://www.alpha-web.ne.jp/fun/kowai/kowai_340.htm) [掲示板保存ログ](https://kako.5ch.io/test/read.cgi/occult/965152644/12-13)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-003",
+        "SRC-005"
+      ],
+      "summary": "最初の危害をめぐる三つの意味が、Alpha-web形にもあることを証拠層が保持していない。"
+    }
+  ],
+  "review_notes": "Research suggestion — Alpha-webの別URLについて2001年3月保存とする外部記事がある。リンク先の該当保存本文は確認できず、報告された日付も掲示板掲載の推定上限より後であるため、現行の必須判断を変更しない。[外部の初出年表](https://www.toshidensetsu-labo.net/sharekowa-shoshutsu-nenpyo/)",
+  "review_seq": 21,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0178_saruyume/0178_00_sources.json",
+    "blob_sha": "eb6f1add900bbdd98a703ab341466be51972a3b6",
+    "commit_sha": "28c02052f1bff87734d9eafb976db0e8f4b06c2d",
+    "reviewed_at": "2026-12-08T12:09:45Z"
+  },
+  "verdict": "Moderate"
+}
