@@ -1,0 +1,151 @@
+{
+  "artifact": "20",
+  "checks": {
+    "analysis_invariance": {
+      "notes": "凍結Contentと要約から、D07〜D17の意味形成と因果構造、D18〜D21の作用層・分布・情報保持・現実アンカー、Scope境界を同じ確度で再評価できる。",
+      "status": "PASS"
+    },
+    "causality": {
+      "notes": "経過時間を条件とし、製品に組み込まれた短寿命設計が機器故障を生じさせるという因果列を復元できる。時期を除くと俗説の説明内容が変わるためD16の遅延は支持される。",
+      "status": "PASS"
+    },
+    "content_layer_bypass": {
+      "notes": "凍結Analysisに含まれる判定材料と参照Contentを照合した。確認した欠陥は既存Contentの解釈と確度にあり、SourceやEvidence固有の事実による直接補完は確認できない。",
+      "status": "PASS"
+    },
+    "d12_d13_d15_causal_chain": {
+      "notes": "作用対象は製品。短寿命設計によって機器の機能異常を起こす作用から、正常に使えない機器故障に至る。D13のChildはこの粒度で適合し、追加の作動装置や別工程は不要。",
+      "status": "PASS"
+    },
+    "d18_scope_independent_x_evidence": {
+      "notes": "L1は支持される。話題化や会社側の報道対応から独立した市場・制度等の効果は確定せず、受容者が伝承内の因果対象になる構造もない。",
+      "status": "PASS"
+    },
+    "d19_publicability_vs_national_distribution": {
+      "notes": "掲示板での実際の提示・議論を公開Web圏の根拠とし、公開可能性や複数媒体の言及から全国規模の受容を推定していない。",
+      "status": "PASS"
+    },
+    "d20_missing_info_vs_no_one_knows": {
+      "notes": "凍結Scoped Contentで情報保持者の役割は特定できず、Uが妥当。企業を設計主体に置くことや広報が否定することから、特権的知識の保持や誰も知らない構造を確定していない。",
+      "status": "PASS"
+    },
+    "d21_reality_anchor": {
+      "notes": "実在企業ソニーと同社製品がモデル内に名指しされるためA2。総会・広報取材や比較形の保証条件は、共有核の因果成立を支える制度・史実には位置付けられていない。",
+      "status": "PASS"
+    },
+    "dimension_semantics": {
+      "notes": "D04の再流通型の根拠が、直接確認できる再提示と、否定による再可視化の推論を区別していない。D14の負の帰結は共有核から推論できるが、直接性が過大。その他のコード選択に修正を要する欠陥は確認できない。",
+      "status": "FINDING"
+    },
+    "entry_classification": {
+      "notes": "企業の意図的設計によって製品故障の時期を説明する命題であり、企業・商品および企業・製品故障俗説は内容と整合する。",
+      "status": "PASS"
+    },
+    "evidence_confidence_ceiling": {
+      "notes": "D04は直接読める報道と資料間の再流通関係を同じ確度で扱っている。D14は利用不能という帰結から不利益を推定しているが、その推定をDとしている。",
+      "status": "FINDING"
+    },
+    "semantic_traceability": {
+      "notes": "D04の参照先から否定記事での提示は追跡できる。否定が同じ因果核を再可視化したというD判定までの証拠は追跡できない。",
+      "status": "FINDING"
+    },
+    "status_reasoning": {
+      "notes": "D04の変容関係とD14の評価は推論を要する。D01・D17・D20のU、転載を介するD02とD19のI、仮説と断定調を含むD06のIは、凍結Contentの限界に整合する。",
+      "status": "FINDING"
+    },
+    "taxonomy_gap": {
+      "notes": "D11は所定期間の経過を条件とする。暦上の時刻や購入行為を選ぶと必要な意味が変わるため、明記された条件をtaxonomy gapで保持する扱いは妥当。",
+      "status": "PASS"
+    },
+    "version_scope": {
+      "notes": "2002年付の転載と2003年表示の個人記事から意図的な短寿命設計の共有核を採用できる。原因を限定しない語義と、装置の故障が長寿命を生む一投稿を除外する根拠がある。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0349",
+  "findings": [
+    {
+      "category": "status_reasoning",
+      "content_refs": [
+        "CNT-005",
+        "CNT-006",
+        "CNT-007",
+        "CNT-009",
+        "CNT-010"
+      ],
+      "dimension_refs": [
+        "D04"
+      ],
+      "evidence_refs": [
+        "EVD-005",
+        "EVD-006",
+        "EVD-007",
+        "EVD-009",
+        "EVD-010"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "否定を掲載した記事での再提示を直接確認できる事実として残し、初期の因果核との対応および再可視化を推論としてIで評価する。総会発言への反応と別取材の否定はそれぞれの時系列に帰属させる。",
+      "impact": "Dのままでは、報道による否定付きの再提示と、否定を契機に同じ型が再可視化された経緯が直接記録された事例が、同じ証拠強度で集計される。",
+      "rationale": " coding rules §10とD04.CON.DEBUNK_RECIRCULATIONは、同じ意味形成核が否定・検証を通じて再可視化される関係の判定を求める。CNT-006は購入から1年1カ月で壊す仕掛けの否定を報じる。CNT-010でネット上の話題化に直接結び付くのは総会での語の認識であり、CNT-005の意図的故障への否定は別取材である。記事による説の再提示から反証を伴う再流通は推論できるが、各否定が採用した短寿命設計の因果核を再可視化したという推移には、資料間の意味対応の判断が入る。",
+      "severity": "Moderate",
+      "summary": "D04は、否定による対象Scopeの再可視化を直接確認済みとしている。"
+    },
+    {
+      "category": "status_reasoning",
+      "content_refs": [
+        "CNT-002",
+        "CNT-007",
+        "CNT-009"
+      ],
+      "dimension_refs": [
+        "D14"
+      ],
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-007",
+        "EVD-009"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "NEGを維持する場合はIとし、機器として利用できなくなることから負を推論したと記す。投稿11の評価反転をその提示に固有の留保として併記する。",
+      "impact": "Dのままでは、帰結を明示的に負と評価する事例と、使用不能から負を推論する事例の区別が消え、初期投稿にある評価反転もstatus判断に反映されない。",
+      "rationale": "coding rules §4・§20に従い、故障という終端事実と、その帰結の提示上の評価を照合した。CNT-002とCNT-009は故障への疑念や仮説を示す。CNT-007の結末は故障した製品を良品、長持ちする製品を不良品と評価し、皮肉かどうかを留保する。凍結Scoped Contentから使用上の損失を主帰結として負に分類することは妥当な推論だが、現行rationaleがいう利用者の主たる不利益の直接性は支持されない。",
+      "severity": "Minor",
+      "summary": "D14は、利用者にとっての不利益を直接提示された帰結として扱っている。"
+    }
+  ],
+  "review_notes": "D01〜D21を凍結Scoped Contentと操作規則で照合した。Review 00で確認した未抽出情報は、この分析に補入せず、上流修正後の再評価に委ねる。",
+  "review_seq": 7,
+  "schema_version": "1.1",
+  "sensemaking_reconstruction": {
+    "content_refs": [
+      "CNT-007",
+      "CNT-009"
+    ],
+    "dimension_refs": [
+      "D07",
+      "D08",
+      "D09",
+      "D10",
+      "D11",
+      "D12",
+      "D13",
+      "D15",
+      "D16",
+      "D17"
+    ],
+    "evidence_refs": [
+      "EVD-007",
+      "EVD-009"
+    ],
+    "model": "説明されるのはソニー製品がなぜ一定期間後に故障するとされるのかである。故障時期と経過時間の対応を説明の手掛かりと読み取れるが、各発信者がその手掛かりから説に至った過程は不明。説明はその時期の故障を意図的な短寿命設計に帰し、因果主体に製造元のソニーを置く。購入後、想定された期間が経過した頃に、短寿命設計によって製品に機能異常が生じ、故障する。共通の期間の長さ、実装、回避法は確定しない。",
+    "notes": "D07の説明対象、D08の手掛かり、D09の原因帰属、D10の組織主体が区別されている。反復体験の実在、特定の企業動機、保証条件、実物の装置は共有モデルに加えていない。",
+    "status": "PASS"
+  },
+  "target": {
+    "artifact_path": "docs/10_each_lore/0349_sony_timer/0349_20_analysis.json",
+    "blob_sha": "f2fa7905d6f8953a4ddeb7ef482bf066f74d8efb",
+    "commit_sha": "bdcdb8afc935194f7e90fad098139d893d2f0314",
+    "reviewed_at": "2026-12-08T15:38:22Z"
+  },
+  "verdict": "Moderate"
+}
