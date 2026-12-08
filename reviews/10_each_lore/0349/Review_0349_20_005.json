@@ -1,0 +1,155 @@
+{
+  "artifact": "20",
+  "checks": {
+    "analysis_invariance": {
+      "notes": "要約と凍結Contentの双方から、仕込み説の中核、広い用法との差、製品の遅延故障、対処と実装の不明、会社の応答の区別を同じ粒度で得られる。D13のコード欠落は要約の圧縮に起因しない。",
+      "status": "PASS"
+    },
+    "causality": {
+      "notes": "経過条件、仕込みによる製品への故障誘発、機器が故障状態になる帰結は意味上分けられる。D13の現行説明は、作用を記録するために別個の作動工程が必要だと判断している。",
+      "status": "FINDING"
+    },
+    "content_layer_bypass": {
+      "notes": "保証切れ、有償修理、1年1カ月はいずれも凍結Contentにある。欠陥は比較用の語義説明を仕込み説へ帰属した点にあり、外部資料だけの情報を分析に持ち込んだ箇所は確認しなかった。",
+      "status": "PASS"
+    },
+    "d12_d13_d15_causal_chain": {
+      "notes": "D12の製品とD15の機器故障は支持される。その間にある仕込みによる故障誘発をD13で表せるため、現行のPrimary空欄は因果列の比較に必要な情報を落とす。",
+      "status": "FINDING"
+    },
+    "d18_scope_independent_x_evidence": {
+      "notes": "L1は伝承内で製品が故障するとされるため妥当。L2に必要な受容者への伝承内の作用は示されない。総会の質疑、報道、会社の否定は来歴として確認できるが、凍結Scoped Contentには仕込み説の流通に起因する独立した行動・制度・市場結果を支持するX証拠がない。",
+      "status": "PASS"
+    },
+    "d19_publicability_vs_national_distribution": {
+      "notes": "記事による公開再提示の確認と、実際の受容者の社会範囲を分けている。凍結Contentの媒体情報から全国規模の流通や当初のオンライン受容圏は確定できないためUは許容できる。",
+      "status": "PASS"
+    },
+    "d20_missing_info_vs_no_one_knows": {
+      "notes": "ソニーを疑念の中の設計主体に置くことと、誰が真相・回避法を特権的に保持するかを区別している。広報等の否定は誰にも知識がないという構造を成立させない。",
+      "status": "PASS"
+    },
+    "d21_reality_anchor": {
+      "notes": "A2は伝承内で特定されるメーカーとその製品に基づく。報道や株主総会が実在することを根拠に上位値を付けていない。",
+      "status": "PASS"
+    },
+    "dimension_semantics": {
+      "notes": "D13は既存Childで表せる主作用を未分類にしている。D11・D14・D17の記述は、保証切れと有償修理の帰属を仕込み説に強く結び付けている。D01〜D06、D07〜D10、D12、D15〜D16、D18〜D21のその他の判定は凍結Contentの範囲で許容できる。",
+      "status": "FINDING"
+    },
+    "entry_classification": {
+      "notes": "企業・商品という分類と企業・製品故障俗説という種別は、実在メーカーによる意図的な製品寿命の設計を疑う説明命題に整合する。",
+      "status": "PASS"
+    },
+    "evidence_confidence_ceiling": {
+      "notes": "D11のDの記述が、語義説明にある保証切れを意図的な仕込み説の直接確認された条件として含めている。期間経過という共有核と1年1カ月という否定中の具体形には別々の支持がある。",
+      "status": "FINDING"
+    },
+    "semantic_traceability": {
+      "notes": "D11・D14・D17で保証後の故障と有償修理を扱う際、CNT-001の語義説明とCNT-002の疑念、CNT-006の明示的な具体形を対応付け直す必要がある。",
+      "status": "FINDING"
+    },
+    "status_reasoning": {
+      "notes": "D13で実装の不明を理由にDとtaxonomy gapを併用する根拠が不足する。D11のDは共有する経過条件の支持として扱えるが、保証切れを仕込み説の直接確認例とするには足りない。D01・D17・D19・D20のUは資料不足に対応する。",
+      "status": "FINDING"
+    },
+    "taxonomy_gap": {
+      "notes": "D13.PHY.ENV_OBJECT_MANIPULATIONの定義は機器異常を引き起こす作用を含む。仕掛けの具体的な実装が不明でも、共有核にある意図的な故障誘発はこの粒度で表現できる。",
+      "status": "FINDING"
+    },
+    "version_scope": {
+      "notes": "凍結Contentでは仕込み説の共有核を採り、原因を要しない広い用法を比較に置く境界は妥当。最古確認資料の追加後に、既定Scopeの選択順に沿って再評価が必要。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0349",
+  "findings": [
+    {
+      "category": "taxonomy_gap",
+      "content_refs": [
+        "CNT-002",
+        "CNT-006"
+      ],
+      "dimension_refs": [
+        "D11",
+        "D12",
+        "D13",
+        "D15"
+      ],
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-006"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "taxonomy gapを解消し、D13.PHY.ENV_OBJECT_MANIPULATIONをPrimaryに採用する。具体的な方式を推定せず、共有核から作用分類へ写像する根拠を示してIを基本に判定する。",
+      "impact": "現行のD・Primary空欄では、資料から把握できる作用が体系外として集計され、他の機器異常を引き起こす伝承と比較できない。",
+      "rationale": "CNT-002とCNT-006の共通部分は、一定期間後の故障が意図的な仕込みによって製品に起こされるという主張である。D11は時期の到来、D12は製品、D13は仕込みによる機器異常の誘発、D15は故障状態を捉える。コーディング規則§19はこの意味上の分解に、別工程や実装の特定を要求しない。taxonomy §16.2のD13.PHY.ENV_OBJECT_MANIPULATIONは機器異常を生じさせる作用を明記している。",
+      "severity": "Moderate",
+      "summary": "D13のtaxonomy gapは、既存の機器異常を起こす作用のChildで解消できる。"
+    },
+    {
+      "category": "semantic_traceability",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-006"
+      ],
+      "dimension_refs": [
+        "D11",
+        "D14",
+        "D15",
+        "D17"
+      ],
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-006"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "D11の共有条件は購入後の一定期間の経過とし、1年1カ月は報道された否定中の具体例として示す。保証切れと有償修理は比較用の語義説明に帰属を限定し、D14・D17のScoped manifestationからはその帰属が明確になるよう書き分ける。",
+      "impact": "凍結Scope内で直接確認された発動条件と帰結の範囲が広がり、保証制度や金銭損失との結び付きを他のEntryと比較する際に根拠以上の主張が残る。",
+      "notes": "D14の負、D15の機器故障、D17のUはそれぞれ独立に支持される。",
+      "rationale": "現行D11は保証切れ頃を1年1カ月と並ぶ直接確認の具体形として記述し、D14・D17も保証後の有償修理を分析記述に含める。CNT-001は仕掛けが作動したかのようだという語義説明であり、CNT-002の意図的故障への疑念はその保証条件や修理費を特定していない。CNT-006では購入から1年1カ月と仕掛けが同じ否定発言で結び付く。Scopeの説明が定義する共有核は一定期間後の意図的故障までである。",
+      "severity": "Moderate",
+      "summary": "保証切れと有償修理を、仕込み説に帰属が確認された具体的な条件・帰結として扱っている。"
+    }
+  ],
+  "review_notes": "この分析監査は凍結Scoped Contentに基づく。00で確認した先行媒体と2007年の再流通資料は、証拠とContentへの反映後に来歴次元へ適用する。",
+  "review_seq": 5,
+  "schema_version": "1.1",
+  "sensemaking_reconstruction": {
+    "content_refs": [
+      "CNT-001",
+      "CNT-002",
+      "CNT-005",
+      "CNT-006"
+    ],
+    "dimension_refs": [
+      "D07",
+      "D08",
+      "D09",
+      "D10",
+      "D11",
+      "D12",
+      "D13",
+      "D14",
+      "D15",
+      "D16",
+      "D17"
+    ],
+    "evidence_refs": [
+      "EVD-004",
+      "EVD-005",
+      "EVD-006"
+    ],
+    "model": "説明を求める対象は、ソニー製品がなぜ一定期間を経た時期に壊れるとされるかである。経過時間と故障時点の重なりが手掛かりとなり、ソニーが狙った時期に故障するよう製品に仕込んだという原因帰属が与えられる。因果源は疑念の中の企業組織である。一定期間が経過すると、仕込みが製品の動作に異常を起こし、機器が故障状態になるとされる。待ち時間の意味は共有されるが、具体的な故障誘発の実装や回避法は確認できない。",
+    "notes": "D07〜D10の対象・徴候・帰属操作・因果源は凍結分析と一致する。因果列ではD13の作用分類と、具体的な保証条件の帰属に修正が必要。",
+    "status": "FINDING"
+  },
+  "target": {
+    "artifact_path": "docs/10_each_lore/0349_sony_timer/0349_20_analysis.json",
+    "blob_sha": "168ded69d03b53f38bfdcdb12c3d9b5136e8734f",
+    "commit_sha": "a46dae76283ae7722f77fea65f3046967329cd08",
+    "reviewed_at": "2026-12-08T13:30:24Z"
+  },
+  "verdict": "Moderate"
+}
