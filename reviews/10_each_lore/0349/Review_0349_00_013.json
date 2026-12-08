@@ -1,0 +1,63 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "採用した因果核の最古確認例は現時点で転載上の2002年4月2日付投稿11。投稿5が挙げる先行候補には意図的故障を問う題名もあるが、期間を定めた短寿命設計という構造まで確認できる本文は取得できなかった。",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "既存の要約は、発言、投稿者の解釈、自己報告、実証済みの事実を区別している。投稿11の比較対象の抽出漏れは完全性で判定した。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "SRC-004は元ログ未照合の転載。SRC-006はSRC-003をリンク付きで再掲する。SRC-007と投稿379の文言対応、およびSRC-008による掲載言及からは、当時の用語集本文や伝達方向を確定できない。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜008を確認した。総会発言と別取材、保証前後の解釈、装置説との比較、受容者の行動報告および再提示経路は記録されている。採用した早期形の投稿11では、ソニーだけに短い設計寿命を帰す説明を組み立てる他社比較が欠落している。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "同時代報道、後年の掲示板転載、筆者自身の説明、現存用語集、掲載に言及する原投稿を区別している。日付表示の確認と当時の掲載状態の立証も区別されている。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "総会での語の認識、広報による社長発言の解釈、意図的故障への別回答、パネル発言からブログへの再掲は、それぞれの資料で確認できる。修理や交換の自己報告について資料が直接示すのは報告の存在である。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "元ログ、発祥、用語集の版と伝達方向、投稿者の真意、故障の統計的偏り、設計の実在、自己報告の独立確認に関する留保を保持している。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0349",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-007",
+        "EVD-008",
+        "EVD-009"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "EVD-007に、投稿11が例として他社の最低3年とソニーの1年設計を対置したことを補う。匿名投稿者の主張として帰属させ、Contentとsummaryで比較の意味を再評価する。",
+      "impact": "初期形で、なぜ通常の部品寿命を超える現象がソニー固有の異常として説明されるのかを再構成する際に、投稿者自身が設定した比較基準が失われる。後の技術力・ばらつきによる他社との差と同じ説明として読まれ得る。",
+      "rationale": "SRC-004の投稿11は、他社なら最低3年もつよう設計するという例示をソニーの1年設計と対置し、装置を仮定せず社ごとの設計仕様の違いで故障を説明する。EVD-007にはソニー側の約1年という主張と装置否定がある。EVD-008の他社比較は別の投稿者による故障率、EVD-009の他社比較は別の筆者による故障時期のばらつきである。[掲示板転載・投稿11](https://pc-news.ldblog.jp/archives/51594581.html)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-004"
+      ],
+      "summary": "投稿11がソニー固有の短寿命設計を説明する際に置いた他社との対照がEvidenceにない。"
+    }
+  ],
+  "review_notes": "Research suggestion — 投稿5が示す先行スレッドの本文を取得できれば、呼称、意図的故障の疑念、期間を定めた短寿命設計説を個別に照合できる。",
+  "review_seq": 13,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0349_sony_timer/0349_00_sources.json",
+    "blob_sha": "446a2619de40ddd59eced23a5a34e69e43bf79f2",
+    "commit_sha": "f68c5b6c49900046fedd0134c2b05031befc00bd",
+    "reviewed_at": "2026-12-08T17:49:37Z"
+  },
+  "verdict": "Minor"
+}
