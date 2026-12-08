@@ -7,7 +7,7 @@
       "source_type": "reliable_secondary_or_research",
       "title": "AV Watch「ソニー、定時株主総会を開催。『利益を伴う成長へ』」",
       "locator": "2007年6月21日株主総会・品質に関する質疑",
-      "accessed_at": "2026-09-19",
+      "accessed_at": "2026-12-08",
       "relation_to_primary": "not_applicable",
       "evidence_role": [
         "C",
@@ -15,7 +15,29 @@
         "A"
       ],
       "url": "https://av.watch.impress.co.jp/docs/20070621/sony1.htm",
-      "notes": "当時の株主総会で『ソニータイマー』という語が質問に現れ、社長が語の存在を認識していると回答した報道。"
+      "notes": "株主総会での製品信頼性に関する質疑の同日報道。故障時期を意図的に設計するという疑念や、その疑念への直接の回答は、この報道の質疑部分には示されない。"
+    },
+    {
+      "source_id": "SRC-002",
+      "source_type": "primary_or_contemporary",
+      "title": "J-CASTニュース「『ソニータイマー』という言葉　中鉢社長『認識』の真意」",
+      "locator": "2007年6月22日記事、語の説明とソニー広報センターへの取材",
+      "accessed_at": "2026-12-08",
+      "relation_to_primary": "unknown",
+      "evidence_role": ["C", "H"],
+      "url": "https://www.j-cast.com/2007/06/22008664.html?p=all",
+      "notes": "ネット上の疑念を伝え、株主総会とは別にソニー広報センターに直接取材している。疑念の原投稿や起源を特定する資料ではない。"
+    },
+    {
+      "source_id": "SRC-003",
+      "source_type": "primary_or_contemporary",
+      "title": "ITmedia エンタープライズ「初心者ユーザーの増加に対応したソニーVAIO事業部の取り組み――G-Forceジャパン」",
+      "locator": "2006年6月16日記事、VAIO事業部門の岡本英央氏の発言",
+      "accessed_at": "2026-12-08",
+      "relation_to_primary": "unknown",
+      "evidence_role": ["C", "H"],
+      "url": "https://www.itmedia.co.jp/enterprise/articles/0606/16/news073.html",
+      "notes": "パネルでの発言を同日に報道。埋め込み説の具体例が否定の形で提示されており、説の原発信者や初出を示すものではない。"
     }
   ],
   "evidence": [
@@ -30,7 +52,7 @@
       "evidence_id": "EVD-002",
       "source_id": "SRC-001",
       "locator": "同質疑への回答",
-      "content": "ソニー側は意図的な寿命設計を認めるのではなく、品質を最優先して不良防止と顧客の声の設計への反映を強化していると説明した。",
+      "content": "中鉢社長は、品質を最優先し、不良の防止と顧客の声を製品設計に反映する体制の強化に取り組んでいると説明した。",
       "representation": "paraphrase"
     },
     {
@@ -39,7 +61,30 @@
       "locator": "記事日付・会場",
       "content": "2007年6月21日の第90回定時株主総会で『ソニータイマー』という語が公開の質疑に用いられ、中鉢社長がその言葉の存在を認識していると答えたことが確認できる。",
       "representation": "paraphrase"
+    },
+    {
+      "evidence_id": "EVD-004",
+      "source_id": "SRC-002",
+      "locator": "「ついに公認になったのか」とネットで話題に／品質に関して批判や不安感がある、という現実を認めたもの",
+      "content": "記事は、保証期間を過ぎた頃に、仕掛けが作動したかのように故障し、有償修理が必要になるとされる語の用法を紹介する。また、ネット上には故障しやすいという批判に加え、ソニー側が意図的に故障させているのではないかという疑念もあると伝える。",
+      "representation": "paraphrase",
+      "uncertainty": "故障時期への疑念の報道であり、意図的な設計や故障率の実証ではない。疑念の個別の発信元や初出は特定していない。"
+    },
+    {
+      "evidence_id": "EVD-005",
+      "source_id": "SRC-002",
+      "locator": "品質に関して批判や不安感がある、という現実を認めたもの",
+      "content": "J-CASTニュースが株主総会後に別途取材し、意図的に故障させているという疑念を質問した際、ソニー広報センターの担当者はその疑念を否定した。",
+      "representation": "paraphrase"
+    },
+    {
+      "evidence_id": "EVD-006",
+      "source_id": "SRC-003",
+      "locator": "VAIOの初心者ユーザー増加に気付く、末尾の岡本氏の発言",
+      "content": "2006年6月16日、ソニーVAIO事業部門の岡本英央氏がパネルで、購入から1年1カ月で壊れるようにするソニータイマーの埋め込みを否定し、そうしたイメージが根強く残っていると述べたとITmediaが同日報じた。",
+      "representation": "paraphrase",
+      "uncertainty": "否定の中で確認できる具体形であり、1年1カ月という時期が伝承全般に共通することや、これが語の成立時点であることは示さない。"
     }
   ],
-  "notes": "『一定期間後に故障するよう意図的に設計されている』という俗説と、実際にその設計が存在するという事実認定を分離する。"
+  "notes": "一定期間後の故障を指す広い用法と、故障を意図的な仕込みに帰す疑念は、資料が示す範囲ごとに記録した。疑念が語られたことは確認できる。設計の実在や故障統計との関係、語や疑念の発祥は未確定。"
 }
