@@ -1,0 +1,100 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "2001年8月の価格.comは低耐久の用法と保証切れ頃の発動を直接示す。意図的な部品寿命短縮を伴う早期例は後年転載で読める2002年4月2日付投稿11で、2002年12月の価格.comでは保証終了後の故障を狙う説の再提示を直接読める。先行候補の本文は今回の照合でも取得できず、発祥や最初の媒体は未確定。",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "既存Evidenceは要約として帰属を追跡できる。転載記事の公開日と掲載された投稿の日付を区別している。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "ブログによるITmedia報道の再掲、AV Watchによる企業発表の報道、2ちゃんねるの後年転載を区別している。掲示板と用語集の文言対応から伝達方向は確定できない。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜SRC-014を対象に、初期の設計説と比較形、再提示の経路、読者の応答、企業の説明と対応を確認した。個人記事の結論にある故障時期の幅、VAIO担当者が表明した対外イメージ改善の方針、ブラビアでの無償訪問対応がEvidenceから欠ける。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "原投稿、同時代報道、企業告知、後年転載、現存用語集の証拠能力を区別できる。SRC-008は検索経由の同一スレッドで書込2258555を、SRC-012は旧URLからの転送で公式告知本文を確認した。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "既存の主張は該当資料の記述と整合する。総会での語の認識、別取材での意図的故障の否定、ブラビア告知の累積視聴条件を確認した。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "実装、設計意図、故障分布、投稿者の真意、伝達方向、実行を裏付ける独立資料の有無を区別している。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0349",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-007",
+        "EVD-009"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "EVD-009に、1〜2年という幅を筆者の結論に帰属させて追記し、個人記事のContentと要約に反映する。",
+      "impact": "個人記事の保証切れ頃という集中仮説が、記事の結論全体で前提とする狭い故障時期のように読める。約1年とする投稿11との具体的な時期の比較ができない。",
+      "rationale": "SRC-005の結論は、購入したソニー製品が1〜2年で壊れることを、精度のよい低耐久部品の仕込みと単に設計寿命が短い場合の二通りで説明する。EVD-009には二説と保証切れ頃への集中仮説があるが、両説が説明しようとする時間幅は復元できない。[創造の館「ソニータイマーは存在するか」](https://souzouno-yakata.com/2003/11/30/3362/)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-005"
+      ],
+      "summary": "採用形の一つである個人記事の結論から、故障時期の幅が抜けている。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-006",
+        "EVD-013"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "EVD-006またはEVD-013に方針の表明とその帰属を加える。ContentとD18の再評価では、表明から部門連携の実施や成果を推定せずに扱う。",
+      "impact": "対象説への企業の公的応答を評価する際、否定の発言、評判への対応方針の表明、実際に実施された対策という証拠上の段階を区別できない。",
+      "rationale": "SRC-003の岡本氏の発言は、仕掛けを否定し、根強いイメージに言及したうえで、マーケティング、アフターサポート、製品開発を連携させて改善したいと述べる。SRC-006は同じ発言を再掲し、その対応方針も論評する。EVD-006とEVD-013には否定と受け止めへの論評はあるが、発言中の対応方針はない。[ITmediaの同日報道](https://www.itmedia.co.jp/enterprise/articles/0606/16/news073.html) [ブログの再掲と論評](https://wapa.hatenablog.jp/entry/20060618/p1)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-003",
+        "SRC-006"
+      ],
+      "summary": "2006年の埋め込み否定に伴う、部門連携によるイメージ改善の方針がEvidenceにない。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-027",
+        "EVD-028",
+        "EVD-030",
+        "EVD-031"
+      ],
+      "finding_id": "F003",
+      "fix_direction": "放送更新を使えない対象への無償訪問対応をEVD-027またはEVD-028に加え、案内と個別の実施を区別したままContentへ反映する。D18では修正と噂の因果を引き続き別に評価する。",
+      "impact": "比較事例について、保証終了を狙ったという読みと、公表された実際の費用負担・対処方針を照合できない。無償対応の案内は、有償修理を狙ったという一般的な動機説明をこの事例に当てはめる際の具体的な反対材料になる。",
+      "rationale": "SRC-012の修正方法4-2と4-3、SRC-014の対応案内は、放送更新を利用できない場合に訪問で無償対応すると明記する。EVD-027、EVD-028、EVD-031は放送更新を保存するが、費用と代替対応を示さない。EVD-030は同じ不具合を保証終了狙いと読む解釈を保存している。[ソニー公式告知](https://www.sony.jp/bravia/info/20060209.html) [AV Watchの同日報道](https://av.watch.impress.co.jp/docs/20060209/sony.htm)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-007",
+        "SRC-012",
+        "SRC-013",
+        "SRC-014"
+      ],
+      "summary": "ブラビアの事例で、放送更新を利用できない対象機への無償訪問対応が欠けている。"
+    }
+  ],
+  "review_notes": "Research suggestion — 価格.comの2001年8月17日付書込255553は、身近な範囲で約20年以上前から1年で壊れると言われていたという回顧を含む。呼称の使用、具体的な伝達媒体、意図的な部品寿命設定は確認できず、採用形の起源や最古媒体を更新する根拠には至らない。[価格.comの該当投稿](https://bbs.kakaku.com/bbs/20504010004/SortID=248904/#255553)",
+  "review_seq": 17,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0349_sony_timer/0349_00_sources.json",
+    "blob_sha": "e4ee71cd821d2ba2e2a9e453f67a63bc1fb0c826",
+    "commit_sha": "946a8fb8c4bcf82bd737fee3c588403df72832cd",
+    "reviewed_at": "2026-12-09T12:22:59Z"
+  },
+  "verdict": "Moderate"
+}
