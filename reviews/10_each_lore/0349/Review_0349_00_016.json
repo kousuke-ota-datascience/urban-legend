@@ -1,0 +1,65 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "現存する2001年8月の投稿は低耐久の評判と保証切れ頃の発動を示す。凍結資料で意図的な短寿命設計を確認できる最古の表示は転載の2002年4月2日付。2002年12月の現存投稿は意図的な時期設定を批判のため再提示する。転載に列挙された先行候補の本文は取得できず、最古確認点を更新する証拠は得られなかった。 [2001年8月11日](https://bbs.kakaku.com/bbs/20504010004/SortID=248904/#249503) [2001年8月30日](https://bbs.kakaku.com/bbs/20406010284/SortID=270014/#270740) [2002年12月20日](https://bbs.kakaku.com/bbs/20607010071/SortID=1141810/#1147234)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "要約は発言者・返信・記事の取材先を区別している。転載公開日、転載に残る投稿日、個人記事の表示公開日は別々に扱われている。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "SRC-004は原投稿の後年転載。SRC-006からSRC-003への直接参照は確認できる。現存する用語集と投稿379の文言は対応するが、2003年の掲載言及から当時の本文や伝達方向は確定できない。 [掲示板転載](https://pc-news.ldblog.jp/archives/51594581.html) [通信用語の基礎知識](https://www.wdic.org/w/TECH/ソニータイマー)",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜011の対応箇所と関連する前後の記述を確認した。最古確認、報道とブログの関係、買い替え等の帰属に必要な既存証拠は追跡できる。SRC-004とSRC-007の双方が扱うブラビアの事例では、公表された不具合と意図的な仕込みへの再解釈を照合する証拠が欠ける。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "同時代報道、現存掲示板、後年転載、個人記事、ブログ、現存用語集の資料種別は用途に合う。SRC-008は登録URLで本文を取得できなかったが、同じ価格.comスレッドの別URLで投稿番号・日付・本文を確認した。 [価格.comの投稿2258555](https://bbs.kakaku.com/bbs/20607010071/SortID=2204003/?Reload=%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD&SearchWord=%EF%BF%BD%CA%90M#2258555)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "既存の主張を出典と照合した。総会での語の認識、品質に関する説明、別取材での広報の解釈と否定、2006年のパネル発言とブログでの再掲は、各資料が示す範囲に収まる。 [AV Watch](https://av.watch.impress.co.jp/docs/20070621/sony1.htm) [J-CASTニュース](https://www.j-cast.com/2007/06/22008664.html?p=all) [ITmedia](https://www.itmedia.co.jp/enterprise/articles/0606/16/news073.html) [わぱのつれづれ日記](https://wapa.hatenablog.jp/entry/20060618/p1)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "既存Evidenceは、匿名投稿の真意と自己報告、故障統計の適用範囲、企業の実際の設計・動機、用語集の当時の版を未確定としている。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0349",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-006",
+        "EVD-013",
+        "EVD-017",
+        "EVD-021"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "公開記録が示す不具合の条件・症状・対応と、投稿・用語集による意図の推定および窓口の否定を、帰属を付けてEvidence化する。後続比較事例として扱い、Contentでの比較境界と来歴・作用レイヤーへの影響を再評価する。",
+      "impact": "経過月数で故障する短寿命設計説と、実際の累積使用条件を保証切れに換算して同じ説の証拠と読んだ後続事例を比較できない。公式の修正対応が製品不具合に向けられたことも検証できず、企業対応を噂の作用に帰属できるかの判断材料が欠ける。",
+      "rationale": "SRC-007の「ブラビア問題」とSRC-004の投稿686・690では、機種を特定できる不具合が意図的な仕込みの疑いに結び付けられる。ソニーの同時代告知は、対象2機種で累積視聴約1,200時間後に起きるソフトウェア不具合と修正対応を記録している。J-CASTの同時代取材では、日々の視聴時間から保証切れ頃の不具合と解釈された経緯と、窓口による設計意図の否定を確認できる。EVD-006・013は別件の否定を、EVD-017はバッテリーの自己報告を、EVD-021は用語集の別箇所と投稿379の対応を記録している。 [ソニーの公式告知](https://www.sony.jp/bravia/info/20060209.html) [J-CASTニュースの同時代取材](https://www.j-cast.com/2006/08/22002633.html?p=2)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-004",
+        "SRC-007"
+      ],
+      "summary": "ブラビアの実在不具合を意図的な仕込みと読む後続事例がEvidenceにない。"
+    }
+  ],
+  "review_notes": "Research suggestion — 先行候補の原ログや当時の用語集の版が取得できれば、対象となる因果核の有無と伝達方向を点検できる。現時点の最古確認点を動かす本文は確認できていない。",
+  "review_seq": 16,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0349_sony_timer/0349_00_sources.json",
+    "blob_sha": "8cb808754aa0047e6b0486422895b7cc6b1d5682",
+    "commit_sha": "fad607c004dffa0a1af05fb24cc49c7ab999bd28",
+    "reviewed_at": "2026-12-09T12:08:19Z"
+  },
+  "verdict": "Moderate"
+}
