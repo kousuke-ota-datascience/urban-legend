@@ -1,0 +1,83 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "2002年4月の投稿11は、今回照合した範囲で部品寿命を意図的に約1年へ設定するという明示的な早期例である。一方、2001年8月の現存掲示板には低耐久を指す用法と保証切れ頃にタイマーが発動する説明があり、2002年12月には対象の因果核を批判の形で再提示した現存掲示板投稿がある。比較形の先行確認と対象説の直接確認をそれぞれ更新する必要がある。",
+      "status": "FINDING"
+    },
+    "evidence_integrity": {
+      "notes": "発言、自己報告、推測、転載の要約を照合した。2002年の投稿表示と2011年の転載公開日が区別され、用語集の現存文面との照合も当時の版の確認へ格上げされていない。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "SRC-004の転載、SRC-006のITmedia記事への直接参照、SRC-007の伝達方向未確定、SRC-008の掲載言及という関係を確認した。会見・取材の同時代性は、噂そのものの原発信を保証しない。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜008と、最古確認・直接確認の順位を左右する公開資料を監査した。凍結Evidenceは対象説の因果核、異伝差、反論、受容、企業発言を保持する。2001年の比較形の直接記録と、2003年表示の個人記事より早い対象説の直接再提示を欠くため、比較形の年代とD03のPrimary選択に必要な来歴を再構成できない。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "登録8資料を照合した。SRC-008の登録URLは直接取得できなかったが、同じスレッドの検索経由の表示で書込番号2258555の本文を確認した。SRC-004は原ログ未照合の転載、SRC-005は筆者自身の説明を掲載する現存ページとして扱った。 [価格.comの確認ページ](https://bbs.kakaku.com/bbs/20607010071/SortID%3D2204003/?Reload=%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD&SearchWord=%EF%BF%BD%CA%90M) [2ちゃんねる転載](https://pc-news.ldblog.jp/archives/51594581.html) [創造の館](https://souzouno-yakata.com/2003/11/30/3362/)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "登録済みの要約について、短寿命設計説、実物タイマー説、保証前後の件数の読み、社長の語の認識、広報への別取材、ブログの再掲経路を確認した。 [AV Watch](https://av.watch.impress.co.jp/docs/20070621/sony1.htm) [J-CASTニュース](https://www.j-cast.com/2007/06/22008664.html?p=all) [ITmedia](https://www.itmedia.co.jp/enterprise/articles/0606/16/news073.html) [わぱのつれづれ日記](https://wapa.hatenablog.jp/entry/20060618/p1) [通信用語の基礎知識](https://www.wdic.org/w/TECH/%E3%82%BD%E3%83%8B%E3%83%BC%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "既存Evidenceは匿名投稿の真意、製品設計や故障統計の実証、購買・交換の独立確認、掲載当時の用語集本文、伝達方向、起源に関する留保を保持する。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0349",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-007",
+        "EVD-009",
+        "EVD-022",
+        "EVD-023"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "書込1147234をHおよびCの証拠として追加し、批判のために再提示された説と投稿者自身の一般化を区別する。その帰属をContentに保持してからD03の順位付けを再評価する。",
+      "impact": "D03の同順位候補を最も早く直接確認できる媒体で決める際、公開掲示板の記録を比較から落とし、個人サイトをPrimaryに選ぶ。無償修理回避と買い替え促進を組み合わせた説明が2003年の個人記事より前に再提示されていたことも追跡できない。",
+      "rationale": "価格.comの2002年12月20日付書込1147234は、保証終了直後に壊すことでメーカーの修理負担を避け、買い替えを促すという説を取り上げ、その商業的合理性を問い直している。投稿はさらに、後継製品に買い替えてもらえるよう品質を設計するという一般化を示す。時期を見込んだ意図的設計という因果核が、賛否を論じる材料として掲示板上に直接提示されている。EVD-007とEVD-023は後年転載、EVD-009は2003年11月表示の個人記事、EVD-022は用語集への掲載言及であり、この直接確認点を復元できない。 [価格.com「ソニータイマー」書込1147234](https://bbs.kakaku.com/bbs/20607010071/SortID%3D1141810/#1147234)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-004",
+        "SRC-005",
+        "SRC-008"
+      ],
+      "summary": "2002年12月の現存掲示板に、採用説の因果核を再提示した記録がある。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-007",
+        "EVD-008",
+        "EVD-012"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "2001年の投稿を、低耐久を指す用法および保証切れ頃の発動を語る用法の直接記録として追加する。皮肉の可能性と明示される因果の範囲を記録し、部品寿命設計説の最古例と分けてContentの比較来歴を更新する。",
+      "impact": "呼称だけの先行候補と、保証切れに結び付けた具体的な先行用法を区別できず、2002年の掲示板で見える設計説と比較形の確認順序が不正確になる。",
+      "rationale": "2001年8月11日付の価格.com書込249503はソニー製品が長持ちしないことを呼称と結び付ける。同月30日付の別スレッドの書込270571・270731・270740は、製品価格をめぐる応酬でタイマーの費用を皮肉り、保証切れ頃に発動するという用法を明示する。EVD-007にある先行候補は主に題名と開設者の回想で、EVD-008の保証切れ頃の用法は2002年の転載である。2001年の文面には投稿11の約1年の部品寿命設定や投稿6のタイマー自体が壊れる例外までは示されない。 [価格.com「プレイステーション２」書込249503](https://bbs.kakaku.com/bbs/20504010004/SortID%3D248904/#249503) [価格.com「SONY KV-28DX750」書込270571・270731・270740](https://bbs.kakaku.com/bbs/20406010284/SortRule%3D2/ResView%3Dall/#270740)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-004"
+      ],
+      "summary": "2001年の掲示板で直接確認できる比較形が最古確認の資料から抜けている。"
+    }
+  ],
+  "review_notes": "先行2ちゃんねる候補の本文と転載元の原ログは取得できなかった。2001年の投稿は当時の用法を直接示すが、成立時期や起源媒体を確定する証拠にはならない。",
+  "review_seq": 15,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0349_sony_timer/0349_00_sources.json",
+    "blob_sha": "d20828276cf3cbccbc94461f51fc970ce8a14ce6",
+    "commit_sha": "24d0acf72240f2d5c09ee6216c612d35335b1a4c",
+    "reviewed_at": "2026-12-09T11:53:53Z"
+  },
+  "verdict": "Moderate"
+}
