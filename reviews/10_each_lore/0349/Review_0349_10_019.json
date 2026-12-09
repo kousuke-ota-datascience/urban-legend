@@ -1,0 +1,285 @@
+{
+  "artifact": "10",
+  "checks": {
+    "evidence_content_support": {
+      "notes": "登録済みEvidenceは、各Contentの話者、条件、主張、反論、対応の予定または実施、受容の自己報告を支持する。",
+      "status": "PASS"
+    },
+    "narrative_reconstruction": {
+      "notes": "約1年で壊れる製品を良品とする反転、長寿命が装置の故障で説明される例外、企業の語の認識が公認と読まれた経過を復元できる。",
+      "status": "PASS"
+    },
+    "salient_content_completeness": {
+      "notes": "凍結Evidence EVD-001〜033をContent母集団と照合した。共有する作用と帰結、比較形の識別、否定・再掲・受容に必要な帰属と留保が保持されている。Review 00で特定したSource上の欠落は、上流で採録された後に再評価する。",
+      "status": "PASS"
+    },
+    "structural_probe": {
+      "notes": "12項目すべてを照合した。利用者への影響は製品故障を介したものとして復元でき、回避の提案と確認された効力も区別できる。",
+      "status": "PASS"
+    },
+    "summary_reconstruction": {
+      "notes": "凍結されたContentから必要な具体的展開と来歴を復元できる。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "返信日、出所、伝達方向、起源、皮肉と真意、装置や設計意図、修正の決定理由に関する留保を保持する。",
+      "status": "PASS"
+    },
+    "variant_boundary": {
+      "notes": "意図的短寿命設計、低耐久・経時故障の広い用法、実物タイマーとその故障による長寿命の例外を識別できる。ブラビアは累積視聴時間を条件とする後続の適用例である。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0349",
+  "findings": [],
+  "reconstruction": {
+    "analysis_invariance": {
+      "notes": "凍結Contentと要約はいずれも、D07〜D10の問題・手掛かり・操作・原因主体、D11〜D17の経過条件・製品への作用・負の故障帰結・遅延・制御の留保、D18の伝承内因果と受容報告、D19〜D20の公開参加圏と情報差、D21のソニーへの固定を判定できる。比較形と採用核の境界も保たれる。",
+      "status": "PASS"
+    },
+    "blind_decode": "ソニー製品の経時故障を「ソニータイマー」と呼ぶ。意図的設計説では、同社が部品寿命を短く設定し、購入後おおむね所定期間が過ぎると製品が故障する。他社の最低3年とソニーの約1年を対比する投稿は実物の装置を否定し、使い捨てを批判し、会社が設計を認めないと予想する。末尾では故障した製品を良品と呼び、長持ちした製品を不良品と呼ぶ。皮肉かどうかは確定しない。別の説明では、実物のタイマー自体が壊れると製品は長持ちする。この説明は複数の掲示板に現れるが、伝達や定着、真剣な支持は不明である。広い用法には低耐久の評判や、保証切れ頃の故障と有償修理がある。2000年開設の保存ログの返信には、ねじが外れるなどの経時故障を設計に帰す説明があり、返信日と購入起算の時期は分からない。故障率の比較と保証内外の偏りへの疑いが交わされ、買い替えの助言と質問、延長保証での修理、部品交換・故障記録・製品回避の自己報告が続く。2002年8月の再提示は民生用製品の約1年1週間、技術力、部品費用、業務用機の留保を伴う。現存用語集との対応から版や伝達方向は決まらない。価格.comでは修理費回避と買い替えの合理性が批判され、別の掲示板では法人取引を失う可能性も出る。個人記事は故障経験の後に呼称を知り、低耐久部品と故障時期をそろえる技術、保証、命名の仮説を組み立て、単なる短い設計寿命も代替説明に残す。ブラビアの累積視聴時間に依存する不具合は更新の対象となり、保証切れ頃に換算して仕込みと読む後続例になった。パネルでの否定はブログに再掲され、総会での語の認識と品質説明は公認とも読まれた。広報は別取材で発言の解釈と意図的設計の否定を述べた。起源、実装、実際の故障統計、行動と説明形の関係、噂と修正決定の因果は未確定である。",
+    "coverage_audit": [
+      {
+        "blind_reconstruction": "時期、有償修理、原因の留保を復元。",
+        "content_ref": "CNT-001",
+        "difference": "NONE",
+        "salient_meaning": "広い語義では保証切れ頃の故障と有償修理。"
+      },
+      {
+        "blind_reconstruction": "広い語義と区別される設計説を復元。",
+        "content_ref": "CNT-002",
+        "difference": "NONE",
+        "salient_meaning": "意図的仕込みの疑念が流通。"
+      },
+      {
+        "blind_reconstruction": "総会での品質改善の説明を復元。",
+        "content_ref": "CNT-003",
+        "difference": "NONE",
+        "salient_meaning": "社長が不良防止と顧客の声を取り入れる品質方針を説明。"
+      },
+      {
+        "blind_reconstruction": "語の認識と仕掛け公認の読みを区別。",
+        "content_ref": "CNT-004",
+        "difference": "NONE",
+        "salient_meaning": "総会での語の認識。"
+      },
+      {
+        "blind_reconstruction": "総会の回答と広報の否定を区別。",
+        "content_ref": "CNT-005",
+        "difference": "NONE",
+        "salient_meaning": "別取材での広報の否定。"
+      },
+      {
+        "blind_reconstruction": "具体時期、否定、連携の意向と実施の留保を復元。",
+        "content_ref": "CNT-006",
+        "difference": "NONE",
+        "salient_meaning": "1年1カ月の具体形の否定と部門連携の意向。"
+      },
+      {
+        "blind_reconstruction": "問い、先行題名の限界、主張と反転、皮肉と確度を復元。",
+        "content_ref": "CNT-007",
+        "difference": "NONE",
+        "salient_meaning": "呼称の問いと購入不安から、約1年の設計説、使い捨て批判、認知を拒むとの予想、評価反転へ。"
+      },
+      {
+        "blind_reconstruction": "全体故障率の反論と時期の偏りへの疑いを復元。",
+        "content_ref": "CNT-008",
+        "difference": "NONE",
+        "salient_meaning": "全体故障率と保証前後の修理件数を別に論じた。"
+      },
+      {
+        "blind_reconstruction": "順序と因果仮説、1〜2年の対象幅、代替説明を復元。",
+        "content_ref": "CNT-009",
+        "difference": "NONE",
+        "salient_meaning": "経験から呼称認知へ。利益、保証、精度、命名と代替仮説。"
+      },
+      {
+        "blind_reconstruction": "2ちゃんねる・mixiでの反応と媒体帰属の留保を復元。",
+        "content_ref": "CNT-010",
+        "difference": "NONE",
+        "salient_meaning": "総会発言への公認解釈と反論。各媒体への反応の個別帰属は不明。"
+      },
+      {
+        "blind_reconstruction": "広報の解釈と直接の否定を区別。",
+        "content_ref": "CNT-011",
+        "difference": "NONE",
+        "salient_meaning": "本人未確認の広報解釈は品質不安の認識。"
+      },
+      {
+        "blind_reconstruction": "例外規則、翌日の適用と支持への留保を復元。",
+        "content_ref": "CNT-012",
+        "difference": "NONE",
+        "salient_meaning": "実物タイマーが壊れれば長持ちする。二例への適用と皮肉の余地。"
+      },
+      {
+        "blind_reconstruction": "リンクを伴う再掲経路と受け取られ方への論評を復元。",
+        "content_ref": "CNT-013",
+        "difference": "NONE",
+        "salient_meaning": "ITmediaからブログへ具体形を含む否定が再掲された。"
+      },
+      {
+        "blind_reconstruction": "相反する使用経験と、実行が未確認の質問を復元。",
+        "content_ref": "CNT-014",
+        "difference": "NONE",
+        "salient_meaning": "開設者の短命・長寿命の両例と半年ごとの買い替えの質問。"
+      },
+      {
+        "blind_reconstruction": "民生用の時期、説明の分岐、対象範囲、出所不明を復元。",
+        "content_ref": "CNT-015",
+        "difference": "NONE",
+        "salient_meaning": "約1年1週間、技術力、費用、業務用機の留保を含む再提示。"
+      },
+      {
+        "blind_reconstruction": "助言と開設者の別の質問、実行・有効性の不明を復元。",
+        "content_ref": "CNT-016",
+        "difference": "NONE",
+        "salient_meaning": "価格への疑問に対する1年以内の買い替え助言。"
+      },
+      {
+        "blind_reconstruction": "故障時期、48％、記録、チップ解釈と留保を復元。",
+        "content_ref": "CNT-017",
+        "difference": "NONE",
+        "salient_meaning": "電池故障を記録した自己報告とチップによる解釈。"
+      },
+      {
+        "blind_reconstruction": "VAIOの故障、回避、事前の説明形が不明であることを復元。",
+        "content_ref": "CNT-018",
+        "difference": "NONE",
+        "salient_meaning": "保証直後の故障経験と回避の自己報告。"
+      },
+      {
+        "blind_reconstruction": "二台の経過と交換後の他者の説明を区別。",
+        "content_ref": "CNT-019",
+        "difference": "NONE",
+        "salient_meaning": "延長保証での修理、別機の予防交換、別話者による部品選定説。"
+      },
+      {
+        "blind_reconstruction": "文言対応と当時の版への留保、買い替えと納得の別々の契機を復元。",
+        "content_ref": "CNT-020",
+        "difference": "NONE",
+        "salient_meaning": "用語集との文言対応、掲載言及、伝達方向の不明、修理費による買い替え。"
+      },
+      {
+        "blind_reconstruction": "両方向の商業上の推測と個人記事との関係未確認を復元。",
+        "content_ref": "CNT-021",
+        "difference": "NONE",
+        "salient_meaning": "短寿命化と販売の動機、法人取引を失う反作用。"
+      },
+      {
+        "blind_reconstruction": "批判の対象と投稿者自身の代案を区別。",
+        "content_ref": "CNT-022",
+        "difference": "NONE",
+        "salient_meaning": "費用回避・再購入説への批判と業界一般についての推測。"
+      },
+      {
+        "blind_reconstruction": "二つの掲示板用例、費用の皮肉、短寿命設計への帰属の限界を復元。",
+        "content_ref": "CNT-023",
+        "difference": "NONE",
+        "salient_meaning": "2001年の低耐久と保証切れ頃の発動という別用法。"
+      },
+      {
+        "blind_reconstruction": "累積視聴、不具合、放送更新と訪問案内、保証換算と32ビット仮説、実装・因果の留保を復元。",
+        "content_ref": "CNT-024",
+        "difference": "NONE",
+        "salient_meaning": "ブラビアの実際の条件、対処、仕込みとの解釈、企業の否定。"
+      },
+      {
+        "blind_reconstruction": "ねじの例、装置否定、購入起算と返信日が不明であることを復元。",
+        "content_ref": "CNT-025",
+        "difference": "NONE",
+        "salient_meaning": "2000年開設の保存ログに経時故障設計の例。返信日は不明。"
+      },
+      {
+        "blind_reconstruction": "技術が未確立だったとの説明とタイマー自体の故障説、伝達・定着の不明を復元。",
+        "content_ref": "CNT-026",
+        "difference": "NONE",
+        "salient_meaning": "28年使用のテレビに対する二つの説明と、別スレッドの例外規則との対応。"
+      }
+    ],
+    "probes": [
+      {
+        "blind": "ソニーが設計主体。利用者、投稿者、企業側の回答者がそれぞれ登場する。",
+        "difference": "NONE",
+        "probe_id": "P01",
+        "reference": "設計を帰属される企業、故障を報告・解釈する利用者、応答する企業関係者。"
+      },
+      {
+        "blind": "製品が故障し、利用者は使用や修理上の影響を受ける。",
+        "difference": "NONE",
+        "probe_id": "P02",
+        "reference": "製品・部品が故障し、利用者への影響はそれを介する。"
+      },
+      {
+        "blind": "購入から所定期間が経過。保証終了や視聴時間は別の限定形。",
+        "difference": "NONE",
+        "probe_id": "P03",
+        "reference": "購入後の経過が共有され、保証基準は一部、視聴時間は後続事例に属する。"
+      },
+      {
+        "blind": "採用形はソニーの設計に帰属。広い語義は原因を確定しない。",
+        "difference": "NONE",
+        "probe_id": "P04",
+        "reference": "ソニーの意図的設計、原因を開いた用法、実物装置の説明を区別する。"
+      },
+      {
+        "blind": "部品寿命の短縮や低耐久部品の仕込み。別形では実物タイマー。",
+        "difference": "NONE",
+        "probe_id": "P05",
+        "reference": "意図的短寿命化が共有され、具体実装と実物装置には形ごとの差がある。"
+      },
+      {
+        "blind": "正常稼働から故障。装置説では装置が壊れて長寿命となりうる。",
+        "difference": "NONE",
+        "probe_id": "P06",
+        "reference": "製品の使用可能状態から故障状態へ移る。長寿命は別形で例外として説明される。"
+      },
+      {
+        "blind": "購入から遅延して故障。個人記事は故障経験の後に呼称を知る。",
+        "difference": "NONE",
+        "probe_id": "P07",
+        "reference": "経過期間が故障予測に必要。個人記事の経験と呼称認知の順序や来歴の先後も区別する。"
+      },
+      {
+        "blind": "所定期間が重要。保証、民生用と業務用、タイマー故障の例外には形ごとの境界がある。",
+        "difference": "NONE",
+        "probe_id": "P08",
+        "reference": "保証基準、対象製品範囲、装置故障による長寿命を各用例に帰属させる。"
+      },
+      {
+        "blind": "買い替え案や交換・回避報告があり、共有された有効策は不明。",
+        "difference": "NONE",
+        "probe_id": "P09",
+        "reference": "助言、質問、自己報告、製品不具合への公式対応を識別できる。"
+      },
+      {
+        "blind": "製品故障。投稿11は故障品を良品と呼ぶ。",
+        "difference": "NONE",
+        "probe_id": "P10",
+        "reference": "主帰結は故障。投稿11の反転は、故障と評価が別々に表現される終わり方。"
+      },
+      {
+        "blind": "起源、真意、故障統計、実装、説明の伝達方向、受容行動の帰属が未確定。",
+        "difference": "NONE",
+        "probe_id": "P11",
+        "reference": "史料の先後と起源、現実の故障と設計説、行動報告と因果帰属の確度を保持する。"
+      },
+      {
+        "blind": "短寿命設計、広い用法、実物装置の例外、累積視聴の後続事例を区別。",
+        "difference": "NONE",
+        "probe_id": "P12",
+        "reference": "VAR-001〜003とブラビアの境界を、発動条件、機構、話者、確認時期で識別できる。"
+      }
+    ],
+    "reference_story": "ソニー製品が一定期間後に故障するという用法のうち、2002年4月2日付の転載上の投稿11は、ソニーが部品寿命を約1年に意図的に抑える設計を俗称で呼んだ。比較上の他社の最低3年、使い捨てへの批判、会社は認めないという投稿者の予想、予定どおり故障した品を良品と呼ぶ反転が伴う。発端となった問いは呼称の真偽や由来、購入不安、故障報告の募集で、先行候補の題名から同じ説の本文は確認できない。ほかの参加者は全体故障率と保証切れ頃の偏りを論じ、実物のタイマーの故障が長寿命を説明する説も提示した。後者は2000年開設の保存ログの長寿命テレビにも適用されていたが、返信の先後、伝達、支持の程度は不明である。同じ保存ログの装置を否定する経時故障設計の返信も、購入からの所定期間までは示さない。2001年の価格.comには低耐久の評判と保証切れ頃の発動への言及がある。2002年8月の再提示は民生用の保証直後、約1年1週間、技術力、部品費用、業務用機の留保を含み、現存用語集と対応する。2003年の掲載言及は当時の本文や直接の伝達元を確定しない。買い替え助言と開設者の質問は別の応答で、延長保証での修理、予防的交換、故障の記録や製品回避は自己報告である。別の買い替え報告は修理費が直接の契機だった。修理負担回避や販売促進の動機には再購入や法人取引を失うとの反論があり、個人記事は自らの故障経験から呼称の認知を経て、保証内修理を避けつつ故障時期のばらつきを小さくする仕込みと、それが目立つことによる命名を仮説化し、短い設計寿命という代替説明を併記する。2006年のパネルでの埋め込み否定はITmediaからブログへ再掲された。ブラビアの累積視聴約1,200時間の不具合は保証切れ頃に換算して仕込みと読まれたが、ソニーは不具合として放送更新と無償訪問対応を案内し、取材で意図を否定した。2007年には総会での呼称の認識が公認と読まれ、反論も出た。広報による総会発言の解釈と、意図的設計の疑念への否定は別の回答だった。",
+    "verdict": "PASS"
+  },
+  "review_seq": 19,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0349_sony_timer/0349_10_contents.json",
+    "blob_sha": "e682ce03861d22e5f22d8b5cd1a44bf7991d2795",
+    "commit_sha": "06684f3b0d0f59452fe1e337185ee045bffbe9d4",
+    "reviewed_at": "2026-12-09T12:47:55Z"
+  },
+  "verdict": "Pass"
+}
