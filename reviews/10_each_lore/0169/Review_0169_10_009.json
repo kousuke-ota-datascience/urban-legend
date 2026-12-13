@@ -1,0 +1,232 @@
+{
+  "artifact": "10",
+  "checks": {
+    "evidence_content_support": {
+      "notes": "凍結Evidenceは、共通の期限・来訪・予告された破局、五島の著者形の条件と帰結、別解、実際の備えをそれぞれの帰属と確度で支持する。",
+      "status": "PASS"
+    },
+    "narrative_reconstruction": {
+      "notes": "来訪から予告された破局までの関係を保ち、現実には人類が存続したことを別の帰結として復元できる。",
+      "status": "PASS"
+    },
+    "salient_content_completeness": {
+      "notes": "凍結EVD-001〜028をContent全体と照合した。通俗形と比較形の因果・制御・帰結、流通判断に必要な記事と紙版の対応、放送企画・個人の反応・調査の帰属と限界が保存される。00のF001はSourceからEvidenceへの欠落であり、本判定は凍結Evidenceを対象とする。",
+      "status": "PASS"
+    },
+    "structural_probe": {
+      "notes": "P01〜P12で必要な意味の損失・競合は確認されない。",
+      "status": "PASS"
+    },
+    "summary_reconstruction": {
+      "notes": "要約の本文と構造欄から、対象命題、二人の王の役割、予告と現実の帰結、比較形に属する回避の条件を復元できる。必須のcoverage refの選定漏れは確認されない。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "凍結Evidenceにある初巻全文の未確認、機序・月内の日・共通対処の不確定、異本・学説差、媒体別の内容と到達の限界が保持される。",
+      "status": "PASS"
+    },
+    "variant_boundary": {
+      "notes": "日本の通俗形、原詩、初巻の著者形、後年の自己説明、個別比定が識別できる。復活の目的は詩句紹介に帰属する。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [],
+  "reconstruction": {
+    "analysis_invariance": {
+      "notes": "未来の存亡の不確実性を、詩句を手掛かりとして暦付きの予測へ変換する構造を復元できる。期限、帰結、機序と制御の未確定、著者形との境界、現実の備え、実際の暦への固定も保持される。",
+      "status": "PASS"
+    },
+    "blind_decode": "日本でノストラダムスの予告として広まった話では、1999年の七の月、主な読みでは7月に恐怖の大王が空から降り、人類は滅亡するか存亡の危機に陥る。時期以外の共通条件、大王の正体、破局を起こす具体的な作用、共通の回避手順は定まらない。五島の詩句紹介では来訪の目的はアンゴルモアの大王の復活である。原詩には二人の王のほかMarsと統治が記され、滅亡の明文はない。五島初巻には複数の大王候補があり、超光化学スモッグに優先を与えた。付章では内面と外の世界を変える努力で運命を変え得るとし、番組が紹介した末章では汚染や戦争への衝動と傍観などを克服することを人為的破滅の回避に結び付ける。部分的破滅にとどまるという結末は後年の五島の説明に帰属する。期限後も人類は存続した。同時代には、地軸が変わると解した一人が物資を備え、Webで発信したと報じられた。",
+    "coverage_audit": [
+      {
+        "blind_reconstruction": "暦上の期限と追加の共通条件が確認されないことを復元。",
+        "content_ref": "CNT-001",
+        "difference": "NONE",
+        "salient_meaning": "1999年七の月が期限で、主要形では7月。"
+      },
+      {
+        "blind_reconstruction": "来訪者と復活対象を区別し、復活の目的を詩句紹介に帰属。",
+        "content_ref": "CNT-002",
+        "difference": "NONE",
+        "salient_meaning": "空からの来訪と、詩句でのもう一人の王の復活。"
+      },
+      {
+        "blind_reconstruction": "人類への破局と機序・対処の不確定性を復元。",
+        "content_ref": "CNT-003",
+        "difference": "NONE",
+        "salient_meaning": "人類滅亡または存亡の危機。共通機序・回避手順は不明。"
+      },
+      {
+        "blind_reconstruction": "予告された帰結と実際の存続を区別。",
+        "content_ref": "CNT-004",
+        "difference": "NONE",
+        "salient_meaning": "期限付きの人類滅亡は現実に起きなかった。"
+      },
+      {
+        "blind_reconstruction": "汚染・核兵器を例証、部分的破滅を回顧に帰属。",
+        "content_ref": "CNT-005",
+        "difference": "NONE",
+        "salient_meaning": "副題の滅亡、本文の例証、後年の条件付き軽減。"
+      },
+      {
+        "blind_reconstruction": "来訪・復活・末行の意味と通俗形との差を復元。",
+        "content_ref": "CNT-006",
+        "difference": "NONE",
+        "salient_meaning": "原詩は来訪・復活・Marsと統治を記し、滅亡の明文を欠く。"
+      },
+      {
+        "blind_reconstruction": "現存最古とされる死後版と未確認の1558年版を区別。",
+        "content_ref": "CNT-007",
+        "difference": "NONE",
+        "notes": "日本語での先行紹介の列挙はContentに保存され、要約での再掲は任意。",
+        "salient_meaning": "1568年銘の死後版の位置付けと1558年版の不確実性。"
+      },
+      {
+        "blind_reconstruction": "構造欄から主要な別読と歴史比定の留保を復元。",
+        "content_ref": "CNT-008",
+        "difference": "NONE",
+        "notes": "個々の綴りの再掲は不要。",
+        "salient_meaning": "恐怖・世話役、復活する王の同定、歴史事件への比定の確度差。"
+      },
+      {
+        "blind_reconstruction": "別説として日食の日付と暦の違いを識別。",
+        "content_ref": "CNT-009",
+        "difference": "NONE",
+        "salient_meaning": "日食への比定は日本の主要な7月の読みと別の学説。"
+      },
+      {
+        "blind_reconstruction": "複数の比定を共有機序から分け、ポーラス説の二役を識別。",
+        "content_ref": "CNT-010",
+        "difference": "NONE",
+        "notes": "個々の危機像の列挙は任意。",
+        "salient_meaning": "大王の比定が分岐し、二人の王の役割は区別される。"
+      },
+      {
+        "blind_reconstruction": "地軸変化の解釈、物資の備え、Webでの発信を一人の事例として復元。",
+        "content_ref": "CNT-012",
+        "difference": "NONE",
+        "notes": "子どもの反応の回顧はContentに保存され、作用レイヤーの復元には同時代の取材例で足りる。",
+        "salient_meaning": "予言を信じた個人が現実に備えた。"
+      },
+      {
+        "blind_reconstruction": "優先の基準と五島への帰属を復元。",
+        "content_ref": "CNT-016",
+        "difference": "NONE",
+        "salient_meaning": "五島初巻では複数候補の中で超光化学スモッグを優先。"
+      },
+      {
+        "blind_reconstruction": "仏教思想と条件付きの運命変更を復元。",
+        "content_ref": "CNT-017",
+        "difference": "NONE",
+        "salient_meaning": "付章は内面と外の世界を変える努力に運命変更の可能性を置く。"
+      },
+      {
+        "blind_reconstruction": "試訳の二役、象徴的復活、暦の前提と紀年の不整合を構造欄から識別。",
+        "content_ref": "CNT-018",
+        "difference": "NONE",
+        "salient_meaning": "鈴木の別読は天使教皇と世界最終皇帝の出現を戦火と千年王国の前史に置く。"
+      },
+      {
+        "blind_reconstruction": "条件、帰結、番組経由の部分引用という帰属を復元。",
+        "content_ref": "CNT-019",
+        "difference": "NONE",
+        "salient_meaning": "末章の部分引用は環境汚染と戦争等への態度の変化を人為的破滅の回避に結び付ける。"
+      },
+      {
+        "blind_reconstruction": "構造欄から月の回答差と理由不明を復元。",
+        "content_ref": "CNT-021",
+        "difference": "NONE",
+        "notes": "集計内訳と媒体別の受容証拠はContentに残る。",
+        "salient_meaning": "7月以外の回答もあるが、その理由と媒体別の対応は不明。"
+      }
+    ],
+    "probes": [
+      {
+        "blind": "空から来る恐怖の大王と、五島の詩句紹介で復活させられるアンゴルモアの大王。",
+        "difference": "NONE",
+        "probe_id": "P01",
+        "reference": "来訪者と復活対象は別の王。復活は詩句紹介に帰属する。"
+      },
+      {
+        "blind": "破局は人類の存亡に及ぶ。直接何に何が行われるかは不明。",
+        "difference": "NONE",
+        "probe_id": "P02",
+        "reference": "人類は予告された帰結の受け手。直接作用対象は特定できない。"
+      },
+      {
+        "blind": "1999年の七の月、主要形では7月。",
+        "difference": "NONE",
+        "probe_id": "P03",
+        "reference": "共有される暦上の時点。ほかに共通の発動条件は確認されない。"
+      },
+      {
+        "blind": "大王の来訪と危機は結び付くが、その正体は分かれる。",
+        "difference": "NONE",
+        "probe_id": "P04",
+        "reference": "来訪者の呼称と方向を共有し、原因の種別は確定しない。"
+      },
+      {
+        "blind": "共通する破局機序は不明。詩句では復活が来訪目的。",
+        "difference": "NONE",
+        "probe_id": "P05",
+        "reference": "復活から人類の破局を生じさせる作用は復元できない。"
+      },
+      {
+        "blind": "来訪が人類滅亡または存亡の危機に結び付く。",
+        "difference": "NONE",
+        "probe_id": "P06",
+        "reference": "来訪と破局の予告を結ぶ。細かな中間段階は共通化できない。"
+      },
+      {
+        "blind": "主要形では1999年7月。一授業では別の月も挙げられ、日食比定は別説。",
+        "difference": "NONE",
+        "notes": "月の回答差は要約の構造欄にも明示される。",
+        "probe_id": "P07",
+        "reference": "期限が核で、到来から破局までの具体的間隔や月内の共通の特定日は不明。"
+      },
+      {
+        "blind": "年月以外の共通の人的条件や禁忌は確認できない。",
+        "difference": "NONE",
+        "probe_id": "P08",
+        "reference": "共有命題に共通の人的発動操作や禁忌は確認されない。"
+      },
+      {
+        "blind": "通俗形に共通手順はなく、五島の付章・末章・後年の説明には帰属の異なる制御命題がある。",
+        "difference": "NONE",
+        "probe_id": "P09",
+        "reference": "運命変更、人為的破滅の回避、部分的破滅への軽減は条件と資料が異なる。"
+      },
+      {
+        "blind": "予測上は人類滅亡または危機。現実には期限後も人類は存続。",
+        "difference": "NONE",
+        "probe_id": "P10",
+        "reference": "予告された終端と予測の不実現を区別する。"
+      },
+      {
+        "blind": "正体・機序・制御・初巻全文は未確定または未確認。",
+        "difference": "NONE",
+        "probe_id": "P11",
+        "reference": "資料の未確認と伝承内の不確定な条件・作用を区別する。"
+      },
+      {
+        "blind": "原詩の復活と統治、日本の滅亡説、五島に帰属する制御、後代・学術上の別読を区別する。",
+        "difference": "NONE",
+        "probe_id": "P12",
+        "reference": "VAR-001の核は、原詩と著者固有の制御、個別の比定や学術的試訳を区別して同定できる。"
+      }
+    ],
+    "reference_story": "1973年の五島初巻の副題・詩句紹介と1999年の受容に対応する日本の主要形では、1999年の七の月に空から来る恐怖の大王が人類の滅亡または存亡の危機と結び付く。主要形の7月という読みには共通の特定日がなく、月について異なる回答もあった。共有の破局機序・直接作用対象・回避法は特定できない。アンゴルモアの大王の復活は五島の引く詩の来訪目的で、破局に至る作用としては確認できない。X.72には人類滅亡の明文がなく、王の形容や末行には別読がある。初巻の著者形には複数の候補と超光化学スモッグ説の優先があり、付章の運命変更と末章の人為的破滅の回避は条件付きである。部分的破滅への軽減は著者の回顧による。期限後も人類は存続し、期限前には個人の備えも記録された。",
+    "verdict": "PASS"
+  },
+  "review_notes": "00で特定した原詩の真筆性と集成の留保は、凍結Evidenceにないため再構成へ導入していない。Evidence反映後に、比較典拠の帰属表現を再評価する。",
+  "review_seq": 9,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_10_contents.json",
+    "blob_sha": "255273e922ce3869597dd5ee0e9c034b44fc3065",
+    "commit_sha": "f68291d94fa7170f955d719a520789a8defdd299",
+    "reviewed_at": "2026-12-13T23:21:46Z"
+  },
+  "verdict": "Pass"
+}
