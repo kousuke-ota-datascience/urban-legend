@@ -1,0 +1,81 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "原詩の現存伝本、日本語の先行紹介、1973年の同定可能な滅亡説を分けている。五島以前の候補には、七の月、天空からの来訪、破局をそろえて確認できる同時代原資料を得られなかった。",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "既存の要約は、書誌、副題、本文の部分引用、著者の自己説明、受け手についての報道を区別している。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "1568年銘の複製と鈴木が校合した伝本、展示自体の記録と展示が紹介する雑誌、著者インタビューと1973年の本文を区別している。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜015を監査対象とし、原詩・初巻の比較、媒体と受容、期限解釈を照合した。SRC-015の同一設問にある主要な競合媒体と月の受容差、およびSRC-004の歴史的別読における来訪元の変更がEvidenceから脱落している。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "原詩の複製、初巻書誌、研究者による部分引用、同時代報道、後年の回顧を、資料ごとの用途に照らして確認した。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "照合できた資料は既存の個別主張を支持する。雑誌広告は地球規模の危機を示し、APとTIMEは避難壕企画の放送を報じる。それぞれが伝えた命題の範囲には留保がある。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "1558年版の実在、初巻全文、異読の確度、個別媒体で再提示された範囲、全国的な受容の測定限界を保持している。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-027",
+        "EVD-019",
+        "EVD-020",
+        "EVD-026",
+        "EVD-008"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "問2の媒体候補と問3の月回答を、同一の限定標本に帰属させて記録する。媒体別に伝わった命題、対人関係の属性、月を選んだ理由、全国分布は未特定とし、内容層への反映後にD03と期限の留保を再評価する。",
+      "impact": "雑誌の認知を支えるために使われた調査から、同じ集団におけるテレビと対人情報の受容証拠を比較できない。また、日本の通俗的受容のなかにも7月以外の回答があったことを、原詩の日食解釈と区別して評価できない。",
+      "rationale": "EVD-027は週刊誌10名、月刊雑誌1名を収録する。同じ問2ではテレビ59名、人の話39名が挙がり、問3では大変なことが起きるとされる月について7月49名、8月16名で、両方を挙げた回答もある。EVD-019・020は放送企画の存在、EVD-026は後年の回顧、EVD-008は学説上の日食解釈を示す。いずれも一授業で実際に申告された接触経路や月の受け取り方を代替できない。[佐藤健の調査報告 p.24](https://tenkyo.net/kaiho/pdf/1999_07/1999-07-06.pdf#page=1)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-015"
+      ],
+      "summary": "同時代の受容調査から、テレビ・対人情報と期限の読みの差が脱落している。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-001",
+        "EVD-006"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "EVD-006に来訪元の別読をラメジャラー説として追記し、比較形の記述に反映する。",
+      "impact": "比較時に、歴史的別読でも天空からの降臨という通俗形の要素が保持されると誤読できる。来訪者の性質と来訪元の両方が変わることは、二つの読みの境界に関わる。",
+      "rationale": "鈴木はラメジャラー説を紹介する試訳で、来訪元をある地方として解し、注26でその訳の帰属を示す。EVD-006の世話役、カール五世の訪問、フランソワ一世の快復という記述から、原詩第2行の来訪元も再解釈されることまでは復元できない。[鈴木論文 pp.54、62](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/en#page=4)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-004"
+      ],
+      "summary": "ラメジャラー説では大王の来訪元の読みも変わる。"
+    }
+  ],
+  "review_notes": "初巻全文、初期雑誌の原誌、番組映像は未実見。一部PDFは公開索引の該当ページや別経路で照合した。Research suggestion — 1968年映画『吸血鬼ゴケミドロ』の宣材とされる後年の再掲には、1999年の地球滅亡と空から来る王の組み合わせがある。七の月と原宣材は未確認で、現行の最古確認点を更新する証拠には至らない。[宣材文の再掲](https://kawada0zo.hatenablog.com/entry/20130801/p1)",
+  "review_seq": 5,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+    "blob_sha": "7c6ebf8aabfe25e797bd7126a4412882de2b8cc8",
+    "commit_sha": "6249d7e01d24176852d883ef5574319b4882e53a",
+    "reviewed_at": "2026-12-13T17:01:28Z"
+  },
+  "verdict": "Moderate"
+}

@@ -1,0 +1,301 @@
+{
+  "artifact": "10",
+  "checks": {
+    "evidence_content_support": {
+      "notes": "通俗形の期限と帰結、原詩の二王、五島の候補の優先づけと条件付き回避、放送・広告・Webの記述は参照Evidenceで支持される。",
+      "status": "PASS"
+    },
+    "narrative_reconstruction": {
+      "notes": "通俗形の具体的な到来・人類への破局と、五島の紹介における復活の目的を帰属ごとに復元できる。比較形の必要な帰結も要約にある。",
+      "status": "PASS"
+    },
+    "salient_content_completeness": {
+      "notes": "EVD-001〜027を照合した。主要な予告、著者の制御条件、学説上の差、流通・実反応は保持される。EVD-017に収録された、Web特集内で天空からの来訪が現れる箇所とその帰属は、媒体別の内容対応を判断するContentに欠ける。Review 00で確認した未抽出の資料内容は、この判定へ直接補入していない。",
+      "status": "FINDING"
+    },
+    "structural_probe": {
+      "notes": "P01〜P12で通俗形の役割、条件、帰結、未確定の作用、比較形との境界を照合した。",
+      "status": "PASS"
+    },
+    "summary_reconstruction": {
+      "notes": "現行Contentから必要な核、比較異伝の識別点、来歴上の留保を再構成できる。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "初巻末尾を扱う独立のuncertainties項目が、後年の著者証言への依存を末尾全体に広げている。CNT-019には番組経由で確認できる末章の部分引用がある。",
+      "status": "FINDING"
+    },
+    "variant_boundary": {
+      "notes": "通俗形、原詩、学術上の別読、初巻の著者形、著者による後年の説明の帰属を識別できる。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "salient_content_completeness",
+      "content_refs": [
+        "CNT-002",
+        "CNT-013"
+      ],
+      "evidence_refs": [
+        "EVD-017"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "CNT-013に、冒頭の命題と掲示板紹介に現れる来訪の方向を帰属付きで記録する。リンク先での独立した発信と到達範囲には現行の留保を維持する。",
+      "impact": "他媒体との共有核を検証するときに、Web特集自体が何を再提示し、どこからは紹介先についての間接情報なのかをContentだけで確認できない。",
+      "rationale": "EVD-017では特集冒頭が七の月・大王の来訪・滅亡を結び付け、本文の掲示板紹介が天空からの来訪を伝える。CNT-013は前者を収録するが、後者の内容と帰属を保持しない。CNT-002にある天空からの来訪は、対象Web特集での再提示を確かめる根拠として使えない。",
+      "severity": "Minor",
+      "summary": "Web特集が予告の各要素をどこで再提示したかがContentから復元できない。"
+    },
+    {
+      "category": "uncertainty_preservation",
+      "content_refs": [
+        "CNT-005",
+        "CNT-017",
+        "CNT-019"
+      ],
+      "evidence_refs": [
+        "EVD-014",
+        "EVD-022",
+        "EVD-024"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "後年の回顧への依存を部分的破滅への軽減に限定する。人為的破滅の回避には番組経由の部分引用があり、初巻全文は未確認であることを同じ項目に示す。",
+      "impact": "独立の留保を参照すると、初巻末章に帰属する条件付きの回避と、回顧でのみ確認される軽減の帰結を同じ証拠強度で扱うおそれがある。",
+      "notes": "要約全体の再構成では証拠を区別できるため、coverageのLOSSは付けていない。",
+      "rationale": "CNT-019とsummaryの回避欄は、末章の人為的破滅の回避を番組経由の部分引用で確認し、部分的破滅への軽減を後年の回顧に帰属させている。一方、CNT-003・005を参照するuncertainties項目は、末尾での回避の語られ方全体が著者の後年の証言に依拠すると述べる。",
+      "severity": "Minor",
+      "summary": "初巻末尾についての留保が、部分引用と著者回顧の証拠差を曖昧にする。",
+      "variant_refs": [
+        "VAR-003",
+        "VAR-006"
+      ]
+    }
+  ],
+  "reconstruction": {
+    "analysis_invariance": {
+      "notes": "現行Contentに照らし、D07〜D10の文書からの予測と因果源の不特定、D11〜D17の期限・破局・機構と制御の留保、D18〜D21の現実の反応・実到達・情報保持・暦と人物への接続、比較形の境界を要約から復元できる。上流の未抽出情報はこの比較に補入していない。",
+      "status": "PASS"
+    },
+    "blind_decode": "日本で流通した話では、1999年の七の月、通例7月に、恐怖の大王が空から来て、人類が滅びるか存亡の危機に陥る。五島の初巻が紹介した詩では、来訪の目的はアンゴルモアの大王の復活だった。通俗形の大王の正体、破局の具体的な起こり方、共通の回避手順は定まらない。五島は副題で滅亡を打ち出し、環境汚染や核兵器を例示した。複数の大王候補の中では超光化学スモッグを有力とした。付章は仏教思想に基づく内外の変革で運命を変え得るとし、番組が紹介した末章の一節は環境汚染や利己心、戦争への衝動・傍観を克服すれば人為的破滅を避け得るとする。部分的破滅にとどまるという説明は五島の後年の回顧による。現実には期限後も人類は存続した。原詩は二人の王の到来と復活、Marsと統治を結び付け、滅亡を明記しない。現存最古とされるのは1568年銘の死後版で、1558年版の実在は未確定。恐怖と世話役、戦火と三月、フランソワ一世の同定とその快復をモデルとする説、モンゴルに結ぶ別読、日食説、天使教皇と世界最終皇帝の試訳は帰属が異なる。後年にはキリスト再臨、噴火、彗星などの比定も現れた。五島以前の日本語紹介を経て1973年の本が滅亡説を普及させた。初期の雑誌反響、映画と漫画、1980年広告の地球危機、雑誌・テレビの回顧と限定調査、1999年の避難壕企画、Web特集と回顧展示が記録される。TIMEは日本各地への広がりと一人の備え・発信を報じ、五島は子どもの不安を回想した。全国的な信念の割合や媒体別の到達度は不明である。",
+    "coverage_audit": [
+      {
+        "blind_reconstruction": "月を単位とする期限。共通の人的条件は確認できない。",
+        "content_ref": "CNT-001",
+        "difference": "NONE",
+        "salient_meaning": "1999年七の月が期限。通俗形では7月。月内の日や追加条件は共有されない。"
+      },
+      {
+        "blind_reconstruction": "両者と復活の帰属を復元できる。",
+        "content_ref": "CNT-002",
+        "difference": "NONE",
+        "salient_meaning": "空からの来訪と、五島の詩句紹介における別の王の復活目的。"
+      },
+      {
+        "blind_reconstruction": "到来と人類の破局を結ぶ予告。正体・機序・手順は未確定。",
+        "content_ref": "CNT-003",
+        "difference": "NONE",
+        "salient_meaning": "人類の滅亡・危機。単一機序や共通手順は未確定。"
+      },
+      {
+        "blind_reconstruction": "滅亡予告とその不実現を区別する。",
+        "content_ref": "CNT-004",
+        "difference": "NONE",
+        "salient_meaning": "期限後も人類は存続した。"
+      },
+      {
+        "blind_reconstruction": "副題、例証、著者の回顧と原本の未確認を識別できる。",
+        "content_ref": "CNT-005",
+        "difference": "NONE",
+        "salient_meaning": "滅亡を掲げた副題、汚染・核の例証、回顧での部分的破滅。"
+      },
+      {
+        "blind_reconstruction": "四行詩と日本の滅亡説の差を復元できる。",
+        "content_ref": "CNT-006",
+        "difference": "NONE",
+        "salient_meaning": "二王、復活、Marsと統治。滅亡の明文なし。"
+      },
+      {
+        "blind_reconstruction": "死後版・未確認版・先行する紹介と訳語を区別できる。",
+        "content_ref": "CNT-007",
+        "difference": "NONE",
+        "salient_meaning": "1568年銘の現存版、1558年版の留保、日本語の先行紹介。"
+      },
+      {
+        "blind_reconstruction": "異読の役割、歴史説の帰属と留保、モンゴル勢力の再来に結ぶ別読を復元できる。",
+        "content_ref": "CNT-008",
+        "difference": "NONE",
+        "salient_meaning": "王の形容と末行の異読、フランソワ一世の同定と快復説の確度差、モンゴル系の別読。"
+      },
+      {
+        "blind_reconstruction": "両暦の日付を持つ学説を通俗形から区別できる。",
+        "content_ref": "CNT-009",
+        "difference": "NONE",
+        "salient_meaning": "ブランダムールの日食への対応と日本の通俗的な7月解釈。"
+      },
+      {
+        "blind_reconstruction": "具体的な比較形と二王の役割を構造欄から識別できる。",
+        "content_ref": "CNT-010",
+        "difference": "NONE",
+        "notes": "報道に列挙された危機像は、共有機序がないことを示す例である。",
+        "salient_meaning": "再臨・噴火・彗星などの異なる比定。ポーラス説では二王に異なる役割がある。"
+      },
+      {
+        "blind_reconstruction": "1973年の商業出版、若年層と雑誌の反響、映画・漫画・同時代報道・展示を復元できる。",
+        "content_ref": "CNT-011",
+        "difference": "NONE",
+        "salient_meaning": "書籍による普及、初期雑誌の反響と確認限界、映画や後年の再提示。"
+      },
+      {
+        "blind_reconstruction": "取材事例と五島の回顧が区別され、頻度は未確定。",
+        "content_ref": "CNT-012",
+        "difference": "NONE",
+        "salient_meaning": "個人の備え・発信と、子どもの不安の回顧。"
+      },
+      {
+        "blind_reconstruction": "同時代Web特集の命題と懐疑的な枠付け、到達と継承の留保を復元できる。",
+        "content_ref": "CNT-013",
+        "difference": "NONE",
+        "notes": "別途指摘したEvidenceからContentへの帰属の欠落は、この既存unit内の比較に含めていない。",
+        "salient_meaning": "Web特集が同月の来訪と滅亡を再提示し、異論を紹介した。"
+      },
+      {
+        "blind_reconstruction": "日本各地への反響と全国比率の不明を区別できる。",
+        "content_ref": "CNT-014",
+        "difference": "NONE",
+        "salient_meaning": "TIMEの定性的な国内浸透評価。"
+      },
+      {
+        "blind_reconstruction": "TIMEが示す番組名、APの裏付け、来訪の明示と受け手が未確認であることを復元できる。",
+        "content_ref": "CNT-015",
+        "difference": "NONE",
+        "salient_meaning": "テレビの避難壕企画と、放送内容・受け手に関する留保。"
+      },
+      {
+        "blind_reconstruction": "候補の優先と共有機序の未確定を区別できる。",
+        "content_ref": "CNT-016",
+        "difference": "NONE",
+        "salient_meaning": "五島は複数候補を挙げ、超光化学スモッグ説を優先した。"
+      },
+      {
+        "blind_reconstruction": "付章の可能性の主張を回顧の部分的破滅と区別できる。",
+        "content_ref": "CNT-017",
+        "difference": "NONE",
+        "salient_meaning": "仏教思想に基づく内外の変革と運命変更の可能性。"
+      },
+      {
+        "blind_reconstruction": "鈴木の試訳の役割と年代の留保を復元できる。",
+        "content_ref": "CNT-018",
+        "difference": "NONE",
+        "salient_meaning": "天使教皇と最終皇帝、戦火、紀年の前提と第二序文との不整合。"
+      },
+      {
+        "blind_reconstruction": "条件と帰結の射程、番組報道経由であることを復元できる。",
+        "content_ref": "CNT-019",
+        "difference": "NONE",
+        "salient_meaning": "環境汚染・利己心・戦争への衝動と傍観を克服すれば人為的破滅を避け得るという末章の部分引用。"
+      },
+      {
+        "blind_reconstruction": "媒体・来訪・危機の範囲と滅亡断定の有無を識別できる。",
+        "content_ref": "CNT-020",
+        "difference": "NONE",
+        "salient_meaning": "1980年の広告は来訪を地球危機と結び付け、滅亡の断定を控える。"
+      },
+      {
+        "blind_reconstruction": "二種の資料を区別し、個別誌面や全国範囲を認定できないことを復元できる。",
+        "content_ref": "CNT-021",
+        "difference": "NONE",
+        "salient_meaning": "雑誌・テレビの後年回顧と、雑誌接触を示す限定された同時代調査。"
+      }
+    ],
+    "probes": [
+      {
+        "blind": "空から来る大王。五島の紹介では復活させられる別の王。",
+        "difference": "NONE",
+        "probe_id": "P01",
+        "reference": "通俗形の来訪者と、原詩・五島の紹介で復活の対象となる別の王。"
+      },
+      {
+        "blind": "人類の存亡が脅かされる。復活の対象は別の王。",
+        "difference": "NONE",
+        "notes": "要約の作用機構欄も未知としている。",
+        "probe_id": "P02",
+        "reference": "人類は破局の帰結を受ける。直接作用の対象は通俗形で未特定。"
+      },
+      {
+        "blind": "1999年の七の月。通俗形では7月。",
+        "difference": "NONE",
+        "probe_id": "P03",
+        "reference": "同じ暦条件。月内の特定日や共通の追加条件は確認できない。"
+      },
+      {
+        "blind": "大王の到来と破局が結び付く。正体は諸説に分かれる。",
+        "difference": "NONE",
+        "probe_id": "P04",
+        "reference": "到来者の呼称は共通し、正体は確定しない。"
+      },
+      {
+        "blind": "通俗形の破局の経路は不明。復活は五島が紹介した詩の目的。",
+        "difference": "NONE",
+        "probe_id": "P05",
+        "reference": "通俗形に共有する破局の機構は未特定。復活の目的は帰属付き。"
+      },
+      {
+        "blind": "大王の到来を境に人類の滅亡・存亡危機が予告される。",
+        "difference": "NONE",
+        "probe_id": "P06",
+        "reference": "到来と破局の予告が結び付く。"
+      },
+      {
+        "blind": "7月を予告期限とし、日食への対応は比較説に属する。",
+        "difference": "NONE",
+        "probe_id": "P07",
+        "reference": "期限月の予測。到来と破局の細かな間隔や順序は確定しない。"
+      },
+      {
+        "blind": "暦条件以外に通俗形の共通の人的条件・禁忌は確認できない。",
+        "difference": "NONE",
+        "probe_id": "P08",
+        "reference": "共通の追加条件や禁忌は確認できない。"
+      },
+      {
+        "blind": "通俗形の共通手順は不明。初巻付章、末章部分引用、著者回顧に異なる制御の記述がある。",
+        "difference": "NONE",
+        "notes": "要約全体から三種を復元できる。",
+        "probe_id": "P09",
+        "reference": "運命変更、人為的破滅の回避、部分的破滅への軽減を出所・条件ごとに区別する。"
+      },
+      {
+        "blind": "予告は滅亡または危機。現実の人類は存続した。",
+        "difference": "NONE",
+        "probe_id": "P10",
+        "reference": "予告された終端と期限後の現実の経過を区別する。"
+      },
+      {
+        "blind": "正体、機構、初巻全文、1558年版、媒体別到達は未確定。",
+        "difference": "NONE",
+        "notes": "要約全体で復元できることと、独立の留保項目の過度な一般化を別に判定した。",
+        "probe_id": "P11",
+        "reference": "主要な不確実性は同じ。初巻末章の一節は番組経由、部分的破滅は著者回顧で確認される。"
+      },
+      {
+        "blind": "初期伝本、通俗形、著者の初巻と後年の回顧、学説と後代比定を識別できる。",
+        "difference": "NONE",
+        "probe_id": "P12",
+        "reference": "通俗形の共有核を保ち、著者の制御論と学術的・後代の解釈を帰属付きで比較する。"
+      }
+    ],
+    "reference_story": "通俗形では1999年7月と受け取られた七の月に、恐怖の大王が空から来る。この到来が人類の滅亡または存亡の危機を予告する。月内の日、具体的な破局の機序、共通の回避手順は確認できない。五島の初巻は滅亡を副題に掲げ、紹介した詩の来訪者にはアンゴルモアの大王を復活させる目的がある。初巻での環境汚染・核兵器の例証、超光化学スモッグ説の優先、付章での運命変更の可能性、末章の部分引用での人為的破滅の回避、後年の回顧での部分的破滅への軽減は、それぞれ帰属と確度が異なる。期限は現実には成就しなかった。1568年銘の原詩伝本には来訪、復活、Marsと統治があり、滅亡の明文はない。1558年版は未確定である。歴史的な快復説、フランソワ一世の同定、異綴りと末行の別読、日食説、鈴木の天使教皇・世界最終皇帝説、1990年代の比定は別々に扱う。1973年の書籍が普及の契機となり、同時期の雑誌反響、映画化、1980年の広告、後年の関連出版・漫画、テレビ企画、展示、Webでの再提示が記録された。受け手には個別の不安や備えが見られ、全国的受容は同時代の定性的記述で支えられる。",
+    "verdict": "PASS"
+  },
+  "review_seq": 5,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_10_contents.json",
+    "blob_sha": "627a8b218c9791541945b88934dfa8cc75b9cf6a",
+    "commit_sha": "b96ef5890cbc97025f5ed13caea86612f25850fd",
+    "reviewed_at": "2026-12-13T17:01:28Z"
+  },
+  "verdict": "Minor"
+}
