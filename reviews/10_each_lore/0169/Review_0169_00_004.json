@@ -1,0 +1,98 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "原詩を収める現存最古とされる1568年銘の死後版、実在未確定の1558年版、日本語での先行紹介、1973年の大衆的滅亡説の確認点は区別されている。対象形を同定できる1973年以前の日本の資料は今回確認できなかった。 [鈴木論文](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/ja) [国立国会図書館の初巻書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000001314234)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "証拠は要約として明示され、書誌、副題、研究者による部分引用、著者の回想、記者の観察を識別できる。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "展示とインタビューは、それぞれ展示での再提示と後年の自己説明を直接記録する。初期雑誌の本文と1973年の本文については媒介が明記されている。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜011とEVD-001〜022を、対象形の再構成、比較の帰属・確度、来歴の必須判断に照らして監査した。原詩をめぐる鈴木自身の別解、初巻末章に帰属する具体的な回避条件と帰結、国内雑誌での再提示を評価できる資料に実質的な欠落がある。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "書誌、原詩の複製、研究論文、展示、同時代報道、後年の著者証言は、用途に応じて区別されている。初巻全体は館内限定で、SRC-001のミラーも今回のWeb経由では再取得できなかった。原詩四行と異本差は鈴木論文で別途照合した。 [国立国会図書館の初巻書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000001314234) [鈴木論文](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/ja)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "初巻の来訪・復活、スモッグ説の優先、付章の運命変更、著者の回想、1999年の再提示・備え・番組報道に、既存の要約を覆す反証は確認できなかった。初巻末章の別の部分引用は完全性の指摘に記録した。 [徐論文](https://da.lib.kobe-u.ac.jp/da/kernel/81010089/81010089.pdf#page=14) [クラウタウ論考2頁](https://chuokoron.jp/culture/amp/120017_2.html) [同4頁](https://chuokoron.jp/culture/amp/120017_4.html) [文春の著者インタビュー](https://bunshun.jp/articles/-/39135?page=3) [TIME](https://time.com/archive/6955406/tick-tick-tick-2/) [AP記事の再掲](https://mail.staging.culteducation.com/group/1052-millennial-madness/13568-world-to-end-in-july.html)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "版の実在、語義と構文、人物比定と事件仮説の確度、初巻本文の確認範囲、媒体別到達と信念の限界が保持されている。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-001",
+        "EVD-006",
+        "EVD-008"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "鈴木自身の試訳として二人の役割、戦火と千年紀の位置付け、年代解釈の前提と留保を証拠化する。内容層の原詩比較に反映する際は、人類滅亡の明文がないという本文上の判断を保持する。",
+      "impact": "比較材料が快復事件説と通俗的な人類滅亡説に偏り、同じ「恐怖」の訳語を採る学術的別解が、二人の王の役割と予告される事態において日本の滅亡説とどう異なるかを検証できない。",
+      "rationale": "EVD-006とEVD-008からは、フランソワ一世の比定、ラメジャラーの快復事件説、その留保、日食説を復元できる。鈴木が自ら提示する試訳では、来訪者は天使教皇、復活する王は戦火の中で君臨する世界最終皇帝で、1999年を第7千年紀直前と読む。この年代解釈は『暦』の紀年を前提とし、第二序文との整合には留保が付く。 [鈴木論文 pp.56–59](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/ja)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-004"
+      ],
+      "summary": "原詩の比較資料から鈴木自身の終末論的解釈が脱落している。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-014",
+        "EVD-022"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "末章の部分引用を媒介とともに追加し、回避条件と人為的破滅に限った帰結を記す。内容層で付章と回想から区別し、通俗形での共有を認定する際は別途根拠を求める。",
+      "impact": "著者形を比較する際、抽象的な運命変更、初巻末章に帰属する人為的破滅の回避、後年の本人が語った被害の軽減を区別できず、どの破局がどの条件で変わるとされたかが曖昧になる。",
+      "rationale": "EVD-022は付章での内面と外界の変革を、EVD-014は後年の本人による部分的破滅への軽減の説明を保存する。2019年の番組報道には、初巻の末章から番組が紹介した箇所として、環境汚染をやめ、利己心・戦争への衝動・傍観を克服すれば、人為的な破滅を避け得るという条件が掲載される。初巻原本を直接確認した証拠より一段弱い、番組を介した部分引用である。 [デイリースポーツの番組報道](https://www.daily.co.jp/gossip/2019/04/07/0012221922.shtml)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-007",
+        "SRC-011"
+      ],
+      "summary": "五島初巻の比較に必要な、末章の具体的な回避条件と限定された帰結が欠ける。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-010",
+        "EVD-011",
+        "EVD-012",
+        "EVD-017"
+      ],
+      "finding_id": "F003",
+      "fix_direction": "誌面の再提示と受容報告を別々の来歴証拠として追加する。広告での危機表現、回顧の性質、調査対象の範囲を保ち、Contentを経由してD03を再判定する。",
+      "impact": "対象の年月・来訪・破局を結び付けた国内誌面の実例と、雑誌経由で知った受け手の限定的な証拠が欠けるため、書籍とWebに加えて雑誌をD03の確認媒体とする判断を、凍結資料だけでは十分に行えない。",
+      "rationale": "EVD-010とEVD-011は記事・作品の存在と反響を示す。これに対し、1980年7月号の『建設の機械化』の広告原頁は、1999年7の月に大王が空から来る句を地球規模の危機の予言として誌面で再提示する。佐々木敦も回顧で、7月に世界が終わり得るという予言が雑誌で頻繁に取り上げられたと述べる。1999年の女子短大の一授業の調査は、同じ標題の大予言を知った媒体として週刊誌・月刊誌を挙げた回答を記録する。広告の表現は地球の危機までで、調査は個々の掲載記事と結び付かない。 [1980年の誌面](https://jcmanet.or.jp/bunken/wp-content/uploads/1980/jcma-1980_07.pdf#page=134) [佐々木の回顧](https://shinsho.kobunsha.com/n/nc82d7c5d4893) [佐藤の1999年調査](https://tenkyo.net/kaiho/pdf/1999_07/1999-07-06.pdf#page=1)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-005"
+      ],
+      "summary": "国内雑誌の流通を判定できる誌面と受容記録が証拠化されていない。"
+    }
+  ],
+  "review_notes": "Research suggestion — 放送ライブラリーには『電波少年』の企画を同定できる番組記録がある。公開の番組概要に大王来訪の記述はなく、放送で対象形の核を再提示したかの判断には該当箇所の確認が必要。 [放送ライブラリー](https://www.bpcj.or.jp/program/detail/010135/)",
+  "review_seq": 4,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+    "blob_sha": "47b08cf0308dedc3f31d3f7e579e7e678eae3300",
+    "commit_sha": "d535fee3f04806fb6c8c1652acbc305dfe93d10b",
+    "reviewed_at": "2026-12-13T16:49:01Z"
+  },
+  "verdict": "Moderate"
+}
