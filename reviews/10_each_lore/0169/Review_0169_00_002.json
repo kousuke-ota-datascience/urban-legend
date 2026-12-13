@@ -1,0 +1,80 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "比較対象のX.72では1568年銘の現存証人と1558年版の仮説を区別できる。日本の七の月の人類滅亡説は1973年刊の初巻まで確認できる。先行する紹介・訳語から同じ命題の先行流通は立証できなかった。",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "各EVDの表現は要約として扱える。原詩の本文は鈴木が示す1568Xの転写でも照合した。リヨン所蔵本の画像はこの照合では当該行まで独立に判読できなかった。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "死後版の複製と鈴木が転写した別伝本、書誌と初巻本文、1999年の展示自体と展示解説経由の1970年代資料、後年の著者証言と初巻末尾を区別している。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜009について、年月・来訪・復活・破局・制御・不実現、原詩と日本語受容の境界、初期流通・期限時の再提示・受容を既存EVD全体と照合した。期限付きの命題を題材にしたテレビ放送と、比較読解でのアンゴルモアの語と人物の同定が欠ける。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "刊本の複製、初巻の書誌、論文中の引用・校合、同時代の展示・報道・Web記事、著者の回顧を用途に応じて使い分けている。五島初巻の全本文と1973年の雑誌原誌は実見できず、書誌、引用および展示解説の範囲で照合した。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "初巻の副題・引用、同時代のWeb再提示、TIMEの個人取材と国内受容の評価、五島の回顧、期限後の不実現をそれぞれ照合した。TIMEの国内受容は記者の定性的な評価であり、初巻末尾は著者の証言に基づく。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "1558年版の実在、実際の作詩・初伝、初巻末尾、異説の確度、個別反応の一般化、Webの到達範囲に関する留保を保持している。校合における二人目の王の同定の確度はF002で扱う。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-012",
+        "EVD-013",
+        "EVD-018"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "番組名、放送時期、7月の終末という核と企画の対応を、同時代報道に帰属させてH証拠化する。番組が再提示した要素と視聴・解釈の確認範囲を示し、Contentを経由してD03・D04を再評価する。",
+      "impact": "D03の媒体候補から放送が脱落し、Secondaryの上限内で雑誌・Web・テレビを比較できない。番組内の企画と受容者個人の備えも別々に評価できない。",
+      "rationale": "SRC-006は『電波少年』がノストラダムスの予言を題材に、7月の破局に備えて出演者が避難壕を掘る企画を実際に放送していたと報じる。APの同時代記事も同じ番組内容と放送を報じる。EVD-012は映画・書籍・漫画への展開、EVD-013は個人の備えとWeb発信を保持するが、同じ期限と終末を結び付けたテレビでの再提示を復元できない。 [TIME](https://time.com/archive/6955406/tick-tick-tick-2/) [AP記事の再掲](https://mail.staging.culteducation.com/group/1052-millennial-madness/13568-world-to-end-in-july.html)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-006"
+      ],
+      "summary": "期限付き終末説を再提示したテレビ放送の証拠が抽出されていない。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-001",
+        "EVD-006",
+        "EVD-011"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "EVD-006に、鈴木による地名と人物の同定、その確度、快復事件への比定に対する留保を短く追記し、比較形の記述に反映する。",
+      "impact": "比較形で復活する王が誰を指すかを評価するとき、地名に基づく同定まで一つの事件比定に依存するように読める。通俗的なモンゴル読みとの比較でも、両者の根拠と確度を再構成できない。",
+      "rationale": "SRC-004の第I節は、Angolmoisをフランスのアングーモワの異綴りとし、その大王をフランソワ一世とする同定は学術上ほぼ定説だと述べる。EVD-006はモンゴル再来の読みとフランソワ一世の快復を用いるラメジャラー説を挙げるが、地名・人物の同定と、快復事件全体を詩のモデルとする仮説との確度差を保持していない。 [鈴木論文](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/en#page=1)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-004"
+      ],
+      "summary": "アンゴルモアの語義と復活する王の同定について、鈴木が区別した確度が失われている。"
+    }
+  ],
+  "review_notes": "Research suggestion：五島以前の日本語資料を追加照合する場合は、黒沼の1957年版と、1968年の映画宣伝に先行する破局解釈を報告する記録について、年月・到来・被害範囲が揃うかを現物で確認するとよい。今回確認した資料では同一形の先行発信は確定しない。 [黒沼の作品解説](https://w.atwiki.jp/nostradamus/pages/1325.html) [映画宣伝の調査記録](https://kawada0zo.hatenablog.com/entry/20130801/p1)",
+  "review_seq": 2,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+    "blob_sha": "15ac60b908b77ee0bc30c1fb82d303a2f34e3ccd",
+    "commit_sha": "440c5f3bf463fa4a781028938e218e3d7505f376",
+    "reviewed_at": "2026-12-13T16:26:59Z"
+  },
+  "verdict": "Moderate"
+}
