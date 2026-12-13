@@ -124,6 +124,21 @@
       ],
       "url": "https://www.jstage.jst.go.jp/article/nhhggbkkk/4/0/4_06/_pdf/-char/ja#page=2",
       "bibliographic_info": "林久之「SFと未来予測」『日本言語文化研究』第4号、2021年、該当p.18。"
+    },
+    {
+      "source_id": "SRC-009",
+      "source_type": "primary_or_contemporary",
+      "title": "INTERNET Watch「ノストラダムスの世紀末大予言」",
+      "locator": "集中企画、1999年7月26日付",
+      "accessed_at": "2026-12-14",
+      "relation_to_primary": "primary",
+      "evidence_role": [
+        "C",
+        "H"
+      ],
+      "url": "https://internet.watch.impress.co.jp/www/article/1999/0726/nos.htm",
+      "bibliographic_info": "INTERNET Watch（インプレス）、1999年7月26日。",
+      "notes": "同時代の公開Web記事。記事本文による再提示を確認し、リンク先の掲載内容は記事が紹介した範囲で扱う。"
     }
   ],
   "evidence": [
@@ -252,6 +267,22 @@
       "content": "林は、1999年7月に恐怖の大王が空から来て人類が滅亡の危機に瀕するという日本での受容を記し、1999年を過ぎても人類は存続し、その予言は外れたと述べる。",
       "representation": "paraphrase",
       "uncertainty": "期限付きの人類滅亡説の現実の帰結。原詩の全解釈の真偽を一括判定するものではない。"
+    },
+    {
+      "evidence_id": "EVD-017",
+      "source_id": "SRC-009",
+      "locator": "冒頭、「恐怖の大王」とは何なのか？／予言はウソなのか？／予言を信じる？ 信じない？、末尾の日付",
+      "content": "1999年7月26日付のWeb特集が、冒頭で1999年の七の月に恐怖の大王が来て人類が滅亡するという命題を再提示した。記事中の掲示板紹介には天から来るという表現もある。記事は予言の成否を問い、原詩に滅亡が明記されないことを指摘し、異なる解釈や懐疑的見解を紹介した。",
+      "representation": "paraphrase",
+      "uncertainty": "記事の公開と内容は確認できる。実読者数、他媒体からの直接の継承、リンク先独自の発信と到達範囲は同記事だけでは確認できない。"
+    },
+    {
+      "evidence_id": "EVD-018",
+      "source_id": "SRC-006",
+      "locator": "1999年7月5日付記事、四行詩の反響と日本の大衆文化への定着を述べる段落",
+      "content": "TIMEのティム・ラリマー記者は、1999年七の月に空から大王が来るという詩句が日本各地で反響を呼び、期限を迎える頃にはこの終末説が日本の大衆文化に浸透し、多くの人に知られていたと報じた。",
+      "representation": "paraphrase",
+      "uncertainty": "記者の同時代の定性的評価。全国を代表する認知率や信念の割合、地域別の到達率は確定できない。"
     }
   ],
   "notes": "対象は日本で「ノストラダムスの大予言」と呼ばれた1999年七の月の人類滅亡説。関連する原詩・翻訳・別解を比較根拠として収録した。五島初巻の本文全体と1558年版の現物は未確認。予言集一般や個別の終末思想・事件の来歴は扱わない。"
