@@ -167,6 +167,63 @@
       "url": "https://chuokoron.jp/culture/120017_2.html",
       "bibliographic_info": "オリオン・クラウタウ、中央公論.jp、2022年4月27日。引用元は五島勉『ノストラダムスの大予言』初巻（祥伝社、1973年）。",
       "notes": "頁の指定された初巻本文・付章の引用を利用。付章引用掲載頁は https://chuokoron.jp/culture/120017_4.html 。初巻本文全体は未実見。"
+    },
+    {
+      "source_id": "SRC-012",
+      "source_type": "later_summary_or_commentary",
+      "title": "「ノストラダムスの大予言」の著者・五島勉氏「子供たちに謝りたい」",
+      "locator": "記事後半、『Mr.サンデー』の初巻最終章の紹介",
+      "accessed_at": "2026-12-14",
+      "relation_to_primary": "indirect_derivative",
+      "evidence_role": [
+        "C"
+      ],
+      "url": "https://www.daily.co.jp/gossip/2019/04/07/0012221922.shtml",
+      "bibliographic_info": "デイリースポーツ online、2019年4月7日。",
+      "notes": "同日放送の番組が初巻末章として紹介した箇所の引用を掲載。著者の番組での発言は別の証言。"
+    },
+    {
+      "source_id": "SRC-013",
+      "source_type": "mirror_reprint_or_restoration",
+      "title": "三菱自動車工業の産業用エンジン広告（『建設の機械化』）",
+      "locator": "1980年7月号、誌面p.44（公開PDFの134頁目）",
+      "accessed_at": "2026-12-14",
+      "relation_to_primary": "direct_derivative",
+      "evidence_role": [
+        "C",
+        "H"
+      ],
+      "url": "https://jcmanet.or.jp/bunken/wp-content/uploads/1980/jcma-1980_07.pdf#page=134",
+      "bibliographic_info": "『建設の機械化』第365号、日本建設機械化協会、1980年7月25日。広告主は三菱自動車工業。",
+      "notes": "協会の公開PDFで広告原頁と号の表紙を照合。予言を題材にした広告の掲載を示す。"
+    },
+    {
+      "source_id": "SRC-014",
+      "source_type": "later_summary_or_commentary",
+      "title": "佐々木敦「『終わり』と『終わり』に挟まれた時代」",
+      "locator": "「世紀の終わりとノストラダムス」",
+      "accessed_at": "2026-12-14",
+      "relation_to_primary": "primary",
+      "evidence_role": [
+        "H"
+      ],
+      "url": "https://shinsho.kobunsha.com/n/nc82d7c5d4893",
+      "bibliographic_info": "佐々木敦『90年代論』第1回、光文社新書の公式note、2024年7月14日。",
+      "notes": "本人が子ども時代に接した報道についての後年の回顧。個々の当時の記事本文の証拠ではない。"
+    },
+    {
+      "source_id": "SRC-015",
+      "source_type": "mirror_reprint_or_restoration",
+      "title": "佐藤健「ノストラダムスの大予言〈女子短大生についての意識調査〉」",
+      "locator": "「はじめに」および問1〜2、p.24（公開PDFの1頁目）",
+      "accessed_at": "2026-12-14",
+      "relation_to_primary": "direct_derivative",
+      "evidence_role": [
+        "H"
+      ],
+      "url": "https://tenkyo.net/kaiho/pdf/1999_07/1999-07-06.pdf#page=1",
+      "bibliographic_info": "佐藤健『天文教育』11巻4号、1999年7月、pp.24–25。",
+      "notes": "公開PDFの原誌画像。調査実施者が回収した1999年6月21日の自己申告を集計した報告。"
     }
   ],
   "evidence": [
@@ -343,6 +400,46 @@
       "content": "五島は仏教の考え方として、たとえ未来が定まっていたとしても、一人ひとりが自らの内面を変えるよう努め、外の世界も変えていけば、定まった運命さえ変えられるとの可能性を挙げた。",
       "representation": "paraphrase",
       "uncertainty": "付章の一部を研究者の引用で確認した。引用箇所は運命を変え得る条件を述べるが、具体的な実行手順や結果の保証、部分的な破滅にとどまるという後年の回顧の具体的帰結は明示しない。"
+    },
+    {
+      "evidence_id": "EVD-023",
+      "source_id": "SRC-004",
+      "locator": "pp.56–59、第III節の紀年の検討・試訳と第IV節",
+      "content": "鈴木自身の試訳では、天から来る恐怖の大王は天使教皇で、戦火の中に君臨するアングーモワの大王（世界最終皇帝）を甦らせる。鈴木はMarsを来訪の前後にも続く戦争と読み、ノストラダムスの『暦』に見られる天地創造の紀年を適用して1999年を第7千年紀の直前、千年王国の到来に先立つ時期に置く。",
+      "representation": "paraphrase",
+      "uncertainty": "二人の同定とこの年代の位置付けは鈴木の試案。『暦』の年代がX.72に当てはまるなら、第二序文の紀年とは整合しないと鈴木は指摘する。試訳の戦火・統治は人類滅亡の明文を意味しない。"
+    },
+    {
+      "evidence_id": "EVD-024",
+      "source_id": "SRC-012",
+      "locator": "2019年4月7日付記事、番組が初巻最終章の一部を紹介した段落",
+      "content": "『Mr.サンデー』が五島初巻の末章「残された望みとは？」から紹介した箇所では、一人ひとりが大気や水などの環境を汚すのをやめ、利己心、戦争への衝動、それへの傍観を克服すれば、人為的な破滅は避け得るとされた。",
+      "representation": "paraphrase",
+      "uncertainty": "記事が伝える番組経由の部分引用で、初巻原本と番組映像は未実見。条件付きの帰結は人為的な破滅に限られ、後年の回顧にある部分的破滅への軽減とは別の証拠。"
+    },
+    {
+      "evidence_id": "EVD-025",
+      "source_id": "SRC-013",
+      "locator": "広告上段の見出し・本文、誌面p.44",
+      "content": "1980年7月号の三菱の広告は、ノストラダムスを挙げ、1999年の七の月に恐怖の大王が空から降ってくるという句を地球規模の危機の予言として再提示した。大王の意味は解けていないとし、予言が外れることを望む。",
+      "representation": "paraphrase",
+      "uncertainty": "地球の危機という表現であり、人類が滅亡すると断定してはいない。広告原頁から部数、読者の反応や他媒体との継承は確認できない。"
+    },
+    {
+      "evidence_id": "EVD-026",
+      "source_id": "SRC-014",
+      "locator": "「世紀の終わりとノストラダムス」、四行詩の引用直後",
+      "content": "佐々木は子ども時代を振り返り、1999年7月に世界が終わり得るというノストラダムスの大予言が雑誌やテレビで頻繁に取り上げられたと述べる。",
+      "representation": "paraphrase",
+      "uncertainty": "2024年の個人の回顧であり、雑誌記事・番組の個々の内容、頻度、到達範囲の同時代の測定ではない。"
+    },
+    {
+      "evidence_id": "EVD-027",
+      "source_id": "SRC-015",
+      "locator": "p.24、調査対象・実施日および問1〜2",
+      "content": "佐藤健が1999年6月21日に山陽女子短期大学の一授業で1年生から得た回答65件のうち、ノストラダムスの大予言を知った媒体として週刊誌を10件、月刊雑誌を1件が挙げた。情報源の設問は複数回答可だった。",
+      "representation": "paraphrase",
+      "uncertainty": "一授業の回答であり、重複回答の有無や、情報源として挙げた個々の掲載誌・記事、各回答者が知った予言の詳細は特定できない。全国に一般化できない。"
     }
   ],
   "notes": "対象は日本で「ノストラダムスの大予言」と呼ばれた1999年七の月の人類滅亡説。関連する原詩・翻訳・別解を比較根拠として収録した。五島初巻の本文全体と1558年版の現物は未確認。予言集一般や個別の終末思想・事件の来歴は扱わない。"
