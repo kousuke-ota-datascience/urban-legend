@@ -1,0 +1,80 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "対象の短寿命設計説を識別できる最も早い記録は、確認範囲では2011年転載にある2002年4月2日付の投稿11。先行スレッドの表題や語の古さに関する回顧からは、同じ因果核の本文・時期を確定できない。",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "EVD-001〜012は参照箇所を特定できる要約であり、記事筆者、会社側、匿名投稿者の発言を区別している。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "SRC-004は転載として扱う。SRC-005の一次性は筆者自身の仮説に限定される。SRC-002の広報回答は直接取材であり、同記事が紹介する匿名投稿の原文・掲載先には別の確度が適用される。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜005の関連本文をEVD-001〜012全体と照合した。総会と別取材の役割、比較形の装置と長寿命例、初期の時期・媒体の留保は復元できる。一方、採用する二つの初期説明で、投稿11の情報非対称性と個人記事の保証境界に関する因果説明が欠ける。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "登録5資料を公開本文と照合した。総会とパネルの同時代報道、広報への直接取材、掲示板の後年転載、個人サイト筆者自身の考察は、それぞれの主張を検証する資料として識別できる。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "収録済みの主張は原文に対応する。総会での語の認識、後日の広報による発言解釈、意図的故障の個別否定は、それぞれ対応する発言に帰属する。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "収録済みの記述は転載と投稿表示日、個人記事の表示公開日と当時の掲載状態、匿名投稿の語調と筆者の真意、疑念の存在と故障統計・設計意図の実証を区別している。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0349",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-007",
+        "EVD-005",
+        "EVD-011"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "短寿命設計と企業による非承認の予想を投稿11に帰属させて証拠化し、投稿者の真意と企業の実際の知識・行動についての留保を維持する。Contentに反映したうえでD20の根拠を再評価する。",
+      "impact": "初期の短寿命設計説の一つが、企業を設計主体に置くと同時に、その事実を公には認めない主体として描いたことを判定できない。特権情報保持を当該投稿に限定して比較し、共有核にも属するかを評価する根拠が失われる。",
+      "rationale": "EVD-007は投稿11の意図的な部品寿命短縮、装置の否定、良品と不良品の評価反転を保存する。投稿11は短寿命設計を使い捨て文化への批判につなげ、ソニー側はその設計を認めようとしないだろうとも述べる。この最後の言明は、当該投稿の因果説明に含まれる情報非対称性を評価するために必要である。EVD-005とEVD-011は後年の広報回答で、匿名投稿者が想定した非承認の代わりにはならない。[掲示板転載の投稿11](https://pc-news.ldblog.jp/archives/51594581.html)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-004"
+      ],
+      "summary": "投稿11が想定する、ソニー側による設計事実の非承認が証拠化されていない。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-009",
+        "EVD-004",
+        "EVD-007"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "保証内の無償修理を避ける時期設定と、故障時期のばらつきが小さいという筆者の仮定をEVD-009に加える。個人記事に固有の仮説としてContentへ反映し、共有核との境界を再確認する。",
+      "impact": "低耐久部品が寿命を短くするという説明と、無償修理を避けるよう故障時期をそろえるという説明の区別が失われる。この形に固有の保証条件と、約1年の部品寿命を主張する投稿11との具体的な差を十分に再構成できない。",
+      "rationale": "EVD-009は低耐久部品の意図的な採用と保証切れ頃の故障集中を記録する。記事は両者の間に、保証内の無償修理を避けるために余裕を設けるという時期設定と、ソニーの技術力によって故障時期のばらつきを小さくできるという仮定を置く。広い語義を記録するEVD-004の有償修理は、この設計側の説明を支えない。[個人記事の存在説・不在説](https://souzouno-yakata.com/2003/11/30/3362/)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-005"
+      ],
+      "summary": "個人記事の意図的設計説で、故障が保証切れ頃に集中するとされる因果関係が欠ける。"
+    }
+  ],
+  "review_notes": "原掲示板と転載に挙がる先行スレッドの本文は確認できなかった。Research suggestion — SRC-002の電池自主交換後の浸透や新聞掲載は、対応する記事本文で対象の因果核と結び付く場合に来歴の再評価に使える。[AV Watch](https://av.watch.impress.co.jp/docs/20070621/sony1.htm) [J-CASTニュース](https://www.j-cast.com/2007/06/22008664.html?p=all) [ITmedia](https://www.itmedia.co.jp/enterprise/articles/0606/16/news073.html) [掲示板転載](https://pc-news.ldblog.jp/archives/51594581.html) [創造の館](https://souzouno-yakata.com/2003/11/30/3362/)",
+  "review_seq": 7,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0349_sony_timer/0349_00_sources.json",
+    "blob_sha": "d57fc65887a8e600fa3de261e126b7e988bbcb79",
+    "commit_sha": "50ee12df98faae1f0c546fa4edaf834201617710",
+    "reviewed_at": "2026-12-08T15:38:22Z"
+  },
+  "verdict": "Moderate"
+}

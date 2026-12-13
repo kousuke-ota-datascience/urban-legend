@@ -1,0 +1,95 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "2006年6月の企業側の否定より前に、対象の因果核を実際に提示した2002年の掲示板投稿の転載と、2003年公開と表示された個人サイト記事を確認した。いずれも成立年を確定する資料ではない。",
+      "status": "FINDING"
+    },
+    "evidence_integrity": {
+      "notes": "EVD-001〜006を各記事の該当箇所と照合した。いずれも要約として確認でき、総会での発言、別取材での否定、パネルでの否定の話者と場面は区別されている。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "登録記事はいずれも俗説の原発信資料として扱われていない。J-CASTの直接取材は広報回答の記録であり、ネット上の疑念の原投稿との関係は未確定。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "登録3資料を全件監査した。AV Watchの総会応答とITmediaの具体形・否定・根強いイメージへの言及は保持されている。J-CASTでは、総会発言を公認と受け取る投稿と反論が具体的な媒体で再流通した経緯、および広報による発言解釈の留保が欠けている。先行資料の欠落は最古確認のFindingに記録した。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "SRC-001は当日の質疑を記録した同時代報道であり、現在の資料種別では来歴証拠としての直接性が過小に表示される。SRC-002とSRC-003の同時代報道としての分類は妥当。",
+      "status": "FINDING"
+    },
+    "source_evidence_support": {
+      "notes": "総会の日付・回次と品質に関する応答、保証後の故障と有償修理という語の説明、ネット上の疑念、広報の否定、購入から1年1カ月という言及は各参照先で確認できる。[AV Watch](https://av.watch.impress.co.jp/docs/20070621/sony1.htm) [J-CASTニュース](https://www.j-cast.com/2007/06/22008664.html?p=all) [ITmedia](https://www.itmedia.co.jp/enterprise/articles/0606/16/news073.html)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "採録済みの主張について、故障設計の実在、実際の故障率と俗説の関係、語や疑念の起源は留保されている。先行例の存在と起源の未確定性は両立する。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0349",
+  "findings": [
+    {
+      "category": "earliest_attestation",
+      "evidence_refs": [
+        "EVD-006"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "先行資料を登録し、掲示板の原投稿日と転載日、個人サイトの表示公開日、各発信者の仮説としての位置付けを記録する。起源の留保を維持して、Contentの初期形とAnalysisのVersion Scope・D02〜D06を再評価する。",
+      "impact": "企業の否定を掲載したニュースサイトが最古の確認媒体として選ばれ、先行する掲示板での流通と、企業の応答に先立つ説明形が来歴比較から落ちる。",
+      "notes": "掲示板の該当本文は後年の転載で確認した。原ログによる直接確認と同じ確度を置かない。",
+      "rationale": "2011年公開の2ちゃんねる転載に収録された2002年4月2日の投稿11は、ソニーが部品寿命を意図的に約1年に設計するという説明を提示し、投稿10は保証切れと故障を結び付けている。2003年11月30日公開と表示された個人サイトの記事も、意図的に低耐久部品を仕込む仮説と短い設計寿命という別解釈を提示する。いずれも対象Scopeの因果核に対応する。EVD-006は企業側の2006年の否定を支持するが、これらの先行する発信を収録していない。[掲示板転載の投稿10・11](https://pc-news.ldblog.jp/archives/51594581.html) [創造の館「ソニータイマーは存在するか」](https://souzouno-yakata.com/2003/11/30/3362/)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-003"
+      ],
+      "summary": "2006年6月以前に、意図的な短寿命設計説が掲示板と個人サイトで提示されている。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-001",
+        "EVD-003",
+        "EVD-004",
+        "EVD-005"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "総会後のオンライン上の公認解釈と反論を、媒体名と同時代報道への帰属を付けて記録する。広報による発言解釈には本人未確認の留保を付け、意図的故障への回答と区別する。Contentへの反映後にD03・D04を再評価する。",
+      "impact": "2007年の再流通が記事上の紹介と企業の否定だけに見え、Scopeに対応する掲示板等での具体的な再提示を媒体比較に反映できない。また、広報による当日の発言解釈を社長本人の確認済み説明として扱う余地が残る。",
+      "rationale": "SRC-002の前半は、6月21日から2ちゃんねるとmixiで社長発言をタイマーの公認と受け取る投稿や、精巧なタイマーの存在・その発言解釈に対する反論が出たと報じる。後半では、広報担当者が本人に確認していないと断ったうえで品質への批判・不安の認識という解釈を示し、意図的故障の疑念への質問に別途回答している。EVD-001・003〜005で復元できるのは総会発言、一般的なネット上の疑念、別取材での否定までであり、総会発言に反応して仕込み説が再提示された経路と、発言解釈の確度が残っていない。[J-CASTニュース「認識」の真意](https://www.j-cast.com/2007/06/22008664.html?p=all)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-002"
+      ],
+      "summary": "2007年の総会発言を契機とした疑念の再提示と、その発言解釈の帰属がEvidenceから欠けている。"
+    },
+    {
+      "category": "source_assessment",
+      "evidence_refs": [
+        "EVD-001",
+        "EVD-003"
+      ],
+      "finding_id": "F003",
+      "fix_direction": "資料種別を `primary_or_contemporary` に変更し、何を直接確認できるかは総会質疑の報道という既存の限定で示す。",
+      "impact": "資料種別で証拠の直接性を比較すると、原因を明示しない広い用法の当日記録が、後代の整理と同じ群で評価される。",
+      "rationale": "SRC-001は総会当日の会場、質疑と中鉢社長の発言を記録する報道で、現行の `primary_or_contemporary` に該当する。凍結版でも同日報道と記述されているが、種別は `reliable_secondary_or_research` である。[AV Watchの総会報道](https://av.watch.impress.co.jp/docs/20070621/sony1.htm)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-001"
+      ],
+      "summary": "AV Watchの当日報道が同時代資料の区分に入っていない。"
+    }
+  ],
+  "review_seq": 5,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0349_sony_timer/0349_00_sources.json",
+    "blob_sha": "9b7b95fff8ba0678d78b75dadccf596b43a6fd1e",
+    "commit_sha": "ba5e05fb6e398c2eca54f23b9d2fe70a6986a0a9",
+    "reviewed_at": "2026-12-08T13:30:24Z"
+  },
+  "verdict": "Moderate"
+}

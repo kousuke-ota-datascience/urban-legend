@@ -8,11 +8,11 @@
 
 ## Version Scope
 
-一定期間後の製品故障をソニーの意図的な寿命設計へ帰属する共有核。
+ソニー製品が購入後一定の期間を経て故障することを、ソニーの意図的な短寿命設計に帰す形（VAR-001）。転載で確認できる2002年4月付の掲示板投稿の部品寿命短縮説と、2003年11月公開と表示される個人サイトの仕込み説に共通する因果核を採る。
 
 - Included variants: VAR-001
-- Excluded variants: -
-- Content refs: CNT-001, CNT-002, CNT-003, CNT-004
+- Excluded variants: VAR-002, VAR-003
+- Content refs: CNT-002, CNT-005, CNT-006, CNT-007, CNT-009, CNT-010, CNT-012, CNT-013, CNT-014, CNT-015, CNT-016, CNT-017, CNT-018, CNT-019, CNT-020, CNT-021, CNT-022, CNT-024, CNT-025, CNT-026
 
 ## Dimensions
 
@@ -20,235 +20,235 @@
 
 - Primary: -
 - Secondary: -
-- Content refs: CNT-001, CNT-002, CNT-003, CNT-004
-- Evidence refs: -
+- Content refs: CNT-007, CNT-009, CNT-023, CNT-025
+- Evidence refs: EVD-007, EVD-009, EVD-025, EVD-026, EVD-032
 
-**Rationale:** 2007年の株主総会で語が質問に用いられたことは確認できるが、成立年代を直接固定する資料は今回の範囲では確定していない。
+**Rationale:** 転載上の2002年4月付の投稿は、対象の短寿命設計説がその時点で語られたと判断する根拠になる。既に他の掲示板で語が用いられていたという言及もあり、成立年代を特定の年代帯に絞れない。 2001年8月の価格.comの現存投稿は低耐久と保証切れ頃の発動を語る用法を示すが、故障時期を意図された部品寿命に帰す説明の成立年代までは示さない。 2000年2月開設のスレッドには経時故障を製品設計に帰す説明があるが、個別の返信日と購入後の所定期間は確認できず、開設日を採用形の成立年代には使えない。
 
-**Manifestation:** 生成年代不明。
+**Manifestation:** 採用した因果核を日付付きの本文で確認できる最も早い例は2002年4月。成立年代は不明。
 
-### D02 — U
+### D02 — I
 
-- Primary: -
+- Primary: D02.WEB.FORUM (parent: D02.WEB)
 - Secondary: -
-- Content refs: CNT-001, CNT-002, CNT-003, CNT-004
-- Evidence refs: -
+- Content refs: CNT-007, CNT-015, CNT-020, CNT-022, CNT-023, CNT-025
+- Evidence refs: EVD-007, EVD-015, EVD-021, EVD-022, EVD-024, EVD-025, EVD-026, EVD-032
 
-**Rationale:** 最初に流通した媒体は確定していない。
+**Rationale:** 採用形の因果核と投稿日をともに確認できる最も早い流通例は、2ちゃんねるで意図的な短寿命設計説を提示した2002年4月2日付の投稿11である。2011年公開の転載を介した確認のためIとする。別の2000年2月開設の保存ログで投稿13は実物のタイマーを否定して経時故障を設計に帰すが、購入を起算点とする所定期間や部品寿命の設定は示さない。開設日は投稿13の日時を確定しないため、この記録だけでは採用形の最古確認点を更新できない。価格.comで2001年8月に直接確認できる低耐久や保証切れ頃の発動という用法では、故障までの時間が意図的な短寿命設計で定まるとは示されない。同サイトの2002年12月付投稿は保証終了直後の故障を狙う説を直接確認できる例だが、投稿11の表示日より後である。開設者が挙げた先行候補はリンク先の本文に同じ因果核があったか未確認であり、同年8月の保証基準の説明は4月より後の再提示で参照元と成立時期も不明である。 現存の用語集と8月付投稿に文言の対応があるが、2003年12月付の掲載言及から当時の本文や2002年4月より前の先行性は確認できない。
 
-**Manifestation:** 最古確認流通媒体不明。
+**Manifestation:** 2ちゃんねるのスレッドで、ソニーが部品寿命を約1年に意図的に縮めるという説明が提示された。
 
-### D03 — U
+### D03 — D
 
-- Primary: -
-- Secondary: -
-- Content refs: CNT-001, CNT-002, CNT-003, CNT-004
-- Evidence refs: -
+- Primary: D03.WEB.FORUM (parent: D03.WEB)
+- Secondary: D03.WEB.BLOG (parent: D03.WEB), D03.WEB.WEBSITE (parent: D03.WEB)
+- Content refs: CNT-002, CNT-006, CNT-007, CNT-009, CNT-010, CNT-013, CNT-015, CNT-020, CNT-022
+- Evidence refs: EVD-004, EVD-006, EVD-007, EVD-009, EVD-010, EVD-013, EVD-015, EVD-021, EVD-022, EVD-024
 
-**Rationale:** current Scoped Contentは2007年株主総会で語が質問に用いられたことを示すが、伝承が受容者へ流通した媒体ポートフォリオを確定する情報はない。
+**Rationale:** 構造に不可欠な媒体や主な拡散回路は確定できない。2002年12月20日付の価格.comの現存投稿は、保証終了直後に故障させて修理負担を避け、買い替えを促すという説を批判のために再提示している。対象の因果核を直接確認できる媒体では、2003年11月公開と表示される個人サイトや2006年のブログより早いため、Web掲示板をPrimaryとする。同年4月付の2ちゃんねる投稿は後年転載を介した確認である。個人サイトは筆者自身の仕込み説を掲載し、用語集の現存項目には8月付の掲示板投稿と対応する具体形がある。2003年12月付の別の価格.com投稿にある掲載言及は、用語集の当時の本文も、その投稿での因果核の提示も示さない。2006年のブログはITmediaを参照して購入後1年1カ月で壊す仕掛けへの否定を再掲しており、具体形の流通を直接確認できる。2007年の報道は個別反応の掲載先を特定しておらず、mixi上で対象の因果核が示されたかは不明。
 
-**Manifestation:** 確認流通媒体はcurrent Scoped Contentから未確定。
+**Manifestation:** 公開Web掲示板では2002年12月に、保証終了直後の故障を狙うという説が批判の文脈で再提示された。個人サイトと現存用語集には具体形があり、2006年には報道サイトが伝えた否定とその具体形をブログが再掲した。
 
-### D04 — U
+### D04 — D
 
-- Primary: -
-- Secondary: -
-- Content refs: CNT-001, CNT-002, CNT-003, CNT-004
-- Evidence refs: -
+- Primary: D04.CON.DEBUNK_RECIRCULATION (parent: D04.CON)
+- Secondary: D04.REC.EVENT_ATTACHMENT (parent: D04.REC)
+- Content refs: CNT-002, CNT-005, CNT-006, CNT-007, CNT-009, CNT-010, CNT-013, CNT-015, CNT-020, CNT-022, CNT-024
+- Evidence refs: EVD-004, EVD-005, EVD-006, EVD-007, EVD-009, EVD-010, EVD-013, EVD-015, EVD-021, EVD-022, EVD-024, EVD-027, EVD-028, EVD-029, EVD-030
 
-**Rationale:** current Evidenceは2007年時点で俗称が公的に認知されていたことを示すが、多様な形から代表形が固定された生成・変容過程までは示さない。
+**Rationale:** 2002年12月の価格.comでは、保証終了直後の故障を狙う説が、同じメーカーの製品への買い替えを促すのかと批判する中で再提示された。この投稿が参照した伝達経路は不明である。2006年のブログは、購入から1年1カ月で製品を壊す仕掛けを否定したITmediaの記事へのリンクを置き、否定の発言を再掲して論評した。意図的な仕込みで故障時期が定まるという具体形が、否定報道を受けて再提示された一経路を直接たどれる。2007年のネット上の反応は総会での語の認識発言に対応し、意図的な故障設計の否定は別取材である。再提示による流通の拡大規模は不明。 8月付の掲示板投稿と現存の用語集は時期・技術力・費用・業務用の扱いまで文言が対応し、具体形が両媒体に現れる。ただし、2003年12月付の掲載言及は当時の本文を示さず、8月の投稿者が参照した版や、一方から他方へ移ったのか共通の資料を経たのかは確認できないため、この対応だけでは媒体移行を付与しない。 ブラビアでは、2006年2月付の投稿690が公表された不具合を報じたAV Watch記事にリンクし、従来の説を実際に仕込まれたものとして読み直した。現存用語集にも保証切れを狙ったとする再解釈があるが、掲載時期や投稿との伝達関係は未確認である。批判や否定を伴う再提示は異なる時点と媒体で確認できるためPrimaryとし、確認された不具合に既存の説を結び付けた別の変化をSecondaryとする。
 
-**Manifestation:** 生成・変容パターンはcurrent Evidenceから未確定。
+**Manifestation:** 2002年の掲示板では保証終了直後の故障を狙う説が批判とともに再提示された。2006年に、仕掛けの否定を載せた報道がブログで参照され、購入から1年1カ月で壊すという説が否定とともに再提示された。 同年のブラビアでは、実際のソフトウェア不具合がソニータイマーの実在と結び付けられた。
 
 ### D05 — D
 
 - Primary: D05.PRP.EXPLANATORY_CLAIM (parent: D05.PRP)
 - Secondary: -
-- Content refs: CNT-001, CNT-002, CNT-003, CNT-004
-- Evidence refs: EVD-001
+- Content refs: CNT-002, CNT-007, CNT-009
+- Evidence refs: EVD-004, EVD-007, EVD-009
 
-**Rationale:** 製品故障の理由を隠れた設計意図で説明する命題。
+**Rationale:** 掲示板では、呼称の真偽・由来を尋ねて故障報告を募った投稿1への返信として、投稿11が部品寿命の設定を故障時期の説明に用いる。質問と回答は提示の文脈であり、短寿命設計説は返信一件の説明命題として成立する。個人記事でも、筆者が故障時期を低耐久部品の仕込みに結び付ける説明命題を直接確認できる。
 
-**Manifestation:** 説明命題。
+**Manifestation:** ソニー製品が購入から一定期間を経て壊れるのは、部品の寿命を意図的に短く設計したためだという説明。
 
-### D06 — D
+### D06 — C
 
-- Primary: D06.T6
+- Primary: -
 - Secondary: -
-- Content refs: CNT-001, CNT-002, CNT-003, CNT-004
-- Evidence refs: EVD-001, EVD-002
+- Content refs: CNT-007, CNT-009, CNT-015
+- Evidence refs: EVD-007, EVD-009, EVD-015
 
-**Rationale:** 公的質疑では語の存在は認められる一方、意図的設計の事実は確認されない。
+**Rationale:** 投稿11は、ソニーによる意図的な寿命設定を設計上の事実として提示する（T4）。末尾の良品・不良品の反転は皮肉とも読めるため投稿者の真意は不明だが、本文の設計説明には競合仮説や明示的な真偽の留保がない。個人記事は、筆者自身の故障経験を出発点に、意図的な仕込みと単に設計寿命が短い場合の両方を残して提示する（T6）。採用した両形は原因の説明を共有するが、受容者に求める認識上の立場は競合し、どちらかをScope全体の代表とする根拠はない。呼称の真偽を尋ねる投稿1と後続報道の紹介・反応は、それぞれ問いと受容の記録として扱う。 8月の投稿は保証切れ直後の故障を都市伝説として紹介し、他社がまねできない技術力という評価と、部品の製造費用からの別の見方を添える。調べた説明を紹介する姿勢であり、この投稿を根拠に4月の事実調と個人記事の仮説併記を一つの値に統合することはできない。
 
-**Manifestation:** 真偽未確定の俗説。
+**Manifestation:** 掲示板の回答は部品寿命の意図的な設定を事実として述べる。個人記事は意図的な仕込みの有無について代替説明を残す。 8月の投稿は都市伝説として故障時期を紹介し、その時期を狙う技術力と部品費用について解釈を添える。
 
 ### D07 — D
 
 - Primary: D07.TPS.DEVICE_PRODUCT_FAILURE (parent: D07.TPS)
 - Secondary: -
-- Content refs: CNT-001, CNT-002, CNT-003, CNT-004
-- Evidence refs: EVD-001
+- Content refs: CNT-002, CNT-007, CNT-009
+- Evidence refs: EVD-004, EVD-007, EVD-009
 
-**Rationale:** 意味形成対象は製品故障とそのタイミング。
+**Rationale:** この伝承がなければ、ソニー製品がなぜ一定期間後に故障するとされるのかが説明されない。
 
-**Manifestation:** 機器・製品故障。
+**Manifestation:** 製品の故障とその時期を説明の対象とする。
 
-### D08 — D
+### D08 — U
 
-- Primary: D08.PAT.TEMPORAL_ASSOCIATION (parent: D08.PAT)
+- Primary: -
 - Secondary: -
-- Content refs: CNT-001, CNT-002, CNT-003, CNT-004
-- Evidence refs: -
+- Content refs: CNT-007, CNT-009, CNT-014, CNT-015
+- Evidence refs: EVD-007, EVD-009, EVD-014, EVD-015
 
-**Rationale:** 一定期間経過と故障の時間的近接が根拠として扱われる。
+**Rationale:** 開設者が既存の呼称を見て問いを立て、のちに自分の故障例と長期使用例を挙げたことは分かるが、投稿11の筆者自身が設計説を考えた手掛かりは不明である。8月の参加者は語義を調べて説明を再提示しており、その説明が成立した際の徴候や観察は分からない。個人記事では直接経験と呼称の認知がそれぞれ異なる段階に関わり、保証切れ頃の集中は観察された手掛かりとしては示されない。どの契機が採用Scopeの説明を最も強く規定するかを特定できないためUとする。
 
-**Manifestation:** 時間相関パターン。
+**Manifestation:** 掲示板では既存の呼称が開設者の購入上の疑問と故障報告の募集を促し、開設者は1年余りで壊れたMDと5〜6年使えていた製品を挙げた。個人記事では筆者自身の故障経験から耐久性の余裕が問題となり、後から呼称を知って仕込み説に納得した。
 
 ### D09 — D
 
 - Primary: D09.CAU.DIRECT_CAUSE (parent: D09.CAU)
 - Secondary: -
-- Content refs: CNT-001, CNT-002
-- Evidence refs: -
+- Content refs: CNT-002, CNT-007, CNT-009, CNT-021
+- Evidence refs: EVD-004, EVD-007, EVD-009, EVD-023
 
-**Rationale:** 一定期間後の製品故障をメーカー側の意図的な設計・寿命設定が起こすものとして直接因果化する。
+**Rationale:** 故障時期を、ソニーがその時期に壊れるよう部品寿命を設定したという直接の原因に結び付ける。2003年4月付の掲示板投稿と個人記事は短寿命化を次の製品の販売や利益に結び付けるが、この動機は原因帰属の共有核を構成しない。
 
-**Manifestation:** メーカーの意図的設計を製品故障の直接原因として置く。
+**Manifestation:** 一定期間後の製品故障の直接原因に意図的な短寿命設計を置く。
 
 ### D10 — D
 
 - Primary: D10.HUM.ORGANIZATION (parent: D10.HUM)
 - Secondary: -
-- Content refs: CNT-001, CNT-002, CNT-003, CNT-004
-- Evidence refs: -
+- Content refs: CNT-002, CNT-007, CNT-009
+- Evidence refs: EVD-004, EVD-007, EVD-009
 
-**Rationale:** 俗説上の因果主体は企業組織としてのソニー。
+**Rationale:** 掲示板投稿と個人記事の仮説は、製品の製造元であるソニーを意図的な短寿命設計の主体に置く。
 
-**Manifestation:** 組織主体。
+**Manifestation:** ソニーという企業組織が、故障時期を設定したとされる。
 
 ### D11 — D
 
-- Primary: D11.CON.TIME_DATE (parent: D11.CON)
+- Primary: -
 - Secondary: -
-- Content refs: CNT-001, CNT-002, CNT-003, CNT-004
-- Evidence refs: -
+- Content refs: CNT-002, CNT-006, CNT-007, CNT-009, CNT-015
+- Evidence refs: EVD-004, EVD-006, EVD-007, EVD-009, EVD-015
 
-**Rationale:** 一定期間の経過が故障との結び付きの条件として語られる。
+**Rationale:** 購入を起算点に一定期間を経ると故障するとされる。4月の掲示板投稿では約1年、8月の再提示では保証終了直後（購入から約1年1週間）、2006年の否定では購入から1年1カ月という具体例がある。期間の経過は資料に明示されているが、保証終了を基準にすることは共通条件ではない。
 
-**Manifestation:** 時間条件。
+**Manifestation:** 購入後に想定された長さの期間が経過すると、製品が故障するとされる。
+
+Taxonomy gap: True — 起算点から所定の期間が経過するという発動条件に対応するChildがない。D11.CON.TIME_DATEは特定の時刻・曜日・日付、取引コードは購入行為を表す。D16の遅延は因果の時間編成を表す。
 
 ### D12 — D
 
 - Primary: D12.OTD.OBJECT_PRODUCT (parent: D12.OTD)
 - Secondary: -
-- Content refs: CNT-001, CNT-002, CNT-003, CNT-004
-- Evidence refs: -
+- Content refs: CNT-002, CNT-007, CNT-009
+- Evidence refs: EVD-004, EVD-007, EVD-009
 
-**Rationale:** 直接の作用対象はソニー製品。
+**Rationale:** 一定期間後に故障するよう設計されたとされ、その作用を直接受けるのはソニー製品である。
 
-**Manifestation:** 製品対象。
+**Manifestation:** 短寿命設計により故障を起こされる対象は製品。
 
-### D13 — D
+### D13 — I
 
-- Primary: -
+- Primary: D13.PHY.ENV_OBJECT_MANIPULATION (parent: D13.PHY)
 - Secondary: -
-- Content refs: CNT-001, CNT-002, CNT-003, CNT-004
-- Evidence refs: -
+- Content refs: CNT-002, CNT-006, CNT-007, CNT-009
+- Evidence refs: EVD-004, EVD-006, EVD-007, EVD-009
 
-**Rationale:** 俗説は意図的寿命設計による製品故障を想定するが、現行D13の作用機序Childに直接対応するものがない。
+**Rationale:** 購入後に一定期間が経過すると、意図的な短寿命設計が製品に異常を起こし、故障状態に至るとされる。この作用は機器異常を引き起こす物体への作用に該当すると推定でき、別個の作動工程や特定の実装を仮定する必要はない。
 
-**Manifestation:** 設計された寿命による故障。
+**Manifestation:** 短寿命設計によりソニー製品の機能に異常を起こし、故障状態に至らせる。
 
-Taxonomy gap: true — 意図的な製品寿命設計・計画的故障を直接表す作用機序ChildがD13にない。
-
-### D14 — D
+### D14 — I
 
 - Primary: D14.NEG
 - Secondary: -
-- Content refs: CNT-001, CNT-002, CNT-003, CNT-004
-- Evidence refs: -
+- Content refs: CNT-002, CNT-007, CNT-009
+- Evidence refs: EVD-004, EVD-007, EVD-009
 
-**Rationale:** 製品故障は利用者に不利益を与える。
+**Rationale:** 共有核の主帰結である製品故障によって正常な使用が失われるため、利用者側にとって負と推定する。掲示板の投稿11は約1年で故障した製品を良品と呼ぶ評価の反転を含み、その語り口と投稿者の真意には留保がある。
 
-**Manifestation:** 負。
+**Manifestation:** ソニー製品が故障し、利用者が正常に使えなくなる。投稿11では設計どおりの故障を良品のしるしとして語る。
 
 ### D15 — D
 
 - Primary: D15.MAT.DEVICE_DATA_LOSS (parent: D15.MAT)
 - Secondary: -
-- Content refs: CNT-001, CNT-002, CNT-003, CNT-004
-- Evidence refs: -
+- Content refs: CNT-002, CNT-007, CNT-009
+- Evidence refs: EVD-004, EVD-007, EVD-009
 
-**Rationale:** 俗説の主要帰結はソニー製品という機器の故障であり、current taxonomyの『機器故障、データ削除』に直接対応する。
+**Rationale:** 主作用の帰結としてソニー製品が故障状態になる。
 
-**Manifestation:** 機器故障。
+**Manifestation:** ソニー製品が機器として正常に作動しなくなる。
 
 ### D16 — D
 
 - Primary: D16.DLY.DELAYED (parent: D16.DLY)
 - Secondary: -
-- Content refs: CNT-001, CNT-002, CNT-003, CNT-004
-- Evidence refs: -
+- Content refs: CNT-002, CNT-006, CNT-007, CNT-009, CNT-015
+- Evidence refs: EVD-004, EVD-006, EVD-007, EVD-009, EVD-015
 
-**Rationale:** 購入直後ではなく一定期間後に生じるとされる。
+**Rationale:** 製品の購入を基準に、一定期間を経た頃に故障が現れるとされる。この経過期間が俗説の説明に必要である。8月の再提示は保証終了直後を故障時期とし、個人記事は保証切れ頃の集中を仮定する。遅延の根拠は経過期間であり、保証との対応は個別の説明に属する。
 
-**Manifestation:** 遅延発現。
+**Manifestation:** 製品の購入から一定期間経過した頃に、故障が遅れて現れるとされる。
 
 ### D17 — U
 
 - Primary: -
 - Secondary: -
-- Content refs: CNT-001, CNT-002, CNT-003, CNT-004
-- Evidence refs: -
+- Content refs: CNT-002, CNT-007, CNT-009, CNT-014, CNT-015, CNT-016, CNT-019
+- Evidence refs: EVD-004, EVD-007, EVD-009, EVD-014, EVD-015, EVD-016, EVD-019, EVD-020
 
-**Rationale:** 俗説核に確立した回避・解除策はない。
+**Rationale:** 4月の掲示板では、1年後に壊れると仮定した価格への疑問に対し、別の参加者が1年以内の買い替えを勧めた。開設者の半年ごとの買い替えは質問であり、いずれも個々の参加者による応答である。1年という一例の遅延を見込んだ買い替え助言は確認できるが、採用した設計説に共有される回避・制御の規則を支える記述はない。別の参加者は噂を恐れてHDDを交換したと述べたが、交換による故障回避や、採用した形での対処規則は確認できない。8月の業務用機への言及は製品範囲についての留保である。
 
-**Manifestation:** 制御法不明。
+**Manifestation:** 掲示板には故障が予想される前に買い替える助言と、半年ごとの買い替えを尋ねる別の投稿がある。HDD交換の自己報告もある。共有核の回避・制御法は不明である。
 
 ### D18 — D
 
 - Primary: D18.L1
 - Secondary: -
-- Content refs: CNT-001, CNT-002, CNT-003, CNT-004
-- Evidence refs: -
+- Content refs: CNT-002, CNT-005, CNT-007, CNT-009, CNT-010, CNT-014, CNT-016, CNT-017, CNT-018, CNT-019, CNT-020, CNT-024
+- Evidence refs: EVD-004, EVD-005, EVD-007, EVD-009, EVD-010, EVD-014, EVD-016, EVD-017, EVD-018, EVD-019, EVD-020, EVD-022, EVD-027, EVD-031
 
-**Rationale:** 俗説内部で企業の設計が製品故障へつながる因果として構成される。
+**Rationale:** 短寿命設計による故障は伝承内の製品に起きる（L1）。読む・聞く行為が伝承内部で作用を発動させる記述はない。転載の故障記録・製品回避・HDD交換は、各投稿者が呼称やタイマーへの懸念と結び付けた行動の自己報告である。記録者はチップの作動を疑い、回避者は内蔵品を想定する。HDD交換の投稿には部品選定を原因とみる応答が付くが、応答は別の参加者による交換報告後の説明であり、交換者が事前にその設計説に接した証拠にはならない。交換の実施や効果を裏付ける独立資料もなく、これらの行動を採用Scopeの設計説に特定して帰属できない。価格.comの買い替え報告が挙げる直接の契機は修理費用であり、買い替えの質問・助言や会社の応答も対象説による独立の社会現実効果を示さないため、L3は付与しない。 ブラビアで実施されたソフトウェア更新は、公表された累積視聴時間の不具合への対応である。噂が更新の判断を引き起こしたことを示す資料は得られず、この対応をL3の根拠にはできない。
 
-**Manifestation:** 伝承内因果層。
+**Manifestation:** 伝承内で、ソニーによるとされる設計が製品故障につながる。故障記録、製品回避、HDD交換の自己報告はあるが、対象の設計説への帰属は未確定である。
 
-### D19 — U
+### D19 — D
 
-- Primary: -
+- Primary: D19.NET.OPEN_FORUM_WEB (parent: D19.NET)
 - Secondary: -
-- Content refs: CNT-001, CNT-002, CNT-003, CNT-004
-- Evidence refs: -
+- Content refs: CNT-007, CNT-010, CNT-022
+- Evidence refs: EVD-007, EVD-010, EVD-024
 
-**Rationale:** current Scoped Contentは2007年株主総会で語が質問に用いられた事実を示すが、どの社会範囲まで流通していたかは確定できない。
+**Rationale:** 2002年12月の価格.comの現存する議論では、参加者が保証終了直後の故障を狙う説を取り上げて批判しており、公開掲示板の参加者の議論に現れたことを直接確認できる。転載に収録された2002年付の投稿は、公開掲示板の参加者の間で短寿命設計説が実際に提示されたことを支持する。2007年の報道は個別の反応を媒体別に帰属させておらず、対象の形のSNSでの受容や全国規模の受容は特定できない。
 
-**Manifestation:** 社会的流通範囲はcurrent Scoped Contentから未確定。
+**Manifestation:** 公開Web掲示板の参加者の議論で説が再提示された。より広い社会範囲は不明。
 
 ### D20 — U
 
 - Primary: -
 - Secondary: -
-- Content refs: CNT-001, CNT-002, CNT-003, CNT-004
-- Evidence refs: -
+- Content refs: CNT-007, CNT-009
+- Evidence refs: EVD-007, EVD-009
 
-**Rationale:** Scoped Contentはメーカーの意図的設計を俗説上の原因として置くが、真相・追加情報・回避情報を企業内部が偏って保持する構造は示さない。
+**Rationale:** 投稿11はソニーを設計主体に置き、設計の事実を認めないだろうと予想する。企業側と利用者の情報差を示唆するが、この予想は当該投稿に固有である。個人記事の仮説には、誰がその設計の真相や回避情報を特権的に保持するかの記述がなく、共有核の保持者は確定できない。
 
-**Manifestation:** 特権情報保持者はcurrent Scoped Contentから確定できない。
+**Manifestation:** 投稿11ではソニーが設計を認めないという予想がある。共有核における真相や回避情報の保持者は不明。
 
 ### D21 — D
 
 - Primary: D21.A2
 - Secondary: -
-- Content refs: CNT-001, CNT-002, CNT-003, CNT-004
-- Evidence refs: EVD-001
+- Content refs: CNT-002, CNT-007, CNT-009
+- Evidence refs: EVD-004, EVD-007, EVD-009
 
-**Rationale:** 実在企業ソニーとその製品ブランドを直接アンカーにする。
+**Rationale:** 伝承は製造主体として実在のソニーを名指しし、その製品を故障の対象にしている。
 
-**Manifestation:** 具体的実在企業・商品。
+**Manifestation:** 実在企業ソニーと同社の製品が具体的な現実アンカーになる。
 
 ## Analysis Notes
 
-俗説の存在と俗説内容の事実性を分離する。
+意図的な仕込みを疑う形の流通と、実際の故障時期や設計意図の実証は区別する。

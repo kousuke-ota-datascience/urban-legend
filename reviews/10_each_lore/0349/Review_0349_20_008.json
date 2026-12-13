@@ -1,0 +1,151 @@
+{
+  "artifact": "20",
+  "checks": {
+    "analysis_invariance": {
+      "notes": "要約とScoped Contentを比較した。D07〜D10の説明構造と手掛かりの証拠限界、D11〜D17の因果・時間・回避、D18〜D21とScope境界について主要な分析可能性は同じ。",
+      "status": "PASS"
+    },
+    "causality": {
+      "notes": "D16のrationaleは設計から故障までを中心の遅延とするが、manifestationとD11は購入後の経過期間としている。主作用と主帰結の区別は成立する。",
+      "status": "FINDING"
+    },
+    "content_layer_bypass": {
+      "notes": "判定は凍結Contentに置かれた意味から追跡できる。D08とD16の欠陥は、その意味からの推論の誤り。Webで確認した未収録情報は00で扱い、20の根拠へ直接加えていない。",
+      "status": "PASS"
+    },
+    "d12_d13_d15_causal_chain": {
+      "notes": "直接対象は製品。意図的に寿命を短くして機器に異常を起こすという主作用が、製品の機能喪失につながる。D13のIはこの共通する作用の粒度に留まり、製品の設計に別個の作動工程を付加していない。",
+      "status": "PASS"
+    },
+    "d18_scope_independent_x_evidence": {
+      "notes": "L1は製品に働くとされる因果で支持される。会社側の発言やネットでの再提示は確認できるが、現行Contentでは噂に起因する独立した行動・制度・市場の変化を確定できない。L2・L3は付与されていない。",
+      "status": "PASS"
+    },
+    "d19_publicability_vs_national_distribution": {
+      "notes": "転載の公開掲示板上で確認できる提示に見合う範囲。全国的受容や、個別反応のSNSへの帰属を推定していない。",
+      "status": "PASS"
+    },
+    "d20_missing_info_vs_no_one_knows": {
+      "notes": "投稿11の非承認の予想は個別形に残る。共有核の特権情報保持者はUであり、誰も知らないという構造は付与されていない。",
+      "status": "PASS"
+    },
+    "d21_reality_anchor": {
+      "notes": "A2は伝承自身が実在のソニーと同社製品を名指すことによる。企業の応答記録や個人記事の保証説明を根拠に上位値へ引き上げていない。",
+      "status": "PASS"
+    },
+    "dimension_semantics": {
+      "notes": "D08は説明される時間関係を、問題化の手掛かりとして重ねている。D16は遅延のChild自体は妥当だが、根拠の起算点がずれている。",
+      "status": "FINDING"
+    },
+    "entry_classification": {
+      "notes": "「企業・商品」「企業・製品故障俗説」は、企業名と製品故障を中心に据えた説明命題に整合する。",
+      "status": "PASS"
+    },
+    "evidence_confidence_ceiling": {
+      "notes": "D08は予測される時間関係だけから契機をIとするには支持不足。D16の遅延自体は明示されるが、設計時を起算点とする説明は支持されない。転載経由の最古媒体や表示日付は適切に留保されている。",
+      "status": "FINDING"
+    },
+    "semantic_traceability": {
+      "notes": "D08の参照Contentが直接支えるのは故障時期が説明対象・予測になっていること。D16の参照Contentは、設計時を計測の起点とするための根拠を示さない。",
+      "status": "FINDING"
+    },
+    "status_reasoning": {
+      "notes": "D08のIには手掛かりとしての独立した支持が必要。D16のDは遅延に対して妥当で、設計時を起点とした間隔には及ばない。D01・D17・D20のUとD02・D03・D04・D06・D19のIには、現行Contentに即した理由がある。",
+      "status": "FINDING"
+    },
+    "taxonomy_gap": {
+      "notes": "D11の条件は所定期間の経過。特定時刻・日付、購入行為、属性のみのいずれも中心条件を表せない。D16は遅延の時間編成を別に表す。",
+      "status": "PASS"
+    },
+    "version_scope": {
+      "notes": "原資料による成立時の形は未確定。CNT-007・009の共有核に絞り、原因不定の広い用法と装置故障を含む比較形を外す判断は妥当。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0349",
+  "findings": [
+    {
+      "category": "dimension_semantics",
+      "content_refs": [
+        "CNT-002",
+        "CNT-007",
+        "CNT-008",
+        "CNT-009"
+      ],
+      "dimension_refs": [
+        "D07",
+        "D08",
+        "D11"
+      ],
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-007",
+        "EVD-008",
+        "EVD-009"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "現行Contentだけで判定する場合はD08をUとし、経過時間と故障時期の対応は説明対象・予測として保持する。上流修正で手掛かりが採用形に帰属する形で記録された場合は、Scope内での役割と支持強度を再判定する。",
+      "impact": "説明上の予測だけで、観察された時間パターンを出発点にしたモデルとして集計される。説明を要する対象と手掛かりを別に測るD07・D08の比較が崩れる。",
+      "rationale": "理論設計§9.1とコーディング規則§14では、手掛かりは説明対象や発動条件から区別する。CNT-007の約1年は主張された設計寿命であり、CNT-009の時期の集中は仮説のもとで予測される結果である。CNT-002は疑念の存在を報じる。いずれも現行Contentでは、時間的関連を観察・証拠として選んで短寿命設計説に至ったことを立証しない。件数差を明示的に手掛かりとするCNT-008は比較形に属する。",
+      "severity": "Moderate",
+      "summary": "D08が仮説で説明される故障時期を、仮説を立てる手掛かりとしてコードしている。"
+    },
+    {
+      "category": "causality",
+      "content_refs": [
+        "CNT-007",
+        "CNT-009"
+      ],
+      "dimension_refs": [
+        "D11",
+        "D16"
+      ],
+      "evidence_refs": [
+        "EVD-007",
+        "EVD-009"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "遅延のD判定を維持し、根拠を購入を基準とした所定期間の経過と故障の関係にそろえる。保証切れは個別形に帰属させる。",
+      "impact": "同じD16コードでも、販売前の期間を含む待ち時間が伝承の条件だと読め、D11と組み合わせた因果時間の再構成がずれる。",
+      "rationale": "D16のmanifestationとD11は、製品購入後の一定期間を主張する。D16のrationaleは設計から故障までの間隔を俗説の成立に必要とするが、CNT-007は購入した製品の約1年後の故障を、CNT-009は保証切れ頃を論じる。設計は故障の原因として置かれており、設計時に時間を計り始めるという主張は両資料にない。",
+      "severity": "Minor",
+      "summary": "D16の根拠が、故障までの待ち時間の起点を購入から設計に移している。"
+    }
+  ],
+  "review_notes": "D01〜D21を凍結版に対して判定した。過去Reviewとの履歴照合は、提供されたホワイトリストに履歴が含まれないため未実施。",
+  "review_seq": 8,
+  "schema_version": "1.1",
+  "sensemaking_reconstruction": {
+    "content_refs": [
+      "CNT-002",
+      "CNT-007",
+      "CNT-009"
+    ],
+    "dimension_refs": [
+      "D07",
+      "D08",
+      "D09",
+      "D10",
+      "D11",
+      "D12",
+      "D13",
+      "D15",
+      "D16"
+    ],
+    "evidence_refs": [
+      "EVD-004",
+      "EVD-007",
+      "EVD-009"
+    ],
+    "model": "説明を要するのは、ソニー製品がなぜ一定期間後に故障するとされるかである。採用された説明は、故障時期を部品寿命の意図的な設定に結び付け、製造企業ソニーを因果主体に置く。短寿命化が製品そのものに作用し、時間を経た後の機能喪失を説明・予測する。故障時期と経過時間の対応は説明の核に現れるが、それが説明に先行する独立した手掛かりかどうかは現行のScoped Contentから決まらない。",
+    "notes": "D07・D09・D10は再構成と整合する。D08では、説明される時間パターンと説明を始める手掛かりを区別する必要がある。",
+    "status": "FINDING"
+  },
+  "target": {
+    "artifact_path": "docs/10_each_lore/0349_sony_timer/0349_20_analysis.json",
+    "blob_sha": "8a7d5e6bf854790f8848c3affd83ef3d2c625c9d",
+    "commit_sha": "955dc8827c43cc04ff466edbccbc7fa04bbbe82d",
+    "reviewed_at": "2026-12-08T15:48:26Z"
+  },
+  "verdict": "Moderate"
+}

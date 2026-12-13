@@ -1,0 +1,92 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "意図的な短寿命設計を明示する最古確認候補は、2011年転載に載る2002年4月2日付の投稿11。先行スレッドへの参照は確認したが、元ログや先行スレッドの本文は取得できず、同じ因果核の先行例は確定できなかった。",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "既存12件は要約として追跡できる。投稿6・10・11の発言と、総会・別取材でのソニー側発言はそれぞれ識別できる。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "SRC-004は元ログ未照合の転載。SRC-005は筆者自身の仮説の直接資料。SRC-001〜003は報道された発言や取材の証拠であり、俗説の原発信者は確定できない。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜005の該当箇所を、登録済みEvidence全体と照合した。総会での認識と別取材での否定、装置故障で長持ちする比較形は復元できる。個人記事で先行する手掛かりと故障時期を設計する動機、否定報道からブログへの再提示、修理件数を根拠とした応酬の要点が不足する。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "登録5資料の本文を確認した。同時代報道、匿名投稿の後年転載、筆者自身の考察は、立証できる主張が異なる。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "抽出済みの主張は各本文で支持される。2007年の社長による語の認識、広報による発言の解釈、広報自身の否定が区別されている。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "転載上の投稿日、現存ページの表示公開日、成立時期が区別されている。投稿者の真意、設計の実在、故障率の実証、発言ごとの掲載媒体には留保がある。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0349",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-009"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "EVD-009を補い、筆者が述べた経験から呼称を知るまでの順序と、短寿命化の利益動機を帰属付きで記録する。Contentの再構成とD08を再評価し、筆者固有の説明は共有核と区別する。",
+      "impact": "現行Evidenceからは故障時期の集中が筆者にとって仮説の予測だったのか、仮説に先行する観察だったのかを判別しにくい。また、短寿命化による利益の確保と、保証内の修理費用を避けるための時期調整という二つの説明上の役割を区別できない。",
+      "rationale": "EVD-009は低耐久部品、無償修理を避ける時期設定、故障の集中、別の説明を保持する。原記事の冒頭と存在説では、筆者は自身の故障経験を当初は耐久性に余裕のない設計と解し、既存の呼称を知って仕込み説に納得したと述べる。また、長く使われると儲からないという考えを意図的な短寿命化の動機に置く。これらは同じ採用形で、筆者が何を手掛かりに仮説を立て、なぜ短寿命化を意図的と見るかを示す。 [創造の館「ソニータイマーは存在するか」](https://souzouno-yakata.com/2003/11/30/3362/)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-005"
+      ],
+      "summary": "個人記事の仮説が、筆者の手掛かりと故障時期を設計する動機から切り離されている。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-006",
+        "EVD-010"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "ブログ本文を出典に加え、再掲された主張、直接参照した報道、否定を受けた論評という関係をH Evidenceに記録する。Contentに反映した後でD03・D04を再評価する。読者数や主な拡散回路の認定には別の証拠を要する。",
+      "impact": "ブログという別の媒体Childが流通ポートフォリオの評価から漏れる。D04では、既存Evidenceからは推論していた再可視化の一経路について、直接たどれる裏付けを評価できない。",
+      "rationale": "EVD-006はITmediaによるパネル発言の報道を、EVD-010は翌年の総会発言への反応を保持する。2006年6月18日付のブログ本文はITmedia記事に直接リンクし、購入から1年1カ月で製品を故障させる仕掛けへの否定を本文で再提示し、その否定を論じている。D03で媒体を同定でき、D04で特定の否定報道と再提示の関係を追える。 [わぱのつれづれ日記の2006年6月18日付記事](https://wapa.hatenablog.jp/entry/20060618/p1)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-003"
+      ],
+      "summary": "2006年の否定報道が、具体的な故障時期を伴う形のままブログで再提示された経路が欠落している。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-008"
+      ],
+      "finding_id": "F003",
+      "fix_direction": "EVD-008に、低い全体故障率が反論として提示され、返信者も総件数の少なさを認めたことを追加する。数値の再掲は不要で、実統計としての留保を維持する。",
+      "impact": "早期の保証切れ説を、多く壊れるという一般的な批判の言い換えとして誤読できる。全体件数への反論と両立する時期についての疑いだった、という比較に必要な意味が失われる。",
+      "rationale": "EVD-008は保証内外の件数差と投稿10の疑いを保持する。転載の投稿9は低い全体故障率を噂への反論として示し、投稿10はその結果上の総件数の少なさを認めたうえで、時期の偏りに疑いを残す。これは比較形で、全体の故障しやすさと特定時期への偏りをどう区別していたかを示す。 [パソコン情報局の転載、投稿9・10](https://pc-news.ldblog.jp/archives/51594581.html)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-004"
+      ],
+      "summary": "保証内外の修理件数を使った投稿が、全体の故障が少ないという反論を留保付きで受け入れていたことが落ちている。"
+    }
+  ],
+  "review_notes": "Research suggestion — 2003年4月刊の民話集に「ソニータイマー」の掲載は確認できた。本文は確認できず、対象の因果核・採録経路・流通は判定保留。 [港区立図書館の内容細目](https://www.lib.city.minato.tokyo.jp/licsxp-opac/WOpacTifTilDetailToKanRenDetailAction.do?kanrenflg=1&returnflg=&tilcodtmp=1009810326867)",
+  "review_seq": 8,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0349_sony_timer/0349_00_sources.json",
+    "blob_sha": "549d93c4546b1043ffaff595f9df0c8cff8e9dff",
+    "commit_sha": "743a65eb8d72c9d8faf890776c9311b64de65674",
+    "reviewed_at": "2026-12-08T15:48:26Z"
+  },
+  "verdict": "Moderate"
+}
