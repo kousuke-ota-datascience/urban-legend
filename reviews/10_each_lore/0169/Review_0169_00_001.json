@@ -1,0 +1,79 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "1568年銘の現存資料、実在未確定の1558年版、五島以前の日本語紹介、1973年に確認できる七の月の滅亡説を区別している。同じ月指定まで確認できる先行発信は今回の照合では得られなかった。",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "照合した記録は要約として扱われ、異本の語形、引用された初巻の三行、著者の回顧が区別されている。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "SRC-001は死後版の複製、SRC-002は書誌、SRC-003は初巻の部分引用。SRC-005とSRC-007の一次性はそれぞれ展示とインタビューに及ぶ。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜008を対象に、期限、来訪、復活、滅亡の付加、別読、軽減可能性、不実現、成立・流通、実際の反応を照合した。期限時点のWebでの同一命題の再提示と、国内で実際に広く受容されたとする同時代報道の明示的評価が不足する。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "影印、初巻書誌、研究論文、展示解説、同時代報道、著者回顧、後年の論考は、それぞれ確認できる主張の範囲で使用されている。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "既存Evidenceの主要主張を照合した。TIMEが記した1555年という刊年はX.72の典拠史に採用されていない。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "版の実在性、末行の解釈差、初巻末尾の未実見、受容例の一般化限界を保持している。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-012",
+        "EVD-013"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "企画の公開日、冒頭で再提示された命題、記事の検討姿勢をC/Hに収録する。実読者数と他媒体からの直接の継承は未確定として、Content経由でD03を再評価する。",
+      "impact": "現状のEvidenceでは、同じ期限付き命題がWebで再流通した事実と、関連サイトで予言一般への信念が表明された事例を区別できない。D03の確認媒体に該当するWebの候補が評価から漏れる。",
+      "rationale": "EVD-013は個人による信念の表明を伝えるが、その投稿に期限・来訪・滅亡がそろうか分からない。1999年7月26日付のINTERNET Watch企画は、冒頭で七の月、大王の来訪、人類滅亡を一続きの命題として再提示し、その後に解釈と批判を紹介する。対象形の内容とWebでの発信を同時に確認できる。 [INTERNET Watch「ノストラダムスの世紀末大予言」](https://internet.watch.impress.co.jp/www/article/1999/0726/nos.htm)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-006"
+      ],
+      "summary": "期限付き滅亡説を実際に再提示した1999年当時のWeb記事がEvidenceにない。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-010",
+        "EVD-012"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "対象の詩句と期限付き終末説に関するTIMEの受容範囲の記述を、記者の定性的評価として抽出する。全国の認知率や信念の割合は未確定とし、Content経由でD19を再評価する。",
+      "impact": "D19で、公開媒体が複数あったという根拠と、限定集団を越えて実際に受容されたという根拠を比較できない。",
+      "rationale": "TIMEは、問題の詩句が日本各地で反響を呼び、期限時点で日本の大衆文化に定着していたと報じる。EVD-012は通俗的な解釈、初巻のヒット、媒体展開を残し、EVD-010は若年層への浸透を残すが、全国規模の受容に関する同時代報道の評価を明示していない。 [TIME「Tick ... Tick ... Tick ...」](https://time.com/archive/6955406/tick-tick-tick-2/)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-005",
+        "SRC-006"
+      ],
+      "summary": "国内での実際の到達範囲に関する同時代報道の判断がEvidence化されていない。"
+    }
+  ],
+  "review_notes": "五島初巻の全文は館内限定で未実見。SRC-007は検索索引と転載で該当応答を照合した。Research suggestion — 1968年の『吸血鬼ゴケミドロ』の公開宣材に、1999年の地球滅亡と空から来る王を結び付けた監督談があったとする転記がある。松竹は同作と予言の接続を確認できるが、宣材原本と七の月の有無は未確認。 [松竹作品データベース](https://www.shochiku.co.jp/cinema/database/03786/) [宣材の転記](https://kawada0zo.hatenablog.com/entry/20130801/p1)",
+  "review_seq": 1,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+    "blob_sha": "8a72bbeadd81548c1b7f7fe33ef952cd0f8802b7",
+    "commit_sha": "2dc76f8f6c5d3a731156f74fce33dde9d5383b13",
+    "reviewed_at": "2026-12-13T16:16:40Z"
+  },
+  "verdict": "Moderate"
+}
