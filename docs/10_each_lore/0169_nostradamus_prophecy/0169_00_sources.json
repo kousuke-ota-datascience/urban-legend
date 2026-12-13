@@ -1,0 +1,258 @@
+{
+  "schema_version": "1.0",
+  "entry_id": "0169",
+  "sources": [
+    {
+      "source_id": "SRC-001",
+      "source_type": "mirror_reprint_or_restoration",
+      "title": "Les prophéties de M. Michel Nostradamus（1568年銘ブノワ・リゴー版）",
+      "locator": "第二部、Centurie X, LXXII",
+      "accessed_at": "2026-12-14",
+      "relation_to_primary": "direct_derivative",
+      "evidence_role": [
+        "C",
+        "A"
+      ],
+      "url": "https://www.astrologie-mondiale.com/wp-content/uploads/2021/01/Les-propheties-de-Nostradamus-edition-Rigaud.pdf",
+      "bibliographic_info": "Lyon, Benoist Rigaud, 1568年銘。Gallica／Bibliothèque municipale de Lyon-Part Dieuの複製。",
+      "notes": "当該詩は公開PDFの第10巻LXXIIのテキストで確認した。死後版の伝本であり、自筆原稿ではない。綴りの校合はSRC-004による。"
+    },
+    {
+      "source_id": "SRC-002",
+      "source_type": "reliable_secondary_or_research",
+      "title": "国立国会図書館サーチ『ノストラダムスの大予言』初巻書誌",
+      "locator": "書誌ID 000001314234",
+      "accessed_at": "2026-12-14",
+      "relation_to_primary": "direct_derivative",
+      "evidence_role": [
+        "C",
+        "H",
+        "A"
+      ],
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001314234",
+      "bibliographic_info": "五島勉『ノストラダムスの大予言：迫りくる1999年7の月，人類滅亡の日』祥伝社、1973年。",
+      "notes": "書誌と副題を確認。デジタル本文は館内限定で、初巻の本文全体は実見していない。"
+    },
+    {
+      "source_id": "SRC-003",
+      "source_type": "reliable_secondary_or_research",
+      "title": "徐翌「小松左京と日本未来学：SFと並走する『未来』」",
+      "locator": "『海港都市研究』12号、PDFの14枚目の1973年終末論の段落（五島1973年pp.30–31の引用）",
+      "accessed_at": "2026-12-14",
+      "relation_to_primary": "indirect_derivative",
+      "evidence_role": [
+        "C",
+        "H"
+      ],
+      "url": "https://da.lib.kobe-u.ac.jp/da/kernel/81010089/81010089.pdf#page=14",
+      "bibliographic_info": "徐翌、2017年、pp.43–59。DOI 10.24546/81010089。"
+    },
+    {
+      "source_id": "SRC-004",
+      "source_type": "reliable_secondary_or_research",
+      "title": "鈴木大輔「『恐怖の大王』か、『世話役たる大王』か」",
+      "locator": "第I～III節、注8・27・29",
+      "accessed_at": "2026-12-14",
+      "relation_to_primary": "indirect_derivative",
+      "evidence_role": [
+        "C",
+        "H",
+        "A"
+      ],
+      "url": "https://doi.org/10.24518/bellf.33.0_51",
+      "bibliographic_info": "「ノストラダムス『予言集』第10巻72番について」日本フランス語フランス文学会関東支部論集33、pp.51–64。"
+    },
+    {
+      "source_id": "SRC-005",
+      "source_type": "primary_or_contemporary",
+      "title": "国立国会図書館第101回常設展示「終末をむかえて」",
+      "locator": "展示解説と出品目録、pp.1、3–6",
+      "accessed_at": "2026-12-14",
+      "relation_to_primary": "primary",
+      "evidence_role": [
+        "C",
+        "H",
+        "A"
+      ],
+      "url": "https://dl.ndl.go.jp/view/download/digidepo_998374_po_101.pdf?contentNo=1",
+      "bibliographic_info": "国立国会図書館「終末をむかえて―出版に見るノストラダムスブーム―」、1999年7月27日～8月30日。",
+      "notes": "1999年の展示の一次記録。出品された1970年代・1990年代の出版物の内容と当時の反応については、展示解説を介した証拠。"
+    },
+    {
+      "source_id": "SRC-006",
+      "source_type": "primary_or_contemporary",
+      "title": "Tim Larimer, “Tick ... Tick ... Tick ...”",
+      "locator": "TIME、1999年7月5日、東京発記事",
+      "accessed_at": "2026-12-14",
+      "relation_to_primary": "primary",
+      "evidence_role": [
+        "C",
+        "H",
+        "X"
+      ],
+      "url": "https://time.com/archive/6955406/tick-tick-tick-2/",
+      "bibliographic_info": "Tim Larimer、TIME、1999年7月5日。",
+      "notes": "1999年の流通・取材例に用いた。X.72の刊行史には記事の1555年という記述を採用せず、SRC-001・004に依拠する。"
+    },
+    {
+      "source_id": "SRC-007",
+      "source_type": "primary_or_contemporary",
+      "title": "五島勉インタビュー「私がノストラダムスを書いた理由」",
+      "locator": "文春オンライン、3頁「『大予言』初巻に書いた、予言を回避する方法」",
+      "accessed_at": "2026-12-14",
+      "relation_to_primary": "primary",
+      "evidence_role": [
+        "C",
+        "H",
+        "X"
+      ],
+      "url": "https://bunshun.jp/articles/-/39135?page=3",
+      "bibliographic_info": "笹山敬輔による五島勉インタビュー、文春オンライン、2020年7月21日掲載。",
+      "notes": "著者の後年の自己説明を記録した一次資料。1973年本文の直接確認とは区別する。"
+    },
+    {
+      "source_id": "SRC-008",
+      "source_type": "later_summary_or_commentary",
+      "title": "林久之「SFと未来予測」",
+      "locator": "『日本言語文化研究』第4号、p.18",
+      "accessed_at": "2026-12-14",
+      "relation_to_primary": "not_applicable",
+      "evidence_role": [
+        "C",
+        "H",
+        "A"
+      ],
+      "url": "https://www.jstage.jst.go.jp/article/nhhggbkkk/4/0/4_06/_pdf/-char/ja#page=2",
+      "bibliographic_info": "林久之「SFと未来予測」『日本言語文化研究』第4号、2021年、該当p.18。"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "EVD-001",
+      "source_id": "SRC-001",
+      "locator": "第10巻72番、1～4行",
+      "content": "1999年と七の月を示し、天から大王が来て、アンゴルモアの大王を蘇らせると記す。末行には前後を表す語、Mars、幸運に君臨する旨がある。四行には人類滅亡の明文がない。",
+      "representation": "paraphrase",
+      "uncertainty": "王を形容する語には伝本間の綴りの差がある。Marsの意味と末行の主語・係り受けには解釈差がある。"
+    },
+    {
+      "evidence_id": "EVD-002",
+      "source_id": "SRC-002",
+      "locator": "著者・出版事項・副題",
+      "content": "五島勉のシリーズ初巻が1973年に祥伝社から刊行された。副題は1999年の七の月を人類滅亡の日として掲げた。",
+      "representation": "paraphrase",
+      "uncertainty": "副題から本文全体の断定の強さや回避の扱いまでは決められない。"
+    },
+    {
+      "evidence_id": "EVD-003",
+      "source_id": "SRC-003",
+      "locator": "PDFの14枚目、五島［1973:30–31］の引用および直後の記述",
+      "content": "徐が引く初巻の詩の紹介では、1999年七の月に恐怖の大王が空から降り、アンゴルモアの大王を復活させる。徐は、五島が環境汚染や核兵器を予言の例証に用い、初巻が人類滅亡説を広めたと述べる。",
+      "representation": "paraphrase",
+      "uncertainty": "確認できた引用は冒頭三行。危機の例証は恐怖の大王の正体を一つに確定する証拠ではない。"
+    },
+    {
+      "evidence_id": "EVD-004",
+      "source_id": "SRC-003",
+      "locator": "同段落、刊行と映画化",
+      "content": "徐は五島の初巻が1973年11月に出版され、翌年に映画化されたと記録する。",
+      "representation": "paraphrase"
+    },
+    {
+      "evidence_id": "EVD-005",
+      "source_id": "SRC-004",
+      "locator": "pp.51–52、第I節・注8",
+      "content": "X.72を含む第二部について、鈴木は現存最古の版を著者没後の1568年銘リゴー版とし、異本のうち1568Xを最古とする書誌上の見解を示す。1558年版があったとする説もある。",
+      "representation": "paraphrase",
+      "uncertainty": "1558年版は実在自体が未確定。現存資料の刊年と作詩・初伝の時期を同定できない。"
+    },
+    {
+      "evidence_id": "EVD-006",
+      "source_id": "SRC-004",
+      "locator": "pp.52–54、第I～II節、および注27",
+      "content": "1568Xの王の形容は deffraieur で、d’effraieur または d’effrayeur とする異本がある。前者は費用を負担する人や世話役と読める。後者は恐怖を与える意に解されてきた。鈴木が検討するラメジャラー説は、カール五世の訪問後に捕虜フランソワ一世が快復したという16世紀の出来事に結び付ける。これに対し、アンゴルモアからモンゴル勢力やチンギス・ハンの再来を連想する読みも流通した。末行にも、マルス（軍神・戦火）が前後に支配すると読む解釈と、三月の前後に王が君臨すると読む解釈がある。",
+      "representation": "paraphrase",
+      "uncertainty": "本文の語形と歴史への比定を区別する。鈴木はフランソワ一世の投影説について、1999年の指定と第二序文との整合には疑問も示す。"
+    },
+    {
+      "evidence_id": "EVD-007",
+      "source_id": "SRC-004",
+      "locator": "pp.51、59–62、注1・29",
+      "content": "鈴木によれば、1973年以前に渡辺一夫による人物紹介（1947年）や黒沼健による詩の紹介（1957年、「恐るべき王」）があった。「恐怖の大王」という訳語も、鈴木が確認した範囲ではジェス・スタンの宇土尚男訳（1965年）に既出である。",
+      "representation": "paraphrase",
+      "uncertainty": "人物・詩・訳語の先行例であり、同じ日本の大衆的滅亡説の起点とまでは確認できない。"
+    },
+    {
+      "evidence_id": "EVD-008",
+      "source_id": "SRC-004",
+      "locator": "p.55、第II節末尾",
+      "content": "鈴木によると、ピエール・ブランダムールは詩の時期表現を1999年8月11日（ユリウス暦7月29日）の日食に関連付けた。",
+      "representation": "paraphrase",
+      "uncertainty": "日食との対応は学説の一つで、年月日を原詩が明記したことやノストラダムスの計算能力を立証しない。"
+    },
+    {
+      "evidence_id": "EVD-009",
+      "source_id": "SRC-005",
+      "locator": "p.1、展示趣旨",
+      "content": "1999年7月末からの展示は、七の月に恐怖の大王が空から降る詩句と、日本で話題になった人類滅亡説を結び付け、出版物を通してブームを回顧した。",
+      "representation": "paraphrase"
+    },
+    {
+      "evidence_id": "EVD-010",
+      "source_id": "SRC-005",
+      "locator": "pp.3–4、第一次ブーム・展示資料14～17",
+      "content": "展示解説は1973年から翌年の流行、特に若年層への人類滅亡説の浸透を記す。五島の出版シリーズのほか、1973年末の雑誌書評と若い受け手を扱う報道、1974年の批判的書評を挙げる。展示側は資源・環境など当時の社会不安も背景として述べる。",
+      "representation": "paraphrase",
+      "uncertainty": "展示の資料選択・背景説明だけで媒体別到達率や個々の信念は確定できない。"
+    },
+    {
+      "evidence_id": "EVD-011",
+      "source_id": "SRC-005",
+      "locator": "pp.5–6、第二次ブーム・展示資料24、26、27、30",
+      "content": "展示は1990年代に関連出版と大王の正体をめぐる解釈が増えたとする。漫画『MMR』も挙げる。正体の別解として、五島の1998年最終解答編のキリスト再臨、池田邦吉のヴェスヴィオ噴火、ポーラスの彗星説（アンジュルモアの王はモンゴルの王）を紹介する。",
+      "representation": "paraphrase",
+      "uncertainty": "作品ごとの帰属を持つ分岐であり、共通の正体や結末を示さない。展示資料の存在は媒体順位の根拠にならない。"
+    },
+    {
+      "evidence_id": "EVD-012",
+      "source_id": "SRC-006",
+      "locator": "冒頭および五島の刊行と受容を回顧する段落",
+      "content": "当月に世界が終わるという日本での通俗的受容を報じる一方、原因の候補として小惑星、核ミサイル、人工衛星、津波など互いに異なる解釈を挙げる。五島の初巻のヒットに続き、映画・書籍・漫画にも題材が展開したと報じる。",
+      "representation": "paraphrase",
+      "uncertainty": "記事の概括は日本全体の認知率や媒体別到達率の測定ではない。"
+    },
+    {
+      "evidence_id": "EVD-013",
+      "source_id": "SRC-006",
+      "locator": "Arakawaへの取材とウェブ掲載の段落",
+      "content": "記事中の荒川は地軸が変わって複数の災害が起きると解し、テントなどを備え、ウェブにも予言を信じる旨を書いたと報じられた。",
+      "representation": "paraphrase",
+      "uncertainty": "一人の解釈・備え・ウェブ上の発信の事例。共通の災害機序や必須の回避手順を示さない。"
+    },
+    {
+      "evidence_id": "EVD-014",
+      "source_id": "SRC-007",
+      "locator": "3頁、初巻末尾についての応答",
+      "content": "五島は、書き出しで全滅を提示しつつ、初巻末尾では人々が回避に努めれば部分的破滅で済むとの趣旨を書いたと回顧した。広く受け取られた全滅の予告とは異なる読みを著者自身が提示している。",
+      "representation": "paraphrase",
+      "uncertainty": "初巻末尾の逐語・細目は未実見。著者が後年に示した解釈の帰属を保持する。"
+    },
+    {
+      "evidence_id": "EVD-015",
+      "source_id": "SRC-007",
+      "locator": "3頁、子どもの反応についての応答",
+      "content": "五島は、小学生を含む子どもが予言を信じ込み、不安になったり投げやりになったりした読者から手紙や問いかけがあったと回顧した。",
+      "representation": "paraphrase",
+      "uncertainty": "著者の回想であり、集団全体の心理や頻度は確認できない。"
+    },
+    {
+      "evidence_id": "EVD-016",
+      "source_id": "SRC-008",
+      "locator": "p.18、日本で話題になった予言とその後",
+      "content": "林は、1999年7月に恐怖の大王が空から来て人類が滅亡の危機に瀕するという日本での受容を記し、1999年を過ぎても人類は存続し、その予言は外れたと述べる。",
+      "representation": "paraphrase",
+      "uncertainty": "期限付きの人類滅亡説の現実の帰結。原詩の全解釈の真偽を一括判定するものではない。"
+    }
+  ],
+  "notes": "対象は日本で「ノストラダムスの大予言」と呼ばれた1999年七の月の人類滅亡説。関連する原詩・翻訳・別解を比較根拠として収録した。五島初巻の本文全体と1558年版の現物は未確認。予言集一般や個別の終末思想・事件の来歴は扱わない。"
+}
