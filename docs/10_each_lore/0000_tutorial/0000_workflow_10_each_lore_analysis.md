@@ -141,7 +141,12 @@ Workflow 00経由の場合、Workflow 00のstate classification / finalization�
 - 後代資料にのみ現れる設定を、根拠なく初期形へ遡及しない。
 - 資料に存在しない流通経路、条件、規則、心理、因果関係、結末、真相を推測で補完しない。
 - 一次資料未発見、二次資料のみ、資料間競合、後代付加可能性、確認不能等の留保を保持する。
-- Entry境界、Content再構成、後続分析に必要なEvidenceが揃った時点で探索を終了する。Workflow 20 §8.0の保存目的別基準に従う。Scoped Contentの必要な具体的意味、比較異伝の同定・共有核・必要な差異・帰属と留保、対象Scopeの成立・流通・解釈等の評価に必要な周辺来歴情報を収集する。Scope外・後代であることのみで必要情報を除外せず、別資料・周辺情報の網羅を目的にしない。
+- 理論設計書 §7.1の優先度（最重要D07〜D10、重要D11〜D18・D21、補助D01〜D06・D19〜D20）とWorkflow 20 §8.0に従い、次の条件を満たした時点で探索を終了する。
+  - 対象Entry・Version Scopeを同定し、伝承本体の具体的意味・展開・構造および必要な比較境界・留保を再構成するEvidenceが揃っている。
+  - 重点Dimensionについて、意味形成・因果・予測・行動・現実接続の必要な判断を支持するEvidenceがあるか、合理的に必要な探索を行っても確定できない理由を説明できる。
+  - 補助Dimensionについて、合理的な探索に基づく既存の適格証拠から判定を支持できるか、確認範囲・不足を明示して判定を限定またはU等とできる。未確認の媒体、追加の比較事例・別読、Secondaryの空き枠だけを理由に探索を延長しない。
+  - 既知の重要な反証、根拠不足、必要な比較・帰属・留保が未処理でない。補助情報でも重点DimensionやScope同定に必要なら収集する。
+- 収集範囲・資料取得制約・判定上の不明点は既存のnotes、uncertainties、rationale等の該当箇所に必要な範囲で記録する。別資料や周辺情報の網羅、起源の絶対的確定を目的にしない。
 
 ## 5.3. Step 2: `00_sources.json` 作成
 
@@ -160,23 +165,22 @@ Workflow 00経由の場合、Workflow 00のstate classification / finalization�
 - 10が今回の作業対象なら、10の実作業開始直前にWorkflow 90へ `research_started: [10]` を発行し、`Status=調査中` を確認する。00作業時のeventを10へ流用しない。
 - `00_sources.json` のEvidenceのみを根拠として伝承内容を再構成する.
 - Evidence / Content層とAnalysis層を分離する。
-- 先に `content_units` をEvidence-faithfulに作成し、その後にsummaryへ残すべきsalient unitを選定する。Workflow 20 §8.0の保存目的別基準に従い、比較異伝の共有核・必要な差異・Scope境界・帰属、対象Scopeの来歴等の必要な判断根拠を抽出する。比較異伝の全展開や周辺資料の全情報を一律にContent化しない。
-- salient unitは `summary.coverage_refs` に列挙する。全Contentを機械的に列挙せず、次のいずれかに該当し、欠落すると伝承の具体的意味・展開・境界が変わるunitを選ぶ。
+- 先に `content_units / variants / uncertainties` をEvidence-faithfulに作成する。Content layer全体では、Workflow 20 §8.0の目的別基準に従い、伝承本体の具体的意味に加え、必要な比較異伝の共有核・差異・Scope境界・帰属・確度、来歴・受容・補助Dimensionの判定根拠を保持する。周辺資料の全情報を一律にContent化しない。
+- 次にsummaryの保存責務に必要なunitだけを選定し、`summary.coverage_refs` に列挙する。全Content Unitを機械的に列挙しない。対象伝承の具体的意味・展開・構造の再構成に必要なものを選ぶ。
   - 発動・遭遇・主要作用・主要転換・終端に必要な出来事／行動／帰結。
   - transformation、identity change、人物・対象の最終状態。
   - terminal scene、終端警告、最後の行動や余韻など、結末の意味を決める要素。
   - motif echo（怪異と被作用者の形態・行動・言語等の反復／類似）が意味形成上重要な場合の対応要素。
-  - 禁忌・回避・制御規則のうち、物語展開または帰結を変えるもの。
-  - variant境界を決める増補・脱落・再構成上の差。
-  - 原因・正体・結末等について、断定可否を左右する主要な不確実性。
-- 書誌・参照位置はSource / Evidence層に保持する。伝承再構成、来歴・variant境界、不確実性、必須分析判定に必要な意味はContentへ反映するが、参照位置や資料の全文・付随情報の重複記載を要求しない。`coverage_refs` は意味保存に必要なunitを選び、unit内の付随情報すべての複製を要求しない。
-- summaryは**意味保存圧縮**であり、紹介文でもAnalysis用の概念要約でもない。`coverage_refs` の各Content unitについて、Scoped Contentでは具体的に「何が起きるか」「何がどう変わるか」「どう終わるか」をsummaryだけから再構成できる密度を保つ。比較異伝・周辺来歴情報はWorkflow 20 §8.0の目的に必要な意味と帰属・確度を再構成可能にする。必要な意味を落とさず、すでに復元可能な意味の任意の精密化は要求しない。
+  - 禁忌・回避・制御規則、予測、実在世界との接続、受容者・社会現実への作用のうち、対象モデルの意味を規定するもの。
+  - 対象形を取り違えないために必要な主要形・異伝の差と、原因・正体・結末等の断定可否を左右する主要な留保。
+- summaryは**対象伝承そのものの意味保存圧縮**であり、調査報告書の縮約版でもAnalysis用の概念要約でもない。対象となる物語・命題の「誰／何に、何が、どの条件で起き、どう変わり、どう終わるか」を `summary.narrative + summary.structure` から再構成できることを優先する。資料の列挙、流通・受容史の経緯、書誌、学説史、Scope外異伝の詳述は原則として適切な上流・Content layerに保持し、伝承本体の理解、重点Dimensionの意味構造または必要な境界・留保に不可欠な場合だけsummaryに含める。D18についても確認された実際の作用をモデルの意味に必要な範囲で記し、受容者調査の内訳まで一律に再掲しない。
+- 補助Dimensionの根拠をsummaryで再現すること自体は要求しない。書誌・参照位置はSource / Evidenceに保持し、分析の意味論的根拠はContent layer全体で保証する。混合unitはsummary責務に必要な意味のみ圧縮してよい。既存coverage_refsは必要性を再評価して選び直せるが、必須の意味を落とすための除外は禁止する。文字数の一律上限は設けない。
 - 分析コードに都合のよい抽象語へ置換して具体的意味を消してはならない。例えば「人格異変」「危害」「変容」とだけ要約して、怪異との類似、身体・行動の具体的変化、最終場面、identityの喪失表現等を落とさない。
 - 具体的描写を保持する際もEvidenceを超えて強い存在論・因果へ変換しない。「怪異そのものへ変身した」と確定できない場合は、「怪異と同様の動きをする状態になり、元の人物ではなくなったかのように描かれる」のように、**具体的描写＋認識論的留保**を同時に保持する。
 - `summary.narrative` と `summary.structure` は相互補完してよいが、重要な終端・transformation・identity・motif echoをstructureだけへ追いやってnarrativeから消さない。
 - 物語型では主要な進行、転換、終端、未解決部分を再構成可能にする。
 - 命題型では対象、条件、中心命題、作用または予測、帰結、回避・制御・利用、Evidence境界を再構成可能にする。
-- 主要形と異伝・派生を区別する。ただしVersion Scopeはこの段階で確定しない。
+- 主要形と異伝・派生を区別する。この段階でVersion Scopeは確定しないため、暫定的に再構成対象の伝承形を同定してsummaryを作る。§5.5で確定するScopeとの整合を確認する。
 - 「語りが途絶える」「その後不明」を死亡・失踪等へ変換しない。
 - 不明、資料間競合、後代解釈を導入しないと決定できない事項は無理に閉じない。
 - 作成後、当該段階までを `validate_entry.py` で検証する。
@@ -189,6 +193,7 @@ Workflow 00経由の場合、Workflow 00のstate classification / finalization�
 - 初期形、主要形、後代異伝、派生形の境界をEvidenceに基づいて判断する。
 - Scope外variantを消去せず、Content上の存在とAnalysis対象範囲を区別する。
 - Version ScopeはD01〜D21の全判定で一貫して適用する。
+- 確定Scopeとsummaryの対象形・必須の境界が一致することを確認する。不一致なら10の正規修正手順に従って修正し、validation・成果物単位commit / push・Workflow 90同期を再実施する。
 
 ## 5.6. Step 5: `20_analysis.json` 作成
 
@@ -198,8 +203,8 @@ Workflow 00経由の場合、Workflow 00のstate classification / finalization�
 - 理論設計、Parent / Child code system、coding rulesを正とし、本Workflow内でコード定義を再定義しない。
 - 各Dimensionはコード値だけで終わらせず、判定根拠と当該伝承における具体的な現れ方を記述する。
 - 判定根拠を `10_contents.json` の具体的Contentへ追跡可能にする。
-- `U / NA / C` ではcoding rulesに従い理由を明示する。
-- Evidence不足を推測で補完しない。
+- `D / I / U / NA / C` はcoding rulesに従って判定し、特に不明・非該当・競合の理由を明示する。§5.2の探索終了条件を満たす補助Dimensionは適切なU、確認済み候補への限定、未確認Secondaryの除外を許容する。既知の適格候補・反証は考慮し、コードの意味や確信度の基準は変えない。
+- Evidence不足を推測で補完しない。判定可能な値を意図的にUへ逃がさず、未知を不存在と解釈しない。
 - Scope外異伝や後代解釈を分析対象へ無断で混入させない。
 - taxonomy gapを既存Childや `U` で隠さない。
 - 既存分析値との差分照合は独立判定完了後に行う。
@@ -229,7 +234,9 @@ Workflow 00経由の場合、Workflow 00のstate classification / finalization�
   - Workflow 00経由ですでに同一eventが反映済みでも、重複eventはidempotentなので `PASS` / NOOPを許容する。
 - research-start同期が `PASS / UPDATED` の場合だけ修正へ進む。対象artifactのStatusはこの時点で `調査中` でなければならない。
 - research-start同期が `BLOCKED / ERROR` の場合はartifactを編集せず停止する。
-- 適用可能なFindingについてcanonical artifactを修正する。Source→Evidenceの欠落はWorkflow 20 §5.1に従い、既存Evidence全体と必要な意味の損失を照合する。Workflow 20 §8.0に従い、対象の保存目的・具体的損失を確認し、実質的欠陥を解消する最小限の変更と必要な下流再評価に限定する。既存の帰属・確度・比較境界を維持し、任意の詳細化を追加の必須修正にしない。`review_notes` の追加調査提案・非blockingな改善は修正必須項目にしない。既存の意味情報を削減して合格を目指すことも禁止する。旧ReviewのFindingに実質的影響がないと判断した場合も、Review履歴やVerdictを改変せず、必要なら正規の再評価・停止手順で扱う。
+- 適用可能なFindingについてcanonical artifactを修正する。Source→Evidenceの欠落はWorkflow 20 §5.1に従い、既存Evidence全体と必要な意味の損失を照合する。Workflow 20 §8.0に従い、対象の保存目的・具体的損失を確認し、実質的欠陥を解消する最小限の変更と必要な下流再評価に限定する。
+- 根拠不足の主張は、追加調査で維持する必要があるかを理論設計書 §7.1の優先度で判断する。特に補助Dimensionでは、既存の支持範囲への主張限定、未確認Secondaryの除外、適切なU等で欠陥を解消できるならこれを優先する。伝承本体の必要な意味、必要な比較境界・帰属・確度、既知の反証や判定根拠の削除による合格は認めない。summaryから任意のメタ情報を除くことと、Content layerから必要な意味を削除することを区別する。
+- `review_notes` の追加調査提案・非blockingな改善は修正必須項目にしない。旧ReviewのFindingに新契約上の実質的影響がないと判断した場合も、Review履歴やVerdictを改変せず、必要なら正規の再評価・停止手順で扱う。
 - 修正前に確定したFindingを対象SHA・Scope・規則・根拠に結び付け、§5.6の独立判定とWorkflow 20 §8・§9.1の実質的欠陥の区別に従って必要な変更を決める。過去の修正方向を正解として機械的にコードを反転させない。解消済みの欠陥を理由に再修正せず、新たな実質的影響があれば必要な範囲だけ再評価する。合理的な代替判定や規則自体の曖昧性は根拠を整理し、必要に応じ正規の再Reviewで判断する。
 - Review結果そのものをCoderが遡及改変しない。
 - `00_sources.json` を修正した場合、`10_contents.json` と `20_analysis.json` への影響を再評価する。下流を実際に変更・再調査する場合、その下流artifactについても作業開始直前に `research_started` を発行する。直前ReviewがPassでStatusが `完了` のartifactでも、current artifact / control plane post-SHA / Pass Review targetがexact一致する場合は `完了 -> 調査中` として再オープンできる。

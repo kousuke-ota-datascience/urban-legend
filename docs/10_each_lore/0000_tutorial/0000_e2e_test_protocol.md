@@ -200,7 +200,9 @@ CNT-009に兄の終端がなければFAIL
 
 - 同じ凍結00 / 10 / 20（commit / blob SHAを記録）を用い、旧・新Workflowの独立Reviewを隔離環境で実施する。実効モデル・reasoning設定・実行方式・資料アクセス条件を揃え、差異や取得不能資料があれば記録する。Reviewの独立性とBlind Decodeの固定を維持する。
 - 各結果の確定後にFindingを対応付け、必要な意味の欠落、根拠・確度、比較異伝の識別、任意の詳細化、判定逆転を評価する。Source→Evidenceの欠落については、当時のtarget blob・Sourceの該当箇所・既存Evidence全体・適用する保存目的・未修正で成立しない必要な意味・最小修正を個別に照合する。既存の必要な欠落・反証・誤帰属・確度の誤りが新規則でも検出できるかを回帰評価し、歴史的Findingを一律に正解または誤りとしない。原資料取得制約や独立Review未実施は区別して記録する。単なる件数減少や文字数減少をPASS基準にしない。
-- 対象Entryで現行Workflow 00のE2E再Reviewを実施し、cycleごとの3 Verdict、Findingの妥当性、Source / Evidence / Content Unit / Variant数、3 artifact JSON文字数と差分理由を記録する。実質的欠陥の解消と全3artifact同時Passを確認する。既に収束した対照Entryでも必要な意味・比較可能性が保持されるか検証する。
+- 対象Entryで現行Workflow 00のE2E再Reviewを実施し、cycleごとの3 Verdict、Findingの妥当性、Source / Evidence / Content Unit / Variant数、3 artifact JSON文字数、summary.narrative / structure本文文字数と伝承本体・メタ情報の内訳（混合・判別不能を区別）、差分理由を記録する。実質的欠陥の解消と全3artifact同時Passを確認する。既に収束した対照Entryでも必要な意味・比較可能性が保持されるか検証する。
+- summary責務・Dimension優先度の変更では、同一凍結版の比較に加えて、対象伝承本体の必要な具体的意味の欠落、必要なScope境界・留保の欠落、任意のメタ情報のsummary未再掲、合理的探索後の補助DimensionのU・未確認Secondary除外、根拠不足の断定・真正な反証を対照として検証する。前二者と誤った主張・真正な反証は引き続きFinding、任意の未再掲・妥当な保留だけでは非blockingとなることを確認する。優先度による探索停止が既知の適格証拠を無視する根拠になっていないかも確認する。
+- 0349・0169は今回の改善の回帰参照ケースとする（個別の期待コードや文字数を固定しない）。新規Entryのzero-base E2Eでも、通常の実行で5 Review cycle以内に全3artifactがPassとなることを品質目標として評価する。上限到達時のBLOCKED・既存合格条件は維持し、未達の原因を記録する。
 - 既存pytest suiteとSchema / writer / validation / Workflow 90、fresh Reviewer、freeze、append-only、cycle上限時の非Pass契約を確認する。試験用の分岐やproduction状態の更新を独立比較へ混入させない。未実施・比較条件不一致・非収束は明記し、全受入条件達成としない。
 
 # 9. Promotion
