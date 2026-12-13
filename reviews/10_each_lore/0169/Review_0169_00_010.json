@@ -1,0 +1,45 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "原詩の現存最古層は1568年銘の死後版、日本の人類滅亡説の最古確認点は1973年初巻として区別できる。1947年の人物紹介、1957年の詩の紹介、1965年の訳語の先例から、同じ滅亡命題の先行流通は確認できなかった。1558年版の実在と原詩の作詩・初伝は未確定である。 [鈴木大輔の校合と受容史](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/en#page=1) [1965年邦訳の書誌](https://ci.nii.ac.jp/ncid/BA52473574)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "EVD-001〜028の要約は、詩本文・翻訳、書誌・部分引用、報道・自己申告を区別している。佐藤調査の65件、複数回答の媒体内訳、7月と8月を併記した3件も集計記述と整合する。 [佐藤健の調査報告](https://tenkyo.net/kaiho/pdf/1999_07/1999-07-06.pdf#page=1)",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "版の複製、原誌画像、記事の再掲、研究者や番組による初巻の引用を区別している。国会図書館の展示は展示自体の一次記録であり、出品資料本文への接近は間接的である。五島のインタビューは本人の後年の説明の一次記録として扱われている。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "全16資料に対し、期限と来訪、人類滅亡と原詩の差、二王の役割、著者が優先した正体候補、回避・軽減の条件と帰属、比較別読、受容と実際の行動、媒体判定を支える情報を監査した。追加の個別読解や受容例は、既存の共有核・異伝境界・必須判定を変更する根拠には至らなかった。取得制約のある箇所は審査注記に示す。",
+      "status": "PASS"
+    },
+    "source_assessment": {
+      "notes": "SRC-001〜016の資料種別、参照位置、使用目的を照合した。1973年初巻の書誌、1999年の展示・報道・Web記事、後年の引用・回顧は、それぞれの資料が直接示す範囲で採用されている。原頁を再取得できなかった資料は審査注記に示す。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "初巻の副題と引用された冒頭三行、初巻付章と末章の別々の引用経路、1999年の取材例とWebでの再提示を照合した。TIMEアジア版の紙面掲載は同日号の表紙と記事本文の対応に基づく推定として支持される。 [国会図書館の初巻書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000001314234) [徐翌の論文](https://da.lib.kobe-u.ac.jp/da/kernel/81010089/81010089.pdf#page=14) [クラウタウの付章引用](https://chuokoron.jp/culture/120017_4.html) [末章の番組報道](https://www.daily.co.jp/gossip/2019/04/07/0012221922.shtml) [TIME記事](https://time.com/archive/6955406/tick-tick-tick-2/) [TIMEアジア版表紙](https://content.time.com/time/covers/asia/0,16641,19990705,00.html)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "原詩の異本差と末行の解釈差、フランソワ一世の同定と快復事件比定の確度差、鈴木の紀年仮説と真筆性の留保が残る。初巻全文、TIMEの紙面、個々のテレビ放送内容と到達範囲にも留保がある。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [],
+  "review_notes": "研究提案（Research suggestion）: 放送ライブラリーは『進ぬ！電波少年』の1999年4月18日放送回と、7月までに避難壕を作る企画を特定している。同回の映像で大王の来訪まで再提示されたかを確認できれば、テレビでの共有核の流通を再評価できる。今回の公開番組概要では来訪の明示を確認できなかった。審査では、指定されたSRC-001の複製PDFとSRC-013の7月号該当頁を直接再取得できず、前者は転載元の案内・所蔵書誌と鈴木の校合、後者は協会の号目次と他号掲載の同系広告で照合できた範囲に限った。7月号固有の広告文言、初巻原本全文、TIME記事の紙面は今回も未実見である。 [放送ライブラリーの番組記録](https://www.bpcj.or.jp/program/detail/010135/) [リゴー版の複製案内](https://www.astrologie-mondiale.com/livres-anciens/) [リヨン市立図書館所蔵版の書誌](https://bibale.irht.cnrs.fr/numelyo.php/97278) [1980年7月号の目次](https://jcmanet.or.jp/bunken/wp-content/uploads/1980/jcma-1980_12.pdf#page=102) [同系広告の5月号掲載例](https://jcmanet.or.jp/bunken/wp-content/uploads/1980/jcma-1980_05.pdf#page=133)",
+  "review_seq": 10,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+    "blob_sha": "4735cab8aa35b47241f8fc9e5625cb1594f7ddd5",
+    "commit_sha": "f886b1def9b3f8476cb5270b92721f94484abfce",
+    "reviewed_at": "2026-12-13T23:30:48Z"
+  },
+  "verdict": "Pass"
+}
