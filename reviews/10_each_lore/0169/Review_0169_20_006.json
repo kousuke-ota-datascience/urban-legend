@@ -1,0 +1,129 @@
+{
+  "artifact": "20",
+  "checks": {
+    "analysis_invariance": {
+      "notes": "Review 10で確認した要約側の欠落により、D21の人物アンカーを要約だけから再構成できない。Scoped Content全体からは評価できる。",
+      "status": "FINDING"
+    },
+    "causality": {
+      "notes": "暦上の期限が来訪・破局の予告を拘束する。来訪から破局への過程、復活と破局の因果接続、実際の破局はいずれも補完していない。",
+      "status": "PASS"
+    },
+    "content_layer_bypass": {
+      "notes": "コード判定に用いる具体的意味はScoped Contentに存在する。D21の帰属もVersion Scopeに含まれるCNT-015に表現されており、次元内の参照不足に当たる。比較異伝から固有の機構・制御は導入されていない。",
+      "status": "PASS"
+    },
+    "d12_d13_d15_causal_chain": {
+      "notes": "人類は最終帰結の受け手。主作用と直接対象は共有核から特定できず、D12・D13のUを支持する。D15の死亡は主要な滅亡命題が予測する帰結として支持され、危機にとどまる言い方も記録される。",
+      "status": "PASS"
+    },
+    "d18_scope_independent_x_evidence": {
+      "notes": "L1は伝承内の破局。L3はCNT-012に反映されたEVD-013の独立した取材事例で、予言を信じた個人の備えに限定される。受容自体が伝承内の危害条件になるL2の構造は確認できない。",
+      "status": "PASS"
+    },
+    "d19_publicability_vs_national_distribution": {
+      "notes": "CNT-014の同時代の定性的評価と、CNT-011の初期反響・販売が全国的大衆への到達の推定を支える。Web特集の公開から認知率や信念の割合を導いていない。",
+      "status": "PASS"
+    },
+    "d20_missing_info_vs_no_one_knows": {
+      "notes": "予言の帰属先や紹介者の存在から真相の独占を導かず、情報保持者を特定できないためUとする。",
+      "status": "PASS"
+    },
+    "d21_reality_anchor": {
+      "notes": "期限となる現実の暦年月と、予告を帰属させる特定の歴史的人物がA2を支える。原詩の書誌の実在や不実現を根拠に、史実・制度が破局の因果に統合される段階まで引き上げていない。参照の欠落はsemantic_traceabilityで扱った。",
+      "status": "PASS"
+    },
+    "dimension_semantics": {
+      "notes": "全21次元を照合した。D01〜D04は成立帯・確認媒体・再提示、D05〜D06は予測形式・提示態度、D07〜D10は災厄の不確実性・詩句・予測・未確定の因果源、D11〜D17は期限・作用・帰結・制御、D18〜D21は作用層・分布・情報保持・アンカーをそれぞれ測っている。D21の参照上の欠陥はsemantic_traceabilityで扱った。",
+      "status": "PASS"
+    },
+    "entry_classification": {
+      "notes": "予言・終末論の命題型伝承として整合する。期限と集団的な破局予測が独立に伝達可能な一つのモデルをなす。",
+      "status": "PASS"
+    },
+    "evidence_confidence_ceiling": {
+      "notes": "D02は書誌と部分引用に基づくI、D04は共有核の再提示に基づくI、D19は同時代の定性的評価に基づくI。D03で保留された媒体は凍結Contentが支持する範囲に収まる。D18の現実側の作用は取材された個別事例に限る。",
+      "status": "PASS"
+    },
+    "semantic_traceability": {
+      "notes": "D21がA2の理由に用いるノストラダムスへの帰属はScoped ContentのCNT-015で追えるが、D21のContent参照には含まれない。",
+      "status": "FINDING"
+    },
+    "status_reasoning": {
+      "notes": "確認年代、書籍の確認経路、書籍からWebへの再提示、全国分布は推定。期限・提示形式・負の方向は明示される。月の回答差は同一内容の競合を証明せず、作用と制御の未確定はUとして妥当。",
+      "status": "PASS"
+    },
+    "taxonomy_gap": {
+      "notes": "因果源・機構・直接対象・制御に置かれたUは、共有核における証拠不足に対応する。確定した構造を既存Childに収められない事例は認めない。",
+      "status": "PASS"
+    },
+    "version_scope": {
+      "notes": "確認可能な1973年の副題・詩句紹介と1999年の同時代の流通・受容に共通する日本の期限付き終末説に絞っている。復活の目的、個別の破局機構、著者形の制御は帰属を保持する。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "semantic_traceability",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-004",
+        "CNT-011",
+        "CNT-015"
+      ],
+      "dimension_refs": [
+        "D21"
+      ],
+      "evidence_refs": [
+        "EVD-019"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "D21のContent参照にCNT-015を加え、日本でノストラダムスの終末予言として伝わったという記述を、人物アンカーの根拠として明示する。",
+      "impact": "次元の参照だけからは、実在した予告者が対象形の中で名指されるというA2の根拠を検証できず、典拠の著者名を分析側で付け加えただけかどうかを区別できない。",
+      "rationale": "D21はA2の理由として、実際の暦年月と歴史上のノストラダムスへの予告の帰属を挙げる。現行のCNT-001・002・004・011は暦年月、来訪、五島の紹介・広まり、不実現を支えるが、誰の終末予言として流通したかを明示しない。Version Scope内のCNT-015はその帰属を明示する。",
+      "severity": "Minor",
+      "summary": "D21の人物アンカーを支えるScoped Contentが次元の参照から漏れている。"
+    }
+  ],
+  "review_notes": "D03は凍結Content上の書籍と公開Web特集で評価した。Review 00で確認したTIME紙版との対応は、EvidenceとContentの更新後に再評価する。",
+  "review_seq": 6,
+  "schema_version": "1.1",
+  "sensemaking_reconstruction": {
+    "content_refs": [
+      "CNT-001",
+      "CNT-002",
+      "CNT-003",
+      "CNT-004",
+      "CNT-011",
+      "CNT-012",
+      "CNT-015"
+    ],
+    "dimension_refs": [
+      "D07",
+      "D08",
+      "D09",
+      "D10",
+      "D11",
+      "D12",
+      "D13",
+      "D14",
+      "D15",
+      "D16",
+      "D17",
+      "D18",
+      "D21"
+    ],
+    "model": "人類の存亡を脅かす災厄がいつ来るのかという不確実性に対し、先行する詩の年月と天空からの来訪を手掛かりにして、1999年七の月を人類の破局の期限として意味づける。恐怖の大王は到来者として名指されるが、何者で、何を介して破局に至らせるかは共有形から決まらない。別の王の復活は五島の詩句紹介に帰属する。予告は人類の滅亡または存亡の危機に及ぶが、共通の対処は示されない。現実には人類は期限後も存続し、同時代に備えをした個人は確認できる。",
+    "notes": "D07〜D10の判断は、未来の災厄、文書の手掛かり、予測への変換、因果源の種別の不明という四つの異なる問いとして整合する。",
+    "status": "PASS"
+  },
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_20_analysis.json",
+    "blob_sha": "70ddc59f5c70c95259da01372c169da90853704a",
+    "commit_sha": "f095a6ec1f2f4eea1de477256f64cfe4be7cfa19",
+    "reviewed_at": "2026-12-13T22:55:18Z"
+  },
+  "verdict": "Minor"
+}
