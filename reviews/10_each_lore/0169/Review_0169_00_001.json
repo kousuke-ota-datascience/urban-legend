@@ -1,0 +1,80 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "第10巻72番の最古現存版の層と、日本の対象形を1973年刊で確認できることを分けている。先行邦訳と1968年映画宣材の間接情報も確認した。宣材の転載で確認できるのは1999年・王の来訪・地球滅亡の組合せまでで、7の月を含む対象形の先行確認は得られなかった。",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "EVD-001・002は詩句の要約と引用を分けており、第4行の語列は校合資料でも確認できる。転載PDF固有の句読点は直接確認できなかった。EVD-019の4数値は[調査報告のTable 9b1](https://www.kokugakuin.ac.jp/assets/uploads/2019/04/CSATRS-GA1.pdf)と一致する。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "古版本の複製、書誌と研究内引用、五島の回顧、1999年の展示・報道、調査主体の集計を区別している。退避事例には他誌を介した伝達経路が明示される。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜013と対象形の対処を検証できる追加報道を監査した。詩と日本形の差、古版本の来歴、主要異読、受容、反証、映画との区別は保存されている。初巻内の原因候補の位置付けと、末尾が示した予防の対象・効果範囲が欠ける。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "SRC-001〜013の資料種別と用途を確認した。SRC-001の転載PDFは取得できず、リヨン本の所蔵と年記を[Bibale](https://bibale.irht.cnrs.fr/97277)、詩句と異同を[鈴木の校合](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/ja)で確認した。1973年刊の全文は館内限定で、[NDL書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000001314234)と[徐翌による本文引用](https://da.lib.kobe-u.ac.jp/da/kernel/81010089/81010089.pdf#page=14)を照合した。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "EVD-001〜010の詩句・異読・刊行・邦訳、EVD-011〜016の回顧・展示・Web再提示、EVD-017〜021の報道・調査・反証・映画の主張を照合した。既存の抽出内容は該当箇所に支持される。初巻の因果候補と末尾の対処の抽出範囲には別途Findingがある。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "1558年版の実在、真筆性、異読、初巻全文のアクセス制約、回顧の帰属、退避の証拠距離、学生調査の母集団、固定期日命題の反証範囲を保持している。具体的な対処とその効果範囲の抽出不足はF002に記録した。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-009",
+        "EVD-020"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "後年の記事による初巻内容の報告と明記し、複数の破局シナリオと公害説の優先を代表例とともに抽出する。初巻の逐語、確定原因、定型句との共有機序は留保し、Contentへの反映後に該当次元を再評価する。",
+      "impact": "著作形が現実の脅威を例示するだけのモデルと読めてしまい、候補を立てて重み付けする説明と、単一機序を定めない通俗形との差をD09・D10・D13で照合できない。",
+      "rationale": "SRC-012本文は、初巻が核ミサイル、彗星、超光化学スモッグなど六つの説を展開し、公害説を最有力としたと報じる。EVD-009から復元できるのは汚染や核兵器を予言の例証に使ったことまでで、EVD-020は期日不成立だけを記録する。複数の原因候補を比較し、その中で何を有力視したかは、採用Scopeに含まれる著作形の意味形成を検証する情報である。[日刊スポーツの紙面回顧](https://www.nikkansports.com/premium/entertainment/news/202209060000485.html)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-005",
+        "SRC-012"
+      ],
+      "summary": "初巻が複数の破局シナリオを検討し、公害説を有力視したという記録が抽出されていない。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-009",
+        "EVD-011"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "番組経由の末章引用を独立のEvidenceとして登録し、行動の内容と効果の範囲を抽出する。五島の回顧、原刊全文未照合、通俗形への帰属の限界を保持して下流を再評価する。",
+      "impact": "人間が作る危険の予防と、発生が見込まれる破局を部分的に抑えるという回顧上の説明を比較できず、D17で対処の種類と限界を検証できない。",
+      "rationale": "EVD-011は五島の後年の回顧を保存する。別の報道は、番組が紹介した末章の一節として、環境を汚す行動をやめ、戦争への衝動や傍観を克服すれば、少なくとも人為的破滅を避けうると伝える。EVD-009の脅威例とEVD-011の一般的な努力を合わせても、何を変えると何を防げるという規則は特定できない。[デイリースポーツによる番組・末章引用の報道](https://www.daily.co.jp/gossip/2019/04/07/0012221922.shtml)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-005",
+        "SRC-006"
+      ],
+      "summary": "初巻末尾の対処が、具体的な人為的危険の予防から一般的な努力へ縮約されている。"
+    }
+  ],
+  "review_notes": "Research suggestion — [1968年映画の宣材の転載情報](https://kawada0zo.hatenablog.com/entry/20130801/p1)は、五島刊以前の年単位の滅亡説を検証する手掛かりになる。公開時の宣材原物と7の月の有無は未確認で、今回の最古確認点を変更する証拠には達しない。",
+  "review_seq": 1,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+    "blob_sha": "b70407461e757cab129cf2e70fc70bdd7ae2ff36",
+    "commit_sha": "6fa5001a8102428fadcf05309b515bc304f0994a",
+    "reviewed_at": "2026-12-14T12:19:54Z"
+  },
+  "verdict": "Moderate"
+}
