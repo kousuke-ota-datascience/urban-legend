@@ -451,6 +451,94 @@ def test_complete_entry_is_idempotent_and_does_not_create_sessions(monkeypatch):
 
 
 
+def test_reviewer_prompt_context_keeps_static_prefix_and_all_fields():
+    static = {
+        key: {"z": "原文", "a": key}
+        for key in codex_cli.REVIEWER_STATIC_CONTEXT_KEYS
+    }
+    first = {
+        "entry_id": "0001",
+        "review_seq": 1,
+        "frozen_canonical": {"00": {"blob": "a"}},
+        **static,
+        "future_dynamic_field": "old",
+    }
+    # Change entry, cycle, artifacts and input mapping insertion order.
+    second = dict(reversed(list(first.items())))
+    second.update(
+        entry_id="0002",
+        review_seq=2,
+        frozen_canonical={"00": {"blob": "b"}},
+        future_dynamic_field="new",
+    )
+    second["schemas"] = {"a": "schemas", "z": "原文"}
+    first_text = codex_cli._serialize_reviewer_context(first)
+    second_text = codex_cli._serialize_reviewer_context(second)
+    assert json.loads(first_text) == first
+    assert json.loads(second_text) == second
+    boundary = ', "entry_id":'
+    prefix = first_text.split(boundary, 1)[0]
+    assert prefix == second_text.split(boundary, 1)[0]
+    assert set(json.loads(prefix + "}")) == set(static)
+    # A real revision to a normative document must change the prefix.
+    second["workflow_20"] = "new rules"
+    assert codex_cli._serialize_reviewer_context(second).split(boundary, 1)[0] != prefix
+
+
+def test_reported_turn_usage_preserves_missing_fields_and_event_boundaries():
+    stdout = "\n".join([
+        '{"type":"thread.started","thread_id":"t"}',
+        '{"type":"turn.completed","usage":{"input_tokens":100,"cached_input_tokens":0,"output_tokens":8}}',
+        '{"type":"turn.completed","usage":{"input_tokens":150,"cached_input_tokens":120,"cache_write_input_tokens":10,"output_tokens":12,"reasoning_output_tokens":4}}',
+        '{"type":"turn.completed","usage":{"input_tokens":-1,"cached_input_tokens":true}}',
+        '{"type":"turn.completed"}',
+        'not valid JSON',
+    ])
+    usage = codex_cli._reported_turn_usage(stdout)
+    assert len(usage) == 3
+    assert usage[0] == {
+        "input_tokens": 100,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": None,
+        "output_tokens": 8,
+        "reasoning_output_tokens": None,
+    }
+    assert usage[1]["cached_input_tokens"] == 120
+    assert usage[1]["reasoning_output_tokens"] == 4
+    assert all(value is None for value in usage[2].values())
+    assert codex_cli._reported_turn_usage("") == []
+
+
+def test_codex_usage_logging_does_not_change_response(monkeypatch, tmp_path, capsys):
+    monkeypatch.setattr(codex_cli.shutil, "which", lambda _binary: "/usr/bin/codex")
+    config = tmp_path / "codex.toml"
+    config.write_text("", encoding="utf-8")
+    runtime = codex_cli.CodexCLIRuntime(config_path=config)
+    events = [
+        {"type": "thread.started", "thread_id": "t"},
+        {"type": "item.completed", "item": {"type": "agent_message", "text": "private output"}},
+        {"type": "turn.completed", "usage": {"input_tokens": 100, "cached_input_tokens": 80}},
+    ]
+    code = "import sys; sys.stdin.read(); print(" + repr(
+        "\n".join(json.dumps(event) for event in events)
+    ) + ")"
+    session = RuntimeSession("reviewer", "workflow00:0169:review:1:test")
+    assert runtime._invoke(
+        [sys.executable, "-c", code], "private prompt", cwd=tmp_path, session=session
+    ) == ("t", "private output")
+    log_text = capsys.readouterr().err
+    log = json.loads(log_text)
+    assert log["event"] == "workflow_codex_usage"
+    assert log["session_id"] == session.session_id
+    assert log["role"] == "reviewer"
+    assert log["resumed"] is False
+    assert log["returncode"] == 0
+    assert log["elapsed_seconds"] >= 0
+    assert log["turn_usage"][0]["cached_input_tokens"] == 80
+    assert "private prompt" not in log_text
+    assert "private output" not in log_text
+
+
 def test_parse_codex_jsonl_extracts_thread_and_last_agent_message():
     stdout = "\n".join(
         [
@@ -488,7 +576,7 @@ def test_codex_creator_resumes_the_same_thread(monkeypatch, tmp_path):
 
     calls = []
 
-    def invoke(args, prompt, *, cwd):
+    def invoke(args, prompt, *, cwd, session=None):
         calls.append((list(args), prompt, cwd))
         return "thread-creator", "done"
 
@@ -527,7 +615,7 @@ def test_codex_reviewer_is_fresh_read_only_and_isolated(monkeypatch, tmp_path):
 
     calls = []
 
-    def invoke(args, prompt, *, cwd):
+    def invoke(args, prompt, *, cwd, session=None):
         calls.append((list(args), prompt, cwd))
         assert (cwd / ".git").exists()
         schema = json.loads(Path(args[args.index("--output-schema") + 1]).read_text())
@@ -560,6 +648,11 @@ def test_codex_reviewer_is_fresh_read_only_and_isolated(monkeypatch, tmp_path):
     assert args[args.index("--model") + 1] == "reviewer-model"
     assert 'model_reasoning_effort="medium"' in args
     assert "Creator conversation" in prompt
+    serialized = prompt.split("Whitelist context:\n", 1)[1].split("\n\nTask:", 1)[0]
+    assert json.loads(serialized) == {
+        "entry_id": "0001", "review_seq": 4, "schemas": _review_schemas()
+    }
+    assert serialized.index('"schemas"') < serialized.index('"entry_id"')
 
     monkeypatch.setattr(runtime, "_invoke", lambda *_args, **_kwargs: ("thread-invalid", '{"reviews":'))
     invalid = runtime.create_reviewer_session("0001", 4)

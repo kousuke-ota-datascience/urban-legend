@@ -20,6 +20,7 @@ import signal
 import subprocess
 import sys
 import tempfile
+import time
 import tomllib
 from typing import Any, Mapping, Protocol
 from uuid import uuid4
@@ -40,6 +41,27 @@ SENSE_MAKING = ARTICLE_ROOT / "docs/00_research_overview/80_appendix/20_what_is_
 CODEX_CONFIG = ARTICLE_ROOT / "conf/orchestration/codex.toml"
 DEFAULT_CODEX_TIMEOUT_SECONDS = 1200
 LOGIN_TIMEOUT_SECONDS = 30
+
+# Keep only known, entry-independent material in the reusable prompt prefix.
+# Unrecognized fields stay in the dynamic suffix rather than risking early
+# cache invalidation. The whitelist contents and JSON contract are unchanged.
+REVIEWER_STATIC_CONTEXT_KEYS = (
+    "context_contract",
+    "workflow_20",
+    "theoretical_design",
+    "parent_child_code_system",
+    "coding_rules",
+    "taxonomy_catalog",
+    "schemas",
+    "sense_making",
+)
+CODEX_USAGE_FIELDS = (
+    "input_tokens",
+    "cached_input_tokens",
+    "cache_write_input_tokens",
+    "output_tokens",
+    "reasoning_output_tokens",
+)
 
 
 class CodexCLIUnavailable(RuntimeError):
@@ -172,6 +194,49 @@ def build_reviewer_context(
         "parent_child_code_system": _read_text(PARENT_CHILD_CODE_SYSTEM),
         "sense_making": _read_text(SENSE_MAKING),
     }
+
+
+def _serialize_reviewer_context(context: Mapping[str, Any]) -> str:
+    """Preserve all whitelist fields while placing stable content first.
+
+    Keep the existing flat JSON shape and deterministic nested key ordering.
+    Do not sort the entire top-level mapping: dynamic keys would interrupt
+    the shared prefix before all static specifications have been serialized.
+    Cache reuse itself remains a Codex/backend concern.
+    """
+    static_keys = [key for key in REVIEWER_STATIC_CONTEXT_KEYS if key in context]
+    dynamic_keys = sorted(set(context) - set(static_keys))
+    return "{" + ", ".join(
+        json.dumps(key, ensure_ascii=False)
+        + ": "
+        + json.dumps(context[key], ensure_ascii=False, sort_keys=True)
+        for key in (*static_keys, *dynamic_keys)
+    ) + "}"
+
+
+def _reported_turn_usage(stdout: str) -> list[dict[str, int | None]]:
+    """Read CLI-reported usage without estimating missing token counts.
+
+    Retain individual completion events; do not sum potentially cumulative
+    usage from resumed or multi-turn CLI invocations.
+    """
+    result: list[dict[str, int | None]] = []
+    for line in stdout.splitlines():
+        try:
+            event = json.loads(line)
+        except json.JSONDecodeError:
+            # Telemetry must not change the existing output-validation path.
+            continue
+        if not isinstance(event, dict) or event.get("type") != "turn.completed":
+            continue
+        usage = event.get("usage")
+        if not isinstance(usage, dict):
+            continue
+        result.append({
+            key: value if type(value := usage.get(key)) is int and value >= 0 else None
+            for key in CODEX_USAGE_FIELDS
+        })
+    return result
 
 
 def _parse_codex_jsonl(stdout: str) -> tuple[str, str]:
@@ -360,7 +425,9 @@ class CodexCLIRuntime:
         prompt: str,
         *,
         cwd: Path,
+        session: RuntimeSession | None = None,
     ) -> tuple[str, str]:
+        started = time.monotonic()
         new_session = os.name == "posix"
         with subprocess.Popen(
             [*args, "-"],
@@ -382,6 +449,18 @@ class CodexCLIRuntime:
                 except ProcessLookupError:
                     pass
                 raise CodexCLITimeoutError(f"codex exec timed out after {self.timeout_seconds}s") from exc
+        # Log only metadata and CLI-reported counts, never prompt/output text.
+        # An empty list or null counter means usage was not reported, not zero.
+        if session is not None:
+            print(json.dumps({
+                "event": "workflow_codex_usage",
+                "role": session.role,
+                "session_id": session.session_id,
+                "resumed": session.thread_id is not None,
+                "elapsed_seconds": round(time.monotonic() - started, 3),
+                "returncode": proc.returncode,
+                "turn_usage": _reported_turn_usage(stdout),
+            }, ensure_ascii=False), file=sys.stderr, flush=True)
         if proc.returncode != 0:
             detail = stderr.strip() or stdout.strip()
             raise CodexCLIExecutionError(
@@ -435,12 +514,12 @@ Boundary rules:
 Current Workflow 00 task:
 {prompt}
 """
-            thread_id, output = self._invoke(args, creator_prompt, cwd=ARTICLE_ROOT)
+            thread_id, output = self._invoke(args, creator_prompt, cwd=ARTICLE_ROOT, session=session)
             session.thread_id = thread_id
             return RuntimeResult(output)
 
         resume_args = [*args, "resume", session.thread_id]
-        thread_id, output = self._invoke(resume_args, prompt, cwd=ARTICLE_ROOT)
+        thread_id, output = self._invoke(resume_args, prompt, cwd=ARTICLE_ROOT, session=session)
         if thread_id != session.thread_id:
             raise CodexCLIExecutionError(
                 "Creator resume returned a different thread id: "
@@ -481,7 +560,7 @@ review_seq, target, verdict. The deterministic review_writer derives/verifies th
 Use null for unused optional response fields. Required checks need their actual outcomes.
 
 Whitelist context:
-{json.dumps(context, ensure_ascii=False, sort_keys=True)}
+{_serialize_reviewer_context(context)}
 
 Task:
 {prompt}
@@ -516,7 +595,7 @@ Task:
                     + git_init.stderr.strip()
                 )
             self._log_execution_settings(session)
-            thread_id, output = self._invoke(args, reviewer_prompt, cwd=review_cwd)
+            thread_id, output = self._invoke(args, reviewer_prompt, cwd=review_cwd, session=session)
         session.thread_id = thread_id
         try:
             body = json.loads(output)
