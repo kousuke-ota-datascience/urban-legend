@@ -49,7 +49,8 @@
       "dimension_id": "D02",
       "status": "I",
       "primary": {
-        "code_id": "D02.PRT.BOOK"
+        "code_id": "D02.PRT.BOOK",
+        "parent_id": "D02.PRT"
       },
       "secondary": [],
       "rationale": "対象となる期限・破局を示す1973年の書名と、同じ形の詩句を引く本文箇所や書籍への反響を相互に確認した。全文・直接の反響記録には取得制約があるためIとし、同じ命題が先行した媒体は確認範囲では特定されない。",
@@ -65,14 +66,17 @@
       "dimension_id": "D03",
       "status": "D",
       "primary": {
-        "code_id": "D03.PRT.BOOK"
+        "code_id": "D03.PRT.BOOK",
+        "parent_id": "D03.PRT"
       },
       "secondary": [
         {
-          "code_id": "D03.PRT.MAGAZINE"
+          "code_id": "D03.PRT.MAGAZINE",
+          "parent_id": "D03.PRT"
         },
         {
-          "code_id": "D03.WEB.WEBSITE"
+          "code_id": "D03.WEB.WEBSITE",
+          "parent_id": "D03.WEB"
         }
       ],
       "rationale": "日本の対象形の成立・拡散を同定できる書籍をPrimaryとする。刊行直後の書評は展示の集約で確認でき、1999年には公開サイトが具体的な期限・来訪・滅亡を掲げて再提示している。",
@@ -90,7 +94,8 @@
       "dimension_id": "D04",
       "status": "I",
       "primary": {
-        "code_id": "D04.MIG.MEDIUM_SHIFT"
+        "code_id": "D04.MIG.MEDIUM_SHIFT",
+        "parent_id": "D04.MIG"
       },
       "secondary": [],
       "rationale": "1973年刊の紙の本の主張と、1999年の日本の公開Web上の再提示では、期限・大王の来訪・人類滅亡が維持される。ここでは受容範囲の増大や記事への直接の伝達経路の断定を避け、共有核の媒体移行を採る。",
@@ -106,11 +111,13 @@
       "dimension_id": "D05",
       "status": "D",
       "primary": {
-        "code_id": "D05.PRP.PREDICTIVE_CLAIM"
+        "code_id": "D05.PRP.PREDICTIVE_CLAIM",
+        "parent_id": "D05.PRP"
       },
       "secondary": [
         {
-          "code_id": "D05.RUL.WARNING"
+          "code_id": "D05.RUL.WARNING",
+          "parent_id": "D05.RUL"
         }
       ],
       "rationale": "副題と後の同じ命題の提示は、ある期限に何が起きるかを告げる形である。著作形には、破局を見据えて努力を促す警告も確認される。",
@@ -141,7 +148,8 @@
       "dimension_id": "D07",
       "status": "I",
       "primary": {
-        "code_id": "D07.DCF.FATE_OMEN"
+        "code_id": "D07.DCF.FATE_OMEN",
+        "parent_id": "D07.DCF"
       },
       "secondary": [],
       "rationale": "この伝承がなければ、将来いつ人類に破局が訪れ、どの徴がその到来を知らせるのかが説明されないまま残る。終末の期日と到来の徴を特定する問いが核として安定し、一般的な社会変化や個別の環境異常はその下に位置付けられる。",
@@ -156,7 +164,8 @@
       "dimension_id": "D08",
       "status": "I",
       "primary": {
-        "code_id": "D08.TRC.TEXT_DOCUMENT"
+        "code_id": "D08.TRC.TEXT_DOCUMENT",
+        "parent_id": "D08.TRC"
       },
       "secondary": [],
       "rationale": "日付と大王の来訪を記す四行詩が、未来を判断する手掛かりとして引用される。同じ引用を含む書籍やWebは流通の実装でもあるが、意味形成の契機は記載された詩句そのものにある。",
@@ -171,11 +180,13 @@
       "dimension_id": "D09",
       "status": "I",
       "primary": {
-        "code_id": "D09.PPR.OMEN_FORECAST"
+        "code_id": "D09.PPR.OMEN_FORECAST",
+        "parent_id": "D09.PPR"
       },
       "secondary": [
         {
-          "code_id": "D09.CAU.DIRECT_CAUSE"
+          "code_id": "D09.CAU.DIRECT_CAUSE",
+          "parent_id": "D09.CAU"
         }
       ],
       "rationale": "現在利用できる詩の記載や現代的な脅威を、まだ起きていない破局を読む徴にし、年月の指定で予測を成立させる。大王の到来に滅亡を結び付ける原因帰属は、いつ起きるかという予測とは別の操作として残る。",
@@ -203,7 +214,8 @@
       "dimension_id": "D11",
       "status": "D",
       "primary": {
-        "code_id": "D11.CON.TIME_DATE"
+        "code_id": "D11.CON.TIME_DATE",
+        "parent_id": "D11.CON"
       },
       "secondary": [],
       "rationale": "大王の到来と人類破局を特定の暦月に結び付ける指定が明示されている。読者の接触・実践を条件とする記載はない。",
@@ -258,7 +270,8 @@
       "dimension_id": "D15",
       "status": "D",
       "primary": {
-        "code_id": "D15.BOD.DEATH"
+        "code_id": "D15.BOD.DEATH",
+        "parent_id": "D15.BOD"
       },
       "secondary": [],
       "rationale": "人類滅亡という伝承内の終端は人間の死を集団規模に拡張した帰結である。実際の滅亡は確認されず、現実の不安・退避はD18で別途評価する。",
@@ -273,7 +286,8 @@
       "dimension_id": "D16",
       "status": "D",
       "primary": {
-        "code_id": "D16.DLY.DEADLINE"
+        "code_id": "D16.DLY.DEADLINE",
+        "parent_id": "D16.DLY"
       },
       "secondary": [],
       "rationale": "指定月を抜くと、破局をいつ待ち受ければよいかも、期日経過によって予測を照合できることも失われる。したがって期限自体が世界モデルを規定する。",
@@ -288,7 +302,8 @@
       "dimension_id": "D17",
       "status": "I",
       "primary": {
-        "code_id": "D17.CST.ONGOING_MANAGEMENT"
+        "code_id": "D17.CST.ONGOING_MANAGEMENT",
+        "parent_id": "D17.CST"
       },
       "secondary": [],
       "rationale": "五島の回顧に帰属する著作形では、行動を考え直し、努力を重ねることで、破局を部分的なものまでに抑える余地がある。完全除去の手順を提示する場合と区別し、被害規模を抑える継続的な管理として限定的に判定する。",
@@ -326,7 +341,8 @@
       "dimension_id": "D19",
       "status": "I",
       "primary": {
-        "code_id": "D19.MAS.NATIONAL_PUBLIC"
+        "code_id": "D19.MAS.NATIONAL_PUBLIC",
+        "parent_id": "D19.MAS"
       },
       "secondary": [],
       "rationale": "ベストセラーと刊行直後の複数の一般誌の反響があり、1999年にも日本の公開Webや全国機関の展示で同じ命題が再提示された。局地的な読者圏を超える日本の大衆への流通と推定できる。",
