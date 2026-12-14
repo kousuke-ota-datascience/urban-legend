@@ -1,0 +1,139 @@
+{
+  "artifact": "20",
+  "checks": {
+    "analysis_invariance": {
+      "notes": "D18の現実側で行動として確認できる意味が要約で一般化されている。対応する修正はReview 10 F002に記録した。",
+      "status": "FINDING"
+    },
+    "causality": {
+      "notes": "暦月→来訪と破局の予告、復活の目的、著作形の人為的予防と軽減、現実での不成立を区別している。",
+      "status": "PASS"
+    },
+    "content_layer_bypass": {
+      "notes": "現行の判断はScoped Contentにある詩句・期日・受容・外部作用で説明できる。Review 00で見つかった初巻の追加情報は、現行モデルの正当化に用いていない。",
+      "status": "PASS"
+    },
+    "d12_d13_d15_causal_chain": {
+      "notes": "人類は確定した予告上の最終被害者。共有する直接対象・主作用は未確定で、D12/D13のUとD15の死亡は両立する。復活の目的を滅亡の機序に流用していない。",
+      "status": "PASS"
+    },
+    "d18_scope_independent_x_evidence": {
+      "notes": "CNT-013に退職を含む受容行動の間接報道と番組企画の同時代報道があり、EVD-017・018が伝承本文とは独立したX証拠になる。退避完了は要修正だが、限定的なL3/Iは維持できる。L2の規則は確認できない。",
+      "status": "PASS"
+    },
+    "d19_publicability_vs_national_distribution": {
+      "notes": "CNT-010〜012から公開Webでの実際の再提示と若年層への到達を支持できる。全国的な分布や信奉率の推定は行っていない。",
+      "status": "PASS"
+    },
+    "d20_missing_info_vs_no_one_knows": {
+      "notes": "解釈者の存在と確定情報の独占を区別し、特権保持者が資料から決まらないためUとした。",
+      "status": "PASS"
+    },
+    "d21_reality_anchor": {
+      "notes": "1999年7月という実在の暦上の期日が予告内容に入り、現実の結果と照合できる。A2はこの固定により成立し、資料が実在することや後代に特定事件へ重ねたことには依存しない。",
+      "status": "PASS"
+    },
+    "dimension_semantics": {
+      "notes": "D06の対象限定と単一値の根拠に欠陥がある。D01〜D05は年代・確認媒体・再提示・提示形式の区別を保つ。D07〜D17・D21は凍結Scopeで期限、作用と帰結の区別、著作形に限る対処、現実の照合を概ね適切に表す。D18〜D20の個別判断は下記。",
+      "status": "FINDING"
+    },
+    "entry_classification": {
+      "notes": "期日と人類滅亡を中核に置くため、終末予言・オカルト／命題型予言はContentと整合する。",
+      "status": "PASS"
+    },
+    "evidence_confidence_ceiling": {
+      "notes": "D17・D18の移動完了に関する表現はX証拠の上限を超える。L3/I自体は、報告された退職と番組企画までに限定すれば維持できる。",
+      "status": "FINDING"
+    },
+    "semantic_traceability": {
+      "notes": "主要なmanifestationをScoped Contentに追跡できる。D06の問題は参照先の欠如よりも、参照先の一部だけでScopeの単一値を選んだ点にある。",
+      "status": "PASS"
+    },
+    "status_reasoning": {
+      "notes": "D06のIは末章に対する推定の限界を示すが、Scope全体にT5を選ぶ理由を与えていない。他のD/IとUは主要な証拠距離または欠如に対応する。",
+      "status": "FINDING"
+    },
+    "taxonomy_gap": {
+      "notes": "凍結Contentでは既存Childに当てはまらない安定した構造は確認できない。大王の種別や共有機序のUは証拠不足に対応する。",
+      "status": "PASS"
+    },
+    "version_scope": {
+      "notes": "1973年刊を核とする日本形と、その核が再提示された受容を対象とする。原詩、研究別読、映画、後続の正体説・期限後解釈の除外は妥当。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "dimension_semantics",
+      "content_refs": [
+        "CNT-001",
+        "CNT-003",
+        "CNT-004",
+        "CNT-011"
+      ],
+      "dimension_refs": [
+        "D06"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "採用形ごとの真実性提示を評価し、Scopeを代表する単一値を選べる根拠を示す。資料不足やScope内の実質的競合が残る場合は、それぞれの要件に沿ってstatusを再判定する。",
+      "impact": "断定的に流通した予告と、著作形に限る可変的な帰結が、比較データ上で一律に条件付き信念として扱われる。",
+      "rationale": "Version Scopeは期日付き滅亡を掲げる日本形と、初巻に限る予防・軽減を含む。CNT-001・003は滅亡の予告を、CNT-004は人為的破滅の予防と著者回顧による軽減を示す。D06は受容者に求める認識論的スタンスを測る。期間の限定を記すだけでは、限定された帰結分岐が採用形全体のスタンスを規定するという判断を支えられない。",
+      "severity": "Moderate",
+      "summary": "D06がScopeの単一値を、初巻末章の条件付き分岐だけから決めている。"
+    },
+    {
+      "category": "status_reasoning",
+      "content_refs": [
+        "CNT-013"
+      ],
+      "dimension_refs": [
+        "D17",
+        "D18"
+      ],
+      "evidence_refs": [
+        "EVD-017",
+        "EVD-018"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "上流の記述を直したうえで、退職が報じられた事実と避難の目的を区別する。L3の判定は修正後の行動報告・番組企画で裏付ける。",
+      "impact": "限定的な社会現実層を認める根拠として、確認範囲を超える行動結果が伝わる。",
+      "rationale": "CNT-013には避難したとの記述があるためContent層の飛び越しはない。証拠距離を監査すると、EVD-017の出典が報じているのは山への避難を目的とした退職であり、移動完了まで確認できない。EVD-018の番組企画は別個の外部反応を支持する。 [Guardianの事例報道](https://www.theguardian.com/world/1999/jul/01/jonathanwatts)",
+      "severity": "Minor",
+      "summary": "D17・D18の外部作用の説明が、山への移動の完了まで含めている。"
+    }
+  ],
+  "review_notes": "D03と、初巻に固有の因果・制御を含む重点Dimensionは、Review 00の欠落がContentへ反映された後に再評価が必要。現行の判定では凍結Scopeを使用した。",
+  "review_seq": 2,
+  "schema_version": "1.1",
+  "sensemaking_reconstruction": {
+    "content_refs": [
+      "CNT-001",
+      "CNT-002",
+      "CNT-003",
+      "CNT-004",
+      "CNT-005"
+    ],
+    "dimension_refs": [
+      "D07",
+      "D08",
+      "D09",
+      "D10",
+      "D11",
+      "D15",
+      "D16",
+      "D17",
+      "D21"
+    ],
+    "model": "人類規模の破局がいつ、何を徴として訪れるのかという不確かさ（D07）が、五島の引く年・月と二人の王の詩句から立ち上がる（D08）。日本形は来訪を期限付きの滅亡予告へ読み替え、その一部が来訪する王を滅亡の原因に置く（D09）。その王がどのような存在かは共有内容から決まらない（D10）。著作形の複数候補と人為的破局の予防は帰属を保つ。暦月による発動条件は詩句を手掛かりにするという操作と別に働く。人類滅亡が予告上の主帰結で、期限後の現実との照合では成立しなかった。",
+    "notes": "凍結Scopeでは、予兆・予測を主要操作とし、直接原因化を一部の受容の追加構造とする判定を支持する。王の存在種別を保留する判断とも両立する。",
+    "status": "PASS"
+  },
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_20_analysis.json",
+    "blob_sha": "7819b610e9af025c9d8a9fecac138d94e30e9643",
+    "commit_sha": "937bed0639ddc8d7e900de45daad338d6dd0ed3b",
+    "reviewed_at": "2026-12-14T12:33:51Z"
+  },
+  "verdict": "Moderate"
+}
