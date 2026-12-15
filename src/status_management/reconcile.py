@@ -107,6 +107,7 @@ def _validate_review_start(
     *,
     cp_relation: str,
     review_relation: str,
+    corrected_cycle: bool = False,
 ) -> str | None:
     """Return an issue code when a review-start event is not applicable."""
     if cp.status not in {"レビュー待", "再レビュー待", "完了", "レビュー中", "要修正"}:
@@ -119,7 +120,7 @@ def _validate_review_start(
         return f"review_start_requires_exact_controlplane:{artifact}:{cp_relation}"
 
     if cp.status == "要修正":
-        if (review is not None and review_needs_reassessment(review)
+        if (review is not None and (review_needs_reassessment(review) or corrected_cycle)
                 and cp.latest_review_seq == review.review_seq
                 and review_relation == "exact" and review.target_blob_sha == git.blob_sha):
             return None
@@ -226,6 +227,9 @@ def reconcile(
             "review snapshot contains malformed or duplicate facts",
         )
 
+    corrected_cycle = (review_started == frozenset(ARTIFACTS) and any(
+        relations.get(("review_target", a)) == "left_ancestor" for a in ARTIFACTS
+    ))
     for artifact in ARTIFACTS:
         cp = controlplane_snapshot.artifacts.get(artifact)
         git = git_snapshot.artifacts.get(artifact)
@@ -266,6 +270,7 @@ def reconcile(
                 review,
                 cp_relation=cp_relation,
                 review_relation=review_relation,
+                corrected_cycle=corrected_cycle,
             )
             if event_issue:
                 issues.append(event_issue)

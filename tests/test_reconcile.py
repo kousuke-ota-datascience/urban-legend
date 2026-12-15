@@ -409,3 +409,36 @@ def test_reconcile_payload_is_json_friendly():
         "issues": [],
         "mutations": [{"artifact": "00", "changes": {"Status": "調査中"}}],
     }
+
+
+@pytest.mark.parametrize(("version", "quality_gate_pass", "expected"), [
+    ("1.1", True, "要修正"),
+    ("1.2", True, "完了"),
+    ("1.2", False, "要修正"),
+])
+def test_minor_acceptance_generation(version, quality_gate_pass, expected):
+    fact = _review("Minor")
+    fact.schema_version = version
+    fact.quality_gate_pass = quality_gate_pass
+    cp, git, reviews = _snapshots(
+        _cp("レビュー中", latest=None, post="g" * 40), review00=fact
+    )
+    result = reconcile(
+        cp, git, reviews, {("cp_post", "00"): "exact", ("review_target", "00"): "exact"}
+    )
+    assert result.outcome == "UPDATE"
+    assert _changes(result)["Status"] == expected
+
+
+def test_legacy_minor_can_start_reassessment_without_correction():
+    fact = _review("Minor")
+    fact.schema_version = "1.1"
+    cp, git, reviews = _snapshots(
+        _cp("要修正", latest=1, post="g" * 40), review00=fact
+    )
+    result = reconcile(
+        cp, git, reviews, {("cp_post", "00"): "exact", ("review_target", "00"): "exact"},
+        review_started={"00"}
+    )
+    assert result.outcome == "UPDATE"
+    assert _changes(result)["Status"] == "レビュー中"

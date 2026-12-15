@@ -54,10 +54,10 @@ Codex CLI runtimeの通常運用設定はGit管理下の [conf/orchestration/cod
 
 1. current `00_sources.json / 10_contents.json / 20_analysis.json` が存在する。
 2. current 3 artifactがdeterministic validationをPASSしている。
-3. 最新Review cycleの00 / 10 / 20がすべて `Pass`。
+3. 最新Review cycleの00 / 10 / 20がすべて新基準で受入可能（1.2のPass/Minor、必須gate成立）。旧基準の既存Passは従来の適用契約で維持する。
 4. 最新Review targetのcommit SHA / blob SHAがcurrent canonical artifactと一致する。
 5. Workflow 90実行後、control planeがcurrent Git / Review事実と整合している。
-6. 未処理Finding、stale Review、divergence、未Review current artifactが残っていない。
+6. 未解消のblocking Finding、旧Minorの未再評価、stale Review、divergence、未Review current artifactが残っていない。
 
 # 2. 責務
 
@@ -258,19 +258,19 @@ Workflow 00がWorkflow 20 re-reviewを実行
 
 ## 6.5. STALE_CURRENT
 
-- latest ReviewはPassだが、そのReview targetよりcurrent artifactが新しい。
+- latest Reviewは受入可能だが、そのReview targetよりcurrent artifactが新しい。
 
 処理:
 
 - current artifactを未Reviewとして扱う。
 - validation後、Workflow 00がWorkflow 20を別Workflowとして実行する。
-- 古いPassをcurrent版へ流用しない。
+- 古い受入判定をcurrent版へ流用しない。
 
 ## 6.6. COMPLETE
 
 - current 3 artifactがvalidation PASS。
 - latest Review targetがcurrent 3 artifactとexact一致。
-- 00 / 10 / 20のlatest verdictがすべてPass。
+- 00 / 10 / 20のlatest Reviewがすべて受入可能。
 - Workflow 90が `PASS / UPDATED` で収束。
 
 処理:
@@ -387,17 +387,17 @@ Seq N
 
 の完全な3点セットとする。一部artifactだけを新しいReview Seqとして保存しない。
 
-re-reviewで一部artifactが変更されず直前Passのままでも、3点セットの新Review cycleへ入る場合、Workflow 20の `review_started` によりそのartifactも `完了 -> レビュー中` へ遷移してよい。
+re-reviewで一部artifactが変更されず直前Reviewで受入済みのままでも、3点セットの新Review cycleへ入る場合、Workflow 20の `review_started` によりそのartifactも `完了 -> レビュー中` へ遷移してよい。
 
 ## 7.5. Phase 4: Review結果分岐
 
-### 全artifact Pass
+### 全artifact受入可能（Pass/Minor）
 
 ```text
 レビュー中
 ↓ Review write / push / Workflow 90
 00 Pass
-10 Pass
+10 Minor
 20 Pass
 ↓
 00 / 10 / 20 = 完了
@@ -405,7 +405,7 @@ re-reviewで一部artifactが変更されず直前Passのままでも、3点セ�
 Phase 6 最終収束
 ```
 
-### Findingあり
+### Moderate/Majorのblocking Findingあり
 
 ```text
 レビュー中
@@ -431,7 +431,7 @@ review_started
 
 へ反復する。各 `Workflow 10 → Workflow 20` の接続はWorkflow 00が明示的に判断・起動し、Workflow 10自身は後続Reviewを起動しない。
 
-Verdict severity自体から修正artifactを決めない。
+Verdict severity自体から修正artifactを決めない。Creatorへの強制修正入力はModerate/Major Findingだけに絞る。受入済みMinorも上流変更によるinvalidationがあれば再評価する。旧1.0/1.1 Minorは旧Verdictを保持し、必須修正のない場合はcurrent targetを新基準で直接再Reviewする。Moderate/Majorが併存すれば先に必須修正を行う。旧Passは既存の受入契約で維持し、過去Reviewを一括書き換えない。新規cycleは全3artifactを1.2で保存する。
 
 ## 7.6. Phase 5: task start events
 
@@ -443,9 +443,9 @@ Workflow 00はtask実行意思を、静的なEntry状態ではなく**実際のW
 
 - NEW / PARTIALで初回生成へ入る場合: `未 -> 調査中`
 - CORRECTION_REQUIREDで修正へ入る場合: `要修正 -> 調査中`
-- 上流変更の影響で直前Passの下流artifactを実際に再調査・変更する場合: exact Pass/current版一致を条件に `完了 -> 調査中`
+- 上流変更の影響で直前Reviewで受入済みの下流artifactを実際に再調査・変更する場合: exact accepted Review/current版一致を条件に `完了 -> 調査中`
 - Workflow 00のstate classification / next-task finalization後、対象artifactの実作業へ入る直前に発行する。
-- Review後修正ではcurrent artifact / control plane post-SHA / latest non-Pass Review targetのexact一致をWorkflow 90が検証する。
+- Review後修正ではcurrent artifact / control plane post-SHA / latest blocking Review targetのexact一致をWorkflow 90が検証する。
 - 重複eventはidempotentとする。
 
 ### review_started
@@ -455,7 +455,7 @@ Workflow 00はtask実行意思を、静的なEntry状態ではなく**実際のW
 - Workflow 20の `review_writer prepare` が成功しtargetがfreezeされた後、semantic Reviewへ入る直前に `review_started: [00, 10, 20]` を発行する。
 - 初回Review: `レビュー待 -> レビュー中`
 - re-review: `再レビュー待 -> レビュー中`
-- re-review cycleに含まれる未変更Pass artifact: 条件を満たす場合 `完了 -> レビュー中`
+- re-review cycleに含まれる未変更の受入済みartifact: 条件を満たす場合 `完了 -> レビュー中`
 - Review中にcanonical artifactが更新された場合はfail-stopする。
 - 重複eventはidempotentとする。
 
@@ -482,9 +482,7 @@ current 10
 current 20
   = latest Review 20 target
 
-latest Review 00 = Pass
-latest Review 10 = Pass
-latest Review 20 = Pass
+ACCEPTED(latest Review 00 / 10 / 20) = true
 
 validate_entry --through 20 = PASS
 
@@ -552,7 +550,7 @@ MAX_REVIEW_CYCLES_PER_RUN = 5
 ```
 
 - 通常のユーザー入力にはしない。
-- 同一Entryについて1回のpipeline実行中に新規Review cycleを5回作成してもPassへ収束しない場合、`BLOCKED` とする。
+- 同一Entryについて1回のpipeline実行中に新規Review cycleを5回作成しても受入条件へ収束しない場合、`BLOCKED` とする。
 - qualityを5回で打ち切るという意味ではない。
 - 自動オーケストレーションを停止し、人間による設計・Evidence・taxonomy・Finding反復原因の確認へ上げる安全装置である。
 
@@ -571,7 +569,7 @@ COMPLETE Entryに対して再実行した場合:
 1. Workflow 90で状態確認。
 2. current artifactsとlatest Review targetのexact一致を確認。
 3. validation PASSを確認。
-4. latest 00 / 10 / 20がPassであることを確認。
+4. latest 00 / 10 / 20が受入可能であることを確認。
 5. 新しいartifact commit / Review cycleを作らず `PASS`。
 
 「実行したから新しいReview Seqを作る」という挙動は禁止する。
@@ -732,15 +730,11 @@ VALID(current 00 / 10 / 20)
 AND
 LATEST_REVIEW_TARGET == current 00 / 10 / 20
 AND
-LATEST_REVIEW_VERDICT(00) == Pass
-AND
-LATEST_REVIEW_VERDICT(10) == Pass
-AND
-LATEST_REVIEW_VERDICT(20) == Pass
+ACCEPTED(LATEST_REVIEW(00 / 10 / 20))
 AND
 CONTROL_PLANE_SYNCHRONIZED
 AND
-NO_UNRESOLVED_FINDING
+NO_UNRESOLVED_BLOCKING_FINDING_OR_LEGACY_MINOR
 AND
 NO_STALE_OR_DIVERGED_STATE
 ```
@@ -851,7 +845,7 @@ Creator and Reviewer isolation is enforced at runtime:
   enforce freeze/current SHA consistency and append-only Review persistence.
 - `MAX_REVIEW_CYCLES_PER_RUN = 5` remains the fail-stop bound.
 - A pipeline run returns `PASS` only after deterministic validation, agreement
-  between the current canonical and latest Review targets, three Pass verdicts,
+  between the current canonical and latest Review targets, three accepted Reviews under the shared versioned policy,
   and final Workflow 90 convergence. Workflow 90 §5.3 defines the limited
   imported-artifact compatibility rule used by all Workflow 00/10/20/90
   target applicability checks. Newly frozen or written Review targets still

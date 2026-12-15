@@ -27,13 +27,13 @@ def _relations(cp, git, reviews) -> dict[tuple[str, str], str]:
             facts[("cp_post", artifact)] = relation
         r = reviews.latest.get(artifact)
         if r:
-            if r.schema_version == CURRENT_REVIEW_SCHEMA:
+            if getattr(r, "schema_version", None) == CURRENT_REVIEW_SCHEMA:
                 path = g.path.resolve().relative_to(git.repository_root.resolve()).as_posix()
                 if r.target_artifact_path != path:
                     facts[("review_target", artifact)] = "target_path_mismatch"
                     continue
             relation = compare_commits(r.target_commit_sha, g.commit_sha, repo=git.repository_root)
-            if relation == "missing" and r.schema_version != CURRENT_REVIEW_SCHEMA:
+            if relation == "missing" and getattr(r, "schema_version", None) != CURRENT_REVIEW_SCHEMA:
                 relation = imported_artifact_relation(
                     r.target_commit_sha,
                     g,

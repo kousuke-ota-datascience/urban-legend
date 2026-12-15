@@ -92,8 +92,7 @@ def validate_quality_contract(artifact: str, body: Mapping) -> bool:
                 require_gate(key, "FINDING", reconstruction_categories)
     elif artifact == "20":
         for key in ("content_layer_bypass", "version_scope", "analysis_invariance",
-                    "dimension_semantics", "causality", "semantic_traceability",
-                    "status_reasoning", "entry_classification"):
+                    "entry_classification"):
             require_gate(key, _status(checks, key), {key})
         for key in ("d12_d13_d15_causal_chain", "d18_scope_independent_x_evidence",
                     "d19_publicability_vs_national_distribution",
@@ -108,6 +107,14 @@ def validate_quality_contract(artifact: str, body: Mapping) -> bool:
                       "analysis_invariance", "content_layer_bypass", "version_scope"})
     else:
         raise ValueError(f"unknown Review artifact {artifact}")
+
+    gate_category = {"00": "salient_evidence_completeness",
+                     "10": "salient_content_completeness",
+                     "20": "content_layer_bypass"}[artifact]
+    if _status(checks, gate_category) == "PASS" and any(
+        f["category"] == gate_category for f in findings
+    ):
+        raise ValueError(f"PASS {gate_category} conflicts with Finding")
 
     for f in findings:
         if f["severity"] == "Minor":

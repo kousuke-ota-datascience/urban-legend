@@ -99,6 +99,8 @@ def load_entry_review_state(entry_id: str) -> ReviewSnapshot:
         }
         if len(generations) > 1:
             issues.append(f"mixed_review_policy_generation:{seq}")
+        if True in generations and {f.artifact for f in facts if f.review_seq == seq} != set(SCHEMAS):
+            issues.append(f"incomplete_current_review_cycle:{seq}")
 
     latest: dict[str, ReviewFact] = {}
     for fact in sorted(facts, key=lambda x: (x.artifact, x.review_seq)):

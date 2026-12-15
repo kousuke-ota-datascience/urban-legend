@@ -206,7 +206,7 @@ Workflow 00経由の場合、Workflow 00のstate classification / finalization�
 - 本Stepは、既存Review Findingに対するcorrectionとしてWorkflow 10が明示的に実行された場合に適用する。
 - Review返却後、最初に通常のWorkflow 90同期を実行する。この同期では `research_started` を渡さない。
 - stale Review、control plane更新漏れ、Review対象より新しいCoder成果物、divergenceが検出された場合は修正を開始しない。
-- current artifact / control plane post-SHA / latest non-Pass Review targetがexact一致し、適用可能なFindingを持つ修正対象artifactを確定する。
+- current artifact / control plane post-SHA / latest blocking Review targetがexact一致し、Moderate/Major Findingを持つ修正対象artifactを確定する。Minorは強制修正から除外し、旧Minorは新基準で再Reviewする。上流変更の影響を受けるartifactの再評価・必要な修正は維持する。
 - 独立移行前の checkpoint / Review target を照合するときは [Workflow 90 §5.3](0000_workflow_90_sync_controlplane.md#53-step-2-sha-relation取得) の対象版判定を使う。対象版一致が確認できた Finding は現行リポジトリ上の同じ canonical 成果物へ適用する。
 - **対象artifactを実際に調査・編集し始める直前**に、Workflow 90へ `research_started: [Artifact...]` を明示して再同期する。
   - optional external adapterを使用する場合は、対象artifactごとに `--research-started <Artifact>` を付けて `python -m src.status_management.sync_controlplane <Entry_ID>` を実行する。
@@ -214,7 +214,7 @@ Workflow 00経由の場合、Workflow 00のstate classification / finalization�
 - research-start同期が `PASS / UPDATED` の場合だけ修正へ進む。対象artifactのStatusはこの時点で `調査中` でなければならない。
 - research-start同期が `BLOCKED / ERROR` の場合はartifactを編集せず停止する。
 - §3.4・§3.6に従い、適用可能なFindingと固定Scope・影響範囲を先に照合する。同一根本欠陥はlayer別のFindingを保持したまま、一つの最小修正と必要な下流検証で処置する。既に確認済みの根拠・規則・成果物を再利用し、具体的な欠落・反証・根拠不足の検証に必要な場合だけ再探索する。根拠不足時は支持範囲への限定も検討する。
-- `00_sources.json` を修正した場合、`10_contents.json` と `20_analysis.json` への影響を再評価する。下流を実際に変更・再調査する場合、その下流artifactについても作業開始直前に `research_started` を発行する。直前ReviewがPassでStatusが `完了` のartifactでも、current artifact / control plane post-SHA / Pass Review targetがexact一致する場合は `完了 -> 調査中` として再オープンできる。
+- `00_sources.json` を修正した場合、`10_contents.json` と `20_analysis.json` への影響を再評価する。下流を実際に変更・再調査する場合、その下流artifactについても作業開始直前に `research_started` を発行する。直前Reviewで受入済みでStatusが `完了` のartifactでも、current artifact / control plane post-SHA / accepted Review targetがexact一致する場合は `完了 -> 調査中` として再オープンできる。
 - `10_contents.json` を修正した場合、Version Scopeと `20_analysis.json` への影響を再評価する。20を実際に変更・再調査する場合は同じ条件で `research_started: [20]` を発行する。
 - `20_analysis.json` のみの修正で上流へ影響がない場合、上流artifactを不要に更新しない。
 - 修正したcanonical artifactごとにvalidation、単独commit / push、通常のWorkflow 90同期を実行する。修正commit後は既存契約どおり `再レビュー待` へ収束する。

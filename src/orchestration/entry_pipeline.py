@@ -132,7 +132,7 @@ def _target_relations(git: Any, facts: Mapping[str, ReviewFact]) -> dict[str, st
             )
             if imported_relation == "exact":
                 relations[artifact] = (
-                    "stale" if getattr(fact, "schema_version", None) == CURRENT_REVIEW_SCHEMA
+                    "missing" if getattr(fact, "schema_version", None) == CURRENT_REVIEW_SCHEMA
                     else "imported_current"
                 )
                 continue
@@ -313,7 +313,7 @@ def _read_latest_nonpass_reviews(entry_id: str) -> dict[str, Any]:
         ]
         result[artifact] = body
     if not result:
-        raise RuntimeError("CORRECTION_REQUIRED without a non-Pass Review")
+        raise RuntimeError("CORRECTION_REQUIRED without a blocking Review")
     return result
 
 

@@ -200,17 +200,24 @@ CNT-009に兄の終端がなければFAIL
 
 - 同じ凍結00 / 10 / 20（commit / blob SHAを記録）を用い、旧・新Workflowの独立Reviewを隔離環境で実施する。実効モデル・reasoning設定・実行方式・資料アクセス条件を揃え、差異や取得不能資料があれば記録する。Reviewの独立性とBlind Decodeの固定を維持する。
 - 各結果の確定後にFindingを対応付け、必要な意味の欠落、根拠・確度、比較異伝の識別、任意の詳細化、判定逆転を評価する。Source→Evidenceの欠落については、当時のtarget blob・Sourceの該当箇所・既存Evidence全体・適用する保存目的・未修正で成立しない必要な意味・最小修正を個別に照合する。既存の必要な欠落・反証・誤帰属・確度の誤りが新規則でも検出できるかを回帰評価し、歴史的Findingを一律に正解または誤りとしない。原資料取得制約や独立Review未実施は区別して記録する。単なる件数減少や文字数減少をPASS基準にしない。
-- 対象Entryで現行Workflow 00のE2E再Reviewを実施し、cycleごとの3 Verdict、Findingの妥当性、Source / Evidence / Content Unit / Variant数、3 artifact JSON文字数、summary.narrative / structure本文文字数と伝承本体・メタ情報の内訳（混合・判別不能を区別）、差分理由を記録する。実質的欠陥の解消と全3artifact同時Passを確認する。既に収束した対照Entryでも必要な意味・比較可能性が保持されるか検証する。
+- 対象Entryで現行Workflow 00のE2E再Reviewを実施し、cycleごとの3 Verdict、Findingの妥当性、Source / Evidence / Content Unit / Variant数、3 artifact JSON文字数、summary.narrative / structure本文文字数と伝承本体・メタ情報の内訳（混合・判別不能を区別）、差分理由を記録する。実質的欠陥の解消と全3artifact同時受入を確認する。既に収束した対照Entryでも必要な意味・比較可能性が保持されるか検証する。
 - summary責務・Dimension優先度の変更では、同一凍結版の比較に加えて、対象伝承本体の必要な具体的意味の欠落、必要なScope境界・留保の欠落、任意のメタ情報のsummary未再掲、合理的探索後の補助DimensionのU・未確認Secondary除外、根拠不足の断定・真正な反証を対照として検証する。前二者と誤った主張・真正な反証は引き続きFinding、任意の未再掲・妥当な保留だけでは非blockingとなることを確認する。優先度による探索停止が既知の適格証拠を無視する根拠になっていないかも確認する。
-- 0349・0169は今回の改善の回帰参照ケースとする（個別の期待コードや文字数を固定しない）。新規Entryのzero-base E2Eでも、通常の実行で5 Review cycle以内に全3artifactがPassとなることを品質目標として評価する。上限到達時のBLOCKED・既存合格条件は維持し、未達の原因を記録する。
-- 既存pytest suiteとSchema / writer / validation / Workflow 90、fresh Reviewer、freeze、append-only、cycle上限時の非Pass契約を確認する。試験用の分岐やproduction状態の更新を独立比較へ混入させない。未実施・比較条件不一致・非収束は明記し、全受入条件達成としない。
+- 0349・0169は今回の改善の回帰参照ケースとする（個別の期待コードや文字数を固定しない）。新規Entryのzero-base E2Eでも、通常の実行で5 Review cycle以内に全3artifactが新基準で受入可能となることを品質目標として評価する。上限到達時のBLOCKED・既存合格条件は維持し、未達の原因を記録する。
+- 既存pytest suiteとSchema / writer / validation / Workflow 90、fresh Reviewer、freeze、append-only、cycle上限時の未受入契約を確認する。試験用の分岐やproduction状態の更新を独立比較へ混入させない。未実施・比較条件不一致・非収束は明記し、全受入条件達成としない。
+
+## 第7次改善の検証
+
+- Amendment 1固定SHA 53b723001041daac98bc6fd3736af483b14d6a2b を改修本体の基点とする。Amendment 2 (2ed6354) は7 commit / 5 fileの追加差分。追加調停の費用対効果は未実証、固定005回帰が3回の独立監査＋調停後の保存契約違反でERRORになったため自動調停は採用しない。D11/D16一般規則は引き継ぐ。履歴照合は手動監査とし、必要なら正規の独立再Review。独立監査とwriter fail-stopを維持する。
+- 固定005からの回帰E2Eと、改修後0169のゼロベースE2Eを別々の検証ブランチで実施する。既存canonical・Review履歴を固定SHAへ保存してから検証用Git/Notion初期状態を一致させる。別の通常EntryでもゼロベースE2Eを実施する。固定005回帰のみでは合格にしない。
+- 5 cycle以内の受入、全3 Verdictと受入判定、Scope、Evidence、D07–D10を含む全21 Dimension、reconstruction/invariance、受入Minorの実質影響を手動評価。旧Severityとの差を記録する。
+- Creator/Reviewer別、cycle/retry別にCLI turn.completedのinput/cached/uncached/output/reasoning tokens、elapsed、実行回数、利用枠を区別して集計する。イベント単位・実効モデル/effort・初期状態・欠測を記録し、cache率のみで合格としない。未実施の検証は未達として扱う。
 
 # 9. Promotion
 
 candidateをmainへpromotionする条件:
 
 1. 00 / 10 / 20 validation PASS。
-2. candidate Review 00 / 10 / 20が全てPass。
+2. candidate Review 00 / 10 / 20が同一cycle・現行target・schema 1.2・Pass/Minor・必須gate成立。Minor Findingを手動監査し、実質的欠陥の格下げがないことを確認する。
 3. freeze後差分監査が完了。
 4. `INVESTIGATE` の未解消差分がproduction correctnessに影響しない、または解消済み。
 5. promotion対象が明示されている。
@@ -227,7 +234,7 @@ BLIND_GENERATION_COMPLETED
 AND
 VALID(candidate 00 / 10 / 20)
 AND
-BLIND_REVIEW(00 / 10 / 20) == Pass
+ACCEPTED(BLIND_REVIEW(00 / 10 / 20), policy=1.2)
 AND
 CANDIDATE_FROZEN_BEFORE_DIFF
 AND
