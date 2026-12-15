@@ -204,6 +204,8 @@ class _FakeRuntime:
 
 
 def test_each_review_cycle_gets_a_fresh_reviewer_session(monkeypatch):
+    # Synthetic cycles isolate the existing fresh-session contract.
+    monkeypatch.setattr(pipeline, "_load_review_reconciliation_history", lambda *_: [])
     counter = iter((1, 2))
 
     def prepare(_entry):
@@ -272,6 +274,7 @@ class _RetryRuntime(_FakeRuntime):
 
 
 def _stub_review_cycle_dependencies(monkeypatch, *, write_review_cycle):
+    monkeypatch.setattr(pipeline, "_load_review_reconciliation_history", lambda *_: [])
     monkeypatch.setattr(
         pipeline,
         "prepare_review_cycle",
@@ -377,6 +380,86 @@ def test_saved_review_is_not_retried_after_commit_failure(monkeypatch):
     with pytest.raises(ValueError, match="commit failed after saving"):
         pipeline._run_review_cycle("0001", runtime)
     assert len(runtime.reviewer_threads) == 1
+
+
+
+def _candidate_bodies(*, reconciled=False, blind="independent narrative"):
+    bodies = {
+        a: {"findings": [], **({"review_notes": "History reconciliation: no conflict"}
+                              if reconciled else {})}
+        for a in pipeline.ARTIFACTS
+    }
+    bodies["10"]["reconstruction"] = {"blind_decode": blind}
+    return bodies
+
+
+def test_reconciliation_only_after_independent_review_and_before_save(monkeypatch):
+    events = []
+    initial = _candidate_bodies()
+    initial["00"]["findings"] = [{"finding_id": "F001", "severity": "Minor"}]
+    final = _candidate_bodies(reconciled=True)
+    final["00"]["review_notes"] = "History reconciliation: optional comparison, no material loss"
+    history = [{"review_seq": 6, "artifact": "00", "verdict": "Pass",
+                "review_notes": "Research suggestion: comparison"}]
+
+    def write(entry, cycle, reviews):
+        events.append("write")
+        assert reviews == final
+        return _successful_write(entry, cycle, reviews)
+
+    _stub_review_cycle_dependencies(monkeypatch, write_review_cycle=write)
+
+    def load_history(entry, seq):
+        assert events == ["independent"]
+        assert (entry, seq) == ("0001", 7)
+        events.append("history")
+        return history
+
+    monkeypatch.setattr(pipeline, "_load_review_reconciliation_history", load_history)
+
+    class Runtime(_FakeRuntime):
+        def run_reviewer(self, session, context, prompt):
+            assert session.thread_id is None
+            if "reconciliation" not in context:
+                assert events == []
+                events.append("independent")
+                return RuntimeResult(json.dumps({"reviews": initial}))
+            assert events == ["independent", "history"]
+            assert context["reconciliation"]["independent_reviews"] == initial
+            assert context["reconciliation"]["prior_review_facts"] == history
+            events.append("reconcile")
+            return RuntimeResult(json.dumps({"reviews": final}))
+
+    runtime = Runtime()
+    pipeline._run_review_cycle("0001", runtime)
+    assert events == ["independent", "history", "reconcile", "write"]
+    assert len(set(runtime.reviewer_ids)) == 2
+
+
+@pytest.mark.parametrize("invalid", ["blind", "notes"])
+def test_reconciliation_cannot_change_blind_decode_or_omit_audit_reason(monkeypatch, invalid):
+    monkeypatch.setattr(pipeline, "_load_review_reconciliation_history", lambda *_: [{"review_seq": 6}])
+    initial = _candidate_bodies()
+    final = _candidate_bodies(reconciled=True)
+    if invalid == "blind":
+        final["10"]["reconstruction"]["blind_decode"] = "changed"
+        message = "changed the independent Blind Decode"
+    else:
+        final["00"].pop("review_notes")
+        message = "missing audit reason"
+    runtime = _RetryRuntime([json.dumps({"reviews": final})])
+    with pytest.raises(ValueError, match=message):
+        pipeline._reconcile_review_candidates("0001", 7, runtime, {}, initial)
+
+
+def test_first_review_does_not_read_history_or_create_reconciliation_session(monkeypatch):
+    def forbidden(*_args):
+        raise AssertionError("first cycle must not read Review history")
+    monkeypatch.setattr(pipeline, "load_entry_review_state", forbidden)
+    runtime = _FakeRuntime()
+    initial = _candidate_bodies()
+    assert pipeline._reconcile_review_candidates("0001", 1, runtime, {}, initial) is initial
+    assert runtime.reviewer_ids == []
 
 
 def test_review_cycle_limit_blocks_after_five(monkeypatch):
