@@ -1,0 +1,67 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "原詩の現存最古層は1568年表示のリゴー版系統。1957年の黒沼形は来訪とフランスの荒廃を結ぶ。1968年の映画宣材とされる転載は1999年・天からの来訪・地球滅亡を結ぶ先行候補だが、7の月までを示す箇所は確認できない。指定月を含む対象命題の1973年の確認点は維持でき、実際の成立時期には留保が残る。[リゴー版研究](https://www.jstage.jst.go.jp/article/ellf/126/0/126_27/_pdf/-char/ja) [黒沼本の書評](https://greenswan.blog.fc2.com/blog-entry-167.html) [1968年映画の作品情報](https://www.shochiku.co.jp/cinema/database/03786/) [宣材文言の二次転載](https://kawada0zo.hatenablog.com/entry/20130801/p1)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "EVD-002の四行目は鈴木が校合に用いた別伝本で語句を照合した。指定複製における句読点の逐字一致は未検証。五島訳の第四行は新聞記事と初期刊本の書評で照合し、同一の使用刷までは確定できない。[鈴木の異本校合](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/ja) [日刊スポーツの五島訳再掲](https://www.nikkansports.com/premium/entertainment/news/202209060000485.html)",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "書誌は刊行・副題を、学術資料は引用部分を、書評は評者が用いた刊本の内容を支持する。著者インタビューは回顧発言の一次資料であり、初巻本文については番組経由の引用や研究者による頁指定付き引用と確認経路が区別されている。[文春の同一インタビュー掲載](https://bunshun.jp/articles/-/5624?page=3) [末章を紹介した番組の報道](https://www.daily.co.jp/gossip/2019/04/07/0012221922.shtml) [クラウタウによる付章引用](https://chuokoron.jp/culture/120017_4.html)",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜022を対象に、原詩と先行比較形、初巻の予告・徴候・帰結と救済、版本差、再提示、社会的反応をEVD-001〜044全体と照合した。初巻の本文で、異様な一例の的中から予言全体の的中へ推し進める論証と、その論証を象徴的な解釈へ差し替えた初期改訂が未抽出。これは対象形内の確実性の根拠がどう変わったかを判定するために必要である。追加の放送回や後続の正体説は、既存の媒体判断と比較境界を動かす根拠が確認できた範囲で評価した。[版本比較の「74年2月ごろの加筆」](https://w.atwiki.jp/nostradamus/pages/2526.html)",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "22件を監査した。古版本の複製、書誌、研究中の引用、本人回顧、同時代の報道・展示、後年の書評・版本比較・放送一覧を、それぞれが直接確認できる範囲で評価した。SRC-001の指定転載PDFは再取得できず、所蔵本の同定と詩句の主要部分を別経路で照合した。[IRHT所蔵本書誌](https://bibale.irht.cnrs.fr/97277) [鈴木の異本校合](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/ja)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "1973年刊の副題、研究が引く冒頭三行、12月刊を用いた書評の因果解釈、同時代ウェブの滅亡命題を照合した。退職の報道は他誌経由で、調査値は設問に対する参加学生の回答として支持される。売上は報道元ごとの数値と適用範囲が保たれている。[国立国会図書館書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000001314234) [徐翌の研究](https://da.lib.kobe-u.ac.jp/da/kernel/81010089/81010089.pdf#page=14) [1999年の取材記事](https://www.theguardian.com/world/1999/jul/01/jonathanwatts) [学生調査 Table 9b1](https://www.kokugakuin.ac.jp/assets/uploads/2019/04/CSATRS-GA1.pdf#page=92)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "原詩の初出・真筆性・語義、初巻本文の使用刷、各救済解釈の帰属、退職後の移動、到達と信奉の規模に関する留保は、既存Evidenceの主張に対応する。巻末加筆の文面も未確定として扱われている。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-030",
+        "EVD-034",
+        "EVD-035",
+        "EVD-038",
+        "EVD-039"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "比較報告が引く旧文と差し替え後の文の論理上の差を、使用版と間接確認の留保を付けてEvidenceに追加する。改訂の動機は資料が支持する範囲に限る。Contentに反映した後、D08・D09の根拠とD04における改訂の扱いを再評価する。",
+      "impact": "同じ初巻の早期の確認形について、異様な例の的中を全予言の証明へ一般化する提示と、詩を象徴として説明する提示を比較できない。D08・D09で著作形の確実性や前兆解釈を支える根拠を、刷をまたいで同じものとして扱う余地が残る。",
+      "rationale": "SRC-020は初版p.138から、荒唐無稽に見える人魚の予言も当たったという例を根拠に全予言の的中を推す一節を引く。第200版の同頁では、その一節が人魚を誘惑や破滅の象徴とする別読に差し替えられたと報告する。EVD-030・038・039からは的中例の蓄積、現在の災厄による前兆化、付章での確実性の訴えを復元できる。EVD-034・035が記録する初期改訂は前書きの呼びかけと巻末加筆の有無で、本文中で確実性を支える論証の変更は復元できない。[版本比較の初版・第200版引用](https://w.atwiki.jp/nostradamus/pages/2526.html)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-020",
+        "SRC-015",
+        "SRC-021"
+      ],
+      "summary": "初巻で予言の確実性を支える本文の論証が変わったことをEvidenceに記録していない。"
+    }
+  ],
+  "review_notes": "五島本の第一刷・初巻全文と放送映像は未照合。Research suggestion — 1968年の映画宣材の現物を確認できれば、年だけを指定する先行形と7の月を指定する対象形の境界をより直接に検証できる。現時点の確認資料では最古確認点を変更する根拠に達していない。",
+  "review_seq": 9,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+    "blob_sha": "4929e9f6b94f5456f9ec2f4c196012717edc9581",
+    "commit_sha": "8352fd46c2b5ea785b90954a544a66e9cfb2ce68",
+    "reviewed_at": "2026-12-15T15:35:59Z"
+  },
+  "verdict": "Moderate"
+}
