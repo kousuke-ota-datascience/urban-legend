@@ -1,0 +1,66 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "第10巻72番の現存最古層は1568年リゴー版系統。日本の月指定付き人類滅亡命題は1973年刊本で確認できる。1968年の宣材に帰される比較形の引用には1999年の地球滅亡と空からの王があるが、7の月は確認できない。 [鈴木の刊本研究](https://www.jstage.jst.go.jp/article/ellf/126/0/126_27/_article/-char/ja/) [1973年刊本の書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000001314234)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "EVD-002の第四行は指定複製で確認できる。EVD-019の数値は調査表と一致する。前書き、結語の加筆、人魚をめぐる本文の差し替えは、版本比較報告が確認した単位と確度で抽出されている。 [学生調査表9b1](https://www.kokugakuin.ac.jp/assets/uploads/2019/04/CSATRS-GA1.pdf#page=92) [版本比較](https://w.atwiki.jp/nostradamus/pages/2526.html)",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "複製が示す古版本の本文、書誌が示す副題、著者が後年に語った執筆意図を区別している。SRC-006の主要発言は同じインタビューの2018年掲載版で、SRC-016とSRC-022の該当記述は検索収録で照合した。 [文春オンラインの2018年掲載版](https://bunshun.jp/articles/-/5624?page=3) [クラウタウの付章引用](https://chuokoron.jp/culture/120017_4.html) [黒沼本の書評](https://greenswan.blog.fc2.com/blog-entry-167.html)",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜022とEVD-001〜045を、原詩と先行邦訳、五島本の予告・論証・破局経路・救済・版本差、後続解釈、媒体・受容・不成就について照合した。既存Evidenceでは、全国規模の普及と、五島以前にすでに世界規模の帰結を結び付けた日本語提示があった可能性を比較できない。1968年の宣材に帰される具体的な文面を、出典と確度を付けて保持する必要がある。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "登録22資料の用途を照合した。古版本の複製、刊本の書誌、本文の引用・書評、著者回顧、同時代の再提示・報道、学生調査は、それぞれ異なる範囲を支持する。初巻第一刷の本文、放送映像、雑誌現物には取得制約がある。 [リゴー版複製](https://www.astrologie-mondiale.com/wp-content/uploads/2021/01/Les-propheties-de-Nostradamus-edition-Rigaud.pdf#page=200) [国立国会図書館書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000001314234)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "1973年刊の副題と冒頭三行相当の引用、12月刊の書評による破局経路、付章の別読と介入、1999年の再提示・受容例を照合した。退職は他誌経由の事例で、避難の実行は留保される。 [徐翌論文 p.56](https://da.lib.kobe-u.ac.jp/da/kernel/81010089/81010089.pdf#page=14) [初期刊本の書評](https://kawaraniotiteitanikki.hatenablog.com/entry/2020/08/02/170437) [同時代の受容報道](https://www.theguardian.com/world/1999/jul/01/jonathanwatts)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "1558年版の実在、古版本の真筆性、初巻の刷への遡及、訳語・作用の別読、売上値の差、受容の一般化に関する留保がある。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-003",
+        "EVD-004",
+        "EVD-044"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "宣材とされる文面と松竹の作品情報を用途別に登録し、前者を現物未照合の間接的な比較Evidenceとして抽出する。先行形との比較をContentへ反映したうえで、現行の月指定付きScopeとD01・D02への影響を再評価する。",
+      "impact": "現行Evidenceだけでは、五島本以前の日本で帰結が地域破局にとどまったかを評価する際、世界規模の別候補を検討できない。1973年に確認できる月指定付き定型の普及と、年単位の世界滅亡解釈の先行可能性を区別するために必要な比較が欠ける。",
+      "notes": "既存IDは比較対象を指す。今回確認した外部資料はrationaleのリンクに示した。",
+      "rationale": "EVD-004とEVD-044が保持する先行日本形は、紹介・訳語とフランス全土の荒廃までである。1968年公開の『吸血鬼ゴケミドロ』について松竹はノストラダムスの終末思想の導入を記す。公開時の監督による宣材として後年に転載された文面は、空からの王と1999年の地球滅亡を結び付ける。映画の公開年と予言の利用は照合できるが、宣材現物、7の月の明示、五島形への継承は未確認である。 [松竹の作品資料](https://www.shochiku.co.jp/cinema/database/03786/) [宣材とされる文面の転載](https://kawada0zo.hatenablog.com/entry/20130801/p1)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-002",
+        "SRC-003",
+        "SRC-022"
+      ],
+      "summary": "五島以前の世界規模の滅亡解釈を示す比較資料がEvidenceにない。"
+    }
+  ],
+  "review_notes": "第一刷と比較対象の宣材現物は未照合。確認できた1968年候補からは、月指定付きの最古確認点の変更までは導けない。",
+  "review_seq": 10,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+    "blob_sha": "50c1d6f10ed545752d5d7ad16a79e1377c4fbce4",
+    "commit_sha": "4418123970f75711228ec6516b5f84f5f0c65981",
+    "reviewed_at": "2026-12-15T15:47:03Z"
+  },
+  "verdict": "Moderate"
+}
