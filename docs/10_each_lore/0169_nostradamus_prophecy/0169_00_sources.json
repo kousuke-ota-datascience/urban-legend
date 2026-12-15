@@ -337,6 +337,46 @@
       ],
       "url": "https://iapsop.com/archive/materials/aberree/aberree_v10_1963-64.pdf#page=5",
       "notes": "スターン英語原著の同時代書評のデジタル複製。評者による予言の要約を用いる。"
+    },
+    {
+      "source_id": "SRC-026",
+      "source_type": "later_summary_or_commentary",
+      "title": "ノストラダムスの大事典『詩百篇第10巻98番』",
+      "locator": "「訳について」「信奉者側の見解」、注1・2・7（五島初巻pp.199–201）",
+      "accessed_at": "2026-12-15",
+      "relation_to_primary": "direct_derivative",
+      "evidence_role": [
+        "C"
+      ],
+      "url": "https://w.atwiki.jp/nostradamus/pages/1821.html",
+      "notes": "公開Wikiの解説。参照頁を明示して五島訳を引き、五島の読解を紹介する。解説者自身の訳・評価は五島の描写とは区別する。使用刷と原刊本文は未照合。"
+    },
+    {
+      "source_id": "SRC-027",
+      "source_type": "later_summary_or_commentary",
+      "title": "kawada0zoのブログ『／五島勉以前のノストラダムス#5』",
+      "locator": "2013年8月1日、『吸血鬼ゴケミドロ』の公開時宣材「演出の言葉」の再録箇所",
+      "accessed_at": "2026-12-15",
+      "relation_to_primary": "indirect_derivative",
+      "evidence_role": [
+        "C",
+        "H"
+      ],
+      "url": "https://kawada0zo.hatenablog.com/entry/20130801/p1",
+      "notes": "ブログが当時のWikipediaの記述を引用する孫引き。公開時宣材とされる佐藤肇の言葉の帰属・文面はこの確認経路に限る。宣材原物は未照合。"
+    },
+    {
+      "source_id": "SRC-028",
+      "source_type": "reliable_secondary_or_research",
+      "title": "松竹 映画作品データベース『吸血鬼ゴケミドロ』",
+      "locator": "公開日・作品情報・スタッフ",
+      "accessed_at": "2026-12-15",
+      "relation_to_primary": "direct_derivative",
+      "evidence_role": [
+        "H"
+      ],
+      "url": "https://www.shochiku.co.jp/cinema/database/03786/",
+      "notes": "製作・配給会社の作品解説。公開日、監督、作品とノストラダムスの予言の関係を確認する。宣材原物や宣材の文面はこのページで確認できない。"
     }
   ],
   "evidence": [
@@ -722,6 +762,38 @@
       "content": "1963年4月の同時代書評は、スターンの英語原著を紹介する中で、ノストラダムスの予告とされる宇宙戦争の時期そのものを1999年7月と記す。",
       "representation": "paraphrase",
       "uncertainty": "評者の要約。英語原著と1965年の宇土訳本文は未照合。この書評からは戦争と大王の来訪との因果、被害の範囲、人類滅亡の明示は確認できない。"
+    },
+    {
+      "evidence_id": "EVD-049",
+      "source_id": "SRC-026",
+      "locator": "「訳について」、第4行の五島訳と注1、初巻pp.199–200",
+      "content": "解説が引く五島の第10巻98番第4行の訳には、人々の毛が抜け皮がむけるという身体の変化が置かれる。",
+      "representation": "paraphrase",
+      "uncertainty": "五島訳として解説が掲げる像。使用刷と原刊の措辞は未照合。解説側は該当する原語を混乱の表現と読み、毛や皮の読みは五島の訳に帰属させる。"
+    },
+    {
+      "evidence_id": "EVD-050",
+      "source_id": "SRC-026",
+      "locator": "「信奉者側の見解」、五島の解釈と注7、初巻pp.200–201",
+      "content": "解説によると、五島は第10巻98番を1999年の破局後に当て、生き残った少数の人々も深刻な汚染か放射能で皮がむけて姿が損なわれ、塩にも事欠く環境で暮らすと描く。",
+      "representation": "paraphrase",
+      "uncertainty": "頁を示す解説を介した初巻の読解。使用刷・本文、生存者それぞれの変化やその時間は未照合。"
+    },
+    {
+      "evidence_id": "EVD-051",
+      "source_id": "SRC-027",
+      "locator": "『吸血鬼ゴケミドロ』の公開時宣材とされる佐藤肇「演出の言葉」",
+      "content": "1968年公開の映画の宣材として再録された佐藤肇の言葉は、ノストラダムスの四行詩を1999年の地球滅亡予告と読み、その年に恐るべき王が空から来るという句を引く。",
+      "representation": "paraphrase",
+      "uncertainty": "宣材原物は未照合で、文面はブログが転載したWikipediaの記述を介する。再録箇所には月の明示がなく、王が滅亡を起こす具体的経路や五島本との直接の関係は未確認。"
+    },
+    {
+      "evidence_id": "EVD-052",
+      "source_id": "SRC-028",
+      "locator": "公開日・作品情報・スタッフ",
+      "content": "松竹は佐藤肇監督の『吸血鬼ゴケミドロ』を1968年8月14日公開とし、ノストラダムスの予言に由来する世紀末思想を取り入れた人類破滅の主題を持つ映画と説明する。",
+      "representation": "paraphrase",
+      "uncertainty": "作品情報の照合。公開時宣材における1999年、来訪、滅亡の文面や月の有無を独立に確認する資料ではない。"
     }
   ],
   "notes": "対象は日本で流通した1999年7の月の人類滅亡説。現存古版本、1973年刊の書誌と研究中の引用、同年12月刊を用いた書評、受容記録を照合した。原刊第一刷および初巻全文は未照合。初巻の破局解釈、付章の確実性の主張と運命の変更、番組経由で伝わる人為的破滅の予防、著者回顧による被害軽減を出典別に記録した。原詩の推定成立年・真筆性、先行邦訳の全数、派生や媒体の網羅はこの範囲では確定しない。"
