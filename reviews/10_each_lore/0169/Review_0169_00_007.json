@@ -1,0 +1,97 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "原詩は1568年表示の現存層、日本の人類滅亡説は1973年刊で確認できる。1957年刊のフランス荒廃説と1965年邦訳に伝わる宇宙戦争説を調べた範囲では、同じ人類滅亡命題の先行例は確定しない。各確認点から実際の起源を断定していない。",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "EVD-002の第4行は頁指定の複製と一致する。初巻の本文紹介、著者回顧、番組経由の引用、学生調査はそれぞれの確認経路に見合う表現になっている。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "古版本のデジタル複製、五島の発言の直接記録、著作本文の間接確認、1999年の再提示を区別できる。APの同日別掲は独立証拠として数えない扱いが妥当。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "古版本と異読、初巻の因果・確実性・救済・終景、先行する比較形、再提示と外部作用を既存Evidence全体で照合した。採用する著作形の破局後の射程と、終景で前兆が反復される意味に欠落がある。先行比較には、スターン原著の同時代書評で確認できる月の一致を反映する必要がある。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "SRC-001〜024を監査した。リゴー版は頁指定の複製、五島本は国立国会図書館書誌と研究中の本文引用、初期増刷は書評・現物比較報告で照合した。第一刷本文、雑誌現物、番組映像、先行邦訳本文は未照合。SRC-016とSRC-023の該当箇所は検索収録文で確認した。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "EVD-016はWeb記事が明示する指定月・大王の来訪・人類滅亡を保存している。EVD-017は退職報道と避難の未確認を分け、EVD-019の四つの割合は原表に一致する。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "原詩の真筆性、語義、初巻第一刷への遡及、前書き差し替えの正確な刷、売上集計、社会効果の規模は留保されている。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-025",
+        "EVD-026",
+        "EVD-039",
+        "EVD-040"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "第5章の長期的帰結を、使用刷と本文が未確認の章別紹介に基づく記述として短く抽出する。後続巻の救済条件と区別し、初巻の終端・D15・D16に必要な範囲を再評価する。",
+      "impact": "現生人類への破局、破局直後の生存者の運命、それより後の生物の帰結を比較できず、著作形の終末が1999年の人類被害で尽きるように読める。",
+      "rationale": "SRC-021の第5章紹介は、現生人類に続く生物が地上を占め、はるか後に太陽系の消滅とともに滅びると報告する。EVD-025は1999年の破局を生き残った人間の衰弱を、EVD-026とEVD-039〜040は付章の確実性、別読、結末を保存している。採用した著作形の帰結と時間的射程を再構成するには、第5章が扱う人類以後の未来をこれらと区別する必要がある。 [初巻の章別紹介](https://w.atwiki.jp/nostradamus/pages/86.html#id_5acb2704)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-021",
+        "SRC-015"
+      ],
+      "summary": "初巻第5章に報告される、現生人類の後にも続く未来像がEvidenceにない。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-026",
+        "EVD-038"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "EVD-026に自然災害の続発を伝える放送も含める。第41版を用いたという書評への帰属を維持し、Contentと要約で第3章との対応を再評価する。",
+      "impact": "第3章で示す複数の前兆を終景でも響かせる構造が失われ、東京の場面が人為的脅威だけへの回帰に見える。",
+      "rationale": "SRC-015が引用する終景では、公害・軍備増強とともに、海底火山や地震の続発をラジオが伝える。EVD-038は第3章で地震などを前兆として扱うことを保存し、EVD-026は公害・軍備増強を伝える終景を保存する。両unitを合わせても、自然災害の徴候が終景の現在にも再び現れることは復元できない。 [第41版を用いた書評の終景引用](https://kawaraniotiteitanikki.hatenablog.com/entry/2020/08/02/170437)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-015"
+      ],
+      "summary": "東京の終景で自然災害の前兆が反復されることがEvidenceに残っていない。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-045",
+        "EVD-046"
+      ],
+      "finding_id": "F003",
+      "fix_direction": "英語原著の同時代書評が報告する月を補足し、1965年邦訳本文の措辞、具体的被害、来訪との因果の未確認を維持する。",
+      "impact": "先行比較で、指定月まで共有する戦争予告と人類全体の滅亡予告との境界を検証できない。現時点の資料は日本形の最古確認点を更新する根拠には至らない。",
+      "rationale": "EVD-045は邦訳詩句の第七月を、EVD-046は朝倉の報告による宇宙戦争解釈を保存する。1963年4月のスターン原著の同時代書評は、予告された宇宙戦争の時期自体を1999年7月と要約している。詩句に同じ月が出ることと、解釈された破局にも同じ月が割り当てられることは、先行形の同定上異なる。 [The Aberreeの同時代書評](https://iapsop.com/archive/materials/aberree/aberree_v10_1963-64.pdf#page=5)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-024"
+      ],
+      "summary": "スターン原著の先行解釈に、五島形と同じ1999年7月が報告されている。"
+    }
+  ],
+  "review_notes": "Research suggestion — 初巻の現物を参照できるときは、第5章と付章の帰属を刷ごとに照合できる。比較報告が挙げる人魚の予言の改稿も、的中例から象徴的な徴候への読み替えを検討する資料になる。 [版本比較報告](https://w.atwiki.jp/nostradamus/pages/2526.html)",
+  "review_seq": 7,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+    "blob_sha": "35793a2dd98bb70d26d52c9fcb89a9e66cd531f0",
+    "commit_sha": "ddc296f5becb9ade5a3d39618dddc31fbe81d218",
+    "reviewed_at": "2026-12-15T00:52:15Z"
+  },
+  "verdict": "Moderate"
+}
