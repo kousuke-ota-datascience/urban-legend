@@ -1,0 +1,62 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "第10巻72番の現存最古層は1568年リゴー版系統。今回の日本形は、1999年の7の月・空からの来訪・人類滅亡を併せて確認できる1973年刊の副題と本文引用が最古の確認点として支持される。1957年形はフランス荒廃、1968年の映画宣材とされる間接引用は来訪と地球滅亡を結ぶものの月を確認できず、1971年の刊本紹介は指定月と来訪を示すが人類滅亡を確認できない。成立日と直接の系譜は未確定。[古版本の研究](https://www.jstage.jst.go.jp/article/ellf/126/0/126_27/_pdf/-char/ja) [五島本の引用を含む研究](https://da.lib.kobe-u.ac.jp/da/kernel/81010089/81010089.pdf#page=14) [1968年作品の所蔵記録](https://nfad.nfaj.go.jp/det.php?data_id=57744) [宣材とされる文の間接引用](https://kawada0zo.hatenablog.com/entry/20130801/p1) [1971年刊本の閲覧報告](https://asakura.asablo.jp/blog/?offset=40)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "EVD-034は、現行の版本比較表と報告本文が第20版の前書きで食い違うと記録している。現行公開ページでは両箇所が一致する。",
+      "status": "FINDING"
+    },
+    "primary_source_relation": {
+      "notes": "初巻の副題は書誌で確認できる。本文は引用・書評などを介し、第一刷との同一性は保留される。著者インタビューは回顧の直接資料である。展覧会と同時代記事の伝承再提示、そこで紹介された他資料、他誌を介した退職報告も区別されている。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "古版本と研究のSRC-001〜005、回顧・報道・展示・調査のSRC-006〜014、書評・版本比較・番組記録・先行形のSRC-015〜022を監査した。指定月の来訪と滅亡、二人の王とMars、先行形との帰結差、著作形の信用付け・前兆・破局経路・生存者の帰結・東京の終景、帰結の別読と介入、独立の受容行動、期日の不成就を既存Evidenceからそれぞれ帰属付きで復元できる。転載PDFと第一刷の取得制約を残す。EVD-034の問題は、追加抽出を要する欠落ではなく既存の出典記述の訂正で解消できる。",
+      "status": "PASS"
+    },
+    "source_assessment": {
+      "notes": "古版本の複製、書誌、本文引用、研究上の解釈、著者回顧、同時代報道、後年の見出し・放送回記録を証拠距離に応じて評価した。転載PDFそのものはライブ取得できず、リヨン所蔵本の同定と四行詩の伝本比較を別経路で照合した。[IRHT所蔵記録](https://bibale.irht.cnrs.fr/numelyo.php/97277) [鈴木の校合・解釈論文](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/ja)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "EVD-034の表に関する主張は現行のSRC-020に支持されない。指定月の滅亡命題、初巻の解釈と救済の区別、退職報道、売上報道の相違は、各資料の証拠距離を含めて支持される。[国立国会図書館書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000001314234) [1973年12月刊を用いた書評](https://kawaraniotiteitanikki.hatenablog.com/entry/2020/08/02/170437) [同時代の退職報道](https://www.theguardian.com/world/1999/jul/01/jonathanwatts) [AP報道](https://www.deseret.com/1999/5/11/19444930/nostradamus-doomsday-prophecies-are-popular-but-strike-fear-in-japanese/)",
+      "status": "FINDING"
+    },
+    "uncertainty_preservation": {
+      "notes": "真筆性、王やMarsの異読、第一刷、原刊全文、介入の効力、反応の規模は適切に留保される。EVD-034では現物未照合という留保に加え、現行資料からは確認できない表と本文の競合を記録している。",
+      "status": "FINDING"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "source_evidence_support",
+      "evidence_refs": [
+        "EVD-034"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "現行報告に基づき、第14版には旧前書き、第20版には重版用が確認されるという間接確認を記録する。第15〜19版と現物の未照合、巻末との改訂関係の不明は維持し、CNT-020と関連する分析の注記を再評価する。",
+      "impact": "報告内に競合があるように見え、早期増刷で警告が確認できる範囲が必要以上に広く保留される。前書きの警告をどの刊本層に帰属させられるかの再検証に影響する。",
+      "notes": "公開ページの現行表示を確認した。凍結版の参照時点に対応する保存コピーは確認できなかった。",
+      "rationale": "初期刊本の警告の提示がどの段階で確認できるかを判断するため、EVD-034をSRC-020の分類表と本文に照合した。EVD-034は第20版の表記を旧前書きとするが、現行の表の項目4は第20版を重版用とし、本文も旧前書きの第14版と重版用の第20版を報告する。[版本比較報告](https://w.atwiki.jp/nostradamus/pages/2526.html)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-020"
+      ],
+      "summary": "初期増刷の前書きについて、現行の版本比較表にない資料内競合を記録している。"
+    }
+  ],
+  "review_notes": "Research suggestion — 1968年の『吸血鬼ゴケミドロ』公開時の宣材原本で、監督の文言と月の指定の有無を確認できれば、先行比較の確度が上がる。現時点では対象形の1973年確認点を変更する根拠は得られていない。",
+  "review_seq": 8,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+    "blob_sha": "47b96d8af45b2192aeed4e5a86a2934f647e182f",
+    "commit_sha": "f1bf29853a0abfe8a10adaee969e1914e7bb3273",
+    "reviewed_at": "2026-12-15T15:23:39Z"
+  },
+  "verdict": "Minor"
+}
