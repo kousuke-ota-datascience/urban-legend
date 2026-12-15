@@ -538,16 +538,37 @@ Current Workflow 00 task:
         if session.thread_id is not None:
             raise ValueError("Reviewer sessions must never be resumed")
 
-        reviewer_prompt = f"""You are an independent Workflow 20 semantic Reviewer.
+        # Reconciliation is a separate one-shot session, never a resumed
+        # independent Reviewer. Only this phase may see prior Review facts.
+        reconciling = "reconciliation" in context
+        role_instruction = (
+            "a Workflow 20 post-independent reconciliation Reviewer"
+            if reconciling else "an independent Workflow 20 semantic Reviewer"
+        )
+        audit_instruction = (
+            "Reconcile the supplied fixed independent audit with prior Review facts "
+            "under section 9.1. The reconciliation payload is authorized only now. "
+            "The independent context contract applies to the completed first phase; "
+            "do not redo or alter Blind Decode, inherit verdicts, or repeat a broad audit."
+            if reconciling else "Reconstruct the Review independently from the frozen target."
+        )
+        scope_instruction = (
+            "Adjudicate material conflicts for all three frozen artifacts; preserve "
+            "unaffected checks and the same quality criteria."
+            if reconciling else
+            "Review all three frozen artifacts independently under the same scope and criteria. "
+            "Do not expand research simply because this is a re-review; verify material omissions and counterevidence."
+        )
+        reviewer_prompt = f"""You are {role_instruction}.
 
 Isolation contract:
 - You have no access to the Creator conversation and must not infer or request it.
 - Use only the whitelist context embedded below plus live web search.
 - Do not execute local shell commands or inspect paths outside the supplied context.
 - Do not read the repository working tree and do not modify canonical artifacts.
-- Reconstruct the Review independently from the frozen target.
+- {audit_instruction}
 - Apply Workflow 20 §8.0 materiality and layer-responsibility rules before creating any Finding, including Minor. Name the required judgment, evidence, and concrete impact if left unfixed. Do not require redundant bibliographic locators or immaterial detail in summary; preserve all required narrative meanings and uncertainties.
-- Review all three frozen artifacts independently under the same scope and criteria. Do not expand research simply because this is a re-review; verify material omissions and counterevidence.
+- {scope_instruction}
 - Record nonblocking improvements or additional research in review_notes as `Research suggestion` only when useful. They do not change checks or Verdict. Keep audit evidence concise without omitting mandatory checks.
 - Apply the supplied theoretical design, parent/child code system and coding rules as normative references in their respective roles; use the sense-making supplement only as a theoretical lens.
 
