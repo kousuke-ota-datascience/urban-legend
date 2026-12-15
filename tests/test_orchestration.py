@@ -866,3 +866,52 @@ def test_codex_missing_configuration_fails(monkeypatch, tmp_path):
     monkeypatch.setattr(codex_cli.shutil, "which", lambda _binary: "/usr/bin/codex")
     with pytest.raises(codex_cli.CodexCLIExecutionError, match="Cannot load Codex config"):
         codex_cli.CodexCLIRuntime(config_path=tmp_path / "missing.toml")
+
+
+@pytest.mark.parametrize(
+    ("verdicts", "target_commit", "target_blob", "gate", "validation", "expected"),
+    [
+        (("Minor", "Pass", "Minor"), "c1", "b1", True, "PASS", pipeline.COMPLETE),
+        (("Minor", "Moderate", "Pass"), "c1", "b1", True, "PASS", pipeline.CORRECTION_REQUIRED),
+        (("Pass", "Pass", "Major"), "c1", "b1", True, "PASS", pipeline.CORRECTION_REQUIRED),
+        (("Minor", "Pass", "Pass"), "c1", "b1", False, "PASS", pipeline.BLOCKED_STATE),
+        (("Minor", "Pass", "Pass"), "old", "b1", True, "PASS", pipeline.STALE_CURRENT),
+        (("Minor", "Pass", "Pass"), "c1", "b1", True, "FAIL", pipeline.PARTIAL),
+    ],
+)
+def test_current_review_acceptance_classification(
+    monkeypatch, verdicts, target_commit, target_blob, gate, validation, expected,
+):
+    git = _git_snapshot()
+    reviews = _reviews(
+        dict(zip(pipeline.ARTIFACTS, verdicts)),
+        target_commit=target_commit, target_blob=target_blob,
+    )
+    for artifact in pipeline.ARTIFACTS:
+        git.artifacts[artifact].path = Path(f"canonical/{artifact}.json")
+        fact = reviews.latest[artifact]
+        fact.schema_version = "1.2"
+        fact.quality_gate_pass = gate
+        fact.target_artifact_path = f"canonical/{artifact}.json"
+    monkeypatch.setattr(pipeline, "load_entry_git_state", lambda _: git)
+    monkeypatch.setattr(pipeline, "load_entry_review_state", lambda _: reviews)
+    monkeypatch.setattr(pipeline, "validate_entry", lambda *_a, **_kw: {"result": validation})
+    monkeypatch.setattr(
+        pipeline, "compare_commits",
+        lambda left, right, **_kw: "exact" if left == right else "left_ancestor",
+    )
+    assert pipeline.classify_entry_state("0001").state == expected
+
+
+def test_creator_receives_only_blocking_findings(monkeypatch, tmp_path):
+    reviews = _reviews({"00": "Minor", "10": "Moderate", "20": "Pass"})
+    for artifact, fact in reviews.latest.items():
+        fact.review_path = tmp_path / f"{artifact}.json"
+        fact.review_path.write_text(json.dumps({"findings": [
+            {"severity": "Minor"},
+            *([{"severity": "Moderate"}] if artifact == "10" else []),
+        ]}), encoding="utf-8")
+    monkeypatch.setattr(pipeline, "load_entry_review_state", lambda _: reviews)
+    result = pipeline._read_latest_nonpass_reviews("0001")
+    assert set(result) == {"10"}
+    assert result["10"]["findings"] == [{"severity": "Moderate"}]
