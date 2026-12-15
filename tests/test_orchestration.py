@@ -451,6 +451,23 @@ def test_complete_entry_is_idempotent_and_does_not_create_sessions(monkeypatch):
 
 
 
+def test_correction_prompt_preserves_scope_and_limits_research(monkeypatch):
+    bundle = {"10": {"findings": [{"finding_id": "F-001"}]}}
+    monkeypatch.setattr(pipeline, "_read_latest_nonpass_reviews", lambda _entry: bundle)
+    classification = SimpleNamespace(state=pipeline.CORRECTION_REQUIRED)
+
+    prompt = pipeline._creator_prompt("0001", classification)
+
+    assert json.dumps(bundle, ensure_ascii=False, sort_keys=True) in prompt
+    assert "frozen Review target" in prompt
+    assert "not just variant IDs" in prompt
+    assert "evidence-backed" in prompt
+    assert "Group Findings by root defect" in prompt
+    assert "Reuse verified evidence and rules" in prompt
+    assert "downstream checks" in prompt
+    assert "Do not run Workflow 20 and do not write Review JSON." in prompt
+
+
 def test_reviewer_prompt_context_keeps_static_prefix_and_all_fields():
     static = {
         key: {"z": "原文", "a": key}
