@@ -1,0 +1,45 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "1568年表示の現存古版本と、日本で1999年の7の月を人類滅亡に結び付ける1973年刊の確認点は区別されている。黒沼の先行紹介はフランスの荒廃、宇土訳の確認点は訳語であり、いずれも同じ指定月の人類滅亡説を確定しない。Guardianの1960年代のベストセラーへの言及には書名や対象命題の特定がない。1968年映画宣材の間接引用には空から来る王と1999年の地球滅亡があるが、指定月は確認できない。[鈴木論文 p.51–52・注29](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/ja)・[黒沼本の書評](https://greenswan.blog.fc2.com/blog-entry-167.html)・[1968年宣材の間接引用](https://kawada0zo.hatenablog.com/entry/20130801/p1)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "EVD-002の逐語引用はリヨン本の複製に一致する。五島訳、章本文、版の変更、著者回顧は確認経路に沿って要約されている。前書きの切替について版本比較報告の本文と表の不一致も保持されている。[古版本の複製](https://www.astrologie-mondiale.com/wp-content/uploads/2021/01/Les-propheties-de-Nostradamus-edition-Rigaud.pdf#page=6)・[版本比較報告](https://w.atwiki.jp/nostradamus/pages/2526.html)",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "SRC-006は著者回顧の直接資料、SRC-007は1999年の展示による再提示の直接資料として扱える。初巻本文や過去の受容を述べる箇所には別の証拠距離がある。SRC-009の本人談と他誌経由の退職例、SRC-018の録画保有者による記録と放送映像の区別も維持されている。[五島へのインタビュー](https://bunshun.jp/articles/-/39135?page=3)・[国会図書館展示](https://dl.ndl.go.jp/view/download/digidepo_998374_po_101.pdf?contentNo=1)・[放送記録](https://www.ne.jp/asahi/mm/asakura/nostra/biblio/TV_list.htm)",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜022とEVD-001〜044を対象に、指定月の来訪・滅亡、著作形の予兆と信用付け、破局経路と生存者の帰結、詩の別読と行動による介入、東京の終景、先行比較形との差、同じ命題の受容と限定的な現実作用を照合した。必要な意味・帰属・確度は関連Evidenceの組合せで復元できる。第5章の別詩篇に基づく遠未来の叙述から、指定月の破局列を変更する具体的な接続は確認できなかった。追加の雑誌見出しや放送回も、現行の媒体判定に必要な区別を変更しない。[章別紹介](https://w.atwiki.jp/nostradamus/pages/86.html)・[雑誌記事一覧](https://w.atwiki.jp/nostradamus/pages/2016.html)・[放送回一覧](https://www.ne.jp/asahi/mm/asakura/nostra/biblio/TV_list.htm)",
+      "status": "PASS"
+    },
+    "source_assessment": {
+      "notes": "古版本の複製、刊本書誌、本文引用を含む研究、同時代の再提示・報道、調査報告、後年の回顧・書評を、それぞれが支持できる主張に照らして確認した。国会図書館の初巻本文は館内限定で、第一刷の本文は間接資料から確定できない。[国会図書館書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000001314234)・[刊本の同定](https://bibale.irht.cnrs.fr/97278)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "初巻の副題、書評が引く大王への全滅の帰属、予兆・破局経路・終景、付章の別読、同時代の再提示、退職報告、学生集計の主要主張を照合した。学生集計は1999年に3.0％・16.0％、2000年に2.0％・9.3％で、対象は調査参加者に限られる。[初期刊本の書評](https://kawaraniotiteitanikki.hatenablog.com/entry/2020/08/02/170437)・[学生調査 Table 9b1](https://www.kokugakuin.ac.jp/assets/uploads/2019/04/CSATRS-GA1.pdf#page=92)・[同時代の退職報道](https://www.theguardian.com/world/1999/jul/01/jonathanwatts)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "原詩の異読・真筆性、第一刷との異同、確定しない王の実体・共有機序、付章の帰結の別読と介入効果の違い、売上報道の食い違い、避難の実行と到達規模の不明が保たれている。[原詩の校合と異読](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/ja)・[末章の間接引用](https://www.daily.co.jp/gossip/2019/04/07/0012221922.shtml)・[章別紹介](https://w.atwiki.jp/nostradamus/pages/86.html)",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [],
+  "review_notes": "Research suggestion — 1968年映画『吸血鬼ゴケミドロ』の公開時宣材は、空から来る王と1999年の地球滅亡を結ぶ先行比較候補。現段階では間接引用に依存し、7の月の明示や五島形との系譜は未確認。確認できた場合に限り、対象形の最古確認への影響を再評価できる。[間接引用](https://kawada0zo.hatenablog.com/entry/20130801/p1)・[松竹作品記録](https://www.shochiku.co.jp/cinema/database/03786/)",
+  "review_seq": 6,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+    "blob_sha": "47b96d8af45b2192aeed4e5a86a2934f647e182f",
+    "commit_sha": "f1bf29853a0abfe8a10adaee969e1914e7bb3273",
+    "reviewed_at": "2026-12-15T15:07:05Z"
+  },
+  "verdict": "Pass"
+}
