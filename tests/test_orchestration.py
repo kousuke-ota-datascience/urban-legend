@@ -398,7 +398,7 @@ def test_reconciliation_only_after_independent_review_and_before_save(monkeypatc
     initial = _candidate_bodies()
     initial["00"]["findings"] = [{"finding_id": "F001", "severity": "Minor"}]
     final = _candidate_bodies(reconciled=True)
-    final["00"]["review_notes"] = "History reconciliation: optional comparison, no material loss"
+    final["00"]["review_notes"] = "History reconciliation: F001 optional comparison, no material loss"
     history = [{"review_seq": 6, "artifact": "00", "verdict": "Pass",
                 "review_notes": "Research suggestion: comparison"}]
 
@@ -436,7 +436,7 @@ def test_reconciliation_only_after_independent_review_and_before_save(monkeypatc
     assert len(set(runtime.reviewer_ids)) == 2
 
 
-@pytest.mark.parametrize("invalid", ["blind", "notes"])
+@pytest.mark.parametrize("invalid", ["blind", "notes", "changed_finding"])
 def test_reconciliation_cannot_change_blind_decode_or_omit_audit_reason(monkeypatch, invalid):
     monkeypatch.setattr(pipeline, "_load_review_reconciliation_history", lambda *_: [{"review_seq": 6}])
     initial = _candidate_bodies()
@@ -444,9 +444,12 @@ def test_reconciliation_cannot_change_blind_decode_or_omit_audit_reason(monkeypa
     if invalid == "blind":
         final["10"]["reconstruction"]["blind_decode"] = "changed"
         message = "changed the independent Blind Decode"
-    else:
+    elif invalid == "notes":
         final["00"].pop("review_notes")
         message = "missing audit reason"
+    else:
+        initial["00"]["findings"] = [{"finding_id": "F001", "severity": "Minor"}]
+        message = "missing changed Finding reference"
     runtime = _RetryRuntime([json.dumps({"reviews": final})])
     with pytest.raises(ValueError, match=message):
         pipeline._reconcile_review_candidates("0001", 7, runtime, {}, initial)
