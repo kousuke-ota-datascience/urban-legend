@@ -1,0 +1,63 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "原詩の現存確認は1568年リゴー版系統、日本の指定月の人類滅亡命題の最古確認は1973年刊の五島本。先行する訳語・地域的破局・別の破局解釈を検討しても、同じ人類滅亡命題の先行確認には至らない。1558年版の実在、作詩年、真筆性、日本形の実際の起源には留保がある。 [鈴木の原文・受容史の検討](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/ja)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "EVD-002の第四行はリヨン本の複製と一致する。五島訳、評者の内容紹介、本人の後年の回顧は帰属が区別されている。 [リヨン本複製](https://www.astrologie-mondiale.com/wp-content/uploads/2021/01/Les-propheties-de-Nostradamus-edition-Rigaud.pdf#page=200)",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "1568年表示本の複製、五島本を引く書評、本人回顧、番組経由の引用を区別している。APの同日別掲は独立報道として数えず、退職記事の他誌経由も明記している。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜023について、古版本と学術上の別読、初巻の因果・手掛かり・救済・終景、先行邦訳、後続形、流通、受容、現実の作用を監査した。1973年以前の日本形との比較では、1965年邦訳がどこまで期日・来訪・破局を結び付けていたかが、現行Evidenceの訳語記録から判定できない。F001に比較に必要な範囲を示す。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "古版本の複製、刊行書誌、校合研究、初巻の間接証言、同時代の受容資料を用途別に評価した。国会図書館書誌で1973年の刊行と副題を確認した。第一刷本文は館内限定で、再照合できていない。 [国立国会図書館サーチ](https://ndlsearch.ndl.go.jp/books/R100000002-I000001314234)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "初期刊本の六候補、暴徒化から核戦争への読解、付章の確実性と救済、東京の終景は、それぞれ記載された確認経路で支持される。調査回答、退職報道、テレビ企画、部数報道も資料の支持範囲に収まる。 [初期刊本を用いた書評](https://kawaraniotiteitanikki.hatenablog.com/entry/2020/08/02/170437) [学生調査](https://www.kokugakuin.ac.jp/assets/uploads/2019/04/CSATRS-GA1.pdf) [同時代報道](https://www.theguardian.com/world/1999/jul/01/jonathanwatts)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "原詩の異読、第一刷への遡及、前書き差し替えの報告内矛盾、巻末加筆文面、販売部数の不一致、退職と実際の避難の区別を保持している。 [版本比較報告](https://w.atwiki.jp/nostradamus/pages/2526.html)",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-044"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "再掲された宇土訳と1965年刊の宇宙戦争解釈の報告を、詩句と解釈者の発言に分け、間接確認として記録する。原刊未照合と人類滅亡の明示未確認を残し、Contentの先行比較とD01・D02の最古確認の理由を再点検する。",
+      "impact": "1973年の前にどの構造が日本語で提示されていたかを復元できず、対象形を識別する差が、期日・来訪の組合せにあるのか、人類全体の滅亡という帰結にあるのかを検証できない。",
+      "notes": "新たに確認した比較記事は凍結版の登録外。1965年刊本文を直接照合した結果ではない。",
+      "rationale": "EVD-004は宇土尚男訳に「恐怖の大王」が見えることを記録する。朝倉の比較記事は、宇土訳を再掲した中岡の文面に1999年の第七月・空からの来訪・復活が揃い、1965年刊の168頁にはスターンが取材したスチュアート・ロッブによる1999年の宇宙戦争解釈があると報告する。現行Evidenceでは、先行するのが呼称だけなのか、指定月・来訪と破局解釈を伴う日本語での提示なのかを区別できない。一方、この比較記事の確認範囲では人類滅亡まで予告したとは確定できない。 [朝倉による邦訳と再掲の比較](https://asakura.asablo.jp/blog/?offset=40)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-003"
+      ],
+      "summary": "1965年邦訳の記録が訳語にとどまり、1973年形との境界を検証できない。"
+    }
+  ],
+  "review_notes": "第一刷、番組の録画、雑誌本文、黒沼1957年刊の該当頁は直接照合できていない。公開資料と検索収録から確認できた範囲を判定に用いた。Research suggestion — 初期の現物が得られた場合は、第一刷と同年12月刊で確実性と救済の文言を照合すると、著作形内部の変化を検証できる。",
+  "review_seq": 6,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+    "blob_sha": "709397703580aa43c46ae53d58ba80832fb006a4",
+    "commit_sha": "12b3ab220e408618bdf111f0af981df20c549f7b",
+    "reviewed_at": "2026-12-15T00:41:53Z"
+  },
+  "verdict": "Moderate"
+}

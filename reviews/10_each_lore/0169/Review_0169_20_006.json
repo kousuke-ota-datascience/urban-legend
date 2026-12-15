@@ -1,0 +1,159 @@
+{
+  "artifact": "20",
+  "checks": {
+    "analysis_invariance": {
+      "notes": "Scoped Contentでは過去のほぼ全件的中という訴えをD08の頻度の手掛かりとして再構成できるが、要約からは戻せない。Review 10 F001と同じ損失。",
+      "status": "FINDING"
+    },
+    "causality": {
+      "notes": "大王への原因帰属、初巻の暴徒化から世界核戦争に至る経路、共有機序の不明、主帰結と条件付き救済、現実の反応を区別できる。D16の期限と著作形の長期浸食は異なる時間構造で、来訪から滅亡までの間隔は未確定。",
+      "status": "PASS"
+    },
+    "content_layer_bypass": {
+      "notes": "根拠として使う具体情報はScoped Contentに表現されている。D04の問題は既存Contentの示す再提示範囲を広く表現した点で、D08の問題はContent上の徴候の分類にある。",
+      "status": "PASS"
+    },
+    "d12_d13_d15_causal_chain": {
+      "notes": "発端は指定月の来訪で、主帰結は人類の死滅。大王に滅亡を帰す読みだけでは、共有する直接対象と主作用は一意にならない。著作形固有の民衆への抑圧と、生存者への汚染・放射能の影響は限定して保持されている。",
+      "status": "PASS"
+    },
+    "d18_scope_independent_x_evidence": {
+      "notes": "CNT-013に、伝承本文から独立した同時代報道による退職事例と放送企画がある。EVD-017の退職は他誌経由で、移動は未確認。EVD-018は制作・放送上の反応で、視聴者の避難の証拠には使えない。これらの限定付きでL3をIとすることは許容できる。",
+      "status": "PASS"
+    },
+    "d19_publicability_vs_national_distribution": {
+      "notes": "全国的大衆への到達は、対象命題を掲げた初巻の部数報道とAPの一般読者への到達の報告を合わせたI。Webでの再提示は公開Web圏の根拠に限定される。全国の地域別到達や支持率は未確定。",
+      "status": "PASS"
+    },
+    "d20_missing_info_vs_no_one_knows": {
+      "notes": "予言者の権威と解釈者の役割は確認できる。正体や確実な回避法の独占を示す構造は不明で、D20はUを維持している。",
+      "status": "PASS"
+    },
+    "d21_reality_anchor": {
+      "notes": "A2は間接確認された著作形の東京の終景に支えられる。実際の暦月は予告の照合点。現実の特定制度・史実を破局の成立条件とする支持はなく、典拠の実在性を加点していない。",
+      "status": "PASS"
+    },
+    "dimension_semantics": {
+      "notes": "D01〜D07、D09〜D21の主要判定を確認した。D08では第3章の前兆をHISTORICAL_EVENTとする根拠が不足する。D04では媒体ごとに確認できる構造の記述に修正が必要。",
+      "status": "FINDING"
+    },
+    "entry_classification": {
+      "notes": "指定月に人類が滅亡するとする伝達可能な命題が核であり、「終末予言・オカルト」「命題型予言」と整合する。初巻には解釈・警告・具体的な展開が付随する。",
+      "status": "PASS"
+    },
+    "evidence_confidence_ceiling": {
+      "notes": "初期刊本固有の筋・救済と間接確認の媒体、L3、大衆到達、東京の終景はI。D11の月指定とD14の主帰結の負性は直接提示から支持される。D04・D08の局所的な根拠の不一致は対応するFindingに記録した。",
+      "status": "PASS"
+    },
+    "semantic_traceability": {
+      "notes": "D04のmanifestationは雑誌とテレビでも来訪を含む共有核が移行したと読める。参照Contentが確認する命題の範囲は媒体によって異なる。D08の歴史事件コードにも対応する徴候の特定が必要。",
+      "status": "FINDING"
+    },
+    "status_reasoning": {
+      "notes": "D01の成立年代とD02の最古確認には推論と留保がある。D10・D12・D13・D20のUは、単一の実体、共通の直接対象・機序、情報保持者が確定しないことに対応する。複数の仮説や救済上の留保は、同一命題の証拠競合として扱っていない。",
+      "status": "PASS"
+    },
+    "taxonomy_gap": {
+      "notes": "D06の予言者の無謬性による確実性の提示と、D17の倫理的・社会的行動や内外の変革による介入には、現行値で十分に表せない部分がある。条件付きの救済を予告全体の真実性提示に当てはめる根拠や、具体的な安全手順・儀式としての根拠はない。",
+      "status": "PASS"
+    },
+    "version_scope": {
+      "notes": "日本で流通した指定月の来訪・人類滅亡を核に、初巻の機序、前兆、救済、増刷時の提示を帰属付きで採用する範囲は妥当。古版本、学術別読、後続の正体説、映画、期限後の成就解釈の除外も整合する。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "dimension_semantics",
+      "content_refs": [
+        "CNT-019"
+      ],
+      "dimension_refs": [
+        "D08"
+      ],
+      "evidence_refs": [
+        "EVD-030",
+        "EVD-038"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "現行Contentで支持できる詩文と的中頻度のコードを維持し、第3章の前兆の具体像をmanifestationに残す。歴史事件Secondaryは、該当する実際の事件と独立した手掛かりとしての役割がScoped Contentから確認できる場合に採る。",
+      "impact": "現実の歴史事件を独立の根拠とする伝承と、当時の社会問題や災厄の記述を前兆化する伝承が、D08の比較で同じ構造として集計される。",
+      "rationale": "コーディング規則§6・§14では、独立した追加の手掛かりがChildの定義に合う必要がある。CNT-019が示すのは、大地震などの天変地異と当時の環境汚染を、五島が終末の徴候として読ませたという構造である。どの地震・災害が既に起きた歴史事件として手掛かりにされたかは記載されず、進行中の汚染問題もそれだけで歴史事件に当たらない。アンリ二世の死は、現行rationaleでは的中頻度による信用形成に使われており、第3章の徴候としては記述されていない。",
+      "severity": "Moderate",
+      "summary": "D08の歴史事件Secondaryを、第3章の前兆についての参照Contentが支えていない。"
+    },
+    {
+      "category": "semantic_traceability",
+      "content_refs": [
+        "CNT-001",
+        "CNT-010",
+        "CNT-011"
+      ],
+      "dimension_refs": [
+        "D04"
+      ],
+      "evidence_refs": [
+        "EVD-016",
+        "EVD-029",
+        "EVD-032",
+        "EVD-033"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "雑誌とテレビは期限付き滅亡命題の再提示、Webは来訪を含む再提示と記す。媒体移行の判定は、確認できる命題の範囲で維持できる。",
+      "impact": "媒体別に、期日と滅亡命題の再提示まで確認された場合と、大王の来訪を含む形まで確認された場合を区別できず、D04で確認された構造保持の範囲を過大に読むことになる。",
+      "rationale": "CNT-010は雑誌見出しに指定月の人類絶滅を確認し、大王の描写は未照合とする。CNT-011はテレビで指定月の滅亡予告を取り上げて詩を検討したことを示す。Webでは期日・来訪・滅亡の組合せを確認できる。D04のmanifestationは、Version Scopeで来訪を含むと定義した共有核が三媒体すべてへ移ったと述べている。",
+      "severity": "Minor",
+      "summary": "D04の媒体移行の記述が、雑誌とテレビで確認できる命題の範囲を越えている。"
+    },
+    {
+      "category": "analysis_invariance",
+      "content_refs": [
+        "CNT-019"
+      ],
+      "dimension_refs": [
+        "D08"
+      ],
+      "evidence_refs": [
+        "EVD-030"
+      ],
+      "finding_id": "F003",
+      "fix_direction": "Review 10 F001に従って既存Contentの頻度の主張を要約に戻し、Analysis Invarianceを再確認する。",
+      "impact": "要約だけで重点Dimensionのモデルを再構成すると、過去の実績の頻度を根拠に使う構造が失われる。",
+      "notes": "D08.PAT.FREQUENCY_PATTERNはScoped Contentから支持される。",
+      "rationale": "D08のrationaleとCNT-019は、過去の予言がほぼすべて当たったという著作上の主張を、未来予告の信用を作る独立の手掛かりとしている。要約には的中例と無謬性の主張があるが、過去の的中頻度を訴えたことは特定できない。",
+      "severity": "Moderate",
+      "summary": "D08の頻度の手掛かりが要約から再構成できない。"
+    }
+  ],
+  "review_notes": "D03のPrimaryは書籍。二つのSecondary枠でWebとテレビを選び、雑誌の確認範囲も記す判断は許容できる。前回Reviewとの履歴照合は、供給されたコンテキストに履歴がないため未実施。",
+  "review_seq": 6,
+  "schema_version": "1.1",
+  "sensemaking_reconstruction": {
+    "content_refs": [
+      "CNT-001",
+      "CNT-002",
+      "CNT-003",
+      "CNT-004",
+      "CNT-017",
+      "CNT-018",
+      "CNT-019"
+    ],
+    "dimension_refs": [
+      "D07",
+      "D08",
+      "D09",
+      "D10"
+    ],
+    "model": "何が人類を終わらせうるのか、その時期と到来のしるしは何かが問いとなる。年月と天からの来訪を記した詩文が予告を組み立てる手掛かりとなる。五島本はさらに、過去の予言がほぼすべて当たったとする実績で信用を作り、天変地異や当時の公害を終末接近の徴候として読む。指定月の来訪から滅亡を予測し、一部では大王に原因を帰す。大王には環境過程、人工物、宇宙からの衝突、行為主体など異質な候補が置かれ、共有する存在種は定まらない。著作形は復活を暴徒化に、マルスを抑圧のための軍国主義化と世界核戦争に対応させ、行動と環境を変えることで少なくとも人為的破滅は防ぎうるとする。",
+    "notes": "D07、D09、D10の中心判断とD08の詩文・頻度の手掛かりは一致する。D08で終末接近の徴候として提示される例を、具体的な歴史事件とする根拠がScoped Contentに不足する。",
+    "status": "FINDING"
+  },
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_20_analysis.json",
+    "blob_sha": "2dea3a52729616cb0586cc3d68c19451c770c497",
+    "commit_sha": "7650ede2a2b97cd22d48971094c06fcac36edc68",
+    "reviewed_at": "2026-12-15T00:41:53Z"
+  },
+  "verdict": "Moderate"
+}
