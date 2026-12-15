@@ -1,0 +1,83 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "確認範囲の最古点は、原詩を含む現存古版本では1568年リゴー版系統、日本の指定月付き人類滅亡命題では1973年の五島本。1957年のフランス荒廃、1963年書評の同月の宇宙戦争、1965年邦訳に帰属する詩句、1968年公開映画の宣材再録は、年代・月・帰結・確認経路の違いを保っている。 [黒沼本の書評](https://greenswan.blog.fc2.com/blog-entry-167.html) [1963年書評](https://iapsop.com/archive/materials/aberree/aberree_v10_1963-64.pdf#page=5) [映画宣材の再録](https://kawada0zo.hatenablog.com/entry/20130801/p1)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "逐語引用のEVD-002は鈴木の1568X転写でも行の語列を照合できる。SRC-001指定のリヨン本転載画像は取得できず、当該本の句読点は未照合。書評・章別紹介・番組経由の記述は、それぞれの確認経路に即した要約として扱われている。 [鈴木の校合研究](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/ja)",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "現存古版本の複製、初巻を引く研究・書評、著者自身の後年の発言を区別している。展示とWebは1999年の再提示を直接示し、先行期の事実や他著作の内容はそれぞれの引用・紹介の範囲で扱う。APの同日別掲を独立した二報として数えていない。 [国立国会図書館展示](https://dl.ndl.go.jp/view/download/digidepo_998374_po_101.pdf?contentNo=1) [AP掲載記事](https://www.deseret.com/1999/5/11/19444936/nostradamus-doomsday-prophecies-cast-a-spell-over-japanese-on-eve-of-2000/)",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜028を対象に、原詩と異読、先行比較、初巻の手掛かり・破局・生存者・救済・終景、後続形、媒体と受容、期限不成立を監査した。初巻第3章で用いると報告された問答の証拠上の役割と、第4章で汚染・核戦争を大多数の死へ結ぶ因果関係がEvidenceに残っていない。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "書誌、古版本の複製、校合研究、同時代報道、調査集計、後年の回顧・書評について、用途に応じた資料同定と参照位置を確認した。初巻の国会図書館デジタル本文は館内限定公開。 [国立国会図書館書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000001314234)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "既存Evidenceの主要主張は、古詩の来訪・復活と異読、初巻の副題・詩句解釈、付章の留保、期日前の再提示、限定された受容事例と対応する。Web記事の冒頭と掲示板紹介は別の記述。学生調査の設問は1999年に関する終末予言で、回答割合の転記も合う。 [INTERNET Watch](https://internet.watch.impress.co.jp/www/article/1999/0726/nos.htm) [國學院大學の調査](https://www.kokugakuin.ac.jp/assets/uploads/2019/04/CSATRS-GA1.pdf)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "原詩の真筆性と初出、第一刷への遡及、前書き差し替えの表と本文の食い違い、最終頁の加筆内容、怪物と生存者・後継生物の関係、販売部数の差、退職後の移動を留保している。 [初巻の版本比較](https://w.atwiki.jp/nostradamus/pages/2526.html) [同時代の受容報道](https://www.theguardian.com/world/1999/jul/01/jonathanwatts)",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-030",
+        "EVD-038"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "初巻に帰属する問答の役割を間接確認として最小限抽出し、史料の実在・年月の疑義と後続巻の問答との区別を添える。Content化後にD08の根拠を再点検する。",
+      "impact": "採用した著作形のD08で、現代の災厄を前兆にする際の手掛かりと、それを権威付けると称された記録を区別できない。後続巻にある別の問答が初巻の回避条件と誤って結び付く余地も残る。",
+      "rationale": "SRC-021の第3章紹介とリンク先の初巻pp.105–118の紹介では、五島はシャルル九世との対話をセザールが記録したとする『ブロワ城の問答』を使い、1999年の滅亡に関わる詩を予言者自身が解説した形で提示する。リンク先は史料の実在と対話の年代に疑義を示し、1979年の別の問答を区別する。EVD-030・038からは、過去の的中例と現代の災厄を前兆として使うことは復元できる。予言者本人の解説とされる文書に著作が依拠する構造は復元できない。 [章別紹介](https://w.atwiki.jp/nostradamus/pages/86.html) [問答の出典と異同](https://w.atwiki.jp/nostradamus/pages/408.html)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-021"
+      ],
+      "summary": "初巻が前兆の解釈に用いたとされる問答と、その帰属上の留保が抜けている。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-009",
+        "EVD-022",
+        "EVD-025",
+        "EVD-031",
+        "EVD-047",
+        "EVD-050"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "第4章の章別紹介に帰属させて、汚染・核戦争から大多数の死への関係を抽出する。使用刷、作用の詳細、各候補に共通するかは留保し、Contentと因果判定を再評価する。",
+      "impact": "採用した著作形の主帰結と、破局後の身体変容・衰弱とを分けて、D12・D13・D15の因果列を検証できない。",
+      "rationale": "SRC-021の第4章紹介は、環境汚染と核戦争によって人類のほとんどが死ぬ未来図を同章に帰属させる。EVD-009・022は例証と有力候補、EVD-025は核戦争へ至る経路および生存者の被害、EVD-031は大王への事実上の全滅の帰属を保持する。これらを合わせても、汚染と核戦争が破局時の大多数の死に作用するという著作形の記述と、破局後に生存者へ続く作用を、同じ確度で区別して復元できない。 [初巻の第4章紹介](https://w.atwiki.jp/nostradamus/pages/86.html)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-021",
+        "SRC-015"
+      ],
+      "summary": "初巻第4章の汚染・核戦争から大多数の死に至る関係が抽出されていない。"
+    }
+  ],
+  "review_notes": "Research suggestion — 第1巻48番の別解説は初巻の解釈を西暦7000年説に結び付ける。EVD-047は時期の起点を留保し、要約も遠い未来としているため、終端の理解は保たれる。初巻を直接確認できる機会に暦年と経過年を照合するとよい。 [第1巻48番の解説](https://w.atwiki.jp/nostradamus/pages/446.html)",
+  "review_seq": 10,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+    "blob_sha": "f340a777b8ab9f414afa8fac19e05b89425ca40e",
+    "commit_sha": "d5aff488e6a356007e0284b156308da5592aecaa",
+    "reviewed_at": "2026-12-15T01:27:55Z"
+  },
+  "verdict": "Moderate"
+}
