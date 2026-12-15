@@ -51,6 +51,7 @@ def render(review_path: str) -> Path:
         "",
         f"# Review {data['entry_id']} / {data['artifact']} / {data['review_seq']}", "",
         f"- Verdict: **{data['verdict']}**",
+        f"- Review schema / policy generation: {data['schema_version']}",
         f"- Target artifact: {target['artifact_path']}",
         f"- Target commit: `{target['commit_sha']}`",
         f"- Target blob: `{target['blob_sha']}`",

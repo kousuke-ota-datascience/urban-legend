@@ -19,7 +19,8 @@
     "schema_version": {
       "enum": [
         "1.0",
-        "1.1"
+        "1.1",
+      "1.2"
       ]
     },
     "entry_id": {
@@ -472,7 +473,7 @@
       "if": {
         "properties": {
           "schema_version": {
-            "const": "1.1"
+            "enum": ["1.1", "1.2"]
           }
         },
         "required": [

@@ -20,6 +20,7 @@ from typing import Any, Mapping
 
 from src.status_management.git_state import load_entry_git_state
 from src.status_management.review_state import load_entry_review_state
+from src.reviewing.acceptance_policy import CURRENT_REVIEW_SCHEMA, validate_current_review
 from src.validation.schema_validator import validate_data
 from src.validation.validate_entry import validate_entry
 
@@ -37,7 +38,7 @@ RESERVED_FIELDS = frozenset(
 )
 SEVERITY_RANK = {"Minor": 1, "Moderate": 2, "Major": 3}
 RANK_VERDICT = {0: "Pass", 1: "Minor", 2: "Moderate", 3: "Major"}
-REVIEW_SCHEMA_VERSION = "1.1"
+REVIEW_SCHEMA_VERSION = CURRENT_REVIEW_SCHEMA
 SEMANTIC_GATE_CATEGORIES = {
     "00": ("salient_evidence_completeness", "salient_evidence_completeness"),
     "10": ("salient_content_completeness", "salient_content_completeness"),
@@ -410,6 +411,7 @@ def _build_payloads(
                 + json.dumps(details, ensure_ascii=False, sort_keys=True)
             )
 
+        validate_current_review(artifact, payload)
         payloads[artifact] = payload
 
     return payloads

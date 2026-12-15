@@ -149,7 +149,7 @@ def test_write_cycle_schema_validates_and_is_append_only(
     for artifact in ("00", "10", "20"):
         path = review_root / f"0001/Review_0001_{artifact}_001.json"
         assert path.is_file()
-        assert json.loads(path.read_text(encoding="utf-8"))["schema_version"] == "1.1"
+        assert json.loads(path.read_text(encoding="utf-8"))["schema_version"] == "1.2"
 
     with pytest.raises(FileExistsError, match="overwrite is forbidden"):
         review_writer.write_review_cycle(

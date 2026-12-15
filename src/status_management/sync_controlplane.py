@@ -10,6 +10,7 @@ from .git_state import compare_commits, imported_artifact_relation, load_entry_g
 from .notion_controlplane import apply_mutations, load_entry_state
 from .reconcile import reconcile
 from .review_state import load_entry_review_state
+from src.reviewing.acceptance_policy import CURRENT_REVIEW_SCHEMA
 
 
 def _relations(cp, git, reviews) -> dict[tuple[str, str], str]:
@@ -26,8 +27,13 @@ def _relations(cp, git, reviews) -> dict[tuple[str, str], str]:
             facts[("cp_post", artifact)] = relation
         r = reviews.latest.get(artifact)
         if r:
+            if r.schema_version == CURRENT_REVIEW_SCHEMA:
+                path = g.path.resolve().relative_to(git.repository_root.resolve()).as_posix()
+                if r.target_artifact_path != path:
+                    facts[("review_target", artifact)] = "target_path_mismatch"
+                    continue
             relation = compare_commits(r.target_commit_sha, g.commit_sha, repo=git.repository_root)
-            if relation == "missing":
+            if relation == "missing" and r.schema_version != CURRENT_REVIEW_SCHEMA:
                 relation = imported_artifact_relation(
                     r.target_commit_sha,
                     g,

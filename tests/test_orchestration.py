@@ -80,7 +80,7 @@ def test_classify_complete_requires_exact_current_targets(monkeypatch):
 @pytest.mark.parametrize(
     ("target_commit", "verdicts", "expected"),
     [
-        ("c1", {"00": "Minor", "10": "Pass", "20": "Pass"}, pipeline.CORRECTION_REQUIRED),
+        ("c1", {"00": "Minor", "10": "Pass", "20": "Pass"}, pipeline.REVIEW_READY),
         ("old", {"00": "Pass", "10": "Pass", "20": "Pass"}, pipeline.STALE_CURRENT),
         ("old", {"00": "Minor", "10": "Pass", "20": "Pass"}, pipeline.REVIEW_READY),
     ],

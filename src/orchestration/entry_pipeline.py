@@ -28,12 +28,15 @@ from src.status_management.git_state import (
     load_entry_git_state,
 )
 from src.status_management.review_state import ReviewFact, load_entry_review_state
+from src.reviewing.acceptance_policy import (
+    CURRENT_REVIEW_SCHEMA, review_is_accepted, review_requires_correction,
+    review_needs_reassessment,
+)
 from src.status_management.sync_controlplane import sync_controlplane
 from src.validation.validate_entry import validate_entry
 
 ARTICLE_ROOT = Path(__file__).resolve().parents[2]
 ARTIFACTS = ("00", "10", "20")
-PASS_VERDICT = "Pass"
 
 MAX_REVIEW_CYCLES_PER_RUN = 5
 MAX_PIPELINE_STEPS_PER_RUN = 24
@@ -110,6 +113,11 @@ def _target_relations(git: Any, facts: Mapping[str, ReviewFact]) -> dict[str, st
         if not current.commit_sha or not current.blob_sha:
             relations[artifact] = "missing"
             continue
+        if getattr(fact, "schema_version", None) == CURRENT_REVIEW_SCHEMA:
+            expected_path = current.path.resolve().relative_to(git.repository_root.resolve()).as_posix()
+            if fact.target_artifact_path != expected_path:
+                relations[artifact] = "target_path_mismatch"
+                continue
         commit_relation = compare_commits(
             fact.target_commit_sha,
             current.commit_sha,
@@ -123,7 +131,10 @@ def _target_relations(git: Any, facts: Mapping[str, ReviewFact]) -> dict[str, st
                 target_blob_sha=fact.target_blob_sha,
             )
             if imported_relation == "exact":
-                relations[artifact] = "imported_current"
+                relations[artifact] = (
+                    "stale" if getattr(fact, "schema_version", None) == CURRENT_REVIEW_SCHEMA
+                    else "imported_current"
+                )
                 continue
             if imported_relation == "left_ancestor":
                 relations[artifact] = "stale"
@@ -230,10 +241,10 @@ def classify_entry_state(entry_id: str) -> EntryClassification:
             review_target_relation=relations,
         )
 
-    all_pass = all(verdicts[a] == PASS_VERDICT for a in ARTIFACTS)
+    all_accepted = all(review_is_accepted(facts[a]) for a in ARTIFACTS)
     all_applicable = all(relations[a] in {"exact", "imported_current"} for a in ARTIFACTS)
 
-    if all_applicable and all_pass:
+    if all_applicable and all_accepted:
         return EntryClassification(
             entry_id,
             COMPLETE,
@@ -241,6 +252,18 @@ def classify_entry_state(entry_id: str) -> EntryClassification:
             validation_result=validation_result,
             review_verdicts=verdicts,
             review_target_relation=relations,
+        )
+    if all_applicable and not any(review_requires_correction(f) for f in facts.values()):
+        if not any(review_needs_reassessment(f) for f in facts.values()):
+            return EntryClassification(
+                entry_id, BLOCKED_STATE, "REVIEW_ACCEPTANCE_CONTRACT_INVALID",
+                latest_review_seq=seq, validation_result=validation_result,
+                review_verdicts=verdicts, review_target_relation=relations,
+            )
+        return EntryClassification(
+            entry_id, REVIEW_READY, "LEGACY_MINOR_REQUIRES_FRESH_REVIEW",
+            latest_review_seq=seq, validation_result=validation_result,
+            review_verdicts=verdicts, review_target_relation=relations,
         )
     if all_applicable:
         return EntryClassification(
@@ -251,7 +274,7 @@ def classify_entry_state(entry_id: str) -> EntryClassification:
             review_verdicts=verdicts,
             review_target_relation=relations,
         )
-    if all_pass:
+    if all_accepted:
         return EntryClassification(
             entry_id,
             STALE_CURRENT,
@@ -281,9 +304,14 @@ def _read_latest_nonpass_reviews(entry_id: str) -> dict[str, Any]:
         raise RuntimeError(issue or "no applicable Review cycle")
     result: dict[str, Any] = {}
     for artifact, fact in facts.items():
-        if fact.verdict == PASS_VERDICT:
+        if not review_requires_correction(fact):
             continue
-        result[artifact] = json.loads(fact.review_path.read_text(encoding="utf-8"))
+        body = json.loads(fact.review_path.read_text(encoding="utf-8"))
+        body["findings"] = [
+            finding for finding in body["findings"]
+            if finding["severity"] in {"Moderate", "Major"}
+        ]
+        result[artifact] = body
     if not result:
         raise RuntimeError("CORRECTION_REQUIRED without a non-Pass Review")
     return result
@@ -297,7 +325,7 @@ def _creator_prompt(entry_id: str, classification: EntryClassification) -> str:
 Applicable current Review Finding bundle:
 {json.dumps(findings, ensure_ascii=False, sort_keys=True)}
 
-Address the Findings under Workflow 10 sections 3.4 and 3.6. Use the
+Address the supplied Moderate/Major Findings under Workflow 10 sections 3.4 and 3.6. Do not treat Minor Findings or nonblocking check observations as mandatory correction. Use the
 frozen Review target as the correction scope baseline; compare semantic
 boundaries, not just variant IDs. Change scope only for evidence-backed
 boundary corrections, document the reason and affected layers, and preserve
