@@ -51,9 +51,7 @@
       "locator": "フランス語フランス文学 126、pp.27–41",
       "accessed_at": "2026-12-14",
       "relation_to_primary": "direct_derivative",
-      "evidence_role": [
-        "H"
-      ],
+      "evidence_role": ["H"],
       "url": "https://www.jstage.jst.go.jp/article/ellf/126/0/126_27/_article/-char/ja/",
       "notes": "刊行史と異本研究。現存最古、刷り順の推定、真筆性を区別して用いる。"
     },
@@ -159,7 +157,7 @@
       "source_id": "SRC-012",
       "source_type": "reliable_secondary_or_research",
       "title": "日刊スポーツ『【新聞とノストラダムス】人類が滅亡しなかった1999年７月に弊紙は何を報じたか』",
-      "locator": "2022年7月1日、見出し、五島訳の四行詩および初巻の六説を述べる段落",
+      "locator": "2022年7月1日、見出し、五島訳の四行詩および初巻の六説を述べる段落（初巻の販売部数を含む）",
       "accessed_at": "2026-12-14",
       "relation_to_primary": "direct_derivative",
       "evidence_role": [
@@ -188,11 +186,12 @@
       "source_id": "SRC-014",
       "source_type": "reliable_secondary_or_research",
       "title": "デイリースポーツ『「ノストラダムスの大予言」の著者・五島勉氏　「子供たちに謝りたい」』",
-      "locator": "2019年4月7日、フジテレビ系『Mr.サンデー』が紹介した末章の一節",
+      "locator": "2019年4月7日、フジテレビ系『Mr.サンデー』が紹介した末章の一節および初巻の販売部数を報じる段落",
       "accessed_at": "2026-12-14",
       "relation_to_primary": "indirect_derivative",
       "evidence_role": [
-        "C"
+        "C",
+        "H"
       ],
       "url": "https://www.daily.co.jp/gossip/2019/04/07/0012221922.shtml",
       "notes": "後年のテレビ番組による初巻末章の引用を報じた記事。番組取材での著者の発言と、番組が紹介した本の一節は区別する。"
@@ -262,6 +261,42 @@
       "evidence_role": ["C", "H"],
       "url": "https://w.atwiki.jp/nostradamus/pages/2526.html",
       "notes": "公開Wikiの編者が所蔵本などを比較し、前書きの文面と奥付上の版表示、巻末加筆の有無を報告する。比較対象の現物は未照合。"
+    },
+    {
+      "source_id": "SRC-021",
+      "source_type": "later_summary_or_commentary",
+      "title": "ノストラダムスの大事典『ノストラダムスの大予言』",
+      "locator": "「構成」、第3章および付章",
+      "accessed_at": "2026-12-15",
+      "relation_to_primary": "indirect_derivative",
+      "evidence_role": ["C"],
+      "url": "https://w.atwiki.jp/nostradamus/pages/86.html",
+      "notes": "公開Wikiの章別紹介。本文の逐語引用や該当箇所の使用刷の確定には使わない。"
+    },
+    {
+      "source_id": "SRC-022",
+      "source_type": "primary_or_contemporary",
+      "title": "Associated Press, Nostradamus’ doomsday prophecies cast a spell over Japanese on eve of 2000",
+      "locator": "Deseret News掲載、1999年5月11日、1970年代のオイルショックを扱う段落",
+      "accessed_at": "2026-12-15",
+      "relation_to_primary": "primary",
+      "evidence_role": ["H"],
+      "url": "https://www.deseret.com/1999/5/11/19444936/nostradamus-doomsday-prophecies-cast-a-spell-over-japanese-on-eve-of-2000/",
+      "notes": "期限前の同時代報道。SRC-010と同日・同通信社の別掲であり、両掲載を独立報道として数えない。"
+    },
+    {
+      "source_id": "SRC-023",
+      "source_type": "later_summary_or_commentary",
+      "title": "ＳＦ（空想科学物語）『謎と怪奇物語　（黒沼　健）』",
+      "locator": "2018年7月27日、「七十世紀の大予言」の紹介",
+      "accessed_at": "2026-12-15",
+      "relation_to_primary": "direct_derivative",
+      "evidence_role": [
+        "C",
+        "H"
+      ],
+      "url": "https://greenswan.blog.fc2.com/blog-entry-167.html",
+      "notes": "1957年新潮社刊と表示する本の個人書評を検索収録文で確認。該当箇所の現物・頁付けは未照合。"
     }
   ],
   "evidence": [
@@ -558,6 +593,62 @@
       "content": "国立国会図書館の展示は、ステファン・ポーラス著・桂ケイ訳『ノストラダムス 1999年から始まる惨劇』（ソニー・マガジンズ、1997年）が、来訪する恐怖の大王を彗星、復活するアンゴルモアの王をモンゴルの王とする説を展開したと紹介する。",
       "representation": "paraphrase",
       "uncertainty": "1999年の展示解説による邦訳書の内容の間接確認。本文の措辞や彗星と復活を結ぶ具体的作用は未照合。この後続解釈から五島の初巻や原詩の指示対象は決まらない。"
+    },
+    {
+      "evidence_id": "EVD-038",
+      "source_id": "SRC-015",
+      "locator": "「内容」、第2〜4章の紹介のうち第3章",
+      "content": "第41版を用いたという書評は、第3章が大地震などの天変地異や当時問題となっていた環境汚染を予言詩に結び付け、事例の積み重ねで終末が近づいていると印象付けると説明する。",
+      "representation": "paraphrase",
+      "uncertainty": "章内容とその役割は評者を介した確認。個々の災厄の発生や終末との因果、実際の読者効果、第一刷での同一の記述はこの紹介から確定しない。"
+    },
+    {
+      "evidence_id": "EVD-039",
+      "source_id": "SRC-015",
+      "locator": "「内容」、付章の救済を紹介する段落",
+      "content": "第41版を用いたという書評によれば、付章は破局と前兆の確実性を強調する一方、救済の可能性として予言詩を幾分楽観的に読み直す余地を扱う。書評は人間の意志による運命変更も別の可能性として紹介する。",
+      "representation": "paraphrase",
+      "uncertainty": "書評経由の確認。楽観的な別読の具体的な被害範囲や第一刷への遡及はこの書評だけでは確定しない。"
+    },
+    {
+      "evidence_id": "EVD-040",
+      "source_id": "SRC-021",
+      "locator": "「構成」、〈付章〉残された望みとは？",
+      "content": "章別紹介によれば、付章は1999年の予言詩そのものを、全滅よりも範囲の狭い部分的破局と読める可能性を検討する。",
+      "representation": "paraphrase",
+      "uncertainty": "後年の章別紹介による間接確認。使用刷、原文、部分的破局の程度は未照合。予防策の実行による被害軽減とは区別される解釈の余地。"
+    },
+    {
+      "evidence_id": "EVD-041",
+      "source_id": "SRC-022",
+      "locator": "1970年代のオイルショック期のベストセラーを述べる段落",
+      "content": "APは1970年代の日本でベストセラーとなった書籍がノストラダムスの予言を広く一般読者へ伝え、200万部を超えて売れたと報じた。",
+      "representation": "paraphrase",
+      "uncertainty": "当該段落は書名・著者名を明記しない。時期・内容・販売規模を照合すると五島の初巻に対応する。集計時点・地域別内訳・読者の信奉率は不明。"
+    },
+    {
+      "evidence_id": "EVD-042",
+      "source_id": "SRC-012",
+      "locator": "五島訳の四行詩に続くシリーズ第1作の段落",
+      "content": "日刊スポーツは、六つの大王の正体候補を展開した五島本のシリーズ第1作が250万部を売ったと報じる。",
+      "representation": "paraphrase",
+      "uncertainty": "後年報道の初巻売上。集計の時点・方法は不明で、別報道の210万部とは一致しない。シリーズ累計とは別の数字。"
+    },
+    {
+      "evidence_id": "EVD-043",
+      "source_id": "SRC-014",
+      "locator": "五島への番組取材を報じる記事中、初巻の内容と販売部数の段落",
+      "content": "デイリースポーツは1973年刊の五島本の第1巻が210万部を売ったと報じ、シリーズ累計と区別する。",
+      "representation": "paraphrase",
+      "uncertainty": "後年報道の初巻売上。集計の時点・方法は不明で、別報道の250万部とは一致しない。販売部数から読者数や信奉者数は確定しない。"
+    },
+    {
+      "evidence_id": "EVD-044",
+      "source_id": "SRC-023",
+      "locator": "「七十世紀の大予言」の紹介、1999年の段落",
+      "content": "書評が紹介する黒沼健の1957年刊本では、1999年に空から恐るべき王が来訪し、その侵入者によってフランス全土が荒廃する。",
+      "representation": "paraphrase",
+      "uncertainty": "検索収録された後年の書評による間接確認。鈴木の注29は黒沼の先行訳の所在を支えるが、荒廃の説明は原刊未照合。この確認範囲からは人類滅亡命題の先行例とは同定できない。"
     }
   ],
   "notes": "対象は日本で流通した1999年7の月の人類滅亡説。現存古版本、1973年刊の書誌と研究中の引用、同年12月刊を用いた書評、受容記録を照合した。原刊第一刷および初巻全文は未照合。初巻の破局解釈、付章の確実性の主張と運命の変更、番組経由で伝わる人為的破滅の予防、著者回顧による被害軽減を出典別に記録した。原詩の推定成立年・真筆性、先行邦訳の全数、派生や媒体の網羅はこの範囲では確定しない。"
