@@ -1,0 +1,44 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "第10巻72番を含む現存古版本の確認点と、日本の期限付き人類滅亡説を確認できる1973年刊本は別の確認点である。黒沼の1957年刊本に関する書評はフランス全土の荒廃を伝え、1965年の先行訳語も同じ人類滅亡命題の先行を裏付けない。1952年の黒沼作品の掲載候補は該当号の本文が未確認で、対象形の確認点を更新できる根拠は得られなかった。[鈴木の本文・受容研究](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/ja) [1973年刊の書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000001314234) [黒沼刊本の書評](https://greenswan.blog.fc2.com/blog-entry-167.html)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "EVD-002の第4行は別複製の該当行と一致する。五島本の措辞、著者の事後説明、書評者の要約は帰属が区別されている。初巻第一刷と全文、放送映像、雑誌現物本文の直接照合には取得制約がある。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "古版本の複製、初巻副題の書誌、本文の直接引用を含む二次資料、番組引用を伝える記事を区別できる。五島のインタビューは本人の回顧を直接示す。展示は開催時点での再提示を示し、1970年代の記事については資料案内として扱われている。[五島のインタビュー](https://bunshun.jp/articles/-/39135?page=3) [国立国会図書館の展示解説](https://dl.ndl.go.jp/view/download/digidepo_998374_po_101.pdf?contentNo=1#page=3)",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜022を、原詩と先行邦訳、初巻の本文・刊本異同・回顧、国内再提示と現実の反応、後続の解釈・翻案に分けて監査した。既存Evidenceから期限・来訪・滅亡の共有核、初巻の的中談・前兆・破局経路・東京の終景、帰結の別読と行動による介入の違い、比較形の帰属を復元できる。第5章の別詩篇に基づく遠未来、黒沼形の追加描写、個々の追加媒体も検討した。確認できた範囲では、これらを加えずに対象の1999年命題、比較境界、現行の必須判断を検証できる。",
+      "status": "PASS"
+    },
+    "source_assessment": {
+      "notes": "古版本の転載、書誌、本文引用を載せる研究、刊本の個人書評、同時代報道、後年の回顧、展示・番組記録を、それぞれが確認できる対象に即して評価した。転載元URLからはPDFを取得できなかったため、所蔵情報と別の複製で補助照合した。[IRHT所蔵情報](https://bibale.irht.cnrs.fr/97277) [リゴー版の別複製](https://www.propheties.it/biblio/0085.pdf#page=199)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "初巻の年月・帰結・来訪目的、初期刊本の破局経路と終景、付章の別読・介入、学生調査、退職報道、部数の各主張を照合した。退職は雑誌を介する報告で、山への移動は確認できない。部数の報道値にも差がある。[徐翌の研究ノート](https://da.lib.kobe-u.ac.jp/da/kernel/81010089/81010089.pdf#page=14) [第41版とされる刊本の書評](https://kawaraniotiteitanikki.hatenablog.com/entry/2020/08/02/170437) [同時代の退職報道](https://www.theguardian.com/world/1999/jul/01/jonathanwatts) [学生調査 Table 9b1](https://www.kokugakuin.ac.jp/assets/uploads/2019/04/CSATRS-GA1.pdf)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "原詩の成立・真筆性・異読、来訪する王の実体、初巻の使用刷と改訂時期、救済の効果範囲、受容の観測範囲に留保がある。第20版の前書きをめぐる比較資料内の食い違いも明示されている。[刊本比較報告](https://w.atwiki.jp/nostradamus/pages/2526.html)",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [],
+  "review_seq": 7,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+    "blob_sha": "47b96d8af45b2192aeed4e5a86a2934f647e182f",
+    "commit_sha": "f1bf29853a0abfe8a10adaee969e1914e7bb3273",
+    "reviewed_at": "2026-12-15T15:15:52Z"
+  },
+  "verdict": "Pass"
+}
