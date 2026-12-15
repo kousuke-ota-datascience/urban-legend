@@ -132,7 +132,7 @@
       "source_id": "SRC-010",
       "source_type": "primary_or_contemporary",
       "title": "Associated Press, Nostradamus’ doomsday prophecies are popular but strike fear in Japanese",
-      "locator": "Deseret News掲載、1999年5月11日、冒頭",
+      "locator": "Deseret News掲載、1999年5月11日、冒頭と1970年代のベストセラーを述べる段落",
       "accessed_at": "2026-12-14",
       "relation_to_primary": "primary",
       "evidence_role": [
@@ -140,7 +140,7 @@
         "X"
       ],
       "url": "https://www.deseret.com/1999/5/11/19444930/nostradamus-doomsday-prophecies-are-popular-but-strike-fear-in-japanese/",
-      "notes": "期限前の同時代報道。放送企画への利用を確認するために使用。"
+      "notes": "期限前の同時代報道。放送企画への利用と、1970年代の日本のベストセラーによる大衆到達についての報道に用いる。同日別掲にも同じ部数の報告がある。"
     },
     {
       "source_id": "SRC-011",
@@ -168,7 +168,7 @@
         "H"
       ],
       "url": "https://www.nikkansports.com/premium/entertainment/news/202209060000485.html",
-      "notes": "指定期限の不成立、五島訳として掲げられた詩句、記者が後年の記事で報告した初巻の破局候補と優先順位を分けて使用する。"
+      "notes": "指定期限の不成立、五島訳として掲げられた詩句、記者が後年の記事で報告した初巻の破局候補と優先順位を分けて使用する。初巻の売上報告はシリーズ累計と区別して用いる。"
     },
     {
       "source_id": "SRC-013",
@@ -192,10 +192,11 @@
       "accessed_at": "2026-12-14",
       "relation_to_primary": "indirect_derivative",
       "evidence_role": [
-        "C"
+        "C",
+        "H"
       ],
       "url": "https://www.daily.co.jp/gossip/2019/04/07/0012221922.shtml",
-      "notes": "後年のテレビ番組による初巻末章の引用を報じた記事。番組取材での著者の発言と、番組が紹介した本の一節は区別する。"
+      "notes": "後年のテレビ番組による初巻末章の引用を報じた記事。番組取材での著者の発言と、番組が紹介した本の一節は区別する。初巻とシリーズ累計の売上は記事による報告。"
     },
     {
       "source_id": "SRC-015",
@@ -262,6 +263,33 @@
       "evidence_role": ["C", "H"],
       "url": "https://w.atwiki.jp/nostradamus/pages/2526.html",
       "notes": "公開Wikiの編者が所蔵本などを比較し、前書きの文面と奥付上の版表示、巻末加筆の有無を報告する。比較対象の現物は未照合。"
+    },
+    {
+      "source_id": "SRC-021",
+      "source_type": "later_summary_or_commentary",
+      "title": "ノストラダムスの大事典『ノストラダムスの大予言』",
+      "locator": "「構成」節、〈付章〉残された望みとは？",
+      "accessed_at": "2026-12-16",
+      "relation_to_primary": "indirect_derivative",
+      "evidence_role": [
+        "C"
+      ],
+      "url": "https://w.atwiki.jp/nostradamus/pages/86.html",
+      "notes": "後年の章別紹介。付章が検討する救済の読みを確認する。使用刷と原刊該当頁は未照合。"
+    },
+    {
+      "source_id": "SRC-022",
+      "source_type": "later_summary_or_commentary",
+      "title": "ＳＦ（空想科学物語）『謎と怪奇物語（黒沼 健）』",
+      "locator": "2018年7月27日、「七十世紀の大予言」の紹介",
+      "accessed_at": "2026-12-16",
+      "relation_to_primary": "direct_derivative",
+      "evidence_role": [
+        "C",
+        "H"
+      ],
+      "url": "https://greenswan.blog.fc2.com/blog-entry-167.html",
+      "notes": "個人の書評。検索収録本文で1957年新潮社刊として紹介される章の梗概を確認した。鈴木が同書p.60を先行訳に挙げる（SRC-003）。原刊本文は未照合。"
     }
   ],
   "evidence": [
@@ -558,6 +586,62 @@
       "content": "国立国会図書館の展示は、ステファン・ポーラス著・桂ケイ訳『ノストラダムス 1999年から始まる惨劇』（ソニー・マガジンズ、1997年）が、来訪する恐怖の大王を彗星、復活するアンゴルモアの王をモンゴルの王とする説を展開したと紹介する。",
       "representation": "paraphrase",
       "uncertainty": "1999年の展示解説による邦訳書の内容の間接確認。本文の措辞や彗星と復活を結ぶ具体的作用は未照合。この後続解釈から五島の初巻や原詩の指示対象は決まらない。"
+    },
+    {
+      "evidence_id": "EVD-038",
+      "source_id": "SRC-015",
+      "locator": "「内容」、第2〜4章を紹介する段落",
+      "content": "書評によれば、初巻第2章は第二次世界大戦をめぐる出来事などを的中例として扱い、第3章は大地震などの天変地異や当時問題になっていた環境汚染を予言詩と結び付ける。評者は、この積み重ねで終末が近づいていると印象付ける構成と読む。第4章では恐怖の大王の正体候補を検討する。",
+      "representation": "paraphrase",
+      "uncertainty": "評者が1973年12月刊の第41版を用いたとする章紹介。第一刷の措辞や各災厄に対応する詩の全容は未照合。前兆としての提示は予言の的中や読者一般の受け止め方を実証しない。"
+    },
+    {
+      "evidence_id": "EVD-039",
+      "source_id": "SRC-015",
+      "locator": "「内容」、付章の救済を紹介する段落",
+      "content": "書評によれば、付章は破局の確実性を強調しつつ、予言詩をより楽観的に読み直すことで救済の可能性を検討する。評者はこれに続けて、仏教的な考えに基づく運命変更を別の可能性として紹介する。",
+      "representation": "paraphrase",
+      "uncertainty": "1973年12月刊の第41版を用いたとする書評の要約。第一刷未照合。破局の範囲をどう限定するのかは、この書評だけでは特定できない。"
+    },
+    {
+      "evidence_id": "EVD-040",
+      "source_id": "SRC-021",
+      "locator": "「構成」節、〈付章〉残された望みとは？",
+      "content": "章別紹介によれば、付章では1999年の詩が人類の全滅より限定的な破局を描くという読みも検討される。紹介ではこの別読に続いて、思想の実践による救済の可能性が扱われる。",
+      "representation": "paraphrase",
+      "uncertainty": "後年の章別紹介からの間接確認。使用刷、原刊の措辞、限定された破局の具体的範囲は未確認。第41版を用いた書評（EVD-039）は詩の読み直しと運命変更を区別している。"
+    },
+    {
+      "evidence_id": "EVD-041",
+      "source_id": "SRC-010",
+      "locator": "1970年代の石油危機とベストセラーを述べる段落",
+      "content": "APは1970年代の石油危機の頃、日本の著者によるベストセラーがノストラダムスの予言を日本の大衆へ広め、200万部を超えて売れたと1999年に報じた。",
+      "representation": "paraphrase",
+      "uncertainty": "該当段落に著者名・書名は出ない。時期・普及の記述と、五島の初巻を名指しする別資料（EVD-003・004・042・043）から対応付ける。販売原票、集計期間、地域別内訳、信奉率は確認できない。"
+    },
+    {
+      "evidence_id": "EVD-042",
+      "source_id": "SRC-012",
+      "locator": "シリーズ累計を述べる段落と五島訳の四行詩の直後",
+      "content": "日刊スポーツは、1999年7月の人類滅亡説を中心に据えたシリーズ初巻の売上を250万部と報告する。シリーズ累計は別に記載する。",
+      "representation": "paraphrase",
+      "uncertainty": "2022年の回顧記事。販売原票や地域別内訳は掲載されず、初巻の報告値はEVD-043と一致しない。"
+    },
+    {
+      "evidence_id": "EVD-043",
+      "source_id": "SRC-014",
+      "locator": "冒頭、1973年の刊行と第1巻・シリーズ売上を述べる段落",
+      "content": "デイリースポーツは、1999年7月の人類滅亡を取り上げた1973年刊の初巻について、売上を210万部と報告する。シリーズ累計は別に記載する。",
+      "representation": "paraphrase",
+      "uncertainty": "2019年の番組取材報道。販売原票や地域別内訳は掲載されず、初巻の報告値はEVD-042と一致しない。"
+    },
+    {
+      "evidence_id": "EVD-044",
+      "source_id": "SRC-022",
+      "locator": "「七十世紀の大予言」、1999年の予告を紹介する段落",
+      "content": "書評によれば、1957年の黒沼健『謎と怪奇物語』では、1999年に恐るべき王が空から来て、その来訪者によりフランス全土が荒廃すると説明される。",
+      "representation": "paraphrase",
+      "uncertainty": "検索収録された書評による間接確認。原刊未照合。鈴木が同書p.60に先行訳を確認するが、この説明から五島の人類滅亡説との伝達経路や、その成立時期は確定しない。"
     }
   ],
   "notes": "対象は日本で流通した1999年7の月の人類滅亡説。現存古版本、1973年刊の書誌と研究中の引用、同年12月刊を用いた書評、受容記録を照合した。原刊第一刷および初巻全文は未照合。初巻の破局解釈、付章の確実性の主張と運命の変更、番組経由で伝わる人為的破滅の予防、著者回顧による被害軽減を出典別に記録した。原詩の推定成立年・真筆性、先行邦訳の全数、派生や媒体の網羅はこの範囲では確定しない。"
