@@ -297,7 +297,13 @@ def _creator_prompt(entry_id: str, classification: EntryClassification) -> str:
 Applicable current Review Finding bundle:
 {json.dumps(findings, ensure_ascii=False, sort_keys=True)}
 
-Address the Findings with the minimum changes necessary to resolve material defects.
+Address the Findings under Workflow 10 sections 3.4 and 3.6. Use the
+frozen Review target as the correction scope baseline; compare semantic
+boundaries, not just variant IDs. Change scope only for evidence-backed
+boundary corrections, document the reason and affected layers, and preserve
+necessary meaning. Group Findings by root defect and apply one minimal fix
+with required downstream checks. Reuse verified evidence and rules; research
+again only for a concrete material gap, counterevidence or unsupported claim.
 Preserve necessary salient meaning and layer responsibilities. Treat research
 suggestions in review_notes as optional follow-up, not correction requirements.
 Determine the highest-upstream semantic root cause yourself. Do not use fixed
