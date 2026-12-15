@@ -98,7 +98,11 @@
 
 ## 3.4. Version Scope
 
-- `00_sources.json` と `10_contents.json` 成立後にVersion Scopeを確定する。
+- 初期調査（§5.1〜5.2）ではEntry名・典拠・流通記録に基づき、対象形の暫定境界を設定する。共有核、対象に含める形、比較・来歴・受容としてのみ扱う形を区別し、未確定部分と反証候補を保持する。初期仮説を確定値とみなさない。
+- 著作・資料が伝承の出発点であることだけでは、その全内容・思想は分析対象にならない。著作固有の設定でも対象伝承の意味、識別、共有性を構成する根拠がある場合は採用する。通俗形との関係をEvidenceで説明し、最古の確認点を起源と同一視しない。
+- `00_sources.json` と `10_contents.json` 成立後にVersion Scopeを確定する。暫定境界との差を確認し、既存のvariant、content_refs、Summaryおよびversion_scopeの許容フィールドで対象形の具体的内容・除外境界と根拠を追跡可能にする。IDの一致だけでは意味論的な同一性を保証しない。
+- 初回Review-readyの確定Scopeをcorrectionの基準とする。直前のReview targetで固定された00/10/20と現行の対象形・共有核・Content参照を比較し、対象形の意味が拡大・縮小していないか確認する。真正な反証、共有核の誤同定、研究目的上必要な境界訂正のみを変更理由とし、有益な詳細の追加だけでは対象範囲を変えない。
+- Scope変更時は根拠、変更前後の対象意味・境界、必要性、影響するEvidence/Content/Summary/Analysisを既存の該当記述・rationale・notes等のSchemaが許容する箇所に記録し、影響する下流判断を再検証する。範囲縮小による真の欠陥隠し、理由のない拡張を禁止する。既存Reviewは変更しない。
 - 初期形、主要形、後代異伝、派生形の境界をEvidenceに基づいて判断する。
 - Scope外variantを消去せず、Content上の存在とAnalysis対象範囲を区別する。
 - Version ScopeはD01〜D21の全判定で一貫して適用する。
@@ -162,7 +166,7 @@ Workflow 00経由の場合、Workflow 00のstate classification / finalization�
 
 ## 5.2. Step 1: 典拠調査とEvidence収集
 
-- §3.1の優先度・探索終了条件に従って典拠を調査する。補助Dimensionの網羅を目的としない。
+- §3.4の暫定境界を対象同定の資料から設定・更新し、§3.1の優先度・探索終了条件に従って典拠を調査する。対象形の必要な意味と識別・反証に必要なScope外情報を優先し、著作全体・補助Dimensionの網羅を目的としない。
 
 ## 5.3. Step 2: `00_sources.json` 作成
 
@@ -181,7 +185,7 @@ Workflow 00経由の場合、Workflow 00のstate classification / finalization�
 
 ## 5.5. Step 4: Version Scope確定
 
-- 00 / 10成立後、§3.4に従ってVersion Scopeを確定する。
+- 00 / 10成立後、§3.4に従って暫定境界・Evidence・Contentの整合を点検し、Version Scopeを確定する。必要なら00も正規手順で修正し、10を再評価する。対象形と比較形の区別、根拠、Summaryの再構成範囲を確認する。
 - 確定ScopeとSummaryが不一致なら、10の正規修正手順で修正し、実作業前のtask-start event、validation、成果物単位commit / push、Workflow 90同期を再実施する。
 
 ## 5.6. Step 5: `20_analysis.json` 作成
@@ -209,7 +213,7 @@ Workflow 00経由の場合、Workflow 00のstate classification / finalization�
   - Workflow 00経由ですでに同一eventが反映済みでも、重複eventはidempotentなので `PASS` / NOOPを許容する。
 - research-start同期が `PASS / UPDATED` の場合だけ修正へ進む。対象artifactのStatusはこの時点で `調査中` でなければならない。
 - research-start同期が `BLOCKED / ERROR` の場合はartifactを編集せず停止する。
-- §3.6に従い、適用可能なFindingの実質的欠陥を最小限の変更で解消する。根拠不足時は支持範囲への限定も検討する。
+- §3.4・§3.6に従い、適用可能なFindingと固定Scope・影響範囲を先に照合する。同一根本欠陥はlayer別のFindingを保持したまま、一つの最小修正と必要な下流検証で処置する。既に確認済みの根拠・規則・成果物を再利用し、具体的な欠落・反証・根拠不足の検証に必要な場合だけ再探索する。根拠不足時は支持範囲への限定も検討する。
 - `00_sources.json` を修正した場合、`10_contents.json` と `20_analysis.json` への影響を再評価する。下流を実際に変更・再調査する場合、その下流artifactについても作業開始直前に `research_started` を発行する。直前ReviewがPassでStatusが `完了` のartifactでも、current artifact / control plane post-SHA / Pass Review targetがexact一致する場合は `完了 -> 調査中` として再オープンできる。
 - `10_contents.json` を修正した場合、Version Scopeと `20_analysis.json` への影響を再評価する。20を実際に変更・再調査する場合は同じ条件で `research_started: [20]` を発行する。
 - `20_analysis.json` のみの修正で上流へ影響がない場合、上流artifactを不要に更新しない。
