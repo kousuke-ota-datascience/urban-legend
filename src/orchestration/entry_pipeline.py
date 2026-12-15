@@ -457,6 +457,110 @@ def _commit_review_cycle(write_result: Mapping[str, Any]) -> str:
     return commit_sha
 
 
+def _load_review_reconciliation_history(
+    entry_id: str, review_seq: int
+) -> list[dict[str, Any]]:
+    """Read only committed, schema-validated prior Review facts after blind audit."""
+    if review_seq == 1:
+        return []
+    snapshot = load_entry_review_state(entry_id)
+    if snapshot.issues:
+        raise RuntimeError(f"unsafe Review history: {snapshot.issues}")
+    repo = Path(_git(ARTICLE_ROOT, "rev-parse", "--show-toplevel")).resolve()
+    by_seq: dict[int, set[str]] = {}
+    history: list[dict[str, Any]] = []
+    for fact in sorted(snapshot.all_reviews, key=lambda x: (x.review_seq, x.artifact)):
+        if fact.review_seq >= review_seq:
+            raise RuntimeError("Review history changed after prepare")
+        rel = fact.review_path.resolve().relative_to(repo).as_posix()
+        body = json.loads(_git(repo, "show", f"HEAD:{rel}"))
+        if body != json.loads(fact.review_path.read_text(encoding="utf-8")):
+            raise RuntimeError(f"Review history differs from committed file: {rel}")
+        by_seq.setdefault(fact.review_seq, set()).add(fact.artifact)
+        history.append({
+            "review_seq": fact.review_seq,
+            "artifact": fact.artifact,
+            "target": body["target"],
+            "verdict": body["verdict"],
+            "findings": body["findings"],
+            "review_notes": body.get("review_notes", ""),
+        })
+    if max(by_seq, default=0) != review_seq - 1 or any(
+        artifacts != set(ARTIFACTS) for artifacts in by_seq.values()
+    ):
+        raise RuntimeError("incomplete or stale Review history for reconciliation")
+    return history
+
+
+def _reconcile_review_candidates(
+    entry_id: str,
+    review_seq: int,
+    runtime: OrchestrationRuntime,
+    context: Mapping[str, Any],
+    independent: Mapping[str, Any],
+) -> Mapping[str, Any]:
+    history = _load_review_reconciliation_history(entry_id, review_seq)
+    if not history:
+        return independent
+    # Do not mutate the independent whitelist or expose history before its
+    # candidate output exists. The second fresh session has a distinct task.
+    blind_decode = independent["10"].get("reconstruction", {}).get("blind_decode")
+    if not isinstance(blind_decode, str) or not blind_decode.strip():
+        raise ValueError("independent Review must contain a fixed Blind Decode")
+    if any(not isinstance(independent[a].get("findings"), list) for a in ARTIFACTS):
+        raise ValueError("independent Review must contain all Finding arrays")
+    reconciliation_context = {
+        **context,
+        "reconciliation": {
+            "independent_reviews": independent,
+            "prior_review_facts": history,
+        },
+    }
+    adjudicator = runtime.create_reviewer_session(entry_id, review_seq)
+    print(json.dumps({
+        "event": "workflow_review_reconciliation",
+        "phase": "start",
+        "entry_id": entry_id,
+        "review_seq": review_seq,
+        "session_id": adjudicator.session_id,
+        "independent_findings": {a: independent[a]["findings"] for a in ARTIFACTS},
+    }, ensure_ascii=False), file=sys.stderr, flush=True)
+    output = runtime.run_reviewer(
+        adjudicator,
+        reconciliation_context,
+        "Execute ONLY Workflow 20 section 9.1 post-independent reconciliation. "
+        "Compare candidate findings and prior decisions by substantive issue, not IDs. "
+        "Apply the current rules to the frozen evidence. Resolve reversals and "
+        "suggestion-to-Finding promotions with concrete material impact; a plausible "
+        "alternative alone is nonblocking. Retain every genuine necessary defect. "
+        "Do not start another broad audit or inherit Pass. Preserve the exact "
+        "independent Blind Decode. Return full schema-valid bodies, keeping "
+        "unaffected audit results and updating only justified affected checks, "
+        "findings and notes. Every artifact must have a review_notes entry containing "
+        "'History reconciliation:' with a concise reason for retained, changed, "
+        "removed or newly required findings (or no material conflict).",
+    )
+    final = _parse_reviewer_output(output.output)
+    if final["10"].get("reconstruction", {}).get("blind_decode") != blind_decode:
+        raise ValueError("reconciliation changed the independent Blind Decode")
+    for artifact in ARTIFACTS:
+        notes = final[artifact].get("review_notes")
+        if not isinstance(notes, str) or not notes.partition("History reconciliation:")[2].strip():
+            raise ValueError(f"reconciliation missing audit reason for {artifact}")
+        if not isinstance(final[artifact].get("findings"), list):
+            raise ValueError(f"reconciliation missing Finding array for {artifact}")
+    print(json.dumps({
+        "event": "workflow_review_reconciliation",
+        "phase": "candidate_final",
+        "entry_id": entry_id,
+        "review_seq": review_seq,
+        "session_id": adjudicator.session_id,
+        "final_findings": {a: final[a]["findings"] for a in ARTIFACTS},
+        "notes": {a: final[a]["review_notes"] for a in ARTIFACTS},
+    }, ensure_ascii=False), file=sys.stderr, flush=True)
+    return final
+
+
 def _run_review_cycle(
     entry_id: str,
     runtime: OrchestrationRuntime,
@@ -490,6 +594,9 @@ def _run_review_cycle(
         output = runtime.run_reviewer(reviewer, context, prompt)
         try:
             reviews = _parse_reviewer_output(output.output)
+            reviews = _reconcile_review_candidates(
+                entry_id, prepared.review_seq, runtime, context, reviews
+            )
             written = write_review_cycle(entry_id, cycle=cycle, reviews=reviews)
         except (json.JSONDecodeError, ValueError) as exc:
             last_error = exc
