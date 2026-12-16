@@ -1,0 +1,110 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "1989年の新婚旅行形、1994年の同名章、2012年の女子大生形の紙誌掲載は別の確認点。F001の友人からの聴取記録が先行する媒体候補の評価に必要。聴取年と起源は未確定。",
+      "status": "FINDING"
+    },
+    "evidence_integrity": {
+      "notes": "既存Evidenceは要約として扱われている。紙誌・原著・刊行年を指す三つの補助参照に誤りがある。",
+      "status": "FINDING"
+    },
+    "primary_source_relation": {
+      "notes": "ブログと配信コメントが直接示すのは再話や受容の記録。Brunvandから授業論文、親族聴取へ遡る採録経路と、原採録の未実見が区別される。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜018とEVD-001〜024を、主形、比較形、刊行・伝達、受容に分けて照合した。主形の被害と再認、オルレアン・上海・大阪・新婚旅行形との主要な差、実在人物や受容効果の留保は復元できる。女子大生形を語った書籍とその著者の聴取回顧、1994年採録章からの具体的な比較例が欠ける。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "書誌、刊行本文の転記、公開再話、受容者の自己報告、歴史研究を用途に応じて評価した。1992年邦訳と1994年採録集の原本本文は館内限定。楽天ブログの比較二話は記事一覧に残る本文でも照合した。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "既存Evidenceの主張は対応Sourceの該当箇所で支持される。新婚旅行形の四肢損傷は切断の程度まで確定せず、2012年の座談例と2020年の詳細な再話はそれぞれの記載範囲を保つ。 [Brunvand本文転記](https://www.scribd.com/document/1101507306/Curses-Broiled-Again-Jan-H-z-library-sk-1lib-sk-z-lib-sk-pdf) [佛教大学の誌面](https://www.bukkyo-u.ac.jp/assets/pdf/library/publish/lynzo008.pdf#page=3) [ゾゾゾの再話](https://zozozo.jp/rumor/story-46)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "既存Evidenceは、原本・初期投稿・実被害の未確認、オルレアンからの伝播仮説、受容者が語った恐怖や意向の範囲を保持する。外部照合で確認した追加の裏づけは完全性のFindingに記録した。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0089",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-003",
+        "EVD-010",
+        "EVD-013",
+        "EVD-018",
+        "EVD-021"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "2014年刊書での主形の提示と、そこに記された友人からの聴取回顧を、書誌と公開引用に基づく別の主張として登録する。聴取年は確定せず、Contentへ反映した後にD02・D03の適格性と順位を再評価する。",
+      "impact": "Consequence: D03の確認媒体候補から同定可能な書籍と対人伝達が落ち、D02で紙誌と友人間伝達の先後を評価できない。",
+      "rationale": "Requirement: Workflow 20 §5.1・§8.0とcoding rules §8–9は、媒体判定に必要な対象形と発信・伝達の対応を保持する。Policy: 女子大生、試着室での失踪、別国での見世物、友人による再認が揃う提示を対象とする。Defect: 松田美佐の2014年刊書を引く同年の書評にはこの筋が揃い、松田自身が友人から聞いたと回顧している。1987年は入学年として記される。Alternative: EVD-003は試着室への注意と年代回顧、EVD-013は試着室・見世物を欠く研究要約、EVD-021は別形の親族聴取である。これらを合わせても、対象形の書籍での再提示と友人間伝達を根拠付けられない。 [国立国会図書館の刊行書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I025394566) [該当本文と回顧を引く2014年の書評](https://fujipon.hatenadiary.com/entry/20140827/p1)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-003",
+        "SRC-008",
+        "SRC-010",
+        "SRC-015"
+      ],
+      "summary": "女子大生形を語る2014年刊書と、著者の友人からの聴取回顧が欠ける。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-002",
+        "EVD-004",
+        "EVD-006",
+        "EVD-007"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "後年の論文が1994年章から明示して引いた例話をEvidenceに登録する。章全体に女子大生形が載るかは未確認のまま保持し、Contentと来歴判定に反映する。",
+      "impact": "Consequence: 1994年の採録と主形が試着室での失踪と損傷後の発見を共有しつつ、被害者の役割・発見後の扱い・事件秘匿で異なることを、当該刊行物に帰属させて比較できない。",
+      "rationale": "Requirement: Workflow 20 §5.1・§8.0は、対象の同定に使う先行資料について、必要な共有核・異伝差・帰属・確度をEvidenceに保持する。Policy: 1994年章は初期の女子大生形の候補として参照されるため、同章から具体的に帰属できる筋を評価する。Defect: 川根慶子の2010年刊論文§7.1と注17は、池田香代子「日本だるま」から、試着室で消えた代議士の娘が四肢を切られ香港の売春宿で見つかり、父が事件をもみ消す形を明示して引く。Alternative: EVD-002の目次とEVD-006・007の一般的な関連づけでは、この章に由来する筋とその終端を同定できない。大阪形の極秘入院も、別の語りに属する。 [川根慶子の論文§7.1・注17](https://lab.kuas.ac.jp/~jinbungakkai/pdf/2009/p2009_03.pdf#page=10)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-001",
+        "SRC-002",
+        "SRC-005"
+      ],
+      "summary": "1994年の同名採録について、具体的な比較形を同章に結び付ける引用が欠ける。"
+    },
+    {
+      "category": "evidence_integrity",
+      "evidence_refs": [
+        "EVD-018",
+        "EVD-020",
+        "EVD-021",
+        "EVD-022"
+      ],
+      "finding_id": "F003",
+      "fix_direction": "三箇所の補助参照を現行Source IDに合わせる。",
+      "impact": "備考から典拠を辿ると誤誘導される。EVD-018、EVD-020〜022の本文と対応Sourceから紙誌掲載、採録内容、刊行年を区別して復元でき、比較や支持強度は維持される。",
+      "rationale": "SRC-006の備考で紙誌書誌に挙げるSRC-018は2002年のコラムで、実際の紙誌書誌はSRC-014。SRC-015の備考は1989年刊行の裏づけをSRC-020とし、EVD-022の留保は本文転記をSRC-019とするが、それぞれSRC-016とSRC-015が該当する。",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-006",
+        "SRC-014",
+        "SRC-015",
+        "SRC-016",
+        "SRC-018"
+      ],
+      "summary": "紙誌とBrunvand刊書の補助参照に旧Source番号が残る。"
+    }
+  ],
+  "review_notes": "Research suggestion — 1981年8月2日号『週刊読売』の海外旅行者失踪に関する記事は、近接する新婚旅行系の報道・検証史を調べる候補。後年の文献で記事を特定できたが、原誌の描写と女子大生形への適格性は未実見。 [Chiuの研究](https://www.academia.edu/142928975/La_fabrique_dune_rumeur_la_rumeur_d_Orl%C3%A9ans_et_ses_avatars_en_Chine)",
+  "review_seq": 3,
+  "schema_version": "1.2",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0089_daruma_onna/0089_00_sources.json",
+    "blob_sha": "183bc27c111ed09d34c026557293138daad04a38",
+    "commit_sha": "af7a1ed6900c2b4a9a7050bf16e1e58954a30ad4",
+    "reviewed_at": "2026-12-16T16:59:44Z"
+  },
+  "verdict": "Moderate"
+}
