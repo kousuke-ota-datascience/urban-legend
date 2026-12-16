@@ -1,0 +1,65 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "指定月付きの日本の人類滅亡命題は1973年刊の副題と本文引用で確認できる。1957年形の確認できる帰結はフランスの荒廃、1963年書評の指定月の帰結は宇宙戦争、1968年宣材の伝聞では滅亡と来訪はそろうが月は確認できない。刊行を告知したとされる1973年11月21日の新聞広告は現物と命題の掲載範囲が未確認で、最古の適格媒体を覆す根拠とはならない。1568年表示本の現存最古層も作詩年とは区別される。[国立国会図書館書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000001314234) [1963年の書評](https://iapsop.com/archive/materials/aberree/aberree_v10_1963-64.pdf#page=5) [1968年宣材の再録](https://kawada0zo.hatenablog.com/entry/20130801/p1) [初巻の刊行記録](https://w.atwiki.jp/nostradamus/pages/86.html)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "EVD-002の引用はリゴー版複製の該当箇所と整合する。五島訳・初巻の解釈・番組経由の末章は出所を示した要約として扱われ、調査表の割合も一致する。[リゴー版複製](https://www.astrologie-mondiale.com/wp-content/uploads/2021/01/Les-propheties-de-Nostradamus-edition-Rigaud.pdf#page=200) [國學院大學調査表](https://www.kokugakuin.ac.jp/assets/uploads/2019/04/CSATRS-GA1.pdf#page=92)",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "所蔵本複製と鈴木の校合、本文からの直接引用を載せる二次資料、伝聞による内容紹介を区別できる。展示は1999年の提示を直接支え、過去の媒体・異伝については紹介資料として働く。著者インタビューが直接支えるのは回顧発言である。同日APの別掲は独立した二重確認に数えられていない。[鈴木論文](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_article/-char/ja/) [文春の同インタビュー初掲](https://bunshun.jp/articles/-/5624?page=3)",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "古版本、先行・派生形、初巻の信用形成・前兆・破局・救済、媒体・受容・反証を監査した。登録済み版本比較には、第3章で同じ詩句が果たす役割の実質的な変更が記録されている。既存Evidenceには前書きの差し替えと巻末加筆があるが、この本文の変更は復元できない。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "SRC-001〜029の資料種別と用途を監査した。古版本の複製、書誌、同時代の再提示・報道、著者の回顧、後年の研究・書評・版本比較は、それぞれ異なる強さの証拠を提供する。初巻の細部には使用刷が不明な間接資料が残る。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "照合できた主要資料は、指定月の滅亡説、詩の明文との差、初期刊本の具体的な破局・救済解釈、受容の限定的な実例を支持する。退職は雑誌経由の報告で、番組内の避難施設建設は放送企画として確認できる。[国立国会図書館展示](https://dl.ndl.go.jp/view/download/digidepo_998374_po_101.pdf?contentNo=1) [初期刊本の書評](https://kawaraniotiteitanikki.hatenablog.com/entry/2020/08/02/170437) [Guardian](https://www.theguardian.com/world/1999/jul/01/jonathanwatts) [AP](https://www.deseret.com/1999/5/11/19444930/nostradamus-doomsday-prophecies-are-popular-but-strike-fear-in-japanese/)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "既存Evidenceは、原詩の綴り・語義・真筆性、第一刷未照合、前書きの切替時点の資料内不一致、売上集計の差、受容例の証拠距離、期日不成立の反証範囲を明示する。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-030",
+        "EVD-034",
+        "EVD-035",
+        "EVD-038"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "版本比較報告への帰属と現物未照合を付して、差し替え前後の詩句の役割をEvidenceに追加する。後の版の象徴解釈は比較として保持し、初期刊本の根拠づけとD04・D08・D09への影響を再評価する。",
+      "impact": "初期刊本の信用形成と前兆解釈を比較する際、同じ根拠が的中の実例として提示されたのか、破滅へ向かう時代の象徴として提示されたのかを版別に判別できない。D08・D09を支える手掛かりの帰属と、D04で検討すべき本文の変容が曖昧になる。",
+      "rationale": "SRC-020のチェックポイント13は、初版p.138で人魚の詩が的中したという主張を全予言の的中の根拠に使い、第200版p.138では、同じ詩を人を惑わせ破滅へ導く象徴として解する説に差し替えたと報告する。EVD-030・038は的中例による信用形成と災厄による前兆化を示すが、同じ詩句が版によって担う役割の変化は示さない。EVD-034・035が示す変更は前書きと巻末に限られる。[版本比較の「人魚について」の改訂](https://w.atwiki.jp/nostradamus/pages/2526.html)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-020",
+        "SRC-021"
+      ],
+      "summary": "版本比較に記録された第3章の根拠づけの変更がEvidenceにない。"
+    }
+  ],
+  "review_notes": "原刊第一刷の本文と1968年の宣材原物は未照合。SRC-006は同じインタビューの初掲で、SRC-019とSRC-023は検索収録で照合した。Research suggestion — 集英社オンラインの2025年取材にも退職等の本人回顧がある。追加する場合は、職場の事情などの併存要因と、同時代報道の人物との同一性が未確認であることを保持する。[集英社オンライン](https://shueisha.online/articles/-/254422?disp=paging&page=2)",
+  "review_seq": 11,
+  "schema_version": "1.2",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+    "blob_sha": "db2c38fdae4ed611271d58e026de140615328358",
+    "commit_sha": "730b7e1aa3163dd2ca2538f534eef8eb06dd37ad",
+    "reviewed_at": "2026-12-16T00:02:20Z"
+  },
+  "verdict": "Moderate"
+}
