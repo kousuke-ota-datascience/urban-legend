@@ -70,3 +70,39 @@ def omit_optional_nulls(value: Any, schema: Mapping) -> Any:
     if schema.get("type") == "array" and isinstance(value, list):
         return [omit_optional_nulls(item, schema["items"]) for item in value]
     return value
+
+
+
+def reconciliation_response_schema(schemas: Mapping) -> dict:
+    """Strict phase-2 transport: nullable changed bodies, explicit outcomes."""
+    reviews = review_response_schema(schemas)["properties"]["reviews"]["properties"]
+    string = {"type": "string"}
+    nullable = lambda shape: {"anyOf": [shape, {"type": "null"}]}
+    return _object({
+        "review_changes": _object({a: nullable(shape) for a, shape in reviews.items()}),
+        "history_assessment": _object({a: string for a in reviews}),
+        "challenge_outcomes": {
+            "type": "array",
+            "items": _object({
+                "artifact": {"type": "string", "enum": ["00", "10", "20"]},
+                "finding_id": string,
+                "outcome": {"type": "string", "enum": [
+                    "UPHELD", "REVISED", "WITHDRAWN", "RESOLVED_BY_CHANGE", "UNRESOLVED"
+                ]},
+                "reason": string,
+                "final_ref": nullable(string),
+            }),
+        },
+    })
+
+
+def omit_reconciliation_nulls(value: Mapping, schemas: Mapping) -> dict:
+    """Only omit optional body fields; explicit final_ref=null is meaningful."""
+    shapes = review_response_schema(schemas)["properties"]["reviews"]["properties"]
+    return {
+        **value,
+        "review_changes": {
+            a: omit_optional_nulls(body, shapes[a])
+            for a, body in value["review_changes"].items() if body is not None
+        },
+    }

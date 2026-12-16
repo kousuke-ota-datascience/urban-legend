@@ -5,7 +5,9 @@ from dataclasses import dataclass
 from types import SimpleNamespace
 from typing import Any, Iterable, Mapping
 
-from src.reviewing.acceptance_policy import review_is_accepted, review_needs_reassessment
+from src.reviewing.acceptance_policy import (
+    review_is_accepted, review_needs_reassessment, review_requires_correction,
+)
 
 
 ARTIFACTS = ("00", "10", "20")
@@ -175,6 +177,7 @@ def reconcile(
     *,
     research_started: Iterable[str] = (),
     review_started: Iterable[str] = (),
+    challenge_review_seq: int | None = None,
 ) -> ReconcileResult:
     """Derive a mutation plan from already-read facts.
 
@@ -227,7 +230,29 @@ def reconcile(
             "review snapshot contains malformed or duplicate facts",
         )
 
-    corrected_cycle = (review_started == frozenset(ARTIFACTS) and any(
+    # Explicit WF00-only unchanged challenge event. The previous full cycle
+    # must be exact and blocking; the ordinary review-start gate is unchanged.
+    challenge_cycle = False
+    if challenge_review_seq is not None:
+        challenge_cycle = (
+            type(challenge_review_seq) is int and challenge_review_seq > 0
+            and review_started == frozenset(ARTIFACTS) and not research_started
+            and all(
+                (r := review_snapshot.latest.get(a)) is not None
+                and r.review_seq == challenge_review_seq
+                and (g := git_snapshot.artifacts.get(a)) is not None
+                and r.target_commit_sha == g.commit_sha
+                and r.target_blob_sha == g.blob_sha
+                and relations.get(("review_target", a)) == "exact"
+                and relations.get(("cp_post", a)) == "exact"
+                for a in ARTIFACTS
+            )
+            and any(review_requires_correction(review_snapshot.latest[a]) for a in ARTIFACTS)
+        )
+        if not challenge_cycle:
+            return ReconcileResult("BLOCKED", (), ("invalid_challenge_review_start",),
+                                   "unchanged challenge requires an exact blocking full cycle")
+    corrected_cycle = challenge_cycle or (review_started == frozenset(ARTIFACTS) and any(
         relations.get(("review_target", a)) == "left_ancestor" for a in ARTIFACTS
     ))
     for artifact in ARTIFACTS:
@@ -453,6 +478,7 @@ def reconcile_payload(payload: Mapping[str, Any]) -> dict[str, Any]:
         relations,
         research_started=events.get("research_started") or (),
         review_started=events.get("review_started") or (),
+        challenge_review_seq=events.get("challenge_review_seq"),
     )
     return {
         "outcome": result.outcome,

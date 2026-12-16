@@ -9,6 +9,9 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+import os
+from pathlib import Path
+import tempfile
 from typing import Any, Mapping
 
 ARTIFACTS = ("00", "10", "20")
@@ -116,6 +119,28 @@ def permits_unchanged_review(responses: list[dict]) -> bool:
     return bool(responses) and all(r["decision"] != "ACCEPT" for r in responses)
 
 
+def stage_independent(cycle: Mapping, independent: Mapping, responses: list[dict]) -> Path:
+    """Persist a private, immutable-by-contract candidate before history disclosure.
+
+    Retain the stage on failure for operator audit. The caller removes it only
+    after the final Review and its audit are durably committed/pushed.
+    """
+    record = {
+        "cycle": cycle,
+        "independent_reviews": independent,
+        "independent_digest": digest(independent),
+        "creator_responses": responses,
+    }
+    with tempfile.NamedTemporaryFile(
+        mode="w", encoding="utf-8", prefix="workflow20-independent-",
+        suffix=".json", delete=False,
+    ) as handle:
+        json.dump(record, handle, ensure_ascii=False, sort_keys=True)
+        handle.flush()
+        os.fsync(handle.fileno())
+        return Path(handle.name)
+
+
 def history_context(snapshot: Any, before_seq: int) -> list[dict]:
     """Compact same-entry history. Called only after independent candidate freeze."""
     if snapshot.issues:
@@ -143,7 +168,9 @@ def reconciliation_prompt(history: list[dict], responses: list[dict], independen
         "frozen evidence, scope, current rules and your independent findings. "
         "Past results are not ground truth. For each artifact distinguish resolved, "
         "remaining, recurrent, new or reversed findings, and explain material "
-        "changes, new evidence, changed rules or the concrete earlier error. "
+        "changes, new evidence, changed rules or the concrete earlier error. For changed "
+        "findings name the relevant prior cycle/artifact/Finding and current Finding "
+        "or explain why it is withdrawn; IDs alone do not establish identity. "
         "A reasonable alternative alone is not blocking. Evaluate each objection "
         "on its evidence; neither Creator nor past Reviewer has veto power. "
         "Preserve the fixed Blind Decode exactly. Return only JSON: "
@@ -152,7 +179,7 @@ def reconciliation_prompt(history: list[dict], responses: list[dict], independen
         '"challenge_outcomes":[{"artifact":"00","finding_id":"F001",'
         '"outcome":"UPHELD|REVISED|WITHDRAWN|RESOLVED_BY_CHANGE|UNRESOLVED",'
         '"reason":"specific evidence and rule","final_ref":"00:F001 or null"}]}. '
-        "Omit unchanged artifacts from review_changes; use {} if none. "
+        "Set unchanged artifacts to null in review_changes; the transport removes nulls. "
         "UPHELD means the original objection was rejected and requires a final "
         "blocking Finding reference; REVISED requires a final Finding reference "
         "and may change severity/scope. WITHDRAWN means the Finding is not "
@@ -189,6 +216,15 @@ def apply_reconciliation(output: str, independent: Mapping, responses: list[dict
             # The independent blind decode is an immutable input to reconciliation.
             if before.get("blind_decode") != after.get("blind_decode"):
                 raise ValueError("Reconciliation changed the fixed Blind Decode")
+            for field, key, blind in (
+                ("probes", "probe_id", "blind"),
+                ("coverage_audit", "content_ref", "blind_reconstruction"),
+            ):
+                def blind_rows(reconstruction):
+                    rows = reconstruction.get(field, [])
+                    return {row[key]: row[blind] for row in rows}
+                if blind_rows(before) != blind_rows(after):
+                    raise ValueError(f"Reconciliation changed fixed blind {field}")
         final[artifact] = body
     expected = {(r["artifact"], r["finding_id"]) for r in responses
                 if r["decision"] != "ACCEPT"}

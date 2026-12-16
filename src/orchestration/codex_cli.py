@@ -3,7 +3,8 @@
 Creator and Reviewer are isolated at the Codex thread/process boundary.
 
 - Creator uses one persistent Codex thread and resumes it across correction turns.
-- Every Reviewer cycle launches a fresh Codex process and never resumes it.
+- Every Reviewer cycle starts a fresh thread; only its validated phase-2 history
+  reconciliation may resume that same isolated thread.
 - Reviewer receives only a freeze-bound whitelist context and live web search, and
   runs in a read-only sandbox from a temporary empty Git repository.
 - Authentication is forced to ChatGPT login so this runtime uses Codex/ChatGPT
@@ -25,7 +26,10 @@ import tomllib
 from typing import Any, Mapping, Protocol
 from uuid import uuid4
 
-from src.orchestration.review_output import omit_optional_nulls, review_response_schema
+from src.orchestration.review_output import (
+    omit_optional_nulls, review_response_schema,
+    reconciliation_response_schema, omit_reconciliation_nulls,
+)
 from src.status_management.git_state import repository_root
 
 ARTICLE_ROOT = Path(__file__).resolve().parents[2]
@@ -85,6 +89,13 @@ class RuntimeSession:
     role: str
     session_id: str
     thread_id: str | None = None
+    review_workspace: tempfile.TemporaryDirectory | None = None
+    reconciliation_started: bool = False
+
+    def close(self) -> None:
+        if self.review_workspace is not None:
+            self.review_workspace.cleanup()
+            self.review_workspace = None
 
 
 @dataclass(frozen=True)
@@ -101,6 +112,9 @@ class OrchestrationRuntime(Protocol):
         session: RuntimeSession,
         context: Mapping[str, Any],
         prompt: str,
+    ) -> RuntimeResult: ...
+    def run_reconciliation(
+        self, session: RuntimeSession, schemas: Mapping[str, Any], prompt: str,
     ) -> RuntimeResult: ...
 
 
@@ -536,7 +550,7 @@ Current Workflow 00 task:
         if session.role != "reviewer":
             raise ValueError("run_reviewer requires a reviewer session")
         if session.thread_id is not None:
-            raise ValueError("Reviewer sessions must never be resumed")
+            raise ValueError("Independent Reviewer phase requires a fresh thread")
 
         reviewer_prompt = f"""You are an independent Workflow 20 semantic Reviewer.
 
@@ -572,8 +586,9 @@ Task:
             approval_policy="never",
         )
         schema = review_response_schema(context["schemas"])
-        with tempfile.TemporaryDirectory(prefix="workflow00-review-") as tmp:
-            review_cwd = Path(tmp)
+        session.review_workspace = tempfile.TemporaryDirectory(prefix="workflow00-review-")
+        try:
+            review_cwd = Path(session.review_workspace.name)
             schema_path = review_cwd / "review-response.schema.json"
             schema_path.write_text(json.dumps(schema, ensure_ascii=False), encoding="utf-8")
             args += ["--output-schema", str(schema_path)]
@@ -596,11 +611,42 @@ Task:
                 )
             self._log_execution_settings(session)
             thread_id, output = self._invoke(args, reviewer_prompt, cwd=review_cwd, session=session)
-        session.thread_id = thread_id
+            session.thread_id = thread_id
+            try:
+                body = json.loads(output)
+            except json.JSONDecodeError as exc:
+                raise CodexCLIExecutionError(
+                    f"codex --output-schema emitted invalid JSON at line {exc.lineno}, column {exc.colno}"
+                ) from exc
+            return RuntimeResult(json.dumps(omit_optional_nulls(body, schema), ensure_ascii=False))
+        except BaseException:
+            session.close()
+            raise
+
+    def run_reconciliation(
+        self, session: RuntimeSession, schemas: Mapping[str, Any], prompt: str,
+    ) -> RuntimeResult:
+        """One phase-2 turn, on the same isolated thread and workspace only."""
+        if (session.role != "reviewer" or session.thread_id is None
+                or session.review_workspace is None or session.reconciliation_started):
+            raise ValueError("Reconciliation requires one completed independent Reviewer phase")
+        session.reconciliation_started = True
+        review_cwd = Path(session.review_workspace.name)
+        schema = reconciliation_response_schema(schemas)
+        schema_path = review_cwd / "reconciliation-response.schema.json"
+        schema_path.write_text(json.dumps(schema, ensure_ascii=False), encoding="utf-8")
+        args = self._common_exec_args(
+            role=session.role, sandbox_mode="read-only", approval_policy="never",
+        )
+        args += ["--output-schema", str(schema_path), "resume", session.thread_id]
+        self._log_execution_settings(session)
+        thread_id, output = self._invoke(args, prompt, cwd=review_cwd, session=session)
+        if thread_id != session.thread_id:
+            raise CodexCLIExecutionError("Reconciliation returned a different thread id")
         try:
             body = json.loads(output)
-        except json.JSONDecodeError as exc:
-            raise CodexCLIExecutionError(
-                f"codex --output-schema emitted invalid JSON at line {exc.lineno}, column {exc.colno}"
-            ) from exc
-        return RuntimeResult(json.dumps(omit_optional_nulls(body, schema), ensure_ascii=False))
+            body = omit_reconciliation_nulls(body, schemas)
+        except (json.JSONDecodeError, KeyError, TypeError, AttributeError) as exc:
+            raise CodexCLIExecutionError("Invalid reconciliation transport") from exc
+        return RuntimeResult(json.dumps(body, ensure_ascii=False))
+
