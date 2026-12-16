@@ -1,0 +1,642 @@
+{
+  "audit_version": "1.0",
+  "creator_responses": [
+    {
+      "artifact": "20",
+      "decision": "ACCEPT",
+      "finding_id": "F001",
+      "original_severity": "Moderate",
+      "reason": "coding rules §26に従い、CNT-019をD20に追加し、予言者からシャルル九世への解説、セザールによる記録、五島による読者への紹介を評価した。問答の場面で誰が説明を与え、受け取ったかは示されるが、専門性や王の権限がアクセスを決めたか、記録を誰が閲覧できたかは確認できないため、D20はUを維持した。史料の実在・年代への疑義は著作内の情報構造と区別した。固定Scopeとの整合、全体validation、単独commitのpush、Workflow 90同期を確認した。",
+      "review_seq": 12,
+      "target": {
+        "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_20_analysis.json",
+        "blob_sha": "5030b4330ec81e04b55784cfc6b40380c3157df9",
+        "commit_sha": "f8b3b5965e2406bb149776304a5fdf1db4e4f298",
+        "reviewed_at": "2026-12-16T15:23:10Z"
+      }
+    }
+  ],
+  "cycle": {
+    "entry_id": "0169",
+    "prepared_at": "2026-12-16T15:25:00Z",
+    "review_seq": 13,
+    "targets": {
+      "00": {
+        "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+        "blob_sha": "a6f1cf9439cd11a543a4e4efd701bf7fea3b5f93",
+        "commit_sha": "4bafc9553e27939241f76860b1911f8945ed62d9"
+      },
+      "10": {
+        "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_10_contents.json",
+        "blob_sha": "771e18ea7f9310f1e4121e1ba1a0b156ce16f474",
+        "commit_sha": "421c13f94b5d4afea714dcd319a7afbb1b2d8487"
+      },
+      "20": {
+        "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_20_analysis.json",
+        "blob_sha": "425e64db93b9b64d95a7e544ff48bf71cc9ac0d2",
+        "commit_sha": "37b51cc0a2a8c580457d8520759e36675c378923"
+      }
+    }
+  },
+  "final_digest": "bc73359de6aa99074cc880dc7a6f15e6d43b951ad382caacf40c7f0078dd3d68",
+  "history_digest": "78686ab12892556d0ba937ad3f631b25ac198d2a8e7b8a54f46d6dcb288222f3",
+  "history_refs": [
+    {
+      "artifact": "00",
+      "review_seq": 1
+    },
+    {
+      "artifact": "10",
+      "review_seq": 1
+    },
+    {
+      "artifact": "20",
+      "review_seq": 1
+    },
+    {
+      "artifact": "00",
+      "review_seq": 2
+    },
+    {
+      "artifact": "10",
+      "review_seq": 2
+    },
+    {
+      "artifact": "20",
+      "review_seq": 2
+    },
+    {
+      "artifact": "00",
+      "review_seq": 3
+    },
+    {
+      "artifact": "10",
+      "review_seq": 3
+    },
+    {
+      "artifact": "20",
+      "review_seq": 3
+    },
+    {
+      "artifact": "00",
+      "review_seq": 4
+    },
+    {
+      "artifact": "10",
+      "review_seq": 4
+    },
+    {
+      "artifact": "20",
+      "review_seq": 4
+    },
+    {
+      "artifact": "00",
+      "review_seq": 5
+    },
+    {
+      "artifact": "10",
+      "review_seq": 5
+    },
+    {
+      "artifact": "20",
+      "review_seq": 5
+    },
+    {
+      "artifact": "00",
+      "review_seq": 6
+    },
+    {
+      "artifact": "10",
+      "review_seq": 6
+    },
+    {
+      "artifact": "20",
+      "review_seq": 6
+    },
+    {
+      "artifact": "00",
+      "review_seq": 7
+    },
+    {
+      "artifact": "10",
+      "review_seq": 7
+    },
+    {
+      "artifact": "20",
+      "review_seq": 7
+    },
+    {
+      "artifact": "00",
+      "review_seq": 8
+    },
+    {
+      "artifact": "10",
+      "review_seq": 8
+    },
+    {
+      "artifact": "20",
+      "review_seq": 8
+    },
+    {
+      "artifact": "00",
+      "review_seq": 9
+    },
+    {
+      "artifact": "10",
+      "review_seq": 9
+    },
+    {
+      "artifact": "20",
+      "review_seq": 9
+    },
+    {
+      "artifact": "00",
+      "review_seq": 10
+    },
+    {
+      "artifact": "10",
+      "review_seq": 10
+    },
+    {
+      "artifact": "20",
+      "review_seq": 10
+    },
+    {
+      "artifact": "00",
+      "review_seq": 11
+    },
+    {
+      "artifact": "10",
+      "review_seq": 11
+    },
+    {
+      "artifact": "20",
+      "review_seq": 11
+    },
+    {
+      "artifact": "00",
+      "review_seq": 12
+    },
+    {
+      "artifact": "10",
+      "review_seq": 12
+    },
+    {
+      "artifact": "20",
+      "review_seq": 12
+    }
+  ],
+  "independent_digest": "774d0fd465723f99c17ec1c7777680022267b7a4d08651449ae345290a91bc59",
+  "independent_reviews": {
+    "00": {
+      "checks": {
+        "earliest_attestation": {
+          "notes": "原詩の現存最古層は1568年表示のリゴー版系統。日本の指定月付き人類滅亡命題は現確認範囲で1973年の五島本に達する。1957年のフランス荒廃、1963年書評の同月の宇宙戦争、1968年宣材再録の月が未確認の地球滅亡は、それぞれ適格性の境界が異なる。1958年版や真筆性の留保と同様、成立年は確定しない。",
+          "status": "PASS"
+        },
+        "evidence_integrity": {
+          "notes": "EVD-002の引用はリヨン本の複製で一致する。その他は要約として点検した。",
+          "status": "PASS"
+        },
+        "primary_source_relation": {
+          "notes": "五島の回顧、初巻からの引用、書評の要約、外部報道を区別できる。APの二つの掲載は同一通信社の報道で、同じWiki内の章別紹介とその参照先も独立証拠として扱われていない。",
+          "status": "PASS"
+        },
+        "salient_evidence_completeness": {
+          "notes": "SRC-001〜030を対象に、原詩と邦訳の境界、初巻の信用形成、予告と前兆、破局と救済、版差、外部作用と流通の根拠を点検した。前書きの警告化と巻末加筆の有無は保存されているが、同じ版比較資料にある、予言の信用を支える第3章本文の実質的な差し替えが抽出されていない。F001。",
+          "status": "FINDING"
+        },
+        "source_assessment": {
+          "notes": "古版本の複製、書誌、研究中の本文引用、書評、版比較、同時代報道を用途別に確認した。書評や公開Wikiによる確認は、第一刷本文や放送映像の直接確認に相当しない。",
+          "status": "PASS"
+        },
+        "source_evidence_support": {
+          "notes": "EVD-025は、書評が引用する破局後の帰結を、死または精神・認知の障害に至る描写から、それらが起こりうるという記述に弱めている。F002。",
+          "status": "FINDING"
+        },
+        "uncertainty_preservation": {
+          "notes": "第一刷、版差、先行形、調査母集団、退職例の証拠距離の留保は維持されている。F002では、資料が間接的であるという留保と、資料が伝える著作内での帰結の確かさが混同されている。",
+          "status": "FINDING"
+        }
+      },
+      "findings": [
+        {
+          "category": "salient_evidence_completeness",
+          "evidence_refs": [
+            "EVD-030",
+            "EVD-034",
+            "EVD-035",
+            "EVD-038"
+          ],
+          "finding_id": "F001",
+          "fix_direction": "比較報告に帰属させ、旧文と差し替え後の論法、確認された版の境界を短く記録する。改訂の動機は報告者の推測として扱い、ContentとAnalysisでは初期形と比較用の増刷への帰属を再確認する。",
+          "impact": "Consequence: 初期刊本で用いられた信用付けと、同じ初巻の増刷で確認される象徴的な釈義とを区別して、D06・D08・D09の根拠がどの版に属するかを検証できない。",
+          "rationale": "Requirement: Workflow 20 §5.1・§8.0に従い、採用形の意味形成を左右する版差と、その帰属・確度をEvidenceに保持する。\nPolicy: 個々の的中例の網羅は不要だが、同じ例を使って予言全体の信用を導く論法が変わった場合は、初巻の初期形と既に比較対象に入る増刷とを識別する根拠になる。\nDefect: SRC-020の現物比較報告は、人魚の詩の的中を全予言が当たる根拠とする旧文と、誘惑・破滅の象徴という別説を示す第200版の文を対照し、第190版と第200版の間に差し替えを置く。EVD-034・035にあるのは前書きと最終頁の比較で、EVD-030・038にはこの本文改訂がない。[版本比較報告](https://w.atwiki.jp/nostradamus/pages/2526.html)\nAlternative: 的中例の列挙や巻末加筆の有無からは、当該箇所の論法とその版間の変化を再構成できない。",
+          "severity": "Moderate",
+          "source_refs": [
+            "SRC-020",
+            "SRC-021",
+            "SRC-015"
+          ],
+          "summary": "初巻の的中による信用付けを変更した本文の版差が欠けている。"
+        },
+        {
+          "category": "source_evidence_support",
+          "evidence_refs": [
+            "EVD-025",
+            "EVD-049",
+            "EVD-050"
+          ],
+          "finding_id": "F002",
+          "fix_direction": "EVD-025に、書評の引用が伝える死亡または精神・認知の障害という帰結を記録し、第一刷未照合と通俗形での共有未確認を維持する。Content、summary、Analysisの帰結記述を再照合する。",
+          "impact": "Consequence: 初期刊本の破局後の描写を、衰弱しても死や深刻な障害を免れうる経過として再構成できてしまい、初期刊本が描く生存の意味と終端が変わる。",
+          "rationale": "Requirement: Workflow 20 §5.1・§8.0に従い、採用形の終端と、資料の確度および著作内の帰結の確度を保持する。\nPolicy: 第41版を読んだとする書評経由の確認でも、その書評が引用する描写の強さは帰属付きで保持できる。\nDefect: SRC-015は、生き延びても汚染・放射能にむしばまれ、いずれ死亡するか精神・認知の障害を負うという初巻の描写を引用する。EVD-025では死亡や障害に至りうるとし、いずれかに至るという叙述を弱めている。[第41版を用いた書評](https://kawaraniotiteitanikki.hatenablog.com/entry/2020/08/02/170437)\nAlternative: EVD-049・050は身体変化、争い、生活環境を補うが、生存が救いにならないことを表す死亡または障害という帰結の選言を復元できない。",
+          "severity": "Moderate",
+          "source_refs": [
+            "SRC-015",
+            "SRC-026"
+          ],
+          "summary": "破局後の生存者に描かれる帰結を、可能性だけの記述に弱めている。"
+        }
+      ],
+      "review_notes": "第一刷全文、1965年邦訳の該当頁、1968年宣材の原物、放送映像は未照合。古版本の指定箇所は複製で、1963年書評と一部の後年資料は検索収録で確認した。先行候補を確認した範囲では、1973年の指定月付き人類滅亡命題の最古確認を覆す資料は得られなかった。[リヨン本の複製](https://www.astrologie-mondiale.com/wp-content/uploads/2021/01/Les-propheties-de-Nostradamus-edition-Rigaud.pdf#page=2) [国立国会図書館書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000001314234) [1963年の書評](https://iapsop.com/archive/materials/aberree/aberree_v10_1963-64.pdf#page=5) [1968年宣材の再録](https://kawada0zo.hatenablog.com/entry/20130801/p1)"
+    },
+    "10": {
+      "checks": {
+        "evidence_content_support": {
+          "notes": "CNT-006のMarsの「三月」という具体的な読みに限り、凍結Evidenceから該当する解釈への帰属が追えない。F001。",
+          "status": "FINDING"
+        },
+        "narrative_reconstruction": {
+          "notes": "身体変化と怪物、後継生物の遠い終端、前兆を想起させる東京の終景まで復元できる。必要なcoverage refの選定漏れは確認されなかった。",
+          "status": "PASS"
+        },
+        "salient_content_completeness": {
+          "notes": "EVD-001〜056を比較対象に、原詩・比較形、初巻の信用付けと前兆、破局の主列と後続列、付章・回顧の区別、版本、流通・受容を確認した。凍結Evidenceから保持すべき意味はContent units、variants、uncertaintiesにある。Review 00で確認した書評原文の帰結の強さと比較資料の本文改訂は、凍結Evidenceによる監査では補わず、上流修正後に再評価する。",
+          "status": "PASS"
+        },
+        "structural_probe": {
+          "notes": "P01〜P12を照合。共有核では来訪と滅亡を同じ月に置くことと、大王に滅亡を帰す読みがあることまでを復元できる。",
+          "status": "PASS"
+        },
+        "summary_reconstruction": {
+          "notes": "現行Contentに対し、期日付きの予告、初期刊本に帰属する展開、複数の救済の位置づけ、具体的な終景と現実の不成立が再構成できる。",
+          "status": "PASS"
+        },
+        "uncertainty_preservation": {
+          "notes": "凍結Evidenceに照らし、第一刷、共有機構、後継生物と怪物の同一性、介入の成功条件、退職事例の実際の移動を未確定のまま保持する。",
+          "status": "PASS"
+        },
+        "variant_boundary": {
+          "notes": "指定月付きの日本形を、滅亡を明記しない原詩、必要な先行比較、映画の筋、後続の正体説と期限後の読み替えから識別できる。初巻固有の展開も帰属付きで保持される。",
+          "status": "PASS"
+        }
+      },
+      "findings": [
+        {
+          "category": "evidence_content_support",
+          "content_refs": [
+            "CNT-006",
+            "CNT-008"
+          ],
+          "evidence_refs": [
+            "EVD-002",
+            "EVD-005",
+            "EVD-006"
+          ],
+          "finding_id": "F001",
+          "fix_direction": "例示を凍結Evidenceが示す異読に絞るか、三月の読みを記録する場合は上流で論者と根拠を明示してから対応づける。",
+          "impact": "比較例一つの帰属の追跡性が落ちる。Marsと君臨の主体に異読があること、五島訳との差、原詩の滅亡明記の有無、対象Scopeの判定は他の記述で維持される。",
+          "rationale": "EVD-002・005はMarsの語義と君臨の主体に異読があることを支え、EVD-006は二つの試訳の骨格を支える。これらは三月という具体的な読みと論者を結び付けていない。鈴木が示すラメジャラー説の試訳では三月と読むため、問題はこの具体例への証拠経路にある。[鈴木論文](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/ja)",
+          "severity": "Minor",
+          "summary": "CNT-006でMarsを三月とする読みの帰属を凍結Evidenceから追えない。",
+          "variant_refs": [
+            "VAR-002",
+            "VAR-003"
+          ]
+        }
+      ],
+      "reconstruction": {
+        "analysis_invariance": {
+          "notes": "凍結Contentとの比較では、D07〜D10の予告対象・手掛かり・予測と原因帰属・正体の不確定性、D11〜D17の条件と主列・後続列・対処、D18の現実の受容上の作用、D21の期日と東京の場面が復元できる。上流Findingで示した意味はこの比較に追加していない。",
+          "status": "PASS"
+        },
+        "blind_decode": "日本で広まった予言は、1999年の7の月に恐怖の大王が空から来て人類が滅びると告げる。大王に滅亡を帰す読みもある。下敷きの詩は別の王の復活を来訪の目的とし、滅亡を明記しない。五島訳の第四行では前後にマルスが支配する。初期刊本は過去に予言が当たったという逸話、当時の公害や天変地異、実在に疑義のある予言者自身の解説とされる問答を、未来を読む手掛かりにする。大王の正体には複数候補があり公害が有力。災厄下の暴徒化、それを抑える軍国主義化、核戦争へと進み、汚染と核戦争で人類の大半が死ぬ。水質汚濁で多数が死ぬ別の具体的経路もある。生存者にも衰弱や身体・認知の変化が続き、争いと怪物が描かれる。人類に続く別の生物も遠い未来に太陽系とともに滅びる。生存者、怪物、後継生物の関係は未確定。付章では破局と前兆を確実としつつ、詩を部分的破局と読む余地、内外の変革による運命の変更、人為的破局の予防が別々に語られる。回顧では努力による軽減も語られる。東京の排ガス、警報、ラジオ報道に戻って本が閉じる。現実には不安や退職が報じられ、避難先への移動は未確認で、指定月の滅亡は起きなかった。",
+        "coverage_audit": [
+          {
+            "blind_reconstruction": "指定月と二つの予告を再構成。月への到達は発動規則として扱わない。",
+            "content_ref": "CNT-001",
+            "difference": "NONE",
+            "salient_meaning": "指定月に空からの来訪と滅亡を予告する。"
+          },
+          {
+            "blind_reconstruction": "別の王を復活させる来訪目的と五島訳の前後の支配を復元。",
+            "content_ref": "CNT-002",
+            "difference": "NONE",
+            "salient_meaning": "初巻が引く復活目的とマルスの支配。"
+          },
+          {
+            "blind_reconstruction": "原因帰属を限定し、初巻の六候補と有力な公害説を復元。",
+            "content_ref": "CNT-003",
+            "difference": "NONE",
+            "salient_meaning": "大王に滅亡を帰す読みと、候補はあるが共通機構は定まらないこと。"
+          },
+          {
+            "blind_reconstruction": "三つの主張を区別して復元。通俗形に共通する対処は不明。",
+            "content_ref": "CNT-004",
+            "difference": "NONE",
+            "salient_meaning": "人為的破滅の予防、内外の変革による運命変更、回顧上の軽減。"
+          },
+          {
+            "blind_reconstruction": "指定月の全滅予告の不成立を復元。",
+            "content_ref": "CNT-005",
+            "difference": "NONE",
+            "salient_meaning": "現実には指定月の滅亡が起きなかった。"
+          },
+          {
+            "blind_reconstruction": "原詩と日本の滅亡解釈を区別し、第四行の五島訳を帰属付きで復元。",
+            "content_ref": "CNT-006",
+            "difference": "NONE",
+            "notes": "比較用の個々の異読は要約の必須範囲外。",
+            "salient_meaning": "原詩は来訪・復活とMarsを置くが人類滅亡を明記しない。"
+          },
+          {
+            "blind_reconstruction": "受容上の不安が実際に報じられたことを復元。",
+            "content_ref": "CNT-012",
+            "difference": "NONE",
+            "notes": "調査内訳と追加の反響例はContentで追跡できる。",
+            "salient_meaning": "現実側に不安を覚えた受容者がいた。"
+          },
+          {
+            "blind_reconstruction": "洪水を予想した退職、報道経路と移動の留保を復元。",
+            "content_ref": "CNT-013",
+            "difference": "NONE",
+            "notes": "別個のテレビ企画はContentに保存される。",
+            "salient_meaning": "予言の受容に伴う退職例が間接報道され、移動は未確認。"
+          },
+          {
+            "blind_reconstruction": "水質汚濁の経路と、身体・認知の変化、怪物、太陽系消滅までを帰属・留保付きで復元。",
+            "content_ref": "CNT-017",
+            "difference": "NONE",
+            "salient_meaning": "暴徒化から軍国主義化と核戦争へ至る初巻の解釈、汚染による死、破局後の身体変化・怪物・後継生物の終端。"
+          },
+          {
+            "blind_reconstruction": "確実視と別読を併記し、排ガス・警報・ラジオに戻る結びを復元。",
+            "content_ref": "CNT-018",
+            "difference": "NONE",
+            "salient_meaning": "付章の確実視と部分的破局という別読、前兆に呼応する東京の終景。"
+          },
+          {
+            "blind_reconstruction": "三つの手掛かりの役割と問答の留保を復元。",
+            "content_ref": "CNT-019",
+            "difference": "NONE",
+            "salient_meaning": "過去の的中による信用付け、現在の前兆、史料性に疑義のある問答による権威付け。"
+          }
+        ],
+        "probes": [
+          {
+            "blind": "来訪する大王、復活する別の王、マルス、予告を読む五島と問答で権威を与える予言者。",
+            "difference": "NONE",
+            "notes": "本文理解に必要な問答の機能と疑義は要約から復元できる。",
+            "probe_id": "P01",
+            "reference": "同じ役割。初巻の問答には聞き手の王と記録者も置かれる。"
+          },
+          {
+            "blind": "人類が最終被害を受け、初巻では汚染される水や破局後の生存者、復活させられる王が現れる。",
+            "difference": "NONE",
+            "probe_id": "P02",
+            "reference": "同じ。共有核に共通する直接作用対象は特定されない。"
+          },
+          {
+            "blind": "指定月は来訪と滅亡の時期。暦や受容行為を発動条件とする根拠はない。",
+            "difference": "NONE",
+            "probe_id": "P03",
+            "reference": "同じ。前兆は接近を読む徴候として提示される。"
+          },
+          {
+            "blind": "来訪者に滅亡を帰す読みはあるが、大王の正体には複数候補があって公害が有力。",
+            "difference": "NONE",
+            "probe_id": "P04",
+            "reference": "同じ。単一の正体は確定しない。"
+          },
+          {
+            "blind": "復活とマルスを暴徒化・軍国主義化・核戦争と読み、公害の一経路では水質汚濁で多数が死ぬ。",
+            "difference": "NONE",
+            "probe_id": "P05",
+            "reference": "同じ。水質汚濁の曝露経路と共有機構は未特定。"
+          },
+          {
+            "blind": "破局で大多数が死に、生存者も衰え、外見や認知が変化する。",
+            "difference": "NONE",
+            "probe_id": "P06",
+            "reference": "同じ。地上を覆う怪物の由来や生存者との同一性は不明。"
+          },
+          {
+            "blind": "指定月、前後のマルス、先立つ徴候、破局後の衰弱、遠い未来の終末。",
+            "difference": "NONE",
+            "notes": "遠く隔たった終端と具体的な因果の未確認が保存されている。",
+            "probe_id": "P07",
+            "reference": "同じ。第5章紹介の年数には起点不明の留保がある。"
+          },
+          {
+            "blind": "共有の禁忌や再現的発動規則は不明。付章には確実視と部分的破局という別読がある。",
+            "difference": "NONE",
+            "probe_id": "P08",
+            "reference": "同じ。別読と介入の条件は区別される。"
+          },
+          {
+            "blind": "汚染や戦争につながる行動の克服による予防、内外の変革、回顧上の軽減。",
+            "difference": "NONE",
+            "probe_id": "P09",
+            "reference": "同じ。人為的破滅の予防に限る記述と運命変更論、回顧を区別する。"
+          },
+          {
+            "blind": "予告上の死滅、被害の続く生存者と怪物、後継生物の死滅、前兆を反復する東京の結び、現実の不成立。",
+            "difference": "NONE",
+            "probe_id": "P10",
+            "reference": "同じ終端。東京の場面は現在に戻る結びとして語られる。"
+          },
+          {
+            "blind": "大王の実体、共有機構、第一刷、回避の十分条件、後続帰結間の関係、実際の避難は不明。",
+            "difference": "NONE",
+            "probe_id": "P11",
+            "reference": "同じ。初期刊本・章別紹介・回顧と現実の観察で留保が異なる。"
+          },
+          {
+            "blind": "原詩は復活とマルスを含み滅亡を明記しない。初巻の具体化と通俗形を区別し、後続の正体説と事後解釈を除く。",
+            "difference": "NONE",
+            "probe_id": "P12",
+            "reference": "同じ。先行比較の訳語・媒体史と個別の後続説はContentに残る。"
+          }
+        ],
+        "reference_story": "対象は五島本を中心とする日本の指定月付き人類滅亡説。1999年の7の月に天空から恐怖の大王が来て人類が滅びると予告され、五島の初期刊本と受容の一部は滅亡を大王の作用と読む。通俗形に共通する発動条件、正体、機構は定まらない。原詩にはもう一人の王の復活とMarsの句があるが、滅亡は明記されず、五島訳では前後にマルスが支配を始める。初巻は過去の的中とされる話、現代の天変地異や公害、予言者本人の解説とされる実在に疑義のある問答によって予告を支える。著作形では大王の正体に複数候補を示し、公害を有力視する。復活を民衆の暴徒化、マルスの支配を抑圧のための軍国主義化と核戦争に読む。汚染と核戦争から大多数の死に至り、水質汚濁による多数死も一経路として語られる。生存者の衰弱、死や精神・認知の障害、脱毛や皮の剥離、争いと地上の怪物、塩にも事欠く生活が描かれる。後継生物も遠い未来に太陽系の消滅とともに滅びるが、怪物の由来と遠い終端までの因果は不明。付章の破局の確実視、部分的破局という詩の別読、内外の変革、人為的破局の予防と回顧上の軽減には確認経路と意味の違いがある。結びは排ガスやスモッグ警報、軍備増強や海底火山・地震などを告げるラジオが響く東京に戻る。現実には不安と退職例が報告され、移動は未確認で、固定期日の滅亡は起きなかった。",
+        "verdict": "PASS"
+      }
+    },
+    "20": {
+      "checks": {
+        "analysis_invariance": {
+          "notes": "現行Scoped Contentに対して、要約から重点次元の意味構造、著作形と共有核の境界、実際の受容上の作用と固定期日の照合を復元できる。上流修正後には再照合が必要。",
+          "status": "PASS"
+        },
+        "causality": {
+          "notes": "前兆、発動、予定時点を別に扱う。D16は共有の主帰結に至る時間編成をUとし、著作形の災厄から核戦争へ進む順序と破局後の緩慢な衰弱を帰属付きで保持する。",
+          "status": "PASS"
+        },
+        "content_layer_bypass": {
+          "notes": "必須判断と再構成はScoped Contentの内容で支持される。Review 00で確認した追加の版差や原文の帰結の強さをAnalysisの正当化には用いていない。",
+          "status": "PASS"
+        },
+        "d12_d13_d15_causal_chain": {
+          "notes": "共有核の帰結は人類規模の死で、直接作用の対象と機構は未特定。水質汚濁による多数死は初巻固有の一経路であり、破局後の生存者への作用も別の列として読める。D15の副帰結は生存者の身体変化と認知障害に帰属する。",
+          "status": "PASS"
+        },
+        "d18_scope_independent_x_evidence": {
+          "notes": "L3はCNT-013の同時代報道に基づく。退職は他誌経由、テレビ企画は同時代の外部報道で、いずれも対象の滅亡予告への反応として記述される。移動の実施や効果の一般化はしていない。",
+          "status": "PASS"
+        },
+        "d19_publicability_vs_national_distribution": {
+          "notes": "全国的大衆への到達をIで採る根拠は、一般読者への普及報告と初巻の200万部規模の販売報告を合わせたCNT-010。公開Webと若年層の受容は別の範囲として扱い、全国の信奉率や地域別到達は推定していない。",
+          "status": "PASS"
+        },
+        "d20_missing_info_vs_no_one_knows": {
+          "notes": "CNT-019の問答が描く予言者・王・記録者の情報伝達を認めた上で、知識の保持者類型とアクセスの範囲はUのままにしている。",
+          "status": "PASS"
+        },
+        "d21_reality_anchor": {
+          "notes": "共有核は現実の暦と照合可能で、A2の具体的な場所は初巻の東京の終景に求めている。出典の実在性や、東京に関する推測をもって現実の制度・史実が原因になるとは判定していない。",
+          "status": "PASS"
+        },
+        "dimension_semantics": {
+          "notes": "D01–D06は成立と確認流通、媒体と到達、変容と提示を区別する。D07–D10は下記モデルと整合。D11–D17は発動、直接作用、帰結、時間、対処を分ける。D18–D21は独立checkのとおり。",
+          "status": "PASS"
+        },
+        "entry_classification": {
+          "notes": "終末予言・オカルト／命題型予言は、特定の暦月に人類滅亡を告げる中核と整合する。著作形には物語化された描写が付随する。",
+          "status": "PASS"
+        },
+        "evidence_confidence_ceiling": {
+          "notes": "主帰結の負性は明示された死滅から判定できる。刷の未特定、現実作用の間接報道、発行部数の差、現在の徴候の歴史的因果については、判定を支える範囲に確度が限定されている。",
+          "status": "PASS"
+        },
+        "semantic_traceability": {
+          "notes": "主張はScoped Contentで追跡できる。とくに問答、具体的な水質汚濁経路、前兆と東京の終景はCNT-017〜019に根拠と留保がある。",
+          "status": "PASS"
+        },
+        "status_reasoning": {
+          "notes": "D01の成立年代、D10–D13の共有部分、D16の主列の時間編成、D20の保持者類型のUは具体的な証拠不足に対応する。間接確認に依存する判定はIに限定されている。",
+          "status": "PASS"
+        },
+        "taxonomy_gap": {
+          "notes": "D06の予言者の無謬性に基づく確実視、D09の兆候の解釈を要しない単発・期日付きの予告、D17の倫理・社会的な行動による介入は、既存Childが要求する構造との違いが示されている。",
+          "status": "PASS"
+        },
+        "version_scope": {
+          "notes": "1973年五島本を中心に確認される日本の指定月付き滅亡説を主対象とする。初巻固有の解釈は帰属付きで含め、先行比較と後続形は主列の判定から除く。",
+          "status": "PASS"
+        }
+      },
+      "findings": [],
+      "sensemaking_reconstruction": {
+        "content_refs": [
+          "CNT-001",
+          "CNT-002",
+          "CNT-003",
+          "CNT-004",
+          "CNT-017",
+          "CNT-018",
+          "CNT-019"
+        ],
+        "dimension_refs": [
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11"
+        ],
+        "model": "D07の問いは、人類に将来の破局が訪れるか、訪れるならいつか。D08では予言詩の文面から時期と来訪を取り出し、著作形では的中とされる事例の積み重ね、予言者自身の説明とされる問答、そして公害や天変地異を別々の手掛かりにする。D09の主操作は、破局を特定の月に置き、予測できる形にすること。大王に滅亡を帰す読みと、著作形で現在の災厄を前兆とする操作もある。D10では来訪者に破局を帰す読みにも、候補間で共通する単一の存在種は確定しない。指定月や前兆に発動効力は与えられておらず、初巻の具体的な作用や救済の条件は著作形に属する。",
+        "notes": "文書を手掛かりとすることと、前兆を予測へ変換することは別の判断。期日を与える主操作に対するD09のtaxonomy gapは、著作形の前兆のSecondaryと両立する。",
+        "status": "PASS"
+      }
+    }
+  },
+  "reconciliation": {
+    "challenge_outcomes": [],
+    "history_assessment": {
+      "00": "Review 012/00と凍結版は同一blob。012/00 F001の誌名脱落はJ-STAGEで確認でき、現行00:F003として復元した。011/00 F002と012/00 F002は判定を撤回する。SRC-020の分類表は初版、第8版、第20版、第50版の順で、項目4の値は旧、旧、旧、重版用。本文と表直後の補足は第20版を重版用としており、EVD-034が記録した不一致は実在する。前回は第50版の値を第20版へ対応させた。011/00 F001の水質汚濁による致死経路はEVD-056で解消した。001〜010/00で指摘された候補の重み付け、救済、先行比較、流通、破局の主列・後続列の欠落や退職例の過剰主張も、現在のEVD-022〜055とEVD-017の訂正により解消している。独立候補00:F001は撤回した。SRC-020の人魚の釈義の差し替えは実在するが、1974年の改訂を採用した初期形の判断に必要とする根拠がなく、EVD-030・038で初期形の信用付けと前兆の役割は検証できる。現行00:F002は新規。008/00 F001と009/00 F001は身体変化・怪物の欠落であり、今回はSRC-015の同じ引用範囲で、死亡または障害に至る叙述を可能性へ弱めた別の欠陥を扱う。[版本比較の分類表と本文](https://w.atwiki.jp/nostradamus/pages/2526.html)",
+      "10": "Review 012/10と凍結版は同一blob。012/10 F001は判定を撤回する。EVD-034とCNT-020は、SRC-020の分類表と本文が第20版について実際に食い違うことを保持する。現行10:F001は新規のMinorで、Marsを三月とする具体例のEvidenceへの追跡性を扱う。これは002/10 F001の星位による歴史反復の欠落とは別であり、星位の関係はCNT-008に保存されている。001〜007/10の受容上の原因帰属、販売による普及、退職と移動の区別、共有核・第四行・無謬性、救済条件、東京の終景、宇宙人候補、過去の的中頻度、Webの来訪元に関する指摘は現行Contentまたはsummaryで解消した。010/10 F001の第10巻98番の異読は、現行の保存基準では再要求しない。CNT-017が身体像を五島訳とその読解に明示的に帰属させ、怪物との同一性も留保するため、解説者の別訳の未再掲によって採用形の作用・帰結や必要な比較境界は変わらない。固定Blind Decode、probeのblind欄、coverageのblind欄は変更していない。",
+      "20": "012/20 F001は解消。更新されたD20はCNT-019を参照し、予言者の追加解釈、王への伝達、セザールによる記録とされる経路、五島による紹介を評価する。専門性や権限によってアクセスが決まる根拠が不足するため、coding rules §26上のUを具体的に支持できる。011/20 F001と009/20 F001も解消。D09は指定月付き予測を共有核としてtaxonomy gapに記録し、原因帰属および著作形の前兆化をSecondaryに限定した。003/20 F001で求めた回避規則のSecondaryは、現行では二枠の選択理由と、manifestation・D17に残した介入構造から検証でき、別のSecondary選択を必須とする根拠はない。009/20 F002・F003と010/20 F001・F002で問われた因果列・時間編成について、現行の§6・§18〜22に従い、共有核の死亡に至る主列と著作形の後続列を分けた。水質汚濁の経路、身体変化、緩慢な衰弱が帰属付きで保持され、D12・D13・D16のUを支持する。001〜008/20の他の指摘は、販売と実到達の根拠、媒体別の再提示の限定、D05のI、D06・D17のgap、D08の根拠、D21の東京アンカー、成立・発動・予告時点の区別、および修正後のsummaryで解消した。現行のAnalysis Findingはなし。"
+    },
+    "review_changes": {
+      "00": {
+        "checks": {
+          "earliest_attestation": {
+            "notes": "原詩の現存最古層は1568年表示のリゴー版系統。日本の指定月付き人類滅亡命題の最古確認は1973年の五島本。1957年のフランス荒廃、1963年書評の同月の宇宙戦争、1968年宣材再録の月が未確認の地球滅亡は、それぞれ対象形と区別できる。成立年と真筆性は未確定。",
+            "status": "PASS"
+          },
+          "evidence_integrity": {
+            "notes": "EVD-002の引用はリヨン本の複製と一致する。その他は要約として点検した。",
+            "status": "PASS"
+          },
+          "primary_source_relation": {
+            "notes": "五島の回顧、初巻からの引用、書評の要約、外部報道の証拠距離が区別される。APの同日別掲と、同じWiki内の章別紹介・参照先は、それぞれ独立証拠として扱われていない。",
+            "status": "PASS"
+          },
+          "salient_evidence_completeness": {
+            "notes": "SRC-001〜030について、原詩と日本形の境界、初巻の信用形成と前兆、破局と救済、版差、受容・流通の根拠を確認した。初期刊本の的中による信用付けはEVD-030・038から復元でき、後の増刷で人魚の解釈が変わったことは、採用形の必須判断を検証する追加要件に当たらない。破局後の帰結の確度は既存Evidenceの支持の問題としてF002に記録した。",
+            "status": "PASS"
+          },
+          "source_assessment": {
+            "notes": "SRC-004の掲載誌名に局所的な誤りが残る。論文の同定とEvidenceの検証は可能。F003。",
+            "status": "FINDING"
+          },
+          "source_evidence_support": {
+            "notes": "EVD-025は、書評が引用する破局後の帰結を、死または精神・認知の障害に至る描写から、それらが起こりうるという記述に弱めている。F002。EVD-034は、比較表の第20版欄と報告本文の実際の不一致を保持している。",
+            "status": "FINDING"
+          },
+          "uncertainty_preservation": {
+            "notes": "F002では、資料が間接的であるという留保と、資料が伝える著作内での帰結の強さが混同されている。第一刷、版差、先行形、調査母集団、退職例の証拠距離に関する留保は維持されている。",
+            "status": "FINDING"
+          }
+        },
+        "findings": [
+          {
+            "category": "source_evidence_support",
+            "evidence_refs": [
+              "EVD-025",
+              "EVD-049",
+              "EVD-050"
+            ],
+            "finding_id": "F002",
+            "fix_direction": "EVD-025に、書評の引用が伝える死亡または精神・認知の障害という帰結を記録し、第一刷未照合と通俗形での共有未確認を維持する。Content、summary、Analysisの帰結記述を再照合する。",
+            "impact": "Consequence: 初期刊本の破局後の描写を、衰弱しても死や深刻な障害を免れうる経過として再構成できてしまい、初期刊本が描く生存の意味と終端が変わる。",
+            "rationale": "Requirement: Workflow 20 §5.1・§8.0に従い、採用形の終端と、資料の確度および著作内の帰結の確度を保持する。\nPolicy: 第41版を読んだとする書評経由の確認でも、その書評が引用する描写の強さは帰属付きで保持できる。\nDefect: SRC-015は、生き延びても汚染・放射能にむしばまれ、いずれ死亡するか精神・認知の障害を負うという初巻の描写を引用する。EVD-025は死亡や障害に至りうるとし、いずれかに至るという叙述を弱めている。\nAlternative: EVD-049・050は身体変化、争い、生活環境を補うが、死亡または深刻な障害という著作内の帰結を復元できない。[第41版を用いた書評](https://kawaraniotiteitanikki.hatenablog.com/entry/2020/08/02/170437)",
+            "severity": "Moderate",
+            "source_refs": [
+              "SRC-015",
+              "SRC-026"
+            ],
+            "summary": "破局後の生存者に描かれる帰結を、可能性だけの記述に弱めている。"
+          },
+          {
+            "category": "source_assessment",
+            "evidence_refs": [
+              "EVD-008"
+            ],
+            "finding_id": "F003",
+            "fix_direction": "SRC-004のlocatorの誌名を正式名称に合わせる。",
+            "impact": "誌名での検索・照合に手間がかかる。題名、著者、巻、URLで論文は一意に同定でき、EVD-008の参照箇所と現存最古層の判断は維持される。",
+            "notes": "Review 012/00 F001と同じ記載が同一blobに残る。",
+            "rationale": "SRC-004のlocatorは『フランス語フランス文学』と記す。J-STAGEの正式誌名は『フランス語フランス文学研究』である。[J-STAGE掲載記録](https://www.jstage.jst.go.jp/article/ellf/126/0/126_27/_article/-char/ja/)",
+            "severity": "Minor",
+            "source_refs": [
+              "SRC-004"
+            ],
+            "summary": "SRC-004の掲載誌名から「研究」が脱落している。"
+          }
+        ],
+        "review_notes": "第一刷全文、1965年邦訳の該当頁、1968年宣材原物、放送映像は未照合。古版本の指定箇所は複製で、1963年書評と一部の後年資料は検索収録で確認した。照合した先行候補から1973年の最古確認を覆す資料は得られなかった。[リヨン本の複製](https://www.astrologie-mondiale.com/wp-content/uploads/2021/01/Les-propheties-de-Nostradamus-edition-Rigaud.pdf#page=2) [国立国会図書館書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000001314234) [1963年の書評](https://iapsop.com/archive/materials/aberree/aberree_v10_1963-64.pdf#page=5) [1968年宣材の再録](https://kawada0zo.hatenablog.com/entry/20130801/p1)"
+      }
+    }
+  }
+}
