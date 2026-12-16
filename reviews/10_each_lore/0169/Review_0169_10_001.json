@@ -1,0 +1,235 @@
+{
+  "artifact": "10",
+  "checks": {
+    "evidence_content_support": {
+      "notes": "CNT-001〜016と異伝・留保をEvidenceと照合した。CNT-013の退避時期に、報道日からは決まらない月を付与している。",
+      "status": "FINDING"
+    },
+    "narrative_reconstruction": {
+      "notes": "現在のContentに含まれる伝承本体の具体的な命題と終端を再構成できる。",
+      "status": "PASS"
+    },
+    "salient_content_completeness": {
+      "notes": "EVD-001〜021を監査した。古版本・異読・先行邦訳、1973年著作と回顧、期日までの再提示・外部作用、反証・後続形の主要境界は追跡できる。EVD-004が明示する大王への原因帰属と初巻のベストセラー化が、それぞれ重点判断と現行の流通範囲判定を検証できる形で保持されていない。Review 00で確認したEvidence自体の欠落はこの判定の根拠に含めていない。",
+      "status": "FINDING"
+    },
+    "structural_probe": {
+      "notes": "P01〜P12を照合した。来訪と滅亡の間隔、作用、確実な対処が未確定であることを保持している。",
+      "status": "PASS"
+    },
+    "summary_reconstruction": {
+      "notes": "現在のContentから復元できる対象形の年月、二人の王、来訪目的、破局、軽減の留保、現実の反証を再構成できる。必要なcoverage refの選定漏れは確認しなかった。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "原刊の措辞、解釈・機序、対処の十分条件、受容規模の主要な留保は保持される。CNT-013では退避の実施時期の留保が失われている。",
+      "status": "FINDING"
+    },
+    "variant_boundary": {
+      "notes": "古版本、研究上の別読、後続の正体説、事後の読み替え、映画を識別できる。五島の著作形に帰属する復活の目的と軽減の余地も通俗形から区別される。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "salient_content_completeness",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-003"
+      ],
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-016"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "日本で広まった理解の一つとして、大王に滅亡を帰属させる読みをCNT-003等に保存する。原詩の復活目的、通俗的再提示の措辞、具体機序の未確定を併記する。",
+      "impact": "D09で期限付き予測と独立の原因帰属があるかを判断できず、大王の実体・機序の不明と、受容された因果主張の有無が混同される。",
+      "rationale": "EVD-004の根拠となる鈴木p.51では、日本で定着した理解の大王を人類を滅ぼす主体として記す。CNT-002・003は来訪の目的と区別して来訪の先に滅亡を見込むとし、原因帰属が明示される読みと、期限に二つの出来事を予告する読みを識別できる記述がない。[鈴木「第10巻72番について」](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/ja)",
+      "severity": "Moderate",
+      "summary": "大王が人類を滅ぼすという受容上の原因帰属が、来訪と滅亡の先後に縮約されている。",
+      "variant_refs": [
+        "VAR-001"
+      ]
+    },
+    {
+      "category": "salient_content_completeness",
+      "content_refs": [
+        "CNT-010"
+      ],
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-014"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "CNT-010に、鈴木による対象初巻のベストセラー化の確認を追記する。信奉率や地域別到達範囲の留保は維持する。",
+      "impact": "現行D19の全国的大衆判定について、公開可能性や取材された反響から実際の書籍普及を区別して検証できない。",
+      "rationale": "EVD-004は対象の初巻のベストセラー化を明示する。CNT-010は大きな反響と若年層への浸透を述べるが、販売を通じた普及を特定できない。これが現行D19で使われている独立した流通の根拠である。",
+      "severity": "Minor",
+      "summary": "初巻の販売面での普及が一般的な反響に縮約されている。"
+    },
+    {
+      "category": "evidence_content_support",
+      "content_refs": [
+        "CNT-013"
+      ],
+      "evidence_refs": [
+        "EVD-017"
+      ],
+      "finding_id": "F003",
+      "fix_direction": "7月1日は報道日に掛ける。退職・退避の実施日は未確定とし、他誌経由の帰属を維持する。",
+      "impact": "外部作用が指定月に入ってから起きたという時系列を、報道日の情報から誤って確定する。",
+      "rationale": "EVD-017とSRC-009が確認できるのは、1999年7月1日付の記事が先行する雑誌報道を引き、既に退職した人物の退避事例を紹介したことまでである。CNT-013の冒頭は実際の退避が7月に起きたと読める。[The Guardianの同時代報道](https://www.theguardian.com/world/1999/jul/01/jonathanwatts)",
+      "severity": "Minor",
+      "summary": "CNT-013が退避事例の実施月を過剰に特定している。"
+    }
+  ],
+  "reconstruction": {
+    "analysis_invariance": {
+      "notes": "凍結Contentに表現された範囲では、詩句からの期日予測、因果源と作用の留保、被害・軽減・外部反応、実暦での照合を独立に復元できる。Contentに欠ける意味は補わず、上流修正後の再評価に残す。",
+      "status": "PASS"
+    },
+    "blind_decode": "日本で広まった予告では、1999年の7の月に恐怖の大王が空から来て人類が滅亡する。下敷きの詩では来訪の目的はアンゴルモアの大王の復活で、滅亡の明記はない。五島は汚染と核兵器を破局の危険例に挙げるが、大王の実体や来訪・復活から滅亡への仕組み、時間差は不明。読者の操作は条件にならない。五島の後年の説明では、初巻末尾で考えを改め努力すれば全滅を部分的破滅に抑えられる余地を示した。原刊の文言と十分条件は未確定で、定型句に具体策はない。現実には不安や予想災害を避けようとした例があり、1999年7月に人類は滅亡しなかった。大王の後続同定と期限後の読み替えは対象外。",
+    "coverage_audit": [
+      {
+        "blind_reconstruction": "年月、空からの来訪、破局の予告を復元。",
+        "content_ref": "CNT-001",
+        "difference": "NONE",
+        "salient_meaning": "1999年の7の月に空から大王が来るという期限付き予告。"
+      },
+      {
+        "blind_reconstruction": "二人の役割、目的と滅亡の区別、機序の留保を復元。",
+        "content_ref": "CNT-002",
+        "difference": "NONE",
+        "salient_meaning": "来訪目的は別の王の復活。復活経由の滅亡は特定できない。"
+      },
+      {
+        "blind_reconstruction": "人類滅亡の予告、具体的な脅威例、統一機序の未確定を復元。",
+        "content_ref": "CNT-003",
+        "difference": "NONE",
+        "salient_meaning": "通俗形の全滅と、著作形の汚染・核兵器の例証。"
+      },
+      {
+        "blind_reconstruction": "努力で部分的破滅に抑えうるという留保と、確実な手順の未確定を復元。",
+        "content_ref": "CNT-004",
+        "difference": "NONE",
+        "salient_meaning": "後年の回顧に帰属する条件付き軽減。"
+      },
+      {
+        "blind_reconstruction": "現実の期日不成立を独立した終端として復元。",
+        "content_ref": "CNT-005",
+        "difference": "NONE",
+        "salient_meaning": "現実の指定月に人類滅亡が起きなかった。"
+      },
+      {
+        "blind_reconstruction": "共有する二王構造と日本形に加わる滅亡予告を識別。",
+        "content_ref": "CNT-006",
+        "difference": "NONE",
+        "notes": "Marsの異読は比較用Contentで確認できる。",
+        "salient_meaning": "比較詩は来訪と復活を持つが、人類滅亡を明記しない。"
+      },
+      {
+        "blind_reconstruction": "不安の実例があることを復元。",
+        "content_ref": "CNT-012",
+        "difference": "NONE",
+        "notes": "年別割合や調査母集団はContentで検証できる。",
+        "salient_meaning": "現実の受容者に不安の例がある。"
+      },
+      {
+        "blind_reconstruction": "個人の実際の行動と、予告内の対処規則を区別。",
+        "content_ref": "CNT-013",
+        "difference": "NONE",
+        "notes": "退避の実施時期の過剰特定はContent側にあり、summaryは同じ月を付与していない。",
+        "salient_meaning": "現実の受容者が予想した危険を避けようとした例がある。"
+      }
+    ],
+    "probes": [
+      {
+        "blind": "来訪する恐怖の大王と復活の対象となるアンゴルモアの大王。",
+        "difference": "NONE",
+        "probe_id": "P01",
+        "reference": "来訪者と、その来訪目的に置かれた別の王。"
+      },
+      {
+        "blind": "予告された破局の被害は全人類に及ぶ。復活は別の王に向けられる。",
+        "difference": "NONE",
+        "probe_id": "P02",
+        "reference": "人類は終端の被害を受け、アンゴルモアの大王は復活の対象として名指される。"
+      },
+      {
+        "blind": "1999年の7の月に来訪が予告される。読者の操作は要しない。",
+        "difference": "NONE",
+        "probe_id": "P03",
+        "reference": "特定年月の到来が条件で、読者が起動する規則は示されない。"
+      },
+      {
+        "blind": "恐怖の大王は破局と結び付くが実体は不明。",
+        "difference": "NONE",
+        "probe_id": "P04",
+        "reference": "来訪する王と破局を結ぶ。汚染や核兵器と王を一対一に同定できない。"
+      },
+      {
+        "blind": "来訪目的は復活。来訪・復活から滅亡への作用は不明で、汚染と核兵器は危険例。",
+        "difference": "NONE",
+        "probe_id": "P05",
+        "reference": "復活目的と破局予告を区別でき、具体的作用とその経路は未確定。"
+      },
+      {
+        "blind": "来訪から人類滅亡を見込む。回顧された著作形では全滅を部分的破滅まで軽減しうる。",
+        "difference": "NONE",
+        "probe_id": "P06",
+        "reference": "通常状態から破局を見込む予告と、行動変更による被害軽減の余地。"
+      },
+      {
+        "blind": "期日は1999年の7の月、到来と破局の時間差は不明。",
+        "difference": "NONE",
+        "probe_id": "P07",
+        "reference": "到来の先に破局を置く。指定月と出来事の先後は分かり、間隔は定まらない。"
+      },
+      {
+        "blind": "期日指定はある。通俗形に禁忌や具体的手順は示されない。",
+        "difference": "NONE",
+        "probe_id": "P08",
+        "reference": "月の指定と、著者回顧に帰属する努力の条件を区別する。"
+      },
+      {
+        "blind": "考えを改め努力するという軽減の余地。現実の退避は個人の反応。",
+        "difference": "NONE",
+        "probe_id": "P09",
+        "reference": "五島が回顧する軽減の方向と、受容者による退避の報告を区別する。"
+      },
+      {
+        "blind": "予告は全滅。著作形には部分的破滅の余地があり、現実の指定月には滅亡しなかった。",
+        "difference": "NONE",
+        "probe_id": "P10",
+        "reference": "予告、著者回顧の条件付き帰結、現実の期日不成立という三つの終端。"
+      },
+      {
+        "blind": "大王の実体、破局への具体的経路、軽減の十分条件と原文は未確定。",
+        "difference": "NONE",
+        "probe_id": "P11",
+        "reference": "王の統一的同定、具体作用、回避条件と原刊末尾の文言を確定できない。"
+      },
+      {
+        "blind": "先行詩の来訪・復活と日本形の滅亡を分け、後続同定・事後解釈を除外する。",
+        "difference": "NONE",
+        "notes": "映画の筋やMarsの具体的異読は比較用Contentにあり、対象形の再構成に必要な差は要約から分かる。",
+        "probe_id": "P12",
+        "reference": "古版本、五島の著作形と通俗形、後続の具体的同定・事後解釈・創作翻案の境界がある。"
+      }
+    ],
+    "reference_story": "1973年刊の五島本を中心に、1999年の7の月に空から恐怖の大王が来て、その先に人類滅亡があるという予告が日本で広まった。著作が引く詩句にはアンゴルモアの大王を甦らせる目的があり、比較対象の四行詩に人類滅亡の明文はない。著作では環境汚染や核兵器が例証となるが、大王の実体、復活方法、滅亡に至る作用や時間差は定まらない。五島の後年の説明では、人類が考えを改め努力を続ければ全滅を部分的破滅に抑えうる。これは著作形に帰属し、確実な手順と初巻末尾の文言は未確認である。期日をめぐって現実に不安や退避の報告があった。指定月に人類は滅亡しなかった。後続の正体説、事後の成就解釈、映画固有の筋は対象形に含まれない。",
+    "verdict": "PASS"
+  },
+  "review_notes": "再構成の判定は凍結Content内の要約責務に対するもの。EvidenceからContentへの抽出不足と、退避の実施月の過剰特定はそれぞれ独立に判定した。",
+  "review_seq": 1,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_10_contents.json",
+    "blob_sha": "9084ff2489b263dfa038d146325970e7d5419ca2",
+    "commit_sha": "e65e2a0ca2358284970f1b01b9a0e57bc7d6908e",
+    "reviewed_at": "2026-12-14T12:19:54Z"
+  },
+  "verdict": "Moderate"
+}

@@ -1,0 +1,80 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "原詩の現存最古層は1568年表示のリゴー版系統。日本の指定月付き人類滅亡命題の最古確認は1973年の五島本。1957年のフランス荒廃、1963年書評の同月の宇宙戦争、1968年宣材再録の月が未確認の地球滅亡は、それぞれ対象形と区別できる。成立年と真筆性は未確定。",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "EVD-002の引用はリヨン本の複製と一致する。その他は要約として点検した。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "五島の回顧、初巻からの引用、書評の要約、外部報道の証拠距離が区別される。APの同日別掲と、同じWiki内の章別紹介・参照先は、それぞれ独立証拠として扱われていない。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜030について、原詩と日本形の境界、初巻の信用形成と前兆、破局と救済、版差、受容・流通の根拠を確認した。初期刊本の的中による信用付けはEVD-030・038から復元でき、後の増刷で人魚の解釈が変わったことは、採用形の必須判断を検証する追加要件に当たらない。破局後の帰結の確度は既存Evidenceの支持の問題としてF002に記録した。",
+      "status": "PASS"
+    },
+    "source_assessment": {
+      "notes": "SRC-004の掲載誌名に局所的な誤りが残る。論文の同定とEvidenceの検証は可能。F003。",
+      "status": "FINDING"
+    },
+    "source_evidence_support": {
+      "notes": "EVD-025は、書評が引用する破局後の帰結を、死または精神・認知の障害に至る描写から、それらが起こりうるという記述に弱めている。F002。EVD-034は、比較表の第20版欄と報告本文の実際の不一致を保持している。",
+      "status": "FINDING"
+    },
+    "uncertainty_preservation": {
+      "notes": "F002では、資料が間接的であるという留保と、資料が伝える著作内での帰結の強さが混同されている。第一刷、版差、先行形、調査母集団、退職例の証拠距離に関する留保は維持されている。",
+      "status": "FINDING"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "source_evidence_support",
+      "evidence_refs": [
+        "EVD-025",
+        "EVD-049",
+        "EVD-050"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "EVD-025に、書評の引用が伝える死亡または精神・認知の障害という帰結を記録し、第一刷未照合と通俗形での共有未確認を維持する。Content、summary、Analysisの帰結記述を再照合する。",
+      "impact": "Consequence: 初期刊本の破局後の描写を、衰弱しても死や深刻な障害を免れうる経過として再構成できてしまい、初期刊本が描く生存の意味と終端が変わる。",
+      "rationale": "Requirement: Workflow 20 §5.1・§8.0に従い、採用形の終端と、資料の確度および著作内の帰結の確度を保持する。\nPolicy: 第41版を読んだとする書評経由の確認でも、その書評が引用する描写の強さは帰属付きで保持できる。\nDefect: SRC-015は、生き延びても汚染・放射能にむしばまれ、いずれ死亡するか精神・認知の障害を負うという初巻の描写を引用する。EVD-025は死亡や障害に至りうるとし、いずれかに至るという叙述を弱めている。\nAlternative: EVD-049・050は身体変化、争い、生活環境を補うが、死亡または深刻な障害という著作内の帰結を復元できない。[第41版を用いた書評](https://kawaraniotiteitanikki.hatenablog.com/entry/2020/08/02/170437)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-015",
+        "SRC-026"
+      ],
+      "summary": "破局後の生存者に描かれる帰結を、可能性だけの記述に弱めている。"
+    },
+    {
+      "category": "source_assessment",
+      "evidence_refs": [
+        "EVD-008"
+      ],
+      "finding_id": "F003",
+      "fix_direction": "SRC-004のlocatorの誌名を正式名称に合わせる。",
+      "impact": "誌名での検索・照合に手間がかかる。題名、著者、巻、URLで論文は一意に同定でき、EVD-008の参照箇所と現存最古層の判断は維持される。",
+      "notes": "Review 012/00 F001と同じ記載が同一blobに残る。",
+      "rationale": "SRC-004のlocatorは『フランス語フランス文学』と記す。J-STAGEの正式誌名は『フランス語フランス文学研究』である。[J-STAGE掲載記録](https://www.jstage.jst.go.jp/article/ellf/126/0/126_27/_article/-char/ja/)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-004"
+      ],
+      "summary": "SRC-004の掲載誌名から「研究」が脱落している。"
+    }
+  ],
+  "review_notes": "第一刷全文、1965年邦訳の該当頁、1968年宣材原物、放送映像は未照合。古版本の指定箇所は複製で、1963年書評と一部の後年資料は検索収録で確認した。照合した先行候補から1973年の最古確認を覆す資料は得られなかった。[リヨン本の複製](https://www.astrologie-mondiale.com/wp-content/uploads/2021/01/Les-propheties-de-Nostradamus-edition-Rigaud.pdf#page=2) [国立国会図書館書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000001314234) [1963年の書評](https://iapsop.com/archive/materials/aberree/aberree_v10_1963-64.pdf#page=5) [1968年宣材の再録](https://kawada0zo.hatenablog.com/entry/20130801/p1)",
+  "review_seq": 13,
+  "schema_version": "1.2",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+    "blob_sha": "a6f1cf9439cd11a543a4e4efd701bf7fea3b5f93",
+    "commit_sha": "4bafc9553e27939241f76860b1911f8945ed62d9",
+    "reviewed_at": "2026-12-16T15:32:43Z"
+  },
+  "verdict": "Moderate"
+}

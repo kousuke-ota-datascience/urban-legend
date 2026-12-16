@@ -1,0 +1,199 @@
+{
+  "artifact": "20",
+  "checks": {
+    "analysis_invariance": {
+      "notes": "凍結Contentとsummaryの双方から、期日付きの予測、王と破局の結び付き、復活目的と機序の留保、軽減の可能性、外部反応と暦上の照合が得られる。この一致はAnalysisによる原因帰属・制御方式の強化まで支持するものではない。",
+      "status": "PASS"
+    },
+    "causality": {
+      "notes": "来訪から破局への予測、復活目的、直接機序の不明は区別される。D09の直接原因化とD17の継続管理は、現在のScoped Contentが支持する関係を強めている。",
+      "status": "FINDING"
+    },
+    "content_layer_bypass": {
+      "notes": "D19がEVD-004のベストセラー化を、販売上の意味が明記されていないCNT-010を介さずに利用している。Review 10のF002に対応する。",
+      "status": "FINDING"
+    },
+    "d12_d13_d15_causal_chain": {
+      "notes": "CNT-002・003では復活の対象と、人類滅亡を生む主作用の直接対象を区別できる。主作用と直接対象をUにし、人類滅亡の帰結をD15.BOD.DEATHに置く判断は規則§18・19・21に整合する。",
+      "status": "PASS"
+    },
+    "d18_scope_independent_x_evidence": {
+      "notes": "CNT-012・013は対象予告の受容者の不安と退避の報道、期限に合わせた放送企画を保持する。EVD-017・018は著者回顧から独立し、範囲を限定したL3のIを支持する。L1は伝承内、L2を成立させる受容者への異常作用規則は確認できない。",
+      "status": "PASS"
+    },
+    "d19_publicability_vs_national_distribution": {
+      "notes": "CNT-010〜013で確認できる反響、若年層の受容、公開Webでの再提示、全国機関の展示からは、全国規模の一般社会への実到達までは確認できない。現行判定が援用する初巻のベストセラー化もScoped Contentに未収載である。",
+      "status": "FINDING"
+    },
+    "d20_missing_info_vs_no_one_knows": {
+      "notes": "詩の出典としての権威と、真相・確実な対処法を特権的に持つ地位を区別している。後者は資料不足のUで扱っている。",
+      "status": "PASS"
+    },
+    "d21_reality_anchor": {
+      "notes": "対象形自身が実際の1999年7月を破局の期日として指定し、CNT-005の現実側の結果と照合できる。A2の根拠はこの具体的な時間固定と予告者への帰属にあり、刊本の実在性だけに依存しない。制度や特定史実を破局の条件にしていない。",
+      "status": "PASS"
+    },
+    "dimension_semantics": {
+      "notes": "D01・02の確認年代と媒体、D04の同核の媒体移行、D05の予測命題、D06の著作形に限定した条件付き提示、D07・08・10、D11〜16、D18・20・21の概念判断は支持される。D03の雑誌Secondary、D09の直接原因化Secondary、D17の継続管理、D19の全国的大衆の根拠に修正が必要。D05の警告Secondaryの確度はstatusで別途判定した。",
+      "status": "FINDING"
+    },
+    "entry_classification": {
+      "notes": "暦月を指定して人類規模の破局を告げる命題が核であり、終末予言・オカルト／命題型予言に整合する。",
+      "status": "PASS"
+    },
+    "evidence_confidence_ceiling": {
+      "notes": "初刊の警告形式と雑誌での再提示の扱いが支持強度を超える。L3のI、初巻末尾の帰属、共有機序のUには対応する留保がある。",
+      "status": "FINDING"
+    },
+    "semantic_traceability": {
+      "notes": "D03の雑誌は反響資料から再提示へ、D09は先後と結び付きから直接原因化へ、D17は軽減努力から継続管理へ進んでいる。D19は参照Contentにない販売上の事実を根拠に使う。",
+      "status": "FINDING"
+    },
+    "status_reasoning": {
+      "notes": "D03の雑誌での再提示およびD05の初刊の警告形式に対するDの支持強度に問題がある。D10・D12・D13・D20のUはそれぞれ特定できない内容を示している。",
+      "status": "FINDING"
+    },
+    "taxonomy_gap": {
+      "notes": "凍結Contentから既存Childで表現できない安定構造は確定できない。大王の存在種や共有機序のUには情報不足の根拠がある。D17の現行Childへの当てはめは別途指摘した。",
+      "status": "PASS"
+    },
+    "version_scope": {
+      "notes": "VAR-001の書籍形と同じ核を伝える日本の通俗形を採り、著作に帰属する留保を区別している。古版本、別読、後続同定、事後解釈、映画固有の筋は除外され、受容と反証は現実側の記述に限定される。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "dimension_semantics",
+      "content_refs": [
+        "CNT-001",
+        "CNT-002",
+        "CNT-003"
+      ],
+      "dimension_refs": [
+        "D09"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "現状は予兆・予測を保持し、直接原因化を外す。Review 10の修正で原因帰属のある受容形がScoped Contentに反映された時点で、帰属を限定してSecondaryを再評価する。",
+      "impact": "予兆・予測を与えるモデルが、直接の原因まで割り当てるモデルとして集計される。",
+      "rationale": "CNT-001〜003が明示するのは、来訪を徴として期日を特定し、来訪の先に滅亡を見込むことと、別の王の復活を目的に置くことである。Coding Rules §15とtaxonomy §12.2の直接原因化には、来訪の先後とは別にXがYを起こすという帰属が必要になる。",
+      "severity": "Moderate",
+      "summary": "D09の直接原因化SecondaryをScoped Contentから独立に再構成できない。"
+    },
+    {
+      "category": "dimension_semantics",
+      "content_refs": [
+        "CNT-004",
+        "CNT-013"
+      ],
+      "dimension_refs": [
+        "D17"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "現行Childを外し、帰属付きの予防・軽減をmanifestationに保持する。具体策をContentに反映後、対処の性質に適合するChildを判定する。支持される構造が既存Childに収まらない場合はtaxonomy gapを評価する。",
+      "impact": "一度の予告された破局を予防・軽減する警告が、持続する危険を管理する型に数えられる。",
+      "rationale": "CNT-004は、行動を改め努力を重ねれば将来の破局を部分的に抑えうるという回顧である。継続して努力することは示すが、除去できない対象と共存しながら管理する構造は示さない。CNT-013の退避も個別の受容行動である。",
+      "severity": "Moderate",
+      "summary": "D17が破局前の予防・軽減の呼びかけを継続管理と判定している。"
+    },
+    {
+      "category": "content_layer_bypass",
+      "content_refs": [
+        "CNT-010",
+        "CNT-011",
+        "CNT-012",
+        "CNT-013"
+      ],
+      "dimension_refs": [
+        "D19"
+      ],
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-014",
+        "EVD-016"
+      ],
+      "finding_id": "F003",
+      "fix_direction": "対象初巻の販売上の普及と確認できる受容範囲をContentに反映してから再判定する。それまでの判定は、実際の再提示が確認できる公開Web等の範囲に限定する。",
+      "impact": "全国判定をContentから独立に再現できず、発信可能な範囲と実際の社会的流通範囲が比較上混同される。",
+      "rationale": "D19 rationaleはベストセラーを前提とする。CNT-010は刊行後の反響・若年層への浸透を扱い、CNT-011は公開Webと展示での提示を扱う。いずれも販売面の普及やその地理的到達を表現していない。公開された媒体や全国機関の存在だけでは、規則§25の全国的大衆への実到達を満たさない。",
+      "severity": "Moderate",
+      "summary": "D19の全国的大衆判定が、Contentで表現されていないベストセラー化を根拠にしている。"
+    },
+    {
+      "category": "dimension_semantics",
+      "content_refs": [
+        "CNT-001",
+        "CNT-003",
+        "CNT-010",
+        "CNT-011"
+      ],
+      "dimension_refs": [
+        "D03"
+      ],
+      "evidence_refs": [
+        "EVD-014",
+        "EVD-016"
+      ],
+      "finding_id": "F004",
+      "fix_direction": "雑誌Secondaryを一旦外し、書籍PrimaryとWeb Secondaryを保持する。対象形を同定できる雑誌の発信内容をContentで確認できた場合は、証拠距離に応じて再採用する。",
+      "impact": "対象形の流通媒体の集計で、同じ本を論じた媒体が、対象命題を再提示した媒体として扱われる。",
+      "rationale": "規則§9.1は対象形を同定できる内容と発信の対応を求める。CNT-010は展示解説に基づく雑誌書評・十代の反響を示す。書籍とWebでは期限・来訪・滅亡の提示を照合できる一方、雑誌記事のいずれがその核を再提示したかはScoped Contentから確認できない。",
+      "severity": "Minor",
+      "summary": "D03が書評・取材の存在から雑誌上での対象形の再提示を確定している。"
+    },
+    {
+      "category": "status_reasoning",
+      "content_refs": [
+        "CNT-001",
+        "CNT-003",
+        "CNT-004",
+        "CNT-011"
+      ],
+      "dimension_refs": [
+        "D05"
+      ],
+      "evidence_refs": [
+        "EVD-003",
+        "EVD-011",
+        "EVD-016"
+      ],
+      "finding_id": "F005",
+      "fix_direction": "警告Secondaryを維持するなら、次元のstatusと理由を証拠距離に合わせる。予測形式のみをDで記録する場合は、回顧による警告をmanifestationに帰属付きで残す。",
+      "impact": "予測命題の直接確認と、初刊での警告の提示についての推定が同じ確度で集計される。",
+      "rationale": "期日の予測命題は刊行時の副題と再提示によって支持される。初巻が行動を促す警告として提示されたという独立したSecondaryの根拠はCNT-004の後年の回顧であり、初刊末尾の措辞は未照合である。Coding Rules §3・4では初刊の提示形式に関するこの証拠距離が判定に関わる。",
+      "severity": "Minor",
+      "summary": "D05のDが、回顧に基づく初巻の警告形式にも及んでいる。"
+    }
+  ],
+  "review_notes": "D01の1970年代とD02の書籍は、対象形の最古の安定した確認層として評価した。D06の条件付き提示は著作形の判断として成立する。D21は指定月そのものが予測の照合条件になるためA2を許容した。",
+  "review_seq": 1,
+  "schema_version": "1.1",
+  "sensemaking_reconstruction": {
+    "content_refs": [
+      "CNT-001",
+      "CNT-002",
+      "CNT-003",
+      "CNT-004"
+    ],
+    "dimension_refs": [
+      "D07",
+      "D08",
+      "D09",
+      "D10",
+      "D11",
+      "D16",
+      "D17"
+    ],
+    "model": "人類にいつ大規模な破局が来るのかという不確実性に対し、五島の著作形は詩句の日付、空からの来訪、別の王の復活を手掛かりにし、汚染や核兵器を現実の危険例として加える。そこから、来訪を待ち受ける徴にし、1999年の7の月を破局の期日として扱う予測ができる。来訪者は破局と結び付けられる一方、その存在種、破局を生む直接作用、復活との因果関係は定まらない。著者回顧で確認できる著作形には、人類の行動修正によって被害を軽くする余地がある。",
+    "notes": "D07の問題、D08の手掛かり、D09の予測操作、D10の存在種未確定は整合する。D09の独立した直接原因化とD17の継続管理は、この再構成を超える。",
+    "status": "FINDING"
+  },
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_20_analysis.json",
+    "blob_sha": "c0a98e23b4a859cfdd553faf32fc9babc37f2dde",
+    "commit_sha": "d6fe95610e819911d9d399ca5d32565182346f9c",
+    "reviewed_at": "2026-12-14T12:19:54Z"
+  },
+  "verdict": "Moderate"
+}

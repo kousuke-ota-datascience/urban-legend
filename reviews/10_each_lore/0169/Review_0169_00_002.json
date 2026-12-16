@@ -1,0 +1,128 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "フランス語詩の現存古版本と、日本の期日付き人類滅亡説を確認できる1973年刊を区別している。先行邦訳は詩の流通を示す。Guardianの1960年代のベストセラーへの言及には書名と同一命題の裏付けがなく、1973年の確認点を更新できない。 [国立国会図書館書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000001314234) [Guardian](https://www.theguardian.com/world/1999/jul/01/jonathanwatts)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "EVD-002の引用句は鈴木が掲げる1568Xの本文と句読点を除いて一致する。SRC-001が指すリヨン本固有の句読点は未照合。その他は要約として評価した。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "著者本人の回顧、番組を介した末章引用、書誌上の副題、研究中の本文引用は証拠距離を区別できる。展示・新聞の同時代性も、それらが紹介する過去の資料や他誌報道の直接性とは区別されている。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜005で古版本・校合・書誌・初巻の引用、SRC-006・012・014で初巻と回顧、SRC-007〜011で展示・再提示・反響・調査、SRC-013で映画との差を監査した。初巻固有の破局と救済、比較形における復活する王の同定の確度、同時代雑誌による対象命題の再提示に欠落がある。調査の他の回答内訳、後代の正体説や翻案の追加列挙は現行判断に不要。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "古版本の複製、1973年刊の書誌、校合研究、著者回顧、同時代の報道・展示・Web、調査報告、後年の新聞記事と映画解説を、それぞれが証明できる範囲で評価した。SRC-001の転載PDFは取得できず、所蔵記録と別伝本を含む校合研究で照合した。 [IRHT所蔵記録](https://bibale.irht.cnrs.fr/97277) [第10巻72番の校合](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/ja)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "EVD-017は、避難を目的とする退職の報道を、山への移動まで完了した事例として記録している。",
+      "status": "FINDING"
+    },
+    "uncertainty_preservation": {
+      "notes": "1558年刊の実在、真筆性、原刊全文の未照合、調査値の適用範囲には留保がある。EVD-017は退職の目的と避難の実施を区別する留保を欠く。",
+      "status": "FINDING"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-009",
+        "EVD-022"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "第四行の訳と初巻の破局シナリオを、確認できた資料・刷と間接確認の限界付きでEvidence化する。最初の刷への遡及、単一の正体の確定、通俗形への一般化はそれぞれ別に検証し、ContentとAnalysisを再評価する。",
+      "impact": "現行Evidenceでは、初巻に具体的な因果解釈が提示されたことと、通俗形を含む共有機序が未確定であることを区別できない。復活の位置付けとD08〜D10、D12〜D16の著作形と通俗形の比較に影響する。",
+      "notes": "書評が使用したのは1973年12月の刷。原刊第一刷の該当頁は未照合。",
+      "rationale": "EVD-009・022からは冒頭三行と複数の破局候補を復元できる。高田は五島訳として、前後の時期にマルスが支配する第四行も掲げる。1973年12月刊の本を使用した書評は、到来する王を六候補から解釈し、復活する王を災厄下の民衆の暴徒化、マルスの支配をそれに応じた軍国主義化と核戦争に結び付ける初巻の読みを報告する。初期の著作形を含む今回のScopeでは、王の正体候補と、復活以後の因果を別々に検証できる証拠が必要である。 [日刊スポーツの五島訳・六説](https://www.nikkansports.com/premium/entertainment/news/202209060000485.html) [1973年12月刊を用いた初巻書評](https://kawaraniotiteitanikki.hatenablog.com/entry/2020/08/02/170437)",
+      "severity": "Major",
+      "source_refs": [
+        "SRC-005",
+        "SRC-012"
+      ],
+      "summary": "五島の初期刊本に固有の破局シナリオと、復活の句が担う役割が欠落している。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-011",
+        "EVD-023"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "付章の思想上の論拠と破局の確実性を示す記述を、それぞれ出典・刷の確認範囲とともに保存する。著者回顧、人為的破局の予防、予言自体を覆す可能性の帰属を保ち、下流の提示形式・真実性提示・制御を再評価する。",
+      "impact": "初巻の制御が環境・戦争への予防策に縮まり、運命を覆す可能性をどう論じたかが復元できない。予言を強く確実視する提示と、条件付きの救済が併存したかを検証できず、D06・D17の評価が変わり得る。",
+      "rationale": "EVD-011・023は著者回顧による軽減と、番組経由の人為的破局の予防を保存する。クラウタウが引く初巻付章pp.230–231では、一人ひとりが内面を変え外の世界も変えていけば、定まった運命も覆し得るという考えを五島が仏教に結び付ける。1973年12月刊を読んだ書評は、同じ付章が破局と先行災厄の確実性を強調する文言も報告する。文春の回顧も、全滅の提示から末章で転じる構成を明示する。 [クラウタウの付章引用](https://chuokoron.jp/culture/120017_4.html) [初巻書評](https://kawaraniotiteitanikki.hatenablog.com/entry/2020/08/02/170437) [五島のインタビュー初載](https://bunshun.jp/articles/-/5624?page=3)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-006",
+        "SRC-014"
+      ],
+      "summary": "初巻の救済における運命の変更という論拠と、破局の確実性を強調する提示が記録されていない。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-005",
+        "EVD-006"
+      ],
+      "finding_id": "F003",
+      "fix_direction": "地名の読みと復活する王の学術上の位置付けを鈴木に帰属させ、来訪する王と歴史の反復に関する仮説から分けてEvidenceに残す。",
+      "impact": "比較形の主要な役割である復活する王の同定が、来訪する王や復活全体の解釈と同程度に不確かだと読まれる。古い詩と日本の著作形で同じ呼称が担う役割を正しく比較できない。",
+      "rationale": "EVD-005・006ではフランソワ一世がラメジャラーのシナリオの一部としてのみ現れる。SRC-003のp.52はAngolmoisをアングーモワの表記として説明し、復活する王のフランソワ一世への同定を学術上ほぼ定説と位置付ける。来訪する王の語義・同定や歴史の反復説には別の留保がある。 [鈴木の本文](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/ja#page=2)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-003"
+      ],
+      "summary": "復活する王の歴史的同定について、鈴木が示す学術上の確度が落ちている。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-014"
+      ],
+      "finding_id": "F004",
+      "fix_direction": "一致する号と見出しが再提示した範囲を間接確認として記録し、D03の雑誌Secondaryを再評価する。記事本文の措辞、大王の描写、到達規模は確認範囲に応じて留保する。",
+      "impact": "記事の存在と若者の反響だけが残り、同じ期日付き命題を雑誌の読者に伝えた候補がD03から落ちる。",
+      "notes": "現物本文は未照合。掲載号が一致する確認点を用いた。",
+      "rationale": "EVD-014は『週刊ポスト』を10代の反響記事として記録する。国立国会図書館展示の資料17が同定する1973年12月28日号について、記事一覧はノストラダムスへの帰属、1999年7の月、人類絶滅を見出し自体が掲げたと記録する。これらはD03の対象核と読者への再提示を結ぶ具体的な証拠である。 [国立国会図書館展示の資料17](https://dl.ndl.go.jp/view/download/digidepo_998374_po_101.pdf?contentNo=1#page=4) [同時代の雑誌記事一覧](https://w.atwiki.jp/nostradamus/pages/2016.html)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-007"
+      ],
+      "summary": "初期の雑誌が対象の期日付き滅亡命題を再提示したことを検証できる情報が欠落している。"
+    },
+    {
+      "category": "source_evidence_support",
+      "evidence_refs": [
+        "EVD-017"
+      ],
+      "finding_id": "F005",
+      "fix_direction": "報道された行動を退職、目的を山への避難とし、移動の実施は未確認とする。",
+      "impact": "具体的なL3の根拠が、報告された退職から、確認範囲を超える移動の完了へ置き換わる。",
+      "rationale": "Guardianは他誌を介し、洪水を恐れ、山に避難する目的で仕事を辞めた人物を紹介している。退職は報道されているが、山への到着・滞在までは本文から区別して確認できない。 [Guardianの事例報道](https://www.theguardian.com/world/1999/jul/01/jonathanwatts)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-009"
+      ],
+      "summary": "退職の報道が山への避難完了に強められている。"
+    }
+  ],
+  "review_notes": "1973年刊の全文とテレビ映像は未照合。SRC-006は登録URLの再掲版に代え同内容の初載を照合した。Guardianの別の終末思想やAPの関連出版全般は、期日付き滅亡命題そのものによる外部作用や到達範囲を個別に示す根拠から除いた。",
+  "review_seq": 2,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+    "blob_sha": "6ce8e10f79ba3e3bda397246cfec7b4960c78963",
+    "commit_sha": "b84596bc925f3e8c30db5c7e1fea328246f4aade",
+    "reviewed_at": "2026-12-14T12:33:51Z"
+  },
+  "verdict": "Major"
+}

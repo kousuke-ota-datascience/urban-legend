@@ -10,6 +10,7 @@ from .git_state import compare_commits, imported_artifact_relation, load_entry_g
 from .notion_controlplane import apply_mutations, load_entry_state
 from .reconcile import reconcile
 from .review_state import load_entry_review_state
+from src.reviewing.acceptance_policy import CURRENT_REVIEW_SCHEMA
 
 
 def _relations(cp, git, reviews) -> dict[tuple[str, str], str]:
@@ -26,8 +27,13 @@ def _relations(cp, git, reviews) -> dict[tuple[str, str], str]:
             facts[("cp_post", artifact)] = relation
         r = reviews.latest.get(artifact)
         if r:
+            if getattr(r, "schema_version", None) == CURRENT_REVIEW_SCHEMA:
+                path = g.path.resolve().relative_to(git.repository_root.resolve()).as_posix()
+                if r.target_artifact_path != path:
+                    facts[("review_target", artifact)] = "target_path_mismatch"
+                    continue
             relation = compare_commits(r.target_commit_sha, g.commit_sha, repo=git.repository_root)
-            if relation == "missing":
+            if relation == "missing" and getattr(r, "schema_version", None) != CURRENT_REVIEW_SCHEMA:
                 relation = imported_artifact_relation(
                     r.target_commit_sha,
                     g,
@@ -43,6 +49,7 @@ def sync_controlplane(
     *,
     research_started: Iterable[str] = (),
     review_started: Iterable[str] = (),
+    challenge_review_seq: int | None = None,
 ) -> dict:
     try:
         cp = load_entry_state(entry_id)
@@ -55,6 +62,7 @@ def sync_controlplane(
             _relations(cp, git, reviews),
             research_started=research_started,
             review_started=review_started,
+            challenge_review_seq=challenge_review_seq,
         )
         base = {
             "entry_id": entry_id,

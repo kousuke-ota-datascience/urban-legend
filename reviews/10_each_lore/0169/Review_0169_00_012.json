@@ -1,0 +1,76 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "原詩の現存最古層は1568年表示のリゴー系。対象の日本形では月を指定した人類滅亡命題を1973年刊で確認できる。1957年のフランス荒廃、1963年書評の同月の宇宙戦争、1965年邦訳の間接報告、1968年宣材再録の年指定の地球滅亡は、確認範囲ではこの最古確認点を更新しない。",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "EVD-002の逐語引用は鈴木の校合と別の翻刻で語列を照合した。登録された転載PDFは取得できず、当該画像上の末尾句読点は再照合できなかった。 [鈴木の校合](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/ja) [異文付き翻刻](https://w.atwiki.jp/nostradamus/pages/41.html)",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "著者インタビューは回顧発言の一次資料。展示とWeb記事は1999年の提示を直接示す。初期刊本の記述、番組経由の末章、雑誌経由の退職、宣材の孫引きは個別に確認経路を限定している。APの同日掲載二件や同一Wiki内の参照関係も記録されている。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜030とEVD-001〜056を対象とした独立候補の抽出評価を維持する。前回F001の排煙等から水質汚濁を介して多数の死に至る経路と東京周辺という五島の推定はEVD-056に追加された。使用刷・原刊本文・具体的曝露と共有機序は引き続き未確認。",
+      "status": "PASS"
+    },
+    "source_assessment": {
+      "notes": "刊本の複製、書誌、研究、同時代の報道・展示、後年の引用・回顧を用途別に確認した。SRC-004の掲載誌名に局所的な誤記がある。",
+      "status": "FINDING"
+    },
+    "source_evidence_support": {
+      "notes": "第20版の前書きについて、EVD-034がSRC-020の分類表を誤って記述している。他の支持判断は独立候補から変更なし。",
+      "status": "FINDING"
+    },
+    "uncertainty_preservation": {
+      "notes": "実質的な留保は維持される。EVD-034の比較表の読み違いは支持チェックのF002で扱う。第20版で重版用前書きが報告されたことから、最初に切り替わった刷や巻末本文の異同までは確定できない。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "source_assessment",
+      "evidence_refs": [
+        "EVD-008"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "SRC-004のlocatorの掲載誌名を正式名称に合わせる。",
+      "impact": "誌名による書誌検索で照合しにくくなる。論文題名・著者・巻・URLで資料は一意に同定でき、EVD-008の参照箇所と現存最古層の判断は維持される。",
+      "rationale": "SRC-004のlocatorは『フランス語フランス文学』と記載する。J-STAGEの掲載誌名は『フランス語フランス文学研究』である。 [J-STAGEの掲載記録](https://www.jstage.jst.go.jp/article/ellf/126/0/126_27/_article/-char/ja/)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-004"
+      ],
+      "summary": "SRC-004の掲載誌名から「研究」が脱落している。"
+    },
+    {
+      "category": "source_evidence_support",
+      "evidence_refs": [
+        "EVD-034"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "表と本文の不一致という記述を除き、第14版は旧前書き、第20版と第50版は重版用という間接確認を記す。切替が始まった正確な刷と、本文・付章の異同は未確認とする。",
+      "impact": "第20版を異同の確認点として追跡しにくくなる。EVD-034本文は第14版の旧前書きと第20版の重版用を記録しており、警告への転換の意味、D05の判定、最初の切替刷に関する留保は維持される。",
+      "notes": "Review 011/00 F002と同じ記述が残っている。独立候補で見落とした比較表の列対応を履歴照合時に確認した。",
+      "rationale": "SRC-020の分類表は初版・第8版・第20版・第50版の順。項目4の第20版と第50版はいずれも重版用で、表の直後の補足と「まえがきの差し替え」節も一致する。EVD-034の留保は第20版の列を旧前書きとする。 [版本比較の分類表と本文](https://w.atwiki.jp/nostradamus/pages/2526.html)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-020"
+      ],
+      "summary": "EVD-034は第20版の前書きについて、比較表と本文の不一致を誤って記録している。"
+    }
+  ],
+  "review_seq": 12,
+  "schema_version": "1.2",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+    "blob_sha": "a6f1cf9439cd11a543a4e4efd701bf7fea3b5f93",
+    "commit_sha": "4bafc9553e27939241f76860b1911f8945ed62d9",
+    "reviewed_at": "2026-12-16T15:23:10Z"
+  },
+  "verdict": "Minor"
+}

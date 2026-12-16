@@ -1,0 +1,66 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "原詩の現存最古層と、指定月付きの日本の人類滅亡説が1973年の書籍で確認できることは別の主張。1957年のフランス荒廃、1963年書評の同月の宇宙戦争、1968年宣材再録の年指定の地球滅亡は、現に確認できる範囲では対象命題の先行例を確立しない。 [鈴木の校合研究](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/ja) [1968年宣材の再録](https://kawada0zo.hatenablog.com/entry/20130801/p1)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "EVD-002の引用はリヨン本の複製と一致する。学生調査の数値と母集団、版本比較表と本文の不一致も確認した。 [リヨン本の複製](https://www.astrologie-mondiale.com/wp-content/uploads/2021/01/Les-propheties-de-Nostradamus-edition-Rigaud.pdf#page=200) [学生調査 Table 9b1](https://www.kokugakuin.ac.jp/assets/uploads/2019/04/CSATRS-GA1.pdf#page=92)",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "原詩の複製、著者の直接発言、展示・報道による再提示、原刊を引く間接資料の証拠距離は用途ごとに区別されている。同日・同通信社のAP記事は独立した二証言として扱っていない。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜028を対象に、原詩と先行比較、五島初巻の予測・因果・対処・終端、媒体と受容を監査した。採用された初巻の破局後の像について、SRC-026の五島訳から地上を占める怪物と人々の争いが抜けている。F001参照。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "古版本の複製、書誌、校合研究、同時代資料、後年の書評・回顧を用途に応じて区別できる。第一刷本文、1968年の宣材原物、1999年の番組映像は未照合。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "副題と原詩の明文、五島の著作中の主張と本人の後年の回顧、一次取材と他誌経由の退職報告を区別している。 [国立国会図書館書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000001314234) [著者インタビュー](https://bunshun.jp/articles/-/39135?page=3) [Guardianの同時代報道](https://www.theguardian.com/world/1999/jul/01/jonathanwatts)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "原詩の異読・成立・真筆性、第一刷への遡及、改訂の境界、通俗形に共有される機序、退職後の移動、読者集団への外挿について、資料が許す範囲に限定している。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-049",
+        "EVD-050",
+        "EVD-047",
+        "EVD-025"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "EVD-049に争いと怪物の像を補い、五島訳への帰属と使用刷未照合の留保を維持する。生存者が怪物になったか、怪物が第5章の後継生物と同一かは保留し、Contentと要約の破局後の描写を再評価する。",
+      "impact": "採用範囲にある破局後の世界が、生存者個人の身体被害と生活難に縮約される。地上を覆う存在を伴う帰結を再構成できず、遠い未来の後継生物との関係を資料が許す範囲で比較できない。",
+      "rationale": "SRC-026「訳について」が初巻pp.199–200から引く第10巻98番の五島訳は、毛と皮がむける人々の異常と争いに加え、怪物が地上を覆うという終末像を示す。EVD-049は毛と皮に限定し、EVD-025と050は生存者の衰弱・認知障害・生活難を保存する。EVD-047はさらに遠い未来の後継生物を保存するが、五島訳中の怪物との同一性を示さない。 [第10巻98番の五島訳と解説](https://w.atwiki.jp/nostradamus/pages/1821.html)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-026",
+        "SRC-021",
+        "SRC-015"
+      ],
+      "summary": "採用した五島訳の破局後の描写から、争いと地上を覆う怪物が脱落している。"
+    }
+  ],
+  "review_notes": "Research suggestion — 1973年11月21日付の読売新聞夕刊に新刊広告があったという報告がある。広告面で指定月付き滅亡命題が実際に提示されたかを確認できれば、書籍と新聞の最古確認順を詰められる。現時点では広告の文面と書籍の実発売日を確認できない。 [章別紹介の刊行史](https://w.atwiki.jp/nostradamus/pages/86.html)",
+  "review_seq": 9,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+    "blob_sha": "58d1032d7a1c99434d887c214c5162cc938a21a7",
+    "commit_sha": "d1b34832149be7d7e1ec463cdbbcf9fa6477a9bc",
+    "reviewed_at": "2026-12-15T01:16:30Z"
+  },
+  "verdict": "Moderate"
+}

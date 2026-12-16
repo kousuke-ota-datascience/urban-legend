@@ -36,7 +36,11 @@
 - `review_started: [Artifact...]`
   - Workflow 20が `review_writer prepare` によりReview targetを固定し、semantic Reviewへ**実遷移**する直前に発行する。
   - 初回Review / re-reviewを共通に `レビュー中` として表す。
-  - 同一Review cycleで変更のない既Pass artifactも00 / 10 / 20の3点セットとして再Reviewする場合は対象に含めてよい。
+  - 同一Review cycleで変更のない受入済みartifactも00 / 10 / 20の3点セットとして再Reviewする場合は対象に含めてよい。
+
+- `challenge_review_seq: int`（WF00内部専用、任意）
+  - 変更なしの異議再Review時のみ、00 / 10 / 20全点のreview_startedと併用する。WF00が全blocking FindingへのCreator応答を検証した上で、直前の共有Review Seqを渡す。
+  - reconcileは直前3点すべてのSeq、current commit/blob、Review target、Control Plane post-SHAのexact一致と少なくとも1点のblocking Verdictを検証する。不一致やresearch_startedとの併用はBLOCKED、mutationなし。通常のCLI review-start条件は緩和しない。
 
 両eventとも `reconcile.py` が適用可能性を決定論的に検査する。同一artifactについてresearchとReviewの開始eventを同時に発行してはならない。
 
@@ -74,9 +78,9 @@
 | `調査中` | 調査タスク実施中。初回作成とReview後修正を区別せずこの値を使用する |
 | `レビュー待` | 初回canonical artifact commit完了、初回Review待ち |
 | `レビュー中` | Reviewタスク実施中。初回Review / re-reviewを区別せずこの値を使用する |
-| `要修正` | Reviewで修正要求が確定し、次の調査タスク未着手 |
+| `要修正` | Reviewでblocking Findingが確定し次の調査タスク未着手、または旧Minorの新基準再評価待ち |
 | `再レビュー待` | Review後の調査・修正成果物commit完了、次Review待ち |
-| `完了` | 対象artifactのlatest applicable Reviewがcurrent版に対してPass |
+| `完了` | 対象artifactのlatest applicable Reviewがcurrent版に対して受入可能（新基準Pass/Minor、必須gate成立） |
 | `－（対象外）` | 当該成果物を適用対象外と明示した状態 |
 
 - `再作業中` は廃止し、責務を `調査中` へ統合する。
@@ -92,20 +96,22 @@
 | 初回Coder成果物commit完了 | `レビュー待` | 変更なし | 編集入力checkpoint | 新成果物commit |
 | 初回Review開始 | `レビュー中` | 変更なし | 変更なし | 変更なし |
 | Reviewで修正要求確定 | `要修正` | 実施済みReview Seq | 変更なし | 変更なし |
-| Review Pass確定 | `完了` | 実施済みReview Seq | 変更なし | 変更なし |
+| Review受入確定 | `完了` | 実施済みReview Seq | 変更なし | 変更なし |
 | Review後の調査開始 | `調査中` | 変更なし | `old post-SHA` | commit確定まで`old post-SHA`保持 |
 | 修正成果物commit完了 | `再レビュー待` | 変更なし | 修正開始時の値を保持 | 新成果物commit |
 | re-review開始 | `レビュー中` | 変更なし | 変更なし | 変更なし |
 | re-reviewで修正要求 | `要修正` | 新Review Seq | 変更なし | 変更なし |
-| re-review Pass | `完了` | 新Review Seq | 変更なし | 変更なし |
+| re-review受入確定 | `完了` | 新Review Seq | 変更なし | 変更なし |
 
 追加規則:
 
+- `review_is_accepted` をWF00と共有する。1.2のMinorを完了としてもReview JSONはMinorのまま。旧1.0/1.1のPassは既存運用のまま維持、旧Minorは要修正のまま新基準再評価を待つ。旧Minorのexact targetに対する明示 `review_started` は `要修正 -> レビュー中` を許可する。旧Review/Notion状態を一括移行しない。新規1.2ではtarget path/commit/blobを検証し、旧移行SHAの推定適用をしない。
+
 - Workflow 00は開始時のstate classification/finalization後、Workflow 10の実作業へ入る直前に `research_started` を発行する。これにより初回作成でも `未 -> 調査中` を明示する。
-- `調査中` では、Review後修正の場合に直前のnon-Pass Reviewがlatest Reviewとして残っていても `要修正` へ巻き戻さない。
+- `調査中` では、Review後修正の場合に直前の未受入Reviewがlatest Reviewとして残っていても `要修正` へ巻き戻さない。
 - `再レビュー待` では、latest Review targetがcurrent artifactのancestorであることは正常状態であり、stale ReviewとしてBLOCKしない。
 - Workflow 20はtarget freeze後、semantic Review開始前に `review_started` を発行する。`レビュー中` では新Review JSONが未保存の間、直前ReviewまたはReview未存在の状態を理由に待機状態へ巻き戻さない。
-- 同一Review cycleは00 / 10 / 20の3点セットなので、re-review時に変更されなかった `完了` artifactも、current版と直前Pass Reviewがexact一致する場合は `レビュー中` へ遷移できる。
+- 同一Review cycleは00 / 10 / 20の3点セットなので、re-review時に変更されなかった `完了` artifactも、current版と直前の受入済みReviewがexact一致する場合は `レビュー中` へ遷移できる。
 - `レビュー中` にcanonical artifactが更新された場合はReview target freeze違反としてBLOCKする。
 - `完了` 後にReview外でcanonical artifactが更新された場合、そのcurrent版は未Reviewなので `再レビュー待` へ戻す。
 - task-start eventの重複実行はidempotentとする。
@@ -369,12 +375,12 @@ Artifact 20 -> review_20_analysis.schema.json
 
 Review後修正:
 
-1. applicable non-Pass Reviewと修正対象artifactを確定する。
-2. current artifact / control plane post-SHA / latest non-Pass Review targetがexact一致する。
+1. applicable blocking Reviewと修正対象artifactを確定する。
+2. current artifact / control plane post-SHA / latest blocking Review targetがexact一致する。
 3. 実際の再調査・修正へ入る直前に `research_started` を発行する。
 4. Workflow 90成功後、Statusは `調査中` でなければならない。
 
-上流変更によるdownstream invalidation等で、直前ReviewがPassの `完了` artifactを実際に再調査・変更する場合も、current artifact / control plane post-SHA / Pass Review targetがexact一致することを条件に、明示 `research_started` で `完了 -> 調査中` として再オープンできる。
+上流変更によるdownstream invalidation等で、直前Reviewで受入済みの `完了` artifactを実際に再調査・変更する場合も、current artifact / control plane post-SHA / accepted Review targetがexact一致することを条件に、明示 `research_started` で `完了 -> 調査中` として再オープンできる。
 
 stale/diverged Review、artifact更新済み、対象外、未知artifactでは開始eventをBLOCKする。重複eventはidempotentとする。
 
@@ -388,7 +394,9 @@ stale/diverged Review、artifact更新済み、対象外、未知artifactでは�
 4. Workflow 90成功後、Review対象3artifactのStatusは `レビュー中` でなければならない。
 5. Review write / push後の通常Workflow 90同期で、新Review factに従い `完了` または `要修正` へ収束する。
 
-初回Reviewでは `レビュー待 -> レビュー中`、re-reviewでは `再レビュー待 -> レビュー中` を基本とする。同一3点Review cycleで変更されなかったartifactは、直前Reviewがcurrent版にexact一致するPassであれば `完了 -> レビュー中` を許容する。
+初回Reviewでは `レビュー待 -> レビュー中`、re-reviewでは `再レビュー待 -> レビュー中` を基本とする。同一3点Review cycleで変更されなかったartifactは、直前Reviewがcurrent版にexact一致し受入可能であれば `完了 -> レビュー中` を許容する。
+
+変更なしの異議再Reviewでは、上記の `challenge_review_seq` を伴う内部イベントにより条件を満たす `要修正 -> レビュー中` を許容する。新Review保存前に完了へ遷移させない。Notion schemaと既存Review受入ポリシーは変更しない。
 
 ## 10.3. 共通不変条件
 

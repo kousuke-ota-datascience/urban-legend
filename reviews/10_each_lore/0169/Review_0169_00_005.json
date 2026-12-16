@@ -1,0 +1,126 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "第10巻72番を含む現存最古層は1568年表示のリゴー版系統。対象の日本形は1973年刊の副題・本文引用で確認できる。1957年の黒沼形には先行する来訪・破局の組合せが見えるが、確認できた帰結はフランスの荒廃で、同じ人類滅亡命題の先行例とは判定できない。 [鈴木の校合](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/ja) [五島本の書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000001314234) [黒沼本の紹介](https://greenswan.blog.fc2.com/blog-entry-167.html)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "EVD-002の逐語引用をリヨン本の複製で確認した。書評の本文引用と評者の要約、番組を介した章末引用、学生調査の回答割合は、それぞれの取得経路に即して記録されている。 [リヨン本の複製](https://www.astrologie-mondiale.com/wp-content/uploads/2021/01/Les-propheties-de-Nostradamus-edition-Rigaud.pdf#page=2) [学生調査 Table 9b1](https://www.kokugakuin.ac.jp/assets/uploads/2019/04/CSATRS-GA1.pdf#page=92)",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "古版本の複製と鈴木の別個体の校合、1973年の書誌と本文の間接確認を区別している。展示・Web記事は1999年の提示の直接資料で、展示中の旧資料解説は間接確認。著者インタビューは後年の発言の直接資料。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜020を、原詩と異本・学術解釈、先行邦訳、初巻の内容と改訂、後続異伝、再提示、反応・反証に分けてEVD-001〜037と照合した。初巻が現在の災厄を前兆として読む関係、付章における破局規模の別読、1957年の比較形を識別する帰結、対象書籍の大衆到達を示す報告が欠ける。原刊本文・録画を閲覧できない箇所の判定は、公開された引用・比較報告から確認できる範囲に限った。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "古版本の画像複製、書誌、刊本を引用する研究、同時代の再提示・報道、著者回顧、後年の書評・一覧の証拠距離は概ね妥当。館内限定の初巻本文、雑誌本文、放送録画は未照合。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "既存Evidenceの主張を照合した。第41版を用いた書評の六候補・破局経路・東京の結び、初巻を引く研究と番組報道、雑誌見出し・テレビ題材、退職報道を確認した。直接取得できなかった著者インタビューとクラウタウ論考は検索収録文を、AP記事は同日配信の別掲を用いた。 [第41版の書評](https://kawaraniotiteitanikki.hatenablog.com/entry/2020/08/02/170437) [著者インタビュー](https://bunshun.jp/articles/-/39135?page=3) [クラウタウ論考](https://chuokoron.jp/culture/120017_4.html) [AP記事の別掲](https://www.deseret.com/1999/5/11/19444936/nostradamus-doomsday-prophecies-cast-a-spell-over-japanese-on-eve-of-2000/)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "1558年版の実在と真筆性、1973年第一刷への遡及、前書き切替時期の表と本文の食い違い、回避の十分条件、退職事例のその後、調査の母集団を区別している。未抽出の異なる帰結・前兆の役割は完全性で扱う。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-009",
+        "EVD-025",
+        "EVD-026",
+        "EVD-030"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "第3章で既知の災厄・環境汚染を予言詩と関連付けて終末接近の手掛かりとする点を、書評経由の初巻の提示として抽出する。下流で前兆と原因候補を分け、D08・D09と現実アンカーへの影響を再評価する。",
+      "impact": "初巻で、何が予言者の信用を支え、何が予告の切迫性を示し、何が破局を起こす候補なのかを区別できない。D08・D09の判断で現実の徴候を原因候補や過去の的中例と混同しうる。",
+      "rationale": "SRC-015の第2〜4章を紹介する箇所では、既に起きた戦争等の的中例に続き、第3章で天変地異や当時の環境汚染を詩に結び付け、終末の接近を印象付ける。EVD-009は汚染・核兵器の例証、EVD-025は大王の正体候補、EVD-026は前兆の確実性と東京の終景、EVD-030は過去の的中による信用を保存する。これらを合わせても、現在の出来事を差し迫る破局の徴候として使う独立した関係は復元できない。 [第41版の書評、第2〜4章の紹介](https://kawaraniotiteitanikki.hatenablog.com/entry/2020/08/02/170437)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-005",
+        "SRC-015"
+      ],
+      "summary": "初巻が当時の災厄を将来の破局の前兆として読む操作が抽出されていない。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-011",
+        "EVD-023",
+        "EVD-026",
+        "EVD-027"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "付章が扱う解釈上の余地を、使用刷と確認経路の限界付きで記録する。行動による予防・運命変更・著者回顧と帰属を分け、下流の帰結と回避の記述を再評価する。",
+      "impact": "部分的破局が、予言詩の帰結自体の別読として可能なのか、努力した結果に限って可能なのかを比較できない。通俗形の全滅と著作形の留保の差、およびD06・D09・D15・D17の根拠が狭まる。",
+      "notes": "初巻の別章が描くさらに遠い未来についても章別紹介に記述があるが、確認資料での刷の帰属と1999年の連鎖との接続には追加の照合が要る。",
+      "rationale": "SRC-015は付章の強い確実性の表現に続けて、予言詩をいくらか楽観的に解し直す救済の可能性を紹介し、別に仏教に基づく運命変更を挙げる。初巻の別の章別紹介も、付章が1999年の詩を全滅より狭い破局と読む余地を検討したと記す。EVD-011の部分的破滅は努力による軽減という回顧で、EVD-023・027も行動や内外の変革を条件とし、EVD-026は破局の確実性と終景を抽出している。 [第41版の書評、付章](https://kawaraniotiteitanikki.hatenablog.com/entry/2020/08/02/170437) [初巻の章別紹介](https://w.atwiki.jp/nostradamus/pages/86.html)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-006",
+        "SRC-014",
+        "SRC-015",
+        "SRC-016"
+      ],
+      "summary": "付章で予言詩そのものを限定的な破局と読み直す余地が抽出されていない。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-014",
+        "EVD-018",
+        "EVD-020",
+        "EVD-022",
+        "EVD-023"
+      ],
+      "finding_id": "F003",
+      "fix_direction": "初巻に帰属する大衆到達と売上報告の規模を、報道間の数値差と地域別内訳・信奉率の限界を保って抽出する。Contentへ反映してからD19の主副を再判定する。",
+      "impact": "D19で、期日当月の公開Web、刊行期の若年層への浸透、初巻による全国規模の一般社会への到達を、到達の証拠に即して比較できない。",
+      "rationale": "APの同日別掲は1970年代に対象書籍が日本の大衆へ予言を広め、200万部超を売ったと報じる。SRC-012とSRC-014もシリーズ全体と区別して初巻の売上を報じるが、数値は一致しない。EVD-004・014はベストセラー化と若年層浸透、EVD-018は別の放送企画を保存する。D19の全国規模の一般社会への到達を評価するには、対象核を載せる初巻に結び付いた実売と大衆到達の報告が重要になる。 [AP記事の別掲](https://www.deseret.com/1999/5/11/19444936/nostradamus-doomsday-prophecies-cast-a-spell-over-japanese-on-eve-of-2000/) [日刊スポーツ](https://www.nikkansports.com/premium/entertainment/news/202209060000485.html) [デイリースポーツ](https://www.daily.co.jp/gossip/2019/04/07/0012221922.shtml)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-003",
+        "SRC-007",
+        "SRC-010",
+        "SRC-012",
+        "SRC-014"
+      ],
+      "summary": "対象書籍が日本の一般読者へ実際に届いた規模の根拠が落ちている。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-004"
+      ],
+      "finding_id": "F004",
+      "fix_direction": "確認できる最小差分として、1999年の空からの来訪とフランスの荒廃を間接確認として抽出し、原刊未照合を明記する。出典の強度を越えて対象日本形の起源を変更しない。",
+      "impact": "当該先行形を単なる訳語の先例として扱うか、人類滅亡説の先例として扱うかの誤読が生じる。D01・D02で同じ対象形を同定する際に必要な境界を検証できない。",
+      "rationale": "鈴木は黒沼健の1957年刊本p.60を先行訳として特定する。同書の公開書評は、1999年に空から来る王によってフランス全土が荒廃する説明を報告する。EVD-004は先行訳語を示すが、同じ来訪を破局に結びつけた点と、破局の対象・規模が異なる点を保存していない。 [鈴木論文注29](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/ja#page=12) [黒沼本の書評](https://greenswan.blog.fc2.com/blog-entry-167.html)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-003"
+      ],
+      "summary": "1957年の日本語先行形を五島形から区別する破局の範囲が記録されていない。"
+    }
+  ],
+  "review_notes": "Research suggestion（追加調査提案）: 第一刷と後続刷で、付章および第5章の帰結を照合できれば、対処による軽減、予言詩の別読、1999年後の展開の帰属をさらに絞れる。",
+  "review_seq": 5,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+    "blob_sha": "c9186c15690388598545d6c7d8e556c600208ab0",
+    "commit_sha": "02931668a62a3ce71aa402fceb3ab0eb5be3af39",
+    "reviewed_at": "2026-12-14T13:17:32Z"
+  },
+  "verdict": "Moderate"
+}

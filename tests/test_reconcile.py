@@ -409,3 +409,68 @@ def test_reconcile_payload_is_json_friendly():
         "issues": [],
         "mutations": [{"artifact": "00", "changes": {"Status": "調査中"}}],
     }
+
+
+@pytest.mark.parametrize(("version", "quality_gate_pass", "expected"), [
+    ("1.1", True, "要修正"),
+    ("1.2", True, "完了"),
+    ("1.2", False, "要修正"),
+])
+def test_minor_acceptance_generation(version, quality_gate_pass, expected):
+    fact = _review("Minor")
+    fact.schema_version = version
+    fact.quality_gate_pass = quality_gate_pass
+    cp, git, reviews = _snapshots(
+        _cp("レビュー中", latest=None, post="g" * 40), review00=fact
+    )
+    result = reconcile(
+        cp, git, reviews, {("cp_post", "00"): "exact", ("review_target", "00"): "exact"}
+    )
+    assert result.outcome == "UPDATE"
+    assert _changes(result)["Status"] == expected
+
+
+def test_legacy_minor_can_start_reassessment_without_correction():
+    fact = _review("Minor")
+    fact.schema_version = "1.1"
+    cp, git, reviews = _snapshots(
+        _cp("要修正", latest=1, post="g" * 40), review00=fact
+    )
+    result = reconcile(
+        cp, git, reviews, {("cp_post", "00"): "exact", ("review_target", "00"): "exact"},
+        review_started={"00"}
+    )
+    assert result.outcome == "UPDATE"
+    assert _changes(result)["Status"] == "レビュー中"
+
+
+@pytest.mark.parametrize("event_seq, stale, expected", [
+    (7, False, "UPDATED"),
+    (6, False, "BLOCKED"),
+    (7, True, "BLOCKED"),
+])
+def test_unchanged_challenge_review_start_requires_exact_blocking_cycle(event_seq, stale, expected):
+    cp = SimpleNamespace(artifacts={
+        a: _cp("要修正" if a == "00" else "完了", latest=7, post="g" * 40)
+        for a in ("00", "10", "20")
+    }, issues=())
+    git = SimpleNamespace(artifacts={a: _git() for a in ("00", "10", "20")})
+    reviews = SimpleNamespace(latest={
+        a: _review("Moderate" if a == "00" else "Pass", seq=7)
+        for a in ("00", "10", "20")
+    }, issues=())
+    relations = {
+        (kind, a): ("left_ancestor" if stale and kind == "review_target" and a == "00" else "exact")
+        for kind in ("cp_post", "review_target") for a in ("00", "10", "20")
+    }
+    result = reconcile(cp, git, reviews, relations, review_started={"00", "10", "20"},
+                       challenge_review_seq=event_seq)
+    # The reconcile outcome for a nonempty mutation plan is UPDATE, not sync's UPDATED.
+    if expected == "UPDATED":
+        assert result.outcome not in {"BLOCKED", "ERROR"}
+        assert len(result.mutations) == 3
+        assert all(m.changes == {"Status": "レビュー中"} for m in result.mutations)
+    else:
+        assert result.outcome == "BLOCKED"
+        assert not result.mutations
+        assert "invalid_challenge_review_start" in result.issues

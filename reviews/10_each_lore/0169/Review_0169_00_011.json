@@ -1,0 +1,80 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "1568年表示本は詩の現存最古層。1957年のフランス荒廃、1963年の同月の宇宙戦争、1965年邦訳を介する先行紹介、1968年宣材に伝わる年指定の地球滅亡を照合した。1973年の書籍は月指定の人類滅亡命題を確認できる現時点の最古資料として支持される。[鈴木の校合研究](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/ja) [1963年書評](https://iapsop.com/archive/materials/aberree/aberree_v10_1963-64.pdf#page=5) [NDL書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000001314234)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "仏文第4行はリゴー版系統の転写と照合した。五島本については原刊引用を含む研究、書評の要約、放送経由の引用、本人回顧の区別を確認した。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "古版本と日本の流通形を区別している。著者回顧は回顧発言の直接資料として、NDL展示は1999年の展示の直接資料および1970年代の記事の紹介として扱われる。同日APの別掲や同一Wiki内の関連解説を独立証言として累積していない。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "全29資料とEVD-001〜055を照合した。対象形と先行・派生形の境界、詩の異読、的中例・問答・前兆、救済の別経路、身体変化と終景、外部反応は追跡できる。第4章の参照詩に関する頁指定の解説には、現行Evidenceで復元できない著作形固有の致死経路がある。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "SRC-001〜029を資料の役割ごとに確認した。古版本の複製、刊本書誌、研究中の引用、現物比較報告、著者回顧、受容報道は、それぞれ証明できる範囲が明示されている。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "EVD-034が記す第20版の前書きをめぐる表と本文の不一致は、現行公開資料では確認できない。",
+      "status": "FINDING"
+    },
+    "uncertainty_preservation": {
+      "notes": "原詩の真筆性と語義、初巻第一刷への遡及、後代の再解釈、予防策の効果範囲、退職報道と移動の確認範囲を区別する。第20版に関する局所的な誤りはF002に記録した。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-022",
+        "EVD-025",
+        "EVD-049",
+        "EVD-050",
+        "EVD-055"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "頁指定のある解説を間接資料として追加し、著作形の一経路、地理の推定、使用刷の未確認を記録する。その経路をContentで保存し、共有核の判定を維持できるかと著作形の記述を再評価する。",
+      "impact": "Consequence: 初巻が公害を大王の候補として挙げるだけの箇所と、公害が多数の死をもたらす具体的な経路を与える箇所を比較できない。著作形に限定したD12・D13の根拠評価が欠け、破局後の生存者への作用との区別も不十分になる。",
+      "rationale": "Requirement: Workflow 20 §§5.1・8.0は、採用した著作形の具体的作用と帰結、および重点Dimensionの根拠を検証するために必要な意味をEvidenceに保存する。Policy: 第4章が全滅予告を具体化する際に用いた致死経路は、著作形への帰属と間接確認の留保を付けて評価する。Defect: SRC-021の第4章から参照される第10巻49番の解説は、初巻pp.171–173について、工場の排煙などに起因する極度の水質汚濁が多数の死者を出すという五島の解釈と、東京周辺という推定を報告する。Alternative: EVD-055は汚染・核戦争と大多数の死を結ぶ。EVD-022・025のスモッグ有力説やEVD-049・050の破局後の被害を合わせても、排煙から水質汚濁を介して死者が出るという破局に向かう経路は復元できない。[第4章の構成](https://w.atwiki.jp/nostradamus/pages/86.html#id_2b239e02) [第10巻49番の解説と注8](https://w.atwiki.jp/nostradamus/pages/581.html)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-021"
+      ],
+      "summary": "初巻第4章の公害から多数の死に至る具体的な経路がEvidenceにない。"
+    },
+    {
+      "category": "source_evidence_support",
+      "evidence_refs": [
+        "EVD-034"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "現行公開資料に合わせて表と本文の不一致の記述を訂正する。第14版で旧、第20版で重版用を観察した範囲と、切り替わった最初の刷や現物が未確認であることを残し、CNT-020へ反映する。",
+      "impact": "資料内に競合があるように見え、差し替えを確認した版の追跡を妨げる。警告への転換そのものは本文と引用から確認でき、ScopeやD05の判定は維持できる。",
+      "rationale": "EVD-034の留保では分類表の第20版欄を旧前書きとする。現行公開表の項目4では第20版は重版用で、本文にも同じ記述がある。表の直後でも第20版と第50版は同じとされる。[版本比較の分類表と本文](https://w.atwiki.jp/nostradamus/pages/2526.html)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-020"
+      ],
+      "summary": "第20版の前書きについて、現行の比較表と本文は一致している。"
+    }
+  ],
+  "review_notes": "初巻第一刷の本文、1968年宣材原物、1965年邦訳の該当本文は未照合。SRC-016・023・025は検索収録等で該当記述を照合した。Research suggestion — 第一刷と後刷の対照が可能になれば、末尾の救済の措辞と1974年の加筆との関係を確認できる。",
+  "review_seq": 11,
+  "schema_version": "1.2",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+    "blob_sha": "92c655e717fb0aaf16b22de57d6b8be7757f822e",
+    "commit_sha": "73206ffd0d5ee8dd285825597116a20cb1aff121",
+    "reviewed_at": "2026-12-16T15:10:38Z"
+  },
+  "verdict": "Moderate"
+}

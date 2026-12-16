@@ -1,0 +1,119 @@
+{
+  "artifact": "20",
+  "checks": {
+    "analysis_invariance": {
+      "notes": "凍結版同士の比較では、Summaryは期日付き予測と帰属付きの原因説明を区別し、重点次元の構造を保持する。D09のPrimary選択は別判定。",
+      "status": "PASS"
+    },
+    "causality": {
+      "notes": "共有される死滅と、著作形の暴徒化・軍国主義化・核戦争、破局後の生存者の被害を区別できる。D16は予告月と因果上の期限を分け、主帰結に至る時間編成の未確定を保持する。",
+      "status": "PASS"
+    },
+    "content_layer_bypass": {
+      "notes": "Analysisが用いる初巻の因果列、問答、終景、期日前の反応はScoped Contentにある。比較形の情報は歴史的な境界判断のためにScoped Contentに表現されている。",
+      "status": "PASS"
+    },
+    "d12_d13_d15_causal_chain": {
+      "notes": "凍結Scoped Contentでは、集団規模の死が主帰結として支持される一方、主作用の直接対象と具体的機構は決まらない。生存者への身体作用と認知上の帰結は著作形の後続列として保存される。Review 00の新資料はこの判定に投入していない。",
+      "status": "PASS"
+    },
+    "d18_scope_independent_x_evidence": {
+      "notes": "CNT-013に、期限付き予告への反応としての退職の間接報道と、独立したAPによる放送企画の報道が反映される。L3はこの限定範囲でI。山への到着や一般の避難行動は認定しない。L2を支持する伝承内の規則はない。",
+      "status": "PASS"
+    },
+    "d19_publicability_vs_national_distribution": {
+      "notes": "全国的大衆は初巻についての大衆到達報道と販売規模からの推論。公開Webは別の再提示圏であり、読者数や全国的信奉の根拠とはしていない。",
+      "status": "PASS"
+    },
+    "d20_missing_info_vs_no_one_knows": {
+      "notes": "予言者の権威や解釈者の存在から、確定情報の占有を推定していない。保持者の不明をUとする。",
+      "status": "PASS"
+    },
+    "d21_reality_anchor": {
+      "notes": "暦は現実と照合する期日を与え、A2には著作形の東京の具体的な終景がある。書籍の実在や、歴史的出来事が因果成立条件であるとの推定に依存していない。",
+      "status": "PASS"
+    },
+    "dimension_semantics": {
+      "notes": "D09 Primaryが共有核を規定する予測操作よりも、一部の読みの原因帰属を優先している。D01〜D05の来歴・媒体・提示、D06の提示上のgap、D07・D08・D10、D11〜D21は各規則に照らして確認した。",
+      "status": "FINDING"
+    },
+    "entry_classification": {
+      "notes": "終末予言・オカルトおよび命題型予言は、指定月に生じるとされる人類の破局を核とするEntryに合う。",
+      "status": "PASS"
+    },
+    "evidence_confidence_ceiling": {
+      "notes": "初巻第一刷へ遡及せず、刊本の間接確認、L3の報道距離、広域到達の推論を保持している。D14の負の極性は共有核に直接明示される。",
+      "status": "PASS"
+    },
+    "semantic_traceability": {
+      "notes": "主要な主張はScoped Contentに追跡できる。D09の原因帰属自体には根拠があり、欠陥はそのPrimaryとしての重み付けにある。",
+      "status": "PASS"
+    },
+    "status_reasoning": {
+      "notes": "D01の成立年代とD02の最古確認媒体を区別する。D10・D11・D12・D13・D16・D20のUには個別の資料上の理由があり、D06・D17は確認できる構造をIとgapで表現する。",
+      "status": "PASS"
+    },
+    "taxonomy_gap": {
+      "notes": "D06は的中と無謬性によって予告の確実性を求める提示。D17は集団を構成する個人の倫理・社会的な行動変容による介入。既存値の要件を満たさない構造に対するgapの明示は妥当。",
+      "status": "PASS"
+    },
+    "version_scope": {
+      "notes": "指定月・来訪・滅亡の日本の共有核と、帰属を限定した五島初巻の具体化を採用している。先行詩、先行する別帰結、後続の正体説、映画独自の筋、事後再解釈は比較に限る。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "dimension_semantics",
+      "content_refs": [
+        "CNT-001",
+        "CNT-003",
+        "CNT-011",
+        "CNT-018",
+        "CNT-019"
+      ],
+      "dimension_refs": [
+        "D07",
+        "D09"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "共有核の予測操作からPrimaryを再判定する。OMEN_FORECASTを採る場合は定義への適合を説明し、期日付き予測の構造を既存Childで十分に表現できない場合はgapを評価する。原因帰属、著作形の前兆、回避規則は独立性と枠を確認し、採用しない操作も帰属付きで保持する。",
+      "impact": "Consequence: 最も強い意味付与操作で比較すると、期日を与えることで将来の破局を予測可能にする伝承が、原因を特定することを核とする伝承に集計される。共有核と著作形の追加説明も区別できなくなる。",
+      "rationale": "Requirement: Coding rules §§6.1・6.4・15は、指定Scopeの意味形成を最も強く規定する操作をD09 Primaryとする。Policy: このScopeでは、著作形と通俗形が共有する操作を先に判定し、帰属を限定できる追加の操作を評価する。Defect: CNT-001・011が共有するのは指定月の滅亡予測である。CNT-003は大王が人類を滅ぼすという原因帰属を初期刊本の読解と受容の一部に帰す。現行D09はこの違いを認識しながら、DIRECT_CAUSEをPrimaryとし、予測コードを初巻の前兆に限っている。Alternative: 両方の形に原因帰属の用例があることは、その帰属が両形を同定する核だという根拠にはならない。manifestationに予測を記すだけでは、Primaryで行う比較のずれが残る。",
+      "severity": "Moderate",
+      "summary": "D09は共有核の期日付き予測より、一部の読みに確認される直接原因化をPrimaryに置いている。"
+    }
+  ],
+  "review_notes": "D12・D13・D15・D21は凍結Scoped Contentに基づく判断。著作形に固有の致死経路がEvidenceとContentに反映された後、主列のUと著作形に帰属する経路の記載を再評価する。",
+  "review_seq": 11,
+  "schema_version": "1.2",
+  "sensemaking_reconstruction": {
+    "content_refs": [
+      "CNT-001",
+      "CNT-002",
+      "CNT-003",
+      "CNT-004",
+      "CNT-011",
+      "CNT-017",
+      "CNT-018",
+      "CNT-019"
+    ],
+    "dimension_refs": [
+      "D07",
+      "D08",
+      "D09",
+      "D10"
+    ],
+    "model": "D07で説明を求めるのは、人類に破局が訪れるか、いつ訪れ、何がそれを知らせるかという不確実性である。D08では詩の年月と来訪の句が足場となる。初巻は過去の的中とされる事例と問答に信用づけを担わせ、公害や天変地異を切迫の徴候にする。D09で日本形が広く共有する操作は、破局を特定月に置き、大王の来訪と一緒に予測できる形にすること。一部の受容と初期刊本は大王に破局を帰し、初巻は前兆読みと人為的破滅への対処も与える。D10では大王の候補が環境過程、物理的事象、人工物、行為主体にまたがり、安定した単一の存在種は定まらない。",
+    "notes": "D07の対象、D08の手掛かり、D10の留保はcanonicalと整合する。D09のPrimaryだけが、共有される予測と帰属付きの原因説明の関係を逆転させている。",
+    "status": "FINDING"
+  },
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_20_analysis.json",
+    "blob_sha": "073d4bc0afc095c8271e89adb10078bb45145604",
+    "commit_sha": "111b74a0640fb37100eb059a8906fb7966b8c64a",
+    "reviewed_at": "2026-12-16T15:10:38Z"
+  },
+  "verdict": "Moderate"
+}

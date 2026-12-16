@@ -18,8 +18,10 @@ import sys
 import tempfile
 from typing import Any, Mapping
 
+from src.orchestration.review_challenge import digest, validate_materiality
 from src.status_management.git_state import load_entry_git_state
 from src.status_management.review_state import load_entry_review_state
+from src.reviewing.acceptance_policy import CURRENT_REVIEW_SCHEMA, validate_current_review
 from src.validation.schema_validator import validate_data
 from src.validation.validate_entry import validate_entry
 
@@ -37,7 +39,7 @@ RESERVED_FIELDS = frozenset(
 )
 SEVERITY_RANK = {"Minor": 1, "Moderate": 2, "Major": 3}
 RANK_VERDICT = {0: "Pass", 1: "Minor", 2: "Moderate", 3: "Major"}
-REVIEW_SCHEMA_VERSION = "1.1"
+REVIEW_SCHEMA_VERSION = CURRENT_REVIEW_SCHEMA
 SEMANTIC_GATE_CATEGORIES = {
     "00": ("salient_evidence_completeness", "salient_evidence_completeness"),
     "10": ("salient_content_completeness", "salient_content_completeness"),
@@ -410,14 +412,33 @@ def _build_payloads(
                 + json.dumps(details, ensure_ascii=False, sort_keys=True)
             )
 
+        validate_current_review(artifact, payload)
         payloads[artifact] = payload
 
     return payloads
 
 
+def validate_review_candidate(
+    entry_id: str, *, cycle: Mapping[str, Any] | ReviewCycleSnapshot,
+    reviews: Mapping[str, Any],
+) -> None:
+    """Validate a frozen independent or reconciled candidate without publishing."""
+    snapshot = cycle if isinstance(cycle, ReviewCycleSnapshot) else _parse_cycle(cycle)
+    if snapshot.entry_id != entry_id:
+        raise ValueError("Candidate entry does not match prepared cycle")
+    _validate_cycle_is_current(snapshot)
+    _build_payloads(snapshot, reviews)
+
+
+def _audit_destination(cycle: ReviewCycleSnapshot) -> Path:
+    # Nested audit directory is deliberately outside the three Review facts glob.
+    return REVIEW_ROOT / cycle.entry_id / "audit" / f"Audit_{cycle.entry_id}_{cycle.review_seq:03d}.json"
+
+
 def _write_append_only(
     cycle: ReviewCycleSnapshot,
     payloads: Mapping[str, Mapping[str, Any]],
+    audit: Mapping[str, Any] | None = None,
 ) -> dict[str, Path]:
     directory = REVIEW_ROOT / cycle.entry_id
     destinations = {
@@ -426,6 +447,9 @@ def _write_append_only(
         for artifact in ARTIFACTS
     }
 
+    if audit is not None:
+        destinations["audit"] = _audit_destination(cycle)
+        payloads = {**payloads, "audit": audit}
     existing = [path for path in destinations.values() if path.exists()]
     if existing:
         raise FileExistsError(
@@ -437,7 +461,8 @@ def _write_append_only(
     created: list[Path] = []
 
     try:
-        for artifact in ARTIFACTS:
+        for artifact in destinations:
+            destinations[artifact].parent.mkdir(parents=True, exist_ok=True)
             rendered = json.dumps(
                 payloads[artifact],
                 ensure_ascii=False,
@@ -447,7 +472,7 @@ def _write_append_only(
             handle = tempfile.NamedTemporaryFile(
                 mode="w",
                 encoding="utf-8",
-                dir=directory,
+                dir=destinations[artifact].parent,
                 prefix=f".{destinations[artifact].name}.",
                 suffix=".tmp",
                 delete=False,
@@ -460,7 +485,7 @@ def _write_append_only(
                 handle.close()
             temp_paths[artifact] = Path(handle.name)
 
-        for artifact in ARTIFACTS:
+        for artifact in destinations:
             source = temp_paths[artifact]
             destination = destinations[artifact]
             os.link(source, destination)
@@ -481,7 +506,7 @@ def _write_append_only(
                 pass
         raise
 
-    return destinations
+    return {artifact: destinations[artifact] for artifact in ARTIFACTS}
 
 
 def write_review_cycle(
@@ -489,8 +514,9 @@ def write_review_cycle(
     *,
     cycle: Mapping[str, Any] | ReviewCycleSnapshot,
     reviews: Mapping[str, Any],
+    audit: Mapping[str, Any] | None = None,
 ) -> dict[str, Any]:
-    """Validate and append all three Review JSON files for one Review cycle."""
+    """Validate and append all three Review JSON files and optional staged audit."""
     _validate_entry_id(entry_id)
     snapshot = cycle if isinstance(cycle, ReviewCycleSnapshot) else _parse_cycle(cycle)
     if snapshot.entry_id != entry_id:
@@ -500,9 +526,21 @@ def write_review_cycle(
 
     _validate_cycle_is_current(snapshot)
     payloads = _build_payloads(snapshot, reviews)
-    paths = _write_append_only(snapshot, payloads)
+    if audit is not None:
+        independent = audit.get("independent_reviews")
+        if (audit.get("cycle") != snapshot.to_dict()
+                or not isinstance(independent, Mapping)
+                or audit.get("independent_digest") != digest(independent)
+                or audit.get("final_digest") != digest(reviews)):
+            raise ValueError("Review audit does not match frozen cycle or candidate digests")
+        validate_materiality(independent)
+        validate_materiality(reviews)
+        _build_payloads(snapshot, independent)
+    paths = _write_append_only(snapshot, payloads, audit)
 
     return {
+        **({"audit_path": _audit_destination(snapshot).relative_to(ARTICLE_ROOT).as_posix()}
+           if audit is not None else {}),
         "result": "WRITTEN",
         "entry_id": entry_id,
         "review_seq": snapshot.review_seq,

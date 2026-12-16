@@ -6,6 +6,7 @@ from pathlib import Path
 import re
 
 from src.validation.schema_validator import validate_artifact
+from src.reviewing.acceptance_policy import CURRENT_REVIEW_SCHEMA, validate_current_review
 
 ARTICLE_ROOT = Path(__file__).resolve().parents[2]
 REVIEW_ROOT = ARTICLE_ROOT / "reviews/10_each_lore"
@@ -26,6 +27,9 @@ class ReviewFact:
     target_blob_sha: str
     verdict: str
     review_path: Path
+    schema_version: str = "1.1"
+    quality_gate_pass: bool = False
+    target_artifact_path: str | None = None
 
 
 @dataclass(frozen=True)
@@ -75,7 +79,28 @@ def load_entry_review_state(entry_id: str) -> ReviewSnapshot:
         if not commit or not blob:
             issues.append(f"review_missing_target_sha:{path.name}")
             continue
-        facts.append(ReviewFact(artifact, seq, commit, blob, str(data.get("verdict")), path))
+        version = str(data.get("schema_version"))
+        gate_pass = False
+        if version == CURRENT_REVIEW_SCHEMA:
+            try:
+                gate_pass = validate_current_review(artifact, data)
+            except (ValueError, KeyError, TypeError):
+                issues.append(f"review_quality_contract_invalid:{path.name}")
+                continue
+        facts.append(ReviewFact(
+            artifact, seq, commit, blob, str(data.get("verdict")), path,
+            version, gate_pass, target.get("artifact_path"),
+        ))
+
+    for seq in {fact.review_seq for fact in facts}:
+        generations = {
+            fact.schema_version == CURRENT_REVIEW_SCHEMA
+            for fact in facts if fact.review_seq == seq
+        }
+        if len(generations) > 1:
+            issues.append(f"mixed_review_policy_generation:{seq}")
+        if True in generations and {f.artifact for f in facts if f.review_seq == seq} != set(SCHEMAS):
+            issues.append(f"incomplete_current_review_cycle:{seq}")
 
     latest: dict[str, ReviewFact] = {}
     for fact in sorted(facts, key=lambda x: (x.artifact, x.review_seq)):

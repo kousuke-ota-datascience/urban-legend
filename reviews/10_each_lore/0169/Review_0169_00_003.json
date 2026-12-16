@@ -1,0 +1,113 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "原詩の現存最古層と日本の期限付き滅亡説の確認点を区別している。Guardianの1960年代のベストセラーへの言及は該当書と内容を特定できず、先行する詩の紹介・翻訳と合わせても、同じ年月の人類滅亡を掲げる適格な先行例は確認できなかった。[1973年刊の書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000001314234) [Guardianの同時代報道](https://www.theguardian.com/world/1999/jul/01/jonathanwatts)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "EVD-002の語列は鈴木の1568X翻刻と整合する。引用元であるリヨン本の終止符は再照合できなかった。書評、番組経由の本文紹介、著者回顧は別の確認経路として扱われている。[鈴木の翻刻](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/en#page=1)",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "古版本の複製、書誌、原文を引く研究、後年の書評を識別できる。五島のインタビューは本人の回顧、国会図書館の展示と1999年のWeb記事は当時の再提示の直接記録として追跡できる。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "登録17典拠と29 Evidenceを、古版本と必要な比較解釈、初期刊本の意味形成・因果・制御・終端、1973年から期日までの再提示と現実の反応について監査した。初期刊本が予言を信用させる根拠と大王への因果帰属、歴史反復説の到来の仕方、期日前のテレビによる対象命題の再提示に欠落がある。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "登録17典拠の資料種別と用途を照合した。国会図書館書誌は副題と刊行を確認でき、本文は館内限定。SRC-001の転載PDFは取得できず、所蔵書誌と鈴木の別伝本の翻刻・校合で比較範囲を確認した。SRC-006とSRC-016は検索収録本文で照合した。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "書名・副題、先行邦訳、初期刊本の因果解釈と終端、雑誌見出し、Web再提示、退職報道、学生調査を各出典の支持範囲で確認した。学生調査の設問はノストラダムスの1999年に関する終末予言で、数値は調査参加者の全体集計に一致する。[調査報告 p.94](https://www.kokugakuin.ac.jp/assets/uploads/2019/04/CSATRS-GA1.pdf#page=92)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "生前版の実在、真筆性、第一刷への遡及、個別報道と全国への外挿、退職と実際の避難、期限の反証と詩全体の真偽が区別されている。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-009",
+        "EVD-022",
+        "EVD-026"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "冒頭の代表例と的中主張が果たす役割を、書評経由の著作中の提示として抽出する。史実上の的中とは区別し、ContentとD08・D06を再評価する。",
+      "impact": "採用した著作形のD08とD06を検証すると、詩句から期限を読む手掛かりと、過去にも当たったと示してその予測を信じさせる手掛かりが区別できない。",
+      "rationale": "SRC-015の「内容」は、冒頭のアンリ二世の死の的中譚と、期限付き予言の本格解釈に先立って他の的中例を重ね、的中率がほぼ完全だと強調する構成を報告する。SRC-012も過去の歴史との照合による的中の主張を紹介する。EVD-009からは当時の脅威を詩に重ねること、EVD-026からは確実性を強調することが分かる。過去の的中とされる事例を、未来予測を信頼させる根拠に使う操作は復元できない。[初期刊本の書評](https://kawaraniotiteitanikki.hatenablog.com/entry/2020/08/02/170437) [高田の回顧記事](https://www.nikkansports.com/premium/entertainment/news/202209060000485.html)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-015",
+        "SRC-012"
+      ],
+      "summary": "五島本の著作形で、何が予言を信用させる手掛かりだったかが欠ける。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-004",
+        "EVD-009",
+        "EVD-025"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "書評が引く箇所の因果帰属と推量を、1973年12月刊に帰属する間接確認としてEvidence化し、ContentとD09を再評価する。",
+      "impact": "大王を破局の原因に置く操作が著作形と受容形の双方で確認できるかを比較できず、D09の原因帰属の範囲を過小評価する。引用から分かるのは因果帰属までで、共有される直接作用や機序は引き続き未確定である。",
+      "rationale": "SRC-015の四行詩直後には、五島が大王によって当時の人類が事実上全滅すると見込む箇所の引用がある。EVD-004は大王への滅亡帰属を日本での受容として伝え、EVD-009・EVD-025は著作形の題材・候補・後続の因果展開を伝える。これらを合わせても、早期刊本の詩句解釈そのものにこの帰属があることは確認できない。[初期刊本の書評](https://kawaraniotiteitanikki.hatenablog.com/entry/2020/08/02/170437)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-015"
+      ],
+      "summary": "大王が人類を事実上全滅させるという因果帰属を、早期刊本でも確認できることが欠ける。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-001",
+        "EVD-006"
+      ],
+      "finding_id": "F003",
+      "fix_direction": "EVD-006に、地域からの来訪という読みをラメジャラー説に限定して追記し、比較用のContentに反映する。",
+      "impact": "比較形で字面上の超常的な到来が人間の訪問に読み替えられる点が失われ、日本形と歴史反復説が到来の仕方まで共有すると読めてしまう。",
+      "rationale": "鈴木のII節と注26では、ラメジャラーが ciel を地域と読み、カール五世の訪問をフランソワ一世の快復に結び付ける。EVD-006は人物・快復・星位を保持し、EVD-001は古版本の天からの到来を保持する。歴史反復説そのものが空からの降下を採らないことまでは、既存Evidence全体から確定できない。[鈴木の第10巻72番論](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/en#page=1)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-003"
+      ],
+      "summary": "歴史反復説が天からの到来を地上からの来訪として読む差が欠ける。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-018"
+      ],
+      "finding_id": "F004",
+      "fix_direction": "放送日、系列、再提示した命題、記録による間接確認をEvidenceに加える。Contentへ反映し、既存の書籍Primaryを含めてD03の候補とSecondary枠を再評価する。",
+      "impact": "D03で書籍・雑誌・Webを比較する際に、同じ命題を題材として確認できるテレビを候補に含められない。放送範囲と実視聴者数は別途留保が必要である。",
+      "notes": "新規典拠は根拠欄に記載。SRC-010とEVD-018は既存のテレビ関連記録との比較参照。",
+      "rationale": "1999年2月28日の日本テレビ系『特命リサーチ200X』は、二つの番組記録で、1999年7月の人類滅亡予言を問う同一回として確認できる。一方は録画保有を示し、放送が予言詩の翻訳と検討を扱ったと記す。EVD-018にある避難施設企画と異なり、対象の期日付き滅亡命題を放送で再提示したことを番組単位で支持する。映像は未照合である。[録画に基づく番組記録](https://www.ne.jp/asahi/mm/asakura/nostra/biblio/TV_list.htm) [放送回一覧](https://kazaha7.com/tele/?p=2837)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-010"
+      ],
+      "summary": "指定月の人類滅亡命題を期日前に再提示したテレビ放送がEvidenceにない。"
+    }
+  ],
+  "review_notes": "Research suggestion — 第一刷と同年12月刊の該当箇所を現物で比較できれば、現在の間接確認を版単位で検証できる。先行邦訳に対象の滅亡命題があったかは本文確認まで留保する。過去Reviewは提供範囲外のため履歴照合は未実施。",
+  "review_seq": 3,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+    "blob_sha": "dfa1c211e0fddb60099712915cdd8843dcc52906",
+    "commit_sha": "1f54f9aaf83f0794ba64bd27f2a358b371294999",
+    "reviewed_at": "2026-12-14T12:49:35Z"
+  },
+  "verdict": "Moderate"
+}

@@ -1,0 +1,78 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "原詩の現存最古層と、日本の指定月付き人類滅亡説の最古確認点を区別している。1968年の映画宣材の再録には1999年の滅亡と空からの来訪がそろうが、月の明示は確認できない。この資料で先行比較は更新されるが、1973年の指定月付き命題の確認点は覆らない。 [鈴木の刊本研究](https://www.jstage.jst.go.jp/article/ellf/126/0/126_27/_pdf/-char/ja) [映画宣材の再録](https://kawada0zo.hatenablog.com/entry/20130801/p1)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "EVD-002の引用はリヨン本複製の第10巻72番第4行と一致する。残るEvidenceは要約として記録され、書評の評価と原刊の逐語確認を区別している。 [リヨン本複製](https://www.astrologie-mondiale.com/wp-content/uploads/2021/01/Les-propheties-de-Nostradamus-edition-Rigaud.pdf)",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "リヨン本と鈴木が示す1568Xは別の伝本として読める。五島の取材発言は回顧の一次証言であり、初巻本文は引用経由で確認する。朝倉による宇土訳の確認は中岡本を介し、APの同日別掲は独立報道として扱われていない。 [鈴木の本文校合](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/ja)",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜025とEVD-001〜048を、対象本体、先行・後続比較、提示と流通、外部作用の保存目的で照合した。掲載本文、検索収録、別掲、引用による確認範囲には差がある。必要な欠落は、初巻が別詩を用いて描く生存者の身体変容と、五島以前に年・空からの来訪・滅亡を接続した比較形。個々の追加媒体、反応の件数、比較形の全展開は必須としない。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "古版本の複製、書誌、研究による本文引用、個人書評、当時の報道と後年の回顧は、それぞれの確認可能範囲に応じて用いられている。第一刷の本文は国立国会図書館の館内限定。黒沼本、クラウタウ論考の一部、APの別掲は検索収録や別掲による照合を含む。 [国立国会図書館書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000001314234)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "1973年刊の副題、徐論文の引用範囲、12月刊書評の主張、著者回顧、1999年のWebでの再提示、退職報道と学生調査は、記録された確認範囲を支持する。1963年書評の宇宙戦争は1999年7月とされる。同段落の米国の都市の破壊はケイシーに帰属する。 [徐論文](https://da.lib.kobe-u.ac.jp/da/kernel/81010089/81010089.pdf#page=14) [1963年書評](https://iapsop.com/archive/materials/aberree/aberree_v10_1963-64.pdf#page=5) [学生調査](https://www.kokugakuin.ac.jp/assets/uploads/2019/04/CSATRS-GA1.pdf)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "1558年版の実在、真筆性、第一刷への遡及、前書き差し替えの正確な刷、巻末加筆の文面、販売部数の不一致、退職後の実際の移動は未確定のまま残る。 [初巻の版本比較](https://w.atwiki.jp/nostradamus/pages/2526.html) [退職を伝えた当時の報道](https://www.theguardian.com/world/1999/jul/01/jonathanwatts)",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-025",
+        "EVD-047"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "該当頁を指す間接資料として登録し、五島の訳による像、汚染・放射能への帰属、および生存環境を最小限抽出する。使用刷と原刊の措辞に留保を付け、初巻の描写としてContent・summaryを再評価する。",
+      "impact": "著作形の生存が、衰弱・死亡・認知障害に尽きるように読める。採用済みの破局後の展開について、外見を変える身体作用と、人間が損なわれた状態で生き続ける帰結を再構成できず、D13・D15における著作形の判断も検証できない。",
+      "rationale": "第10巻98番の解説は初巻pp.199–201を特定し、五島訳の毛や皮の剥離を挙げ、五島が汚染や放射能で生存者の姿が変わり、塩にも事欠く環境に生きるという破局後の像を描いたと報告する。EVD-025は汚染・放射能による衰弱、死亡、精神・認知の障害を保存する。EVD-047は別生物が地上を占める遠い未来を保存する。どちらからも、直後の時代に生き残った人間の外見が損なわれるという著作固有の帰結は復元できない。 [第10巻98番の解説と初巻参照頁](https://w.atwiki.jp/nostradamus/pages/1821.html)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-015"
+      ],
+      "summary": "初巻の1999年後の描写から、生存者の具体的な身体変容とその根拠に使われる別詩が脱落している。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-003",
+        "EVD-004",
+        "EVD-044",
+        "EVD-045",
+        "EVD-046",
+        "EVD-048"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "公開時宣材の再録として、年、空からの王、地球滅亡を抽出する。宣材原物の確認状況と月の未確認を記録し、比較形と対象形の境界およびD01・D02の根拠を再評価する。",
+      "impact": "五島以前の比較を地域的破局や戦争に限定して読むと、1973年刊がどの要素を初めて組み合わせたかを過大評価する。指定月付きの日本形の最古確認と、年・来訪・滅亡を組み合わせた先行例の区別を検証できない。",
+      "rationale": "1968年公開の『吸血鬼ゴケミドロ』の公開時宣材として再録された佐藤肇の「演出の言葉」は、同じ四行詩に1999年の地球滅亡と空からの王を結び付ける。松竹の作品解説も同作のノストラダムスとの関係と人類破滅の主題を確認する。現物宣材と7月の明示は未確認である。EVD-044〜048が保存するフランスの荒廃、来訪・復活の訳、宇宙戦争からは、この先行例で来訪と滅亡が一緒に提示されたことを判断できない。 [公開時宣材の再録](https://kawada0zo.hatenablog.com/entry/20130801/p1) [松竹の作品解説](https://www.shochiku.co.jp/cinema/database/03786/)",
+      "severity": "Moderate",
+      "summary": "五島以前に、1999年の滅亡と空から来る王を結び付けた日本の比較形が欠けている。"
+    }
+  ],
+  "review_seq": 8,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+    "blob_sha": "ea1ffa552860f9bcb2c5f6caccd847eabb6f8eac",
+    "commit_sha": "29439a0495b3b9d304ab919bcc8319bb5f05f9f7",
+    "reviewed_at": "2026-12-15T01:04:50Z"
+  },
+  "verdict": "Moderate"
+}

@@ -1,0 +1,135 @@
+{
+  "artifact": "20",
+  "checks": {
+    "analysis_invariance": {
+      "notes": "要約ではD10をUとする結論と候補の複数性を保持する一方、著作形の行為主体と非人格的過程にまたがる候補構造が欠ける。Review 10の要約修正で回復できる。",
+      "status": "FINDING"
+    },
+    "causality": {
+      "notes": "暦月の到来、破局の先後、著作形の暴徒化から核戦争への展開と生存者被害、条件付きの介入、現実の不成就を区別している。",
+      "status": "PASS"
+    },
+    "content_layer_bypass": {
+      "notes": "現行判定を支える意味は採用形のContentに確認できる。刊本・受容・反応に関する今回の外部照合結果は、現行Analysisの正当化に用いていない。",
+      "status": "PASS"
+    },
+    "d12_d13_d15_causal_chain": {
+      "notes": "人類の死亡は最終帰結として支持される。共有核では主作用と直接対象を別途特定できず、D12・D13のUとD15の死亡は両立する。汚染等による生存者の認知障害は著作形に限定される。",
+      "status": "PASS"
+    },
+    "d18_scope_independent_x_evidence": {
+      "notes": "CNT-012・013が同じ日本形への反応を表す。EVD-017の独立した同時代報道は他誌経由の退職例、EVD-018は期限に結び付いた放送企画を支える。L3は限定したIで、移動の完了や社会全体の効果を含まない。L2の読者曝露による伝承内作用は確認できない。",
+      "status": "PASS"
+    },
+    "d19_publicability_vs_national_distribution": {
+      "notes": "現行Analysisは公開Webやテレビの存在だけから全国到達を認定していない。別途、凍結Content内での主副の順位と、Review 00で確認した大衆到達の証拠欠落が残る。",
+      "status": "PASS"
+    },
+    "d20_missing_info_vs_no_one_knows": {
+      "notes": "出典としての権威や公開の解釈と、未公開の正体・回避情報を保持する構造を区別し、Uとしている。",
+      "status": "PASS"
+    },
+    "d21_reality_anchor": {
+      "notes": "現実と照合可能な指定暦月を共有核に、具体的な東京の結びを著作形に帰属させてA2/Iを支持する。典拠の実在や後年の事件から上位値を付与していない。",
+      "status": "PASS"
+    },
+    "dimension_semantics": {
+      "notes": "D19は公開Webでの再提示を根拠に、資料が流通先として確認する若年層より上位に置いている。D01〜D18・D20〜D21は現行Scoped Contentで許容できる。",
+      "status": "FINDING"
+    },
+    "entry_classification": {
+      "notes": "年月、来訪、人類破局を結ぶ独立して伝達可能な命題が中心であり、「終末予言・オカルト／命題型予言」は妥当。",
+      "status": "PASS"
+    },
+    "evidence_confidence_ceiling": {
+      "notes": "第一刷への遡及、単一の大王の正体、回避の成功、全国の信奉率を確定していない。D19の順位の欠陥は証拠の強度表記を変えるだけでは解決しない。",
+      "status": "PASS"
+    },
+    "semantic_traceability": {
+      "notes": "D19はCNT-011から公開Web圏を認められるが、同じ参照集合からそれが主要な社会的到達範囲であるという主副の順位は導けない。",
+      "status": "FINDING"
+    },
+    "status_reasoning": {
+      "notes": "暦月と負の帰結は明示される。間接的な資料や分類上の推論を含む判定はI。存在種、共有機構・直接対象、特権的保持者のUには具体的な不足理由がある。D19の欠陥は主副の順位にある。",
+      "status": "PASS"
+    },
+    "taxonomy_gap": {
+      "notes": "D06の予言者の的中・無謬性による確実視と、D17の倫理的・社会的な行動変革による介入は、既存値へ押し込めずIで記述する合理性がある。D10・D12・D13は共有する実体・作用の証拠不足によるU。",
+      "status": "PASS"
+    },
+    "version_scope": {
+      "notes": "最古の安定した日本形とその再提示を採用し、初期刊本固有の構造を帰属付きで扱う。原詩の別読、映画、後続正体説と期日後の成就説は除外され、外部反応の役割も限定される。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "dimension_semantics",
+      "content_refs": [
+        "CNT-010",
+        "CNT-011",
+        "CNT-012"
+      ],
+      "dimension_refs": [
+        "D19"
+      ],
+      "evidence_refs": [
+        "EVD-012",
+        "EVD-014",
+        "EVD-016"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "凍結Content内では実際の受容が確認できる若年層を優先し、公開Webを独立した追加範囲として評価する。大衆到達の証拠がContentに反映された版では、全国規模の一般社会も候補にして順位を再判定する。",
+      "impact": "コーパス上の主要な流通範囲が、実際に確認された受容層より、確認しやすい媒体の公開圏に偏る。",
+      "rationale": "コーディング規則§6・§25により、Primaryは当該次元の中心質問に直接答え、対象形を最も強く規定するものを選ぶ。CNT-011が直接示すのは公開Webにおける再提示で、CNT-010・012は対象の滅亡説が実際に若い受容者に届いたことを示す。現行rationaleはWebで命題を再提示したことだけをPrimaryの根拠にし、社会的な到達を示す既存の若年層証拠との順位を説明できていない。",
+      "severity": "Moderate",
+      "summary": "D19で期日当月の公開WebをPrimaryに置く順位付けが支持されていない。"
+    },
+    {
+      "category": "analysis_invariance",
+      "content_refs": [
+        "CNT-003"
+      ],
+      "dimension_refs": [
+        "D10"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "Review 10の要約に著作形の主体候補を戻してInvarianceを再検証する。凍結Scoped ContentからはD10のUを維持できる。",
+      "impact": "D10のUが維持されても、初巻が想定する原因モデルの比較で、主体の有無にまたがる不確実性が同じ種類の災厄内の候補差として読まれうる。",
+      "rationale": "Scoped ContentのCNT-003は、宇宙人という襲来主体を置く候補と、人工物や物理・環境過程による候補を支持する。要約は後者の例と単一の正体が定まらないことを保持するが、主体を置く選択肢を復元できない。Workflow 20 §7が求める重点Dimensionの意味構造に差がある。",
+      "severity": "Moderate",
+      "summary": "要約からはD10を支える因果源候補の存在論上の幅を復元できない。"
+    }
+  ],
+  "review_notes": "来歴・提示では、D01・D02の最古確認と起源の区別、D03の書籍・Web・テレビと雑誌見出しの証拠差、D04の媒体移行と検証による再提示、D05の予告と警告を確認した。D06は主張の確実視と条件付きの対処を区別する。D11・D14・D16は、指定月、主帰結の負、期限と著作形固有の長期浸食をそれぞれ保持する。履歴照合は、この独立レビューに与えられた資料では未実施。",
+  "review_seq": 5,
+  "schema_version": "1.1",
+  "sensemaking_reconstruction": {
+    "content_refs": [
+      "CNT-001",
+      "CNT-002",
+      "CNT-003",
+      "CNT-004",
+      "CNT-017",
+      "CNT-018",
+      "CNT-019"
+    ],
+    "dimension_refs": [
+      "D07",
+      "D08",
+      "D09",
+      "D10"
+    ],
+    "model": "人類規模の破局がいつ、何を徴として訪れるかという不確実性が中心にある（D07）。四行詩の年月・来訪・復活・マルスの句を手掛かりとし、著作形では過去の的中とされる事例を積み重ねて予測の信用を補う（D08）。指定月の来訪を破局の予告にし、大王への原因帰属を加える読みがある。著作形はさらに民衆の暴徒化と各国の軍国主義化・核戦争を詩句に対応させ、人為的破滅への介入規則も与える（D09）。大王の実体には人工物、物理・環境過程、襲来する存在等の候補があり、共有される一つの因果源は確定しない（D10）。",
+    "notes": "Scoped Contentから再構成したD07〜D10のモデルは現行Analysisと整合する。D08の的中頻度は著作内の信用形成に限定される。",
+    "status": "PASS"
+  },
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_20_analysis.json",
+    "blob_sha": "8218c6f901a3ed66bf69d51a9a40c3b6ce6f3912",
+    "commit_sha": "e8584ea172bade33a931d3152b0f65e257c0f93e",
+    "reviewed_at": "2026-12-14T13:17:32Z"
+  },
+  "verdict": "Moderate"
+}

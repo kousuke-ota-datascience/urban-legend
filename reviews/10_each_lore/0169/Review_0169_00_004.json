@@ -1,0 +1,86 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "古版本の現存最古層と日本の期限付き人類滅亡説の最古確認点を区別できる。1957年・1965年の紹介は同じ詩の流通を示すが、同じ滅亡命題の先行を立証する資料は確認できなかった。 [鈴木の原詩研究](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/en) [鈴木の版本研究](https://www.jstage.jst.go.jp/article/ellf/126/0/126_27/_pdf/-char/en)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "EVD-002の第四行はSRC-001の第10巻72番で照合できる。他の主要箇所は要約として記録され、原詩、五島訳、後年の解釈の発言主体を識別できる。 [リゴー版複製](https://www.astrologie-mondiale.com/wp-content/uploads/2021/01/Les-propheties-de-Nostradamus-edition-Rigaud.pdf#page=1) [鈴木の校合](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/en)",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "著者回顧は後年の本人発言、展示は1999年の再提示、記事と番組一覧はそれぞれの記録経路に即して評価した。1973年第一刷の本文、雑誌現物、放送映像は今回も直接照合できていない。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜019とEVD-001〜033を対象に、原詩と異読、初期刊本の確実性・破局・救済、同時代の再提示、外部作用と不成就、除外形を確認した。巻頭の警告の改訂と巻末加筆の報告、および復活する王をモンゴルの王と読む比較形が欠ける。追加の媒体例、受容人数、映画の場面の網羅は現行判断の検証に不要だった。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "古版本の複製、書誌、研究による引用・校合、同時代の再提示・受容報道、後年の回顧・書評・番組記録は用途に応じて区別されている。放送回の一致は放送映像や視聴者数の確認に用いていない。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "1973年刊の副題、研究が引く冒頭三行、同年12月刊を使った書評の破局経路、付章の引用、著者の被害軽減の回顧は各資料で支持される。退職は他誌経由で、学生調査の割合は回答者に限られる。 [国立国会図書館書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000001314234) [徐の研究ノート](https://da.lib.kobe-u.ac.jp/da/kernel/81010089/81010089.pdf#page=14) [初期刊本の書評](https://kawaraniotiteitanikki.hatenablog.com/entry/2020/08/02/170437) [著者回顧](https://bunshun.jp/articles/-/39135?page=3) [受容報道](https://www.theguardian.com/world/1999/jul/01/jonathanwatts) [学生調査](https://www.kokugakuin.ac.jp/assets/uploads/2019/04/CSATRS-GA1.pdf#page=92)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "1558年版の実在、詩の真筆性、来訪者とMarsの異読、引用に使用された刷、救済の十分条件、退職後の移動と受容の規模に必要な留保がある。既存の一般的な刷の留保から復元できない具体的な異同は完全性の項目に記録した。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-011",
+        "EVD-023",
+        "EVD-026",
+        "EVD-027"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "前書き変更の確認範囲と巻末加筆が報告された刷を、間接確認としてEvidence化する。加筆の内容が未確認ならそう記し、該当する救済の文言や東京の場面まで改変されたとは推定せず、Contentで引用と刷の対応を再評価する。",
+      "impact": "原刊時にどこでどの程度介入可能性を訴えたかと、刊行直後の増刷で何が変わったかを比較できない。初巻の提示形式・真実性提示と結末に関する判断の根拠が曖昧になる。",
+      "rationale": "現行Evidenceは12月刊を用いた書評、使用刷不明の付章・末章引用、著者回顧を区別する。公開の現物比較報告では、1973年12月20日号と21日号の間の前書きの差し替えが確認され、迫る終末を冷静に受け止めるよう求める結語から、破滅を食い止めるための行動を求める結語へ変わる。同じ比較表は1974年に最終頁の加筆も報告する。刷の一般的な留保だけでは、この提示の変化と時間関係を復元できない。 [初巻の版本比較](https://w.atwiki.jp/nostradamus/pages/2526.html)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-006",
+        "SRC-014",
+        "SRC-015",
+        "SRC-016"
+      ],
+      "summary": "初巻の警告と救済を刷ごとに区別するための異同がEvidenceにない。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-005",
+        "EVD-015",
+        "EVD-025",
+        "EVD-028"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "二人の王の同定と1997年邦訳書への帰属を展示経由で記録し、鈴木が説明する語義と受容上の別読を区別する。後続形としてContentで比較し、日本の採用形へ遡及させない。",
+      "impact": "必要な比較で、五島の彗星候補と復活する民衆、後続書の彗星とモンゴルの王、原詩の学術上の同定を区別できない。同じ彗星の候補を持つ別の読みを五島の因果解釈と取り違えうる。",
+      "rationale": "SRC-003のp.52は日米のサブカルチャーに見られたAngolmoisのモンゴル系の読みを、同地出身のフランソワ一世という学術上の同定と対置する。SRC-007の展示資料30は、来訪する王を彗星、復活する王をモンゴルの王とする1997年刊の邦訳書を特定する。現行Evidenceには学術上の同定と来訪者についての複数の後続解釈があるが、この二者の組合せと帰属がない。 [鈴木論文 p.52](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/en#page=2) [国立国会図書館展示 資料30](https://dl.ndl.go.jp/view/download/digidepo_998374_po_101.pdf?contentNo=1#page=6)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-003",
+        "SRC-007"
+      ],
+      "summary": "復活する王をモンゴルの王と読む受容形の識別に必要な情報が抜けている。"
+    }
+  ],
+  "review_notes": "Research suggestion — 1973年第一刷と12月刊を対照できる場合は、前書き、付章、結語を優先すると引用の帰属を絞れる。電子復刊には追加の前後書きがあり、第一刷との同一性は現物照合を要する。 [出版書誌データベースの電子版情報](https://www.books.or.jp/book-details/3961005500000000000e)",
+  "review_seq": 4,
+  "schema_version": "1.1",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+    "blob_sha": "0aff131744f31b4e34f85916d346f24c9932bd68",
+    "commit_sha": "52a2522be38d2ae0ea6c598cdaae1b4bcc6c55ae",
+    "reviewed_at": "2026-12-14T13:03:47Z"
+  },
+  "verdict": "Moderate"
+}
