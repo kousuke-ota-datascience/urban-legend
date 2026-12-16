@@ -1,0 +1,65 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "日本で指定月と人類滅亡を結ぶ形の最古確認点は1973年刊。1957年形のフランス荒廃、1963年書評の指定月の宇宙戦争、1965年邦訳経由の来訪・復活、1968年宣材として再録された年指定の地球滅亡は、いずれも確認範囲に必要な差が残る。1960年代のベストセラーに触れるGuardian記事には対象形を同定できる書名・本文がない。1568年版系統は比較詩の現存証拠として扱える。 [1957年刊の書評](https://greenswan.blog.fc2.com/blog-entry-167.html) [宇土訳の比較](https://asakura.asablo.jp/blog/2018/08/03/8931796) [1968年宣材の再録](https://kawada0zo.hatenablog.com/entry/20130801/p1)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "古詩の引用、翻訳・本文の要約、著者自身の後年の発言が識別されている。EVD-002の行は鈴木の異本転写で語列を照合した。SRC-001の転載PDFは今回取得できず、当該複製での句読点の再照合には至らなかった。 [鈴木の論文](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/ja) [リヨン本の所蔵記録](https://bibale.irht.cnrs.fr/numelyo.php/97277)",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "書誌の直接性は刊行と副題、著者インタビューの直接性は回顧発言、展示の直接性は1999年の提示にそれぞれ限定できる。初巻の本文、雑誌見出し、放送内容、退職事例は確認経路を明示している。同一AP記事の別掲は独立証拠に数えていない。 [国立国会図書館展示](https://dl.ndl.go.jp/view/download/digidepo_998374_po_101.pdf?contentNo=1) [AP掲載記事](https://www.deseret.com/1999/5/11/19444936/nostradamus-doomsday-prophecies-cast-a-spell-over-japanese-on-eve-of-2000/)",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜029とEVD-001〜055を、古詩・先行形、初巻の信用形成・因果・救済・終景、媒体・受容、後続比較の役割ごとに照合した。必要な欠落は、採用済みの人魚の的中例で、捕獲を裏付けるかのように提示された画像と、その差し替えがEvidence化されていない点。本文の差し替えと区別して保存する必要がある。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "書誌、古版本の複製と異本研究、引用を含む研究・報道、著者回顧、個人書評、展示、番組記録を、それぞれが直接確認できる事項に照らして評価した。初巻の刊行と副題は国立国会図書館書誌で確認でき、同館デジタル本文は館内限定。第41版の本文は書評を介する。 [国立国会図書館書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000001314234) [第41版を用いた書評](https://kawaraniotiteitanikki.hatenablog.com/entry/2020/08/02/170437)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "既存Evidenceの主要主張を、本文引用、版本表、放送回記録、外部反応の報道・調査と照合した。第3章の問答と後続巻の回避条件、汚染・核戦争による多数の死と破局後の身体変化、付章の解釈と著者回顧の帰属が対応する。 [ブロワ城の問答](https://w.atwiki.jp/nostradamus/pages/408.html) [章別紹介](https://w.atwiki.jp/nostradamus/pages/86.html) [同時代報道](https://www.theguardian.com/world/1999/jul/01/jonathanwatts) [学生調査](https://www.kokugakuin.ac.jp/assets/uploads/2019/04/CSATRS-GA1.pdf#page=92)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "古詩の真筆性と成立年、1973年第一刷への遡及、前書き差し替え時期の報告内の不一致、巻末加筆の文面、退職後の移動、売上集計の差が留保されている。 [版本比較](https://w.atwiki.jp/nostradamus/pages/2526.html)",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-030",
+        "EVD-038",
+        "EVD-055"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "捕獲報道と画像が初期刊本で果たした役割、増刷で報告された画像・キャプションの差し替えをEvidenceに加える。画像の由来と捕獲の真偽には確認経路に応じた留保を付ける。Content化後に初期刊本と改訂形の境界およびD08の副判定を再評価する。",
+      "impact": "採用形が新聞記事と画像を組み合わせて過去の的中を検証可能に見せ、その信用を将来の滅亡予告へ移す仕組みを復元できない。増刷前後の比較でも、読者に提示された証拠の変化が本文の解釈変更だけに見えるため、D08で文書、的中頻度、視覚資料が担う役割を検証できない。",
+      "notes": "必要な抽出対象は画像の証拠としての働きと差し替え。新聞原紙、第一刷現物、差し替えの動機は今回未確認。",
+      "rationale": "SRC-020の比較表の項目14は、採用済みの第3章の人魚の箇所で、本文に加えて画像とキャプションが第190版と第200版の間で差し替わったと報告する。同資料が引く五島の回顧も画像の差し替えを認める。第3巻21番の解説は、五島が捕獲を報じた新聞を引き、掲載画像にマグリット作品の転載の疑いがあることを示す。第114刷とされる掲載頁の画像も確認できる。EVD-030、EVD-038、EVD-055からは、過去の的中例を信用形成に使ったことと、本文が象徴解釈へ変わったことまでは復元できる。 [版本比較](https://w.atwiki.jp/nostradamus/pages/2526.html) [第3巻21番の解説](https://w.atwiki.jp/nostradamus/pages/1980.html) [第114刷とされる掲載頁](https://note.com/tonytani37/n/n27c3b68bf882) [MoMAの作品図版](https://www.moma.org/documents/moma_catalogue_47_300062306.pdf#page=33)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-020",
+        "SRC-021"
+      ],
+      "summary": "初巻が予言全般の信用を支えるために用いた人魚の視覚資料と、増刷時の差し替えが欠けている。"
+    }
+  ],
+  "review_notes": "初巻第一刷の本文、放送映像、1965年邦訳の該当頁、1968年宣材原物は再照合できなかった。書誌、研究中の引用、同時代の再提示、後年の確認記録を、それぞれが支持する範囲で用いた。",
+  "review_seq": 12,
+  "schema_version": "1.2",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+    "blob_sha": "5a6ec324783956ff8a124a8c3f6af1906c19155f",
+    "commit_sha": "c0bed3cf761c12b7304e53f103bb7653d671e8bd",
+    "reviewed_at": "2026-12-16T00:13:41Z"
+  },
+  "verdict": "Moderate"
+}
