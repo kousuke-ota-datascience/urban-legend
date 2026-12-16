@@ -1,0 +1,69 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "五島本は月指定付きの明示的な人類滅亡命題を確認できる。1973年4月邦訳が存在するウィルソンの著作は、月・空からの来訪・世界の終わりという先行候補を一箇所に結び付ける。邦訳での命題の範囲が確定するまで、現在の最古確認点にはその留保が要る。F001参照。",
+      "status": "FINDING"
+    },
+    "evidence_integrity": {
+      "notes": "古詩最終行の引用と、記事・研究・書評からの要約を識別できる。SRC-001の転載PDFは再取得できず、同系統の刊本情報と鈴木が転写した別伝本で文言を照合した。リヨン本の句読点は再確認できていない。[鈴木論文 pp.51–64](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/ja) [リヨン本の書誌](https://bibale.irht.cnrs.fr/numelyo.php/97277)",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "著者本人のインタビューは後年の回顧を直接示す。展示は1999年の提示には一次で、他著作と1970年代の受容には間接。雑誌経由の退職報道、番組経由の末章紹介と、該当刊本から採った引用を識別できる。APの二掲載を独立証言として数えていない。[五島の回顧](https://bunshun.jp/articles/-/39135?page=3) [国立国会図書館展示](https://dl.ndl.go.jp/view/download/digidepo_998374_po_101.pdf?contentNo=1) [末章紹介の報道](https://www.daily.co.jp/gossip/2019/04/07/0012221922.shtml)",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜032とEVD-001〜060を監査した。古詩・先行形、初巻の予測・信用形成・因果・終端・救済、版本差、外部反応と反証は証拠群からおおむね復元できる。先行比較で重要なウィルソンの世界終末読解と1973年4月邦訳の関係が未収録。商業的反応や追加媒体の事例は、現行の作用層や主要な流通判断を成立させるための追加証拠を要しない。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "古版本の複製、刊行書誌、研究上の引用、著者回顧、書評、版本比較、同時代の受容報道を用途に即して評価した。国会図書館書誌には初巻の副題と1973年刊行が明示され、本文は館内限定。初期刊本の内容は刷と確認経路に応じた間接証拠として扱える。[国立国会図書館サーチ](https://ndlsearch.ndl.go.jp/books/R100000002-I000001314234)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "登録済みEvidenceの主要主張を照合した。1973年刊の副題、初期刊本の大王への原因帰属・六候補・破局後の衰弱、付章の確実性と別読、環境・戦争をめぐる介入、反応と反証はいずれも記載された証拠距離で支持される。第114版の人魚画像と画題の比較は公開頁の報告と図録の所載情報まで確認し、新聞原紙への転載経路は未確認。[第41版を用いた書評](https://kawaraniotiteitanikki.hatenablog.com/entry/2020/08/02/170437) [改訂前の頁の公開者による照合](https://note.com/tonytani37/n/n27c3b68bf882) [MoMA展覧会図録](https://www.moma.org/documents/moma_catalogue_1781_300062306.pdf#page=84)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "既収録の古詩の異読・真筆性・1558年版、初巻の使用刷、前書き比較表の不整合、救済の効果範囲、1968年宣材の証拠距離、受容調査や退職例の限界は保持されている。新たな先行候補に必要な留保はF001に記録した。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-003",
+        "EVD-045",
+        "EVD-046",
+        "EVD-048",
+        "EVD-051"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "英語版の選択肢としての終末読解、邦訳刊行月、当該箇所の所在報告を証拠距離ごとに記録する。邦訳の該当箇所を確認できれば、同月の人類滅亡を再提示したのか、複数の終末解釈を紹介したのかを比較し、最古確認を再評価する。本文未確認の場合は五島本を現時点で明示的に確認できる刊本とし、先行候補の留保を下流にも反映する。",
+      "impact": "来訪・指定月・世界終末を結ぶ選択肢が五島本以前に日本語で流通していた可能性を、年だけの滅亡例や月指定付き宇宙戦争例からは評価できない。五島本を最古の同定可能な提示とする帰属が早まって確定されるおそれがある。同じ書籍媒体が維持される場合でも、確認時点と五島本の普及上の役割の区別に影響する。",
+      "notes": "新規の公開典拠はrationaleに記載した。",
+      "rationale": "既存Evidenceは、指定月の宇宙戦争と、月を明示しない地球滅亡・空からの来訪を別々に保存する。ウィルソンの英語版は1999年の第七月と空からの大王を掲げ、その同じ詩を世界の終わりと取る人々がいると述べる。宇宙からの侵入や、同月を終わりの始まりとする別読も併記する。1973年4月の中村保男訳の刊行は書誌で確認でき、朝倉の書誌年表は上巻に当該四行詩の解釈があると記す。邦訳本文で世界終末説がどの範囲で提示されたかは未確認。これは既存の宇宙戦争例や年のみの滅亡例と異なり、対象形を同定する月と終末規模を同じ箇所に備えた候補である。[ウィルソン英語版 pp.296–297](https://selfdefinition.org/colin-wilson/Colin-Wilson-The-Occult.pdf#page=296) [CiNii Booksの邦訳書誌](https://ci.nii.ac.jp/ncid/BN02426122?l=ja) [朝倉の書誌年表](https://www.ne.jp/asahi/mm/asakura/nostra/report/Phenomenon.htm)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-002",
+        "SRC-024",
+        "SRC-025",
+        "SRC-027"
+      ],
+      "summary": "五島本に先立つ月指定付き世界終末解釈の邦訳候補が先行比較に含まれていない。"
+    }
+  ],
+  "review_notes": "原刊第一刷、1965年邦訳、1968年宣材、新聞原紙、番組映像は現物未照合。古詩の研究PDF、公開書誌、同時代の記事・集計、初巻の引用・版本比較を照合し、直接取得できない箇所には別の公開記録または検索収録文を用いた。Research suggestion — 1973年11月21日付『読売新聞』夕刊に五島本の広告があったとの報告がある。広告本文が確認できる場合は、発売前後の媒体順を詰められる。現状は広告に月指定の滅亡命題が載ったか不明。[刊行経緯と広告の所在](https://w.atwiki.jp/nostradamus/pages/86.html)",
+  "review_seq": 14,
+  "schema_version": "1.2",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+    "blob_sha": "67f77d2f2fc7e490112ff9ccbd6d24ccf1555195",
+    "commit_sha": "972a05fdb942d34f4df1c8ce87112ca363b25540",
+    "reviewed_at": "2026-12-16T00:36:20Z"
+  },
+  "verdict": "Moderate"
+}
