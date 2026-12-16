@@ -1,0 +1,333 @@
+{
+  "schema_version": "1.0",
+  "entry_id": "0089",
+  "sources": [
+    {
+      "source_id": "SRC-001",
+      "source_type": "reliable_secondary_or_research",
+      "title": "ピアスの白い糸 : 日本の現代伝説",
+      "locator": "国立国会図書館サーチ、書誌ID 000002374465、出版事項・公開範囲",
+      "accessed_at": "2026-12-17",
+      "relation_to_primary": "direct_derivative",
+      "evidence_role": [
+        "H"
+      ],
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002374465",
+      "bibliographic_info": "池田香代子ほか編著、白水社、1994年11月。デジタルコレクション PID 13499889。",
+      "notes": "書誌と公開条件の確認に使用。章の収録はSRC-002の目次に依拠する。"
+    },
+    {
+      "source_id": "SRC-002",
+      "source_type": "reliable_secondary_or_research",
+      "title": "ピアスの白い糸　日本の現代伝説",
+      "locator": "名古屋市図書館蔵書検索、タイトルコード1009410236138、「目次」",
+      "accessed_at": "2026-12-17",
+      "relation_to_primary": "direct_derivative",
+      "evidence_role": [
+        "H"
+      ],
+      "url": "https://www.library.city.nagoya.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009410236138",
+      "bibliographic_info": "池田香代子ほか編著、白水社、1994年。",
+      "notes": "確認できた採録の書誌上の下限を示す。"
+    },
+    {
+      "source_id": "SRC-003",
+      "source_type": "primary_or_contemporary",
+      "title": "うわさと俗信",
+      "locator": "monksiiruのブログ、2006年10月15日、常光徹の著書を紹介する段落に続く自身の回顧",
+      "accessed_at": "2026-12-17",
+      "relation_to_primary": "primary",
+      "evidence_role": [
+        "X",
+        "H"
+      ],
+      "url": "https://monksiiru.hatenablog.com/entry/20061015/1160876950",
+      "bibliographic_info": "monksiiru、2006年10月15日公開。",
+      "notes": "書き手自身の受容・被助言経験の公開記録。1980年代の同時代記録や常光の本文ではない。"
+    },
+    {
+      "source_id": "SRC-004",
+      "source_type": "primary_or_contemporary",
+      "title": "亜細亜　～恐怖夜話～ 後編",
+      "locator": "babi de boo、2008年8月18日、後半の上海の話と大阪の話",
+      "accessed_at": "2026-12-17",
+      "relation_to_primary": "primary",
+      "evidence_role": [
+        "C",
+        "H"
+      ],
+      "url": "https://plaza.rakuten.co.jp/babideboo/diary/200808180000/",
+      "bibliographic_info": "銀ねこ、楽天ブログ、2008年8月18日。",
+      "notes": "ネットでの再話そのものの記録。匿名の語りを事件記録として扱わない。"
+    },
+    {
+      "source_id": "SRC-005",
+      "source_type": "later_summary_or_commentary",
+      "title": "第20回　既知と未知と「出てくる体験」",
+      "locator": "gihyo.jp、「『揺籃』と『オルレアンのうわさ』」",
+      "accessed_at": "2026-12-17",
+      "relation_to_primary": "unknown",
+      "evidence_role": [
+        "C",
+        "H"
+      ],
+      "url": "https://gihyo.jp/lifestyle/serial/01/lifelog/0020",
+      "bibliographic_info": "美崎薫、技術評論社、2009年1月28日。",
+      "notes": "2009年の公開再話、呼称および著者による伝播説明の確認に使用。"
+    },
+    {
+      "source_id": "SRC-006",
+      "source_type": "reliable_secondary_or_research",
+      "title": "昔話と都市伝説の実像に迫る",
+      "locator": "佛教大学図書館広報誌『Lynzo』vol. 8、巻頭座談会、長谷川昌宏の発言",
+      "accessed_at": "2026-12-17",
+      "relation_to_primary": "unknown",
+      "evidence_role": [
+        "C"
+      ],
+      "url": "https://www.bukkyo-u.ac.jp/assets/pdf/library/publish/lynzo008.pdf#page=3",
+      "bibliographic_info": "佛教大学図書館『Lynzo』vol. 8、巻頭座談会。",
+      "notes": "本文で確認できる短い再話。発言の出典となった個別採録は示されない。"
+    },
+    {
+      "source_id": "SRC-007",
+      "source_type": "reliable_secondary_or_research",
+      "title": "学校の怪談と都市伝説",
+      "locator": "第3節「インターネット怪文書」、p.171（PDF 5枚目）",
+      "accessed_at": "2026-12-17",
+      "relation_to_primary": "unknown",
+      "evidence_role": [
+        "C",
+        "H"
+      ],
+      "url": "https://ko-sho.org/download/K_040/SFNRJ_K_040-15.pdf#page=5",
+      "bibliographic_info": "大島廣志、『口承文藝研究』40、2017年、pp.167–172。",
+      "notes": "編著者の一人による後年の流通整理。報告の粒度は伝承群の核にとどまる。"
+    },
+    {
+      "source_id": "SRC-008",
+      "source_type": "later_summary_or_commentary",
+      "title": "【シリーズ・都市伝説】四肢の無い女「だるま女」",
+      "locator": "ゾゾゾ、「実在した『だるま女』」冒頭および「参考サイト」",
+      "accessed_at": "2026-12-17",
+      "relation_to_primary": "indirect_derivative",
+      "evidence_role": [
+        "C",
+        "H"
+      ],
+      "url": "https://zozozo.jp/rumor/story-46",
+      "bibliographic_info": "ゾゾゾ、ウェブ掲載記事。",
+      "notes": "主形の流通した再話として使用し、同項の起源・実在の主張は独立証拠として用いない。ページ末尾はウィキペディアを参考サイトに挙げる。"
+    },
+    {
+      "source_id": "SRC-009",
+      "source_type": "primary_or_contemporary",
+      "title": "#821 都市伝説「だるま女」",
+      "locator": "stand.fm「こちこの部屋」、2023年5月18日のエピソードと同日コメント",
+      "accessed_at": "2026-12-17",
+      "relation_to_primary": "primary",
+      "evidence_role": [
+        "X"
+      ],
+      "url": "https://stand.fm/episodes/6465c5fbd84c9baf38fb891f",
+      "bibliographic_info": "こちこの部屋、2023年5月18日。",
+      "notes": "配信ページに付いた受容者・配信者の公開自己報告を使用。初期流通時の同時代記録ではない。"
+    },
+    {
+      "source_id": "SRC-010",
+      "source_type": "reliable_secondary_or_research",
+      "title": "Hayarigami, or Fleeting Deities: Narrating the Unknown in Two Japanese Urban Legends",
+      "locator": "§2.1、印刷頁9（PDF 18枚目）",
+      "accessed_at": "2026-12-17",
+      "relation_to_primary": "unknown",
+      "evidence_role": [
+        "C",
+        "H"
+      ],
+      "url": "https://dukespace.lib.duke.edu/bitstreams/b25bbc41-28fd-43c6-b019-5692a08b88a7/download#page=18",
+      "bibliographic_info": "Siyuan Liu、Duke University、修士論文、2025年。",
+      "notes": "日本の伝承形の後年の研究上の要約と、中国の類話の比較に使用。"
+    },
+    {
+      "source_id": "SRC-011",
+      "source_type": "mirror_reprint_or_restoration",
+      "title": "« La Rumeur d’Orléans », d’Edgar Morin : les délires de l’an mil",
+      "locator": "Le Mondeアーカイブ、本文冒頭のオルレアンの噂とモラン調査の紹介",
+      "accessed_at": "2026-12-17",
+      "relation_to_primary": "direct_derivative",
+      "evidence_role": [
+        "C",
+        "H",
+        "A"
+      ],
+      "url": "https://www.lemonde.fr/archives/article/1969/12/27/la-rumeur-d-orleans-d-edgar-morin_2406838_1819218.html",
+      "bibliographic_info": "Gilles Lapouge、Le Monde、1969年12月27日。閲覧したアーカイブは2023年1月11日更新と表示。",
+      "notes": "フランス比較形について同時代書評を確認。日本への伝播の証拠には用いない。"
+    },
+    {
+      "source_id": "SRC-012",
+      "source_type": "reliable_secondary_or_research",
+      "title": "Return to Orléans: Racism, Rumor, and Social Scientists in 1960s France",
+      "locator": "Cambridge Core、AbstractおよびThe Birth of an Affair",
+      "accessed_at": "2026-12-17",
+      "relation_to_primary": "not_applicable",
+      "evidence_role": [
+        "A",
+        "H"
+      ],
+      "url": "https://www.cambridge.org/core/journals/comparative-studies-in-society-and-history/article/return-to-orleans-racism-rumor-and-social-scientists-in-1960s-france/1017EC70FB25BDF95B1D679F0C9AFC14",
+      "bibliographic_info": "Arthur Asseraf、Comparative Studies in Society and History 66(4)、2024年、pp.845–868。",
+      "notes": "比較形における噂と現実の告発・対応を区別するために使用。"
+    },
+    {
+      "source_id": "SRC-013",
+      "source_type": "reliable_secondary_or_research",
+      "title": "中村久子さんの略歴",
+      "locator": "笠間市掲載資料「中村久子さんの略歴」、PDF 1枚目",
+      "accessed_at": "2026-12-17",
+      "relation_to_primary": "not_applicable",
+      "evidence_role": [
+        "A"
+      ],
+      "url": "https://www.city.kasama.lg.jp/data/doc/1605676226_doc_78_0.pdf#page=1",
+      "bibliographic_info": "笠間市ウェブ掲載の略歴資料。",
+      "notes": "同じ身体・興行のイメージを持つ実在人物との区別に使用。"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "EVD-001",
+      "source_id": "SRC-001",
+      "locator": "出版事項・デジタル公開条件",
+      "content": "『ピアスの白い糸 : 日本の現代伝説』は1994年11月刊。デジタル本文は国立国会図書館館内限定公開。",
+      "representation": "paraphrase"
+    },
+    {
+      "evidence_id": "EVD-002",
+      "source_id": "SRC-002",
+      "locator": "目次 5「外国・外人」",
+      "content": "1994年刊の現代伝説集の第5部に「日本だるま」が収録されている。",
+      "representation": "paraphrase",
+      "uncertainty": "章本文・個々の採録日や伝達関係は未確認。後年の再話と章本文が同じ細部を備えるかは決められない。"
+    },
+    {
+      "evidence_id": "EVD-003",
+      "source_id": "SRC-003",
+      "locator": "「日本ダルマ」を回顧する段落",
+      "content": "投稿者は「日本ダルマ」を1980年代に流布したリアリティのある怖い話として思い出し、自らも海外旅行前に試着室に気をつけるよう言われたと記す。",
+      "representation": "paraphrase",
+      "uncertainty": "助言の時期、助言者との関係、助言に従ったかは記さない。1980年代という時期は後年の回顧。"
+    },
+    {
+      "evidence_id": "EVD-004",
+      "source_id": "SRC-004",
+      "locator": "大阪での失踪と香港での再発見",
+      "content": "大阪の人混みで友人とはぐれた少女は捜索で見つからず、半年後に警察が両親に香港での発見を知らせる。両親が「日本だるま」の看板のある見世物小屋で、四肢を失い妊娠させられた娘に会う。両親は娘を自分の子として受け入れず、本人はその後も極秘で入院していると語られる。",
+      "representation": "paraphrase",
+      "uncertainty": "試着室での失踪や友人による再発見を欠く比較異伝。両親の反応・入院はこの再話の内側の主張。"
+    },
+    {
+      "evidence_id": "EVD-005",
+      "source_id": "SRC-004",
+      "locator": "上海旅行中の失踪と発見",
+      "content": "上海旅行中、雑貨店で一人が失踪し、旅行会社担当者の捜索で四肢を失い酒の入った甕に入れられた状態で発見されたという。その後の追跡は圧力で途絶えたと語られる。",
+      "representation": "paraphrase",
+      "uncertainty": "試着室・見世物・友人による再認を欠く。圧力の主体も本人の後日も確定しない。"
+    },
+    {
+      "evidence_id": "EVD-006",
+      "source_id": "SRC-005",
+      "locator": "「日本だるま」の筋と呼称",
+      "content": "更衣室で誘拐された女性が、香港や九龍城などを発見場所の例とする語りで、四肢を切られただるまのような姿で見つかる。筆者は「日本だるま」「ジャパニーズこけし」という呼称を挙げる。",
+      "representation": "paraphrase",
+      "uncertainty": "再発見者・経過年数はこの要約に示されず、地名・誘拐装置・別称は共通設定とできない。"
+    },
+    {
+      "evidence_id": "EVD-007",
+      "source_id": "SRC-005",
+      "locator": "日本への伝播についての記述",
+      "content": "美崎は1969年のオルレアンのうわさが日本に伝わり、細部を変えたと説明し、『ピアスの白い糸』ほか複数の作品に言及する。",
+      "representation": "paraphrase",
+      "uncertainty": "伝達者・経由媒体・時期を結ぶ実証はこの記述から得られない。言及された文学作品の本文は未確認。"
+    },
+    {
+      "evidence_id": "EVD-008",
+      "source_id": "SRC-006",
+      "locator": "巻頭座談会、長谷川昌宏の発言",
+      "content": "海外旅行中の女子大生が衣料品店の試着室から誘拐され、最後には別の国で四肢を切断されて見世物にされていた、という例を長谷川が挙げ、現実に起こり得そうな話だと評する。",
+      "representation": "paraphrase"
+    },
+    {
+      "evidence_id": "EVD-009",
+      "source_id": "SRC-007",
+      "locator": "第3節の冒頭",
+      "content": "大島は20世紀末に各所で語られた「日本だるま」を、日本人が誘拐され、外国で手足のない姿を見世物にされる話と要約し、インターネットで拡散したと記す。",
+      "representation": "paraphrase",
+      "uncertainty": "試着室や再認を含む型がどの投稿先・媒体Childで流れたかはこの記述から特定できない。"
+    },
+    {
+      "evidence_id": "EVD-010",
+      "source_id": "SRC-008",
+      "locator": "「実在した『だるま女』」あらすじ",
+      "content": "日本国外をパッケージツアーで旅行中の女子大生が、試着室に入ったあと行方不明になる。数年後、別の国の街角で、四肢を切断されてだるまのような姿を見世物にされている彼女を、友人が見つける。",
+      "representation": "paraphrase",
+      "uncertainty": "友人が何を手掛かりに本人と判断したか、救出の有無、その後の生死は記されない。"
+    },
+    {
+      "evidence_id": "EVD-011",
+      "source_id": "SRC-008",
+      "locator": "流布時期と戒めについての説明",
+      "content": "記事は1980年代初頭からの流布を述べ、女性の進学や海外旅行と関連付け、旅行を始めた女子大生への戒めとして読む。",
+      "representation": "paraphrase",
+      "uncertainty": "年代と戒めの意図は後年の解説。発話された禁令や実際の旅行中止を直接示さない。"
+    },
+    {
+      "evidence_id": "EVD-012",
+      "source_id": "SRC-009",
+      "locator": "S’ay la zy.のコメントと配信者の返信",
+      "content": "コメント投稿者はネット黎明期に触れた話を実話のように感じたと回顧する。配信者は想像するだけで怖く、海外旅行をしたくないと感じたことがあると返信する。",
+      "representation": "paraphrase",
+      "uncertainty": "自己報告はこの二者に限られる。旅行を中止した、集団が行動を変えた、という記述はない。"
+    },
+    {
+      "evidence_id": "EVD-013",
+      "source_id": "SRC-010",
+      "locator": "日本のDaruma Woman",
+      "content": "著者は1980年代の日本の話として、海外へのパッケージツアーに出た女子大生が誘拐されて外国の歓楽街に売られ、数年後に友人が彼女を四肢のないだるまのような姿で発見する筋を記す。フランスを被害者の行き先とする形にも言及する。",
+      "representation": "paraphrase",
+      "uncertainty": "この記述だけでは試着室、見世物の態様、フランスが最初の旅先か再発見地かは確定しない。1980年代の同時代記録はここでは確認できない。"
+    },
+    {
+      "evidence_id": "EVD-014",
+      "source_id": "SRC-010",
+      "locator": "上海とバンコクの類話",
+      "content": "著者は、2000年代の上海で広まったという別の噂を紹介する。女性のいとこがスーパーで失踪し、家族がバンコクで四肢を失い街灯につながれ、物乞いをさせられている本人を見つける。",
+      "representation": "paraphrase",
+      "uncertainty": "日本の女子大生・試着室・見世物の形とは異なる。噂の広まりを述べる後年の記述であり、事件や直接伝播の確認ではない。"
+    },
+    {
+      "evidence_id": "EVD-015",
+      "source_id": "SRC-011",
+      "locator": "噂の筋と1969年5月の流布",
+      "content": "1969年5月のオルレアンで、ユダヤ人が営む衣料品店の試着室から若い女性が連れ去られ、国外に送られるという噂が出た。薬物や地下通路なども噂の筋に含まれた。書評が紹介する筋には、だるまの姿になった本人を知人が発見する場面はない。",
+      "representation": "paraphrase"
+    },
+    {
+      "evidence_id": "EVD-016",
+      "source_id": "SRC-012",
+      "locator": "Abstract・The Birth of an Affair",
+      "content": "ユダヤ人店主への誘拐・性的人身取引の告発は根拠を欠いていた。反ユダヤ的な騒動が当局、全国メディア、モランら社会科学者の対応や調査を招いた。",
+      "representation": "paraphrase",
+      "uncertainty": "フランスの騒動の確認であり、日本の伝承の被害実在や受容効果の証拠ではない。"
+    },
+    {
+      "evidence_id": "EVD-017",
+      "source_id": "SRC-013",
+      "locator": "中村久子さんの略歴",
+      "content": "中村久子は幼少期の病気で四肢を失い、のちに「だるま娘」の芸名で見世物小屋に出演して裁縫などの芸を見せた。",
+      "representation": "paraphrase",
+      "uncertainty": "海外旅行中の誘拐被害者ではなく、伝承の発生源と結び付ける証拠も得られない。"
+    }
+  ],
+  "notes": "対象は日本語圏の「日本だるま／だるま女」のうち、海外旅行中の試着室での失踪が、四肢を失い見世物にされた同じ女性の再発見に結び付く型。現段階で直接読める主形は後年の再話・研究上の要約に依存する。国立国会図書館・図書館目録・研究論文・期間の異なる公開再話を照合し、1994年の採録の存在は確認したが、館内限定の章本文、1980年代の同時代の主形の一次記録、日付と本文が確認できる初期掲示板原投稿、具体的な被害事件の独立資料は確認できなかった。比較形は来歴・相違点を検討する根拠として使い、資料にない伝達経路・実行過程・救出を付け足さない。"
+}
