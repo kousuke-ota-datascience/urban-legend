@@ -77,17 +77,17 @@
     },
     {
       "source_id": "SRC-006",
-      "source_type": "reliable_secondary_or_research",
+      "source_type": "mirror_reprint_or_restoration",
       "title": "昔話と都市伝説の実像に迫る",
       "locator": "佛教大学図書館広報誌『Lynzo』vol. 8、巻頭座談会、長谷川昌宏の発言",
       "accessed_at": "2026-12-17",
-      "relation_to_primary": "unknown",
+      "relation_to_primary": "direct_derivative",
       "evidence_role": [
         "C"
       ],
       "url": "https://www.bukkyo-u.ac.jp/assets/pdf/library/publish/lynzo008.pdf#page=3",
-      "bibliographic_info": "佛教大学図書館『Lynzo』vol. 8、巻頭座談会。",
-      "notes": "本文で確認できる短い再話。発言の出典となった個別採録は示されない。"
+      "bibliographic_info": "佛教大学図書館『Lynzo』vol. 8、2012年7月、巻頭座談会。",
+      "notes": "発行元が公開する誌面PDF。紙の同号への掲載と書誌はSRC-018と照合した。発言の出典となった個別採録は示されない。"
     },
     {
       "source_id": "SRC-007",
@@ -116,7 +116,7 @@
         "H"
       ],
       "url": "https://zozozo.jp/rumor/story-46",
-      "bibliographic_info": "ゾゾゾ、ウェブ掲載記事。",
+      "bibliographic_info": "ゾゾゾ、2020年7月29日公開（記事ヘッダーと構造化データの公開日、日本時間）。",
       "notes": "主形の流通した再話として使用し、同項の起源・実在の主張は独立証拠として用いない。ページ末尾はウィキペディアを参考サイトに挙げる。"
     },
     {
@@ -192,6 +192,77 @@
       "url": "https://www.city.kasama.lg.jp/data/doc/1605676226_doc_78_0.pdf#page=1",
       "bibliographic_info": "笠間市ウェブ掲載の略歴資料。",
       "notes": "同じ身体・興行のイメージを持つ実在人物との区別に使用。"
+    },
+    {
+      "source_id": "SRC-014",
+      "source_type": "reliable_secondary_or_research",
+      "title": "Lynzo : Library for your networking zone : 図書館広報誌 8巻 2012年7月",
+      "locator": "国立国会図書館サーチ、書誌ID 000010994077、巻号・資料形態・奥付のタイトル",
+      "accessed_at": "2026-12-17",
+      "relation_to_primary": "direct_derivative",
+      "evidence_role": [
+        "H"
+      ],
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000010994077-i4623402",
+      "bibliographic_info": "佛教大学図書館編・刊、8巻、2012年7月。国立国会図書館請求記号 Z72-C404。",
+      "notes": "紙誌の巻号と所蔵の確認に使う。座談本文はSRC-006で確認した。"
+    },
+    {
+      "source_id": "SRC-015",
+      "source_type": "mirror_reprint_or_restoration",
+      "title": "Curses! Broiled Again! The Hottest Urban Legends Going",
+      "locator": "第1章 Horrors、「The Mutilated Bride」および巻末版権表示",
+      "accessed_at": "2026-12-17",
+      "relation_to_primary": "direct_derivative",
+      "evidence_role": [
+        "C",
+        "H"
+      ],
+      "url": "https://www.scribd.com/document/1101507306/Curses-Broiled-Again-Jan-H-z-library-sk-1lib-sk-z-lib-sk-pdf",
+      "bibliographic_info": "Jan Harold Brunvand、W. W. Norton、1989年刊。閲覧した公開転記は1990年のNortonペーパーバック表記を含む。",
+      "notes": "本文転記で新婚旅行形と採録経路を確認。1989年の刊行はSRC-020でも確認した。原採録の授業論文は未実見。"
+    },
+    {
+      "source_id": "SRC-016",
+      "source_type": "mirror_reprint_or_restoration",
+      "title": "It Happened to a Friend of a Friend",
+      "locator": "Los Angeles Times、1989年12月17日付、書評の見出しと出版表示",
+      "accessed_at": "2026-12-17",
+      "relation_to_primary": "direct_derivative",
+      "evidence_role": [
+        "H"
+      ],
+      "url": "https://www.latimes.com/archives/la-xpm-1989-12-17-bk-1392-story.html",
+      "bibliographic_info": "Paul Jordan-Smith、Los Angeles Times、1989年12月17日。",
+      "notes": "W. W. Norton刊書の同年の刊行確認に使用。新婚旅行形の筋や採録経路の確認には使わない。"
+    },
+    {
+      "source_id": "SRC-017",
+      "source_type": "reliable_secondary_or_research",
+      "title": "くそっ!なんてこった : 「エイズの世界へようこそ」はアメリカから来た都市伝説",
+      "locator": "国立国会図書館サーチ、書誌ID 000002201018、原タイトル・出版事項・公開範囲",
+      "accessed_at": "2026-12-17",
+      "relation_to_primary": "direct_derivative",
+      "evidence_role": [
+        "H"
+      ],
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002201018",
+      "bibliographic_info": "ジャン・ハロルド・ブルンヴァン著、新宿書房、1992年7月。デジタルコレクション PID 13402699。",
+      "notes": "邦訳の書誌。館内限定の本文は未実見。"
+    },
+    {
+      "source_id": "SRC-018",
+      "source_type": "later_summary_or_commentary",
+      "title": "『オルレアン』の系譜　ダルマ",
+      "locator": "2002年11月12日付、「くそっ！なんてこった!」に言及する段落",
+      "accessed_at": "2026-12-17",
+      "relation_to_primary": "indirect_derivative",
+      "evidence_role": [
+        "H"
+      ],
+      "url": "https://www5d.biglobe.ne.jp/~DD2/Rumor/column/daruma.htm",
+      "bibliographic_info": "同サイトの2002年11月12日付コラム。",
+      "notes": "邦訳中の近接形への後年の言及として使用。"
     }
   ],
   "evidence": [
@@ -222,9 +293,9 @@
       "evidence_id": "EVD-004",
       "source_id": "SRC-004",
       "locator": "大阪での失踪と香港での再発見",
-      "content": "大阪の人混みで友人とはぐれた少女は捜索で見つからず、半年後に警察が両親に香港での発見を知らせる。両親が「日本だるま」の看板のある見世物小屋で、四肢を失い妊娠させられた娘に会う。両親は娘を自分の子として受け入れず、本人はその後も極秘で入院していると語られる。",
+      "content": "大阪の人混みで友人とはぐれた少女は捜索で見つからず、半年後に警察が両親に香港での発見を知らせる。両親が「日本だるま」の看板のある見世物小屋で、四肢を失い妊娠させられた娘に会う。発見時にはすでに精神的な変調を来していたと語られ、両親は娘を自分の子として受け入れず、本人はその後も精神科病院に極秘で入院しているとされる。",
       "representation": "paraphrase",
-      "uncertainty": "試着室での失踪や友人による再発見を欠く比較異伝。両親の反応・入院はこの再話の内側の主張。"
+      "uncertainty": "試着室での失踪や友人による再発見を欠く比較異伝。精神状態・家族の反応・入院は語りの内側の主張で、医学的な確認や実際の入院記録ではない。"
     },
     {
       "evidence_id": "EVD-005",
@@ -327,7 +398,63 @@
       "content": "中村久子は幼少期の病気で四肢を失い、のちに「だるま娘」の芸名で見世物小屋に出演して裁縫などの芸を見せた。",
       "representation": "paraphrase",
       "uncertainty": "海外旅行中の誘拐被害者ではなく、伝承の発生源と結び付ける証拠も得られない。"
+    },
+    {
+      "evidence_id": "EVD-018",
+      "source_id": "SRC-014",
+      "locator": "巻次・部編番号、資料形態、奥付のタイトル",
+      "content": "『Lynzo』8巻は2012年7月の紙の雑誌として所蔵され、奥付の誌名は『季刊lynzo』。発行元が公開する同巻の誌面（EVD-008）に、試着室から誘拐された女子大生が別の国で四肢を切られ見世物になったという座談の例話が載る。",
+      "representation": "paraphrase",
+      "uncertainty": "2012年にこの短い型が紙面で再提示されたことを示す。座談の先行口承、配布規模、PDFの公開開始日は確定しない。"
+    },
+    {
+      "evidence_id": "EVD-019",
+      "source_id": "SRC-008",
+      "locator": "記事ヘッダー、「実在した『だるま女』」冒頭、および「参考サイト」に続く結語",
+      "content": "2020年7月29日公開のゾゾゾの記事は、詳しい主形を紹介する冒頭で、女性が連れ去られ四肢を切断され見世物にされる話の実態は明らかでないと位置づける。結語も、遠い異国にそのような被害者がいる可能性を述べるにとどまる。",
+      "representation": "paraphrase",
+      "uncertainty": "この留保は記事自身の提示姿勢。記事中で並記する実在人物や歴史上の逸話は主形の被害の実在を確認するものではない。"
+    },
+    {
+      "evidence_id": "EVD-020",
+      "source_id": "SRC-015",
+      "locator": "「The Mutilated Bride」、Sachiko Shudoの採録を引く本文",
+      "content": "日本人の新婚夫婦がヨーロッパに旅行し、パリのブティックの試着室に入った妻が消息を絶つ。警察が探しても3週間手掛かりがなく、夫は日本へ帰る。5年後、夫の友人がマニラの見世物で妻本人を見たと夫に電話し、両腕と両脚がひどく損なわれていたと伝える。",
+      "representation": "paraphrase",
+      "uncertainty": "試着室での失踪と、別国で四肢を損傷した本人が展示され知人に再認される構造を共有する。英語本文の損傷表現だけから切断部位や程度を決めない。新婚旅行者・夫への報告・地名はこの形に帰属する。"
+    },
+    {
+      "evidence_id": "EVD-021",
+      "source_id": "SRC-015",
+      "locator": "「The Mutilated Bride」冒頭、Brunvandによる採録経路の説明",
+      "content": "BrunvandはRobert Bethkeからこの話を得たと記す。Bethkeはデラウェア大学の学生Sachiko Shudoの民俗学の授業論文で見つけ、Shudoは同じ新婚旅行形をいとこから聞いたとしている。",
+      "representation": "paraphrase",
+      "uncertainty": "親族間の聴取は刊行に先立つと追えるが、聞いた年月・場所・言語およびいとこ以前の経路は不明。女子大生形や日本国内の伝達時期は立証しない。"
+    },
+    {
+      "evidence_id": "EVD-022",
+      "source_id": "SRC-016",
+      "locator": "掲載日と書評見出し",
+      "content": "1989年12月17日付の書評は、W. W. NortonのBrunvand著『Curses! Broiled Again!』を取り上げる。",
+      "representation": "paraphrase",
+      "uncertainty": "同年までの刊行を独立に裏づける。該当話の本文はSRC-019の転記に依拠する。"
+    },
+    {
+      "evidence_id": "EVD-023",
+      "source_id": "SRC-017",
+      "locator": "出版事項、一般注記、デジタル公開条件",
+      "content": "『Curses! Broiled Again!』の邦訳『くそっ!なんてこった』は1992年7月刊。デジタル本文は国立国会図書館館内限定公開。",
+      "representation": "paraphrase",
+      "uncertainty": "該当章の収録・訳文・日本の女子大生形との関係はこの書誌からは確定しない。"
+    },
+    {
+      "evidence_id": "EVD-024",
+      "source_id": "SRC-018",
+      "locator": "Brunvandの邦訳書に関する言及",
+      "content": "筆者は、試着室失踪と四肢を失った姿での発見を語る系統に触れ、Brunvandが邦訳書『くそっ！なんてこった!』で日本人由来の同様の話を紹介していると述べる。",
+      "representation": "paraphrase",
+      "uncertainty": "邦訳本文の代用にはならない。1992年に女子大生形が刊行された証拠ではない。"
     }
   ],
-  "notes": "対象は日本語圏の「日本だるま／だるま女」のうち、海外旅行中の試着室での失踪が、四肢を失い見世物にされた同じ女性の再発見に結び付く型。現段階で直接読める主形は後年の再話・研究上の要約に依存する。国立国会図書館・図書館目録・研究論文・期間の異なる公開再話を照合し、1994年の採録の存在は確認したが、館内限定の章本文、1980年代の同時代の主形の一次記録、日付と本文が確認できる初期掲示板原投稿、具体的な被害事件の独立資料は確認できなかった。比較形は来歴・相違点を検討する根拠として使い、資料にない伝達経路・実行過程・救出を付け足さない。"
+  "notes": "対象は日本語圏の「日本だるま／だるま女」のうち、海外旅行中の試着室での失踪が、四肢を失い見世物にされた同じ女性の再発見に結び付く型。現段階で直接読める主形は後年の再話・研究上の要約に依存する。国立国会図書館・図書館目録・研究論文・期間の異なる公開再話を照合し、1994年の同名採録の存在は確認したが、館内限定の章本文、1980年代の同時代の主形の一次記録、日付と本文が確認できる初期掲示板原投稿、具体的な被害事件の独立資料は確認できなかった。比較形は来歴・相違点を検討する根拠として使い、資料にない伝達経路・実行過程・救出を付け足さない。 1989年刊書の新婚旅行形と、それに先立つ親族の聴取記録は、女子大生形に共通する因果核の来歴比較に使う。1992年の邦訳は書誌と後年の掲載言及を確認し、本文は未実見。女子大生形の紙誌での再提示は2012年7月、詳しいWeb再話は2020年7月に確認できる。"
 }
