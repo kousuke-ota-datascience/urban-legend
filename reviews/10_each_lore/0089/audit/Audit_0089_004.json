@@ -1,0 +1,449 @@
+{
+  "audit_version": "1.0",
+  "creator_responses": [
+    {
+      "artifact": "00",
+      "decision": "ACCEPT",
+      "finding_id": "F001",
+      "original_severity": "Moderate",
+      "reason": "コーディング規則§8–9に従い、松田の2014年刊書での女子大生形の再提示と、友人から聞いたという回顧を別々に記録した。1987年は入学年であり、聴取と2012年の紙誌掲載の先後は確定できないためD02はUとした。D03は紙誌をPrimaryとし、書籍と友人間の口承をSecondaryに加えた。[刊行書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I025394566) [本文を引用した書評](https://fujipon.hatenadiary.com/entry/20140827/p1)",
+      "review_seq": 3,
+      "target": {
+        "artifact_path": "docs/10_each_lore/0089_daruma_onna/0089_00_sources.json",
+        "blob_sha": "183bc27c111ed09d34c026557293138daad04a38",
+        "commit_sha": "af7a1ed6900c2b4a9a7050bf16e1e58954a30ad4",
+        "reviewed_at": "2026-12-16T16:59:44Z"
+      }
+    },
+    {
+      "artifact": "00",
+      "decision": "ACCEPT",
+      "finding_id": "F002",
+      "original_severity": "Moderate",
+      "reason": "Workflow 10 §3.2–3.4に従い、川根が1994年章から引用した代議士の娘の例話をEVD-029・CNT-025・VAR-009に記録した。香港の売春宿での発見と父による事件の秘匿は比較形に帰属させた。章全体は未実見のため、女子大生形も掲載されているかは未確定とした。[川根論文§7.1・注17](https://lab.kuas.ac.jp/~jinbungakkai/pdf/2009/p2009_03.pdf#page=10)",
+      "review_seq": 3,
+      "target": {
+        "artifact_path": "docs/10_each_lore/0089_daruma_onna/0089_00_sources.json",
+        "blob_sha": "183bc27c111ed09d34c026557293138daad04a38",
+        "commit_sha": "af7a1ed6900c2b4a9a7050bf16e1e58954a30ad4",
+        "reviewed_at": "2026-12-16T16:59:44Z"
+      }
+    },
+    {
+      "artifact": "10",
+      "decision": "ACCEPT",
+      "finding_id": "F001",
+      "original_severity": "Moderate",
+      "reason": "Workflow 10 §3.3に従い、Summaryの発動欄を「入室後の失踪」に修正し、入室から失踪までの間隔は不明と明記した。数年後に友人が本人を再認する終端と凍結版のVersion Scopeは維持した。3成果物を個別にコミット・pushし、全体検証とWorkflow 90の最終同期がPASSしたため、再Review-readyでWorkflow 00に制御を返した。",
+      "review_seq": 3,
+      "target": {
+        "artifact_path": "docs/10_each_lore/0089_daruma_onna/0089_10_contents.json",
+        "blob_sha": "2f45c1eb66951f78d1290d02964499aaeb4e7fa0",
+        "commit_sha": "9fb7dc3fea22033d3689f4ad427f37dc668fb0b8",
+        "reviewed_at": "2026-12-16T16:59:44Z"
+      }
+    }
+  ],
+  "cycle": {
+    "entry_id": "0089",
+    "prepared_at": "2026-12-16T17:05:42Z",
+    "review_seq": 4,
+    "targets": {
+      "00": {
+        "artifact_path": "docs/10_each_lore/0089_daruma_onna/0089_00_sources.json",
+        "blob_sha": "137df11ee3710351a8745c1236e4bcdf38fedfb4",
+        "commit_sha": "fcb281192c4fddc22e16784251dbbbaba4427f6d"
+      },
+      "10": {
+        "artifact_path": "docs/10_each_lore/0089_daruma_onna/0089_10_contents.json",
+        "blob_sha": "61842028542516d79c46d59076b7b5ce396a3761",
+        "commit_sha": "6d01a9540364cb5ac24ea3da95346235915ba105"
+      },
+      "20": {
+        "artifact_path": "docs/10_each_lore/0089_daruma_onna/0089_20_analysis.json",
+        "blob_sha": "0ad857ef74bb53f497479c27a4884277b9390cee",
+        "commit_sha": "9870a1bc78ddd3791c0f9852158b6cfb84029ecd"
+      }
+    }
+  },
+  "final_digest": "770d87719640fd354392a33a156064a79ebee16b76fec9d650c9222e16a31297",
+  "history_digest": "a0f9c8cf20363fa106761ca5f70f7e796ce51e422eeb9264cc7eada9deaef782",
+  "history_refs": [
+    {
+      "artifact": "00",
+      "review_seq": 1
+    },
+    {
+      "artifact": "10",
+      "review_seq": 1
+    },
+    {
+      "artifact": "20",
+      "review_seq": 1
+    },
+    {
+      "artifact": "00",
+      "review_seq": 2
+    },
+    {
+      "artifact": "10",
+      "review_seq": 2
+    },
+    {
+      "artifact": "20",
+      "review_seq": 2
+    },
+    {
+      "artifact": "00",
+      "review_seq": 3
+    },
+    {
+      "artifact": "10",
+      "review_seq": 3
+    },
+    {
+      "artifact": "20",
+      "review_seq": 3
+    }
+  ],
+  "independent_digest": "770d87719640fd354392a33a156064a79ebee16b76fec9d650c9222e16a31297",
+  "independent_reviews": {
+    "00": {
+      "checks": {
+        "earliest_attestation": {
+          "notes": "起源と刊行・再提示を区別できている。一方、2004年の掲示板ログに、対象の共有核との適格性を検討すべき日付付き再提示がある。2004年は投稿の年であり、投稿者が回顧する雑誌の刊行年や伝承の成立年は確定しない。",
+          "status": "FINDING"
+        },
+        "evidence_integrity": {
+          "notes": "逐語引用を装った要約は確認しなかった。Brunvandの本文は四肢の損傷を述べ、凍結Evidenceは切断箇所や程度を確定していない。松田の本文引用と書評者自身の回顧も区別されている。",
+          "status": "PASS"
+        },
+        "primary_source_relation": {
+          "notes": "1992年邦訳と1994年章の本文全体には公開アクセス上の制約がある。書誌、後年の言及、明示的な部分引用の証明範囲は区別されている。2008年ブログや2006年の回顧は各掲載・発言の記録として扱い、事件の一次記録として用いていない。",
+          "status": "PASS"
+        },
+        "salient_evidence_completeness": {
+          "notes": "全21登録Sourceを、主形の筋と提示、比較形の差異、成立・流通、受容、現実アンカーの用途で照合した。既存Evidenceは短形と詳形、新婚旅行形、1994年章の引用例、オルレアンとの必要な差異を保持する。2004年の掲示板上の近接再話は、現行の最古提示・媒体順位の根拠を検証するために必要だが、Evidenceにない。",
+          "status": "FINDING"
+        },
+        "source_assessment": {
+          "notes": "書誌・目次、掲載本文、転載、回顧、研究上の解説の用途は概ね妥当。誌面と紙誌の照合先、Brunvandの刊行確認先、本文転記の内部参照に誤りがある。",
+          "status": "FINDING"
+        },
+        "source_evidence_support": {
+          "notes": "Lynzoの短形、松田の詳形と聴取回顧、ゾゾゾの詳形と真偽の留保、川根の1994年章からの引用を公開本文または索引本文で照合した。2008年楽天ブログは記事一覧に載る本文で大阪・上海の両話を照合した。",
+          "status": "PASS"
+        },
+        "uncertainty_preservation": {
+          "notes": "松田の入学年と聴取年、1980年代の回顧と同時代記録、オルレアンからの伝播説と実証、現実の警戒・回避意向と実際の行動結果が区別されている。",
+          "status": "PASS"
+        }
+      },
+      "findings": [
+        {
+          "category": "salient_evidence_completeness",
+          "evidence_refs": [
+            "EVD-009",
+            "EVD-018",
+            "EVD-027"
+          ],
+          "finding_id": "F001",
+          "fix_direction": "過去ログの転載関係、投稿日、投稿が再話する筋と留保を登録する。父による探索、人物属性・地名の曖昧さ、投稿者の雑誌回顧を分けて記録し、共有核と照合できるContentを経由してD02・D03を再評価する。",
+          "impact": "Consequence: 2012年の紙誌を日付付きの最古適格提示とする前提と、D03で同誌を最も早い直接確認媒体に置く判断を検証できない。登録済みの友人間伝達との先後比較も、掲示板提示を候補に含めるかで変わる。",
+          "notes": "同じスレッドの投稿324は別の被害を語る。投稿327に混ぜて筋を補完しない。",
+          "rationale": "Requirement: Workflow 20 §5.1・§8.0とcoding rules §8.2–8.3・§9.1–9.2は、対象形と同定できる内容を日時・媒体と結ぶ証拠を最古確認と流通媒体の比較に用いることを求める。\nPolicy: 詳形の友人による再認は全提示の必須条件ではない。短い再提示については女子大生の海外旅行、試着室での失踪、だるま姿の展示という共有核と、発見経路の差を照合する。\nDefect: 2004年6月25日の投稿327は、女子大生とされる旅行者の試着室失踪と、父が手配した探索による見世物小屋でのだるま姿の発見を結ぶ。00の注記とEvidenceには、この日付付き再提示も、友人が発見する詳形との違いもない。[2ちゃんねる過去ログ「未解決事件20」投稿327](https://kako.5ch.io/test/read.cgi/occult/1086512666/327-426)\nAlternative: EVD-009は伝承群のネット拡散を述べる。EVD-018は2012年の紙誌を示す。どちらからも、2004年の掲示板発信、共有核との一致、発見者の違いは検証できない。",
+          "severity": "Moderate",
+          "source_refs": [
+            "SRC-007",
+            "SRC-014"
+          ],
+          "summary": "2012年より前の掲示板再話が、最古確認と媒体順位の検討から抜けている"
+        },
+        {
+          "category": "source_assessment",
+          "evidence_refs": [
+            "EVD-018",
+            "EVD-020",
+            "EVD-022"
+          ],
+          "finding_id": "F002",
+          "fix_direction": "該当する3箇所の参照IDを、現行の紙誌書誌・同時代書評・本文転記に合わせる。",
+          "impact": "内部参照だけをたどると照合先を誤る。EVD-018、EVD-020〜022と各書誌から正しい対応を再現でき、媒体・刊行年・比較形の帰属と支持強度は維持される。",
+          "rationale": "SRC-006の紙誌照合先はSRC-014だが、注記は邦訳に言及するコラムのSRC-018を指す。SRC-015の1989年刊行の照合先はSRC-016、EVD-022の本文転記はSRC-015だが、それぞれSRC-020、SRC-019を指している。",
+          "severity": "Minor",
+          "source_refs": [
+            "SRC-006",
+            "SRC-014",
+            "SRC-015",
+            "SRC-016",
+            "SRC-018"
+          ],
+          "summary": "誌面・刊行年・転記の照合先を示す内部参照が誤っている"
+        }
+      ],
+      "review_notes": "Research suggestion — 1999年『伝染る「怖い話」』と2003年『3本足のリカちゃん人形』には同題材の収録が目録で確認できる。対象形の構造を本文で確認できた場合に限り、最古提示・媒体比較に加えられる。川根§7.1・注17が要約する保護者・添乗員による警告も、具体的な語りとの対応を確認できれば、伝承群の受容史を精密化できる。[横浜市立図書館](https://newopac.library.city.yokohama.lg.jp/result?bookid=1113806043&keyword=E69D91E4B88AE698A5E6A8B9&sess=0x3c9a4d479ba7bc) [石川県立図書館](https://www.library.pref.ishikawa.lg.jp/shosho/detail/bib/1009910487238) [川根論文](https://lab.kuas.ac.jp/~jinbungakkai/pdf/2009/p2009_03.pdf#page=10)"
+    },
+    "10": {
+      "checks": {
+        "evidence_content_support": {
+          "notes": "筋と比較形の帰属は概ね支持される。CNT-006の松田への年代帰属は典拠本文で確認できるが、その箇所が参照先の凍結Evidenceに抽出されていない。",
+          "status": "FINDING"
+        },
+        "narrative_reconstruction": {
+          "notes": "四肢を失った人物は失踪した本人であり、だるまは外見の比喩である。再認を終端とする具体的な構造が復元できる。",
+          "status": "PASS"
+        },
+        "salient_content_completeness": {
+          "notes": "凍結EVD-001〜029を監査した。主形の役割・順序・被害状態・対処の留保、各比較形の必要な識別点、媒体の来歴と受容の支持限界がContentに残る。2004年の掲示板情報は凍結Evidenceに未収録であり、00の修正後にContentへの抽出と影響範囲を再評価する。",
+          "status": "PASS"
+        },
+        "structural_probe": {
+          "notes": "P01〜P12で対象形の必要な意味の欠落・矛盾は確認しなかった。",
+          "status": "PASS"
+        },
+        "summary_reconstruction": {
+          "notes": "登録済みContentを基準とすると、具体的な失踪、被害、展示、友人による再認とその後の留保を復元できる。",
+          "status": "PASS"
+        },
+        "uncertainty_preservation": {
+          "notes": "犯人、手段、再認の手掛かり、加害の時期、救出・その後、実事件の確認、採録の先後は開いたまま扱われる。松田の再話に限って確認できる同行と捜索の帰属も明記されている。",
+          "status": "PASS"
+        },
+        "variant_boundary": {
+          "notes": "詳形と短形が共有する筋を保ち、新婚旅行形、代議士の娘の形、オルレアン、その他の類話の役割・結果を主形へ移していない。",
+          "status": "PASS"
+        }
+      },
+      "findings": [
+        {
+          "category": "evidence_content_support",
+          "content_refs": [
+            "CNT-006"
+          ],
+          "evidence_refs": [
+            "EVD-011",
+            "EVD-026",
+            "EVD-027"
+          ],
+          "finding_id": "F001",
+          "fix_direction": "松田の記述を残す場合は、SRC-024の該当文を聴取年とは区別してEvidence化し、CNT-006から参照する。最小修正として、未接続の松田への個別帰属を削ることもできる。",
+          "impact": "松田への個別の年代帰属を凍結Evidenceだけで照合できない。1980年代初頭という後年の年代帰属はEVD-011に別途残り、CNT-006も生成時期と初出を留保するため、D01のUと主形の再構成は維持される。",
+          "rationale": "CNT-006は松田が1980年代初頭からの流布を述べたと記す。SRC-024の本文引用には該当記述があるが、EVD-026が抽出するのは再話の筋までであり、EVD-027が保存するのは聴取回顧である。[松田著の本文引用を掲載した書評](https://fujipon.hatenadiary.com/entry/20140827/p1)",
+          "severity": "Minor",
+          "summary": "松田による1980年代初頭の流布時期の記述を、CNT-006のEvidence参照から追えない"
+        }
+      ],
+      "reconstruction": {
+        "analysis_invariance": {
+          "notes": "失踪と再認を手掛かりに隠れた人為的加害を理解する構造、直接の身体作用と被害、再認までの年数と損傷成立時期の区別、対処の不明、伝承内作用、一般的な旅行・買い物の現実背景をSummaryから復元できる。",
+          "status": "PASS"
+        },
+        "blind_decode": "海外のパッケージツアーに出た女子大生が、衣料品店の試着室に入ったあと姿を消す。人間に連れ去られたとされるが、誰がどう連れ去ったかは分からず、入室だけで被害が再現する規則もない。数年後、別の国の街角で友人が、両腕と両脚を切られ、だるまに似た姿で見世物にされていた同じ女性を見つける。本人と判断した手掛かり、空白期間の経過、救出・帰国・その後は語られない。具体的な国や手口、後日談は異伝から補えず、被害を裏付ける個別事件の独立記録は確認されていない。",
+        "coverage_audit": [
+          {
+            "blind_reconstruction": "旅行中の女子大生が衣料品店の試着室に入る。",
+            "content_ref": "CNT-001",
+            "difference": "NONE",
+            "salient_meaning": "海外パッケージ旅行中の女子大生が衣料品店の試着室に入る。"
+          },
+          {
+            "blind_reconstruction": "試着室に入ったあと姿を消し、誰かに連れ去られたとされる。",
+            "content_ref": "CNT-002",
+            "difference": "NONE",
+            "salient_meaning": "入室後に失踪し、人に連れ去られたと語られる。犯人と手口は不詳。"
+          },
+          {
+            "blind_reconstruction": "同じ女性が両腕と両脚を失い、だるまのような姿で見世物になる。",
+            "content_ref": "CNT-003",
+            "difference": "NONE",
+            "salient_meaning": "失踪者本人が四肢を切られ、だるまに似た外見で人前に展示される。"
+          },
+          {
+            "blind_reconstruction": "友人による別国の街角での再認が終端で、救出・帰国などの後日は語られない。",
+            "content_ref": "CNT-004",
+            "difference": "NONE",
+            "salient_meaning": "数年後に友人が別国の街角で本人を見いだす。救出や以後は不明。"
+          },
+          {
+            "blind_reconstruction": "明示的な禁忌や使える回避・救出手順は分からない。",
+            "content_ref": "CNT-009",
+            "difference": "NONE",
+            "notes": "記事による戒めの解釈はContentに帰属付きで残る。",
+            "salient_meaning": "主形は被害の発見までを語り、有効な回避法を与えない。"
+          }
+        ],
+        "probes": [
+          {
+            "blind": "女子大生、再発見する友人、素性が不明な人間の加害者。",
+            "difference": "NONE",
+            "probe_id": "P01",
+            "reference": "女子大生、詳形で再発見する友人、連れ去りと加害を担う人間。"
+          },
+          {
+            "blind": "消えた女子大生本人が四肢への加害を受ける。",
+            "difference": "NONE",
+            "probe_id": "P02",
+            "reference": "四肢への直接の加害を受けるのは失踪した女子大生本人。"
+          },
+          {
+            "blind": "海外旅行中に衣料品店の試着室に入り、そのあと姿を消す。",
+            "difference": "NONE",
+            "probe_id": "P03",
+            "reference": "旅行先での試着室入室が失踪の場面を特定する。"
+          },
+          {
+            "blind": "人間が連れ去り、加害する。個人・組織は特定されない。",
+            "difference": "NONE",
+            "probe_id": "P04",
+            "reference": "人為的な誘拐と身体加害が示される。実行者の素性・組織性は不明。"
+          },
+          {
+            "blind": "人目から消えた女性が四肢を切断され、展示される。拉致の手口は不明。",
+            "difference": "NONE",
+            "probe_id": "P05",
+            "reference": "人為的な連れ去り、四肢への加害、見世物化。拉致の具体的な方法は不明。"
+          },
+          {
+            "blind": "旅行者が失踪し、だるまに似た姿となり、その姿で同一人物と認められる。",
+            "difference": "NONE",
+            "probe_id": "P06",
+            "reference": "旅行者から失踪者、四肢を欠く展示の被害者へ移り、同じ女性として再認される。"
+          },
+          {
+            "blind": "失踪後、数年を隔てて再発見される。加害の具体的時期は不明。",
+            "difference": "NONE",
+            "probe_id": "P07",
+            "reference": "失踪、加害・展示、詳形で数年後の再認。示された年数は発見までの間隔。"
+          },
+          {
+            "blind": "入室で必ず被害が起こる規則や禁忌は示されない。",
+            "difference": "NONE",
+            "probe_id": "P08",
+            "reference": "試着室が遭遇の文脈を与える。明示された反復条件や禁令は確認できない。"
+          },
+          {
+            "blind": "有効な回避・救出の方法は不明。",
+            "difference": "NONE",
+            "notes": "捜索の試みはCNT-023に帰属付きで残り、主形の対処規則や終端を変更しない。",
+            "probe_id": "P09",
+            "reference": "松田の提示では大使館への連絡と警察の捜索が失敗する。提示された有効な対処規則は確認できない。"
+          },
+          {
+            "blind": "別国の街角で、友人が見世物となった同じ女性を発見して終わる。",
+            "difference": "NONE",
+            "probe_id": "P10",
+            "reference": "詳形は被害を負った本人の再認が終端。救出も帰国も描かれない。"
+          },
+          {
+            "blind": "犯人・手口・再認の手掛かり・発見後・実事件の裏付けが不明。",
+            "difference": "NONE",
+            "probe_id": "P11",
+            "reference": "加害の詳細、認識の手掛かり、発見後の状態、実事件の確認は留保される。"
+          },
+          {
+            "blind": "女子大生の試着室失踪と、展示された同じ女性の再発見が対象。具体的な国・手口・後日談は固定しない。",
+            "difference": "NONE",
+            "notes": "比較形の年代や筋の全体はSummaryの必須保存範囲外。",
+            "probe_id": "P12",
+            "reference": "採用した女子大生形の詳しい終端と短形の共有核を区別できる。親族、新婚夫妻、仕掛け、売春宿、秘匿などは比較形に帰属する。"
+          }
+        ],
+        "reference_story": "海外旅行中の女子大生が衣料品店の試着室で行方不明になる。紙誌の短形では、試着室からの誘拐と、別国で四肢を切断され見世物になっていた帰結までが語られる。詳形ではパッケージ旅行から数年後、友人が別の国の街角で、だるまに似た姿で展示されている女性を失踪した本人と見いだす。加害者の特定と手口、加害の時期、再認の手掛かり、救出やその後は不明である。松田の提示には同行者が目を離した間の失踪と不首尾に終わる捜索がある。これはその提示に属し、共通の発動・対処規則を構成しない。比較形固有の場所、仕掛け、発見者、発見後の展開は主形に合成しない。",
+        "verdict": "PASS"
+      }
+    },
+    "20": {
+      "checks": {
+        "analysis_invariance": {
+          "notes": "SummaryはScopeの中心となる失踪、加害、四肢欠損の展示、友人による再認、空白期間と発動・対処の留保を保持する。周辺の受容記録や比較形はScoped Contentで検証した。",
+          "status": "PASS"
+        },
+        "causality": {
+          "notes": "試着室への入室は遭遇の場面、身体への加害は作用、四肢の欠損は主帰結。数年後の再認で友人が被害を知るが、その年数は主作用や損傷成立までの時間を定めない。",
+          "status": "PASS"
+        },
+        "content_layer_bypass": {
+          "notes": "主形の事件、受容、流通判断はScoped Contentに記載されている。比較形固有の拉致手段、売買・秘匿、地名、フランスでの社会的作用を主形の根拠へ直接導入していない。",
+          "status": "PASS"
+        },
+        "d12_d13_d15_causal_chain": {
+          "notes": "CNT-002〜004から特定の女子大生への物理的加害と、再発見時まで残る重い身体欠損がつながる。友人の知識獲得は独立した後続結果である。",
+          "status": "PASS"
+        },
+        "d18_scope_independent_x_evidence": {
+          "notes": "L3は選択されていない。CNT-008の自己報告は警戒・恐怖・意向までを支え、対象形が引き起こした具体的な社会的帰結の独立証拠としては扱われていない。L1は伝承内の被害で支持される。",
+          "status": "NOT_APPLICABLE"
+        },
+        "d19_publicability_vs_national_distribution": {
+          "notes": "CNT-007は対象形の公開Web上での実際の再提示を示す。分析は到達人数や地域・世代分布を特定せず、全国流通を付与していない。",
+          "status": "PASS"
+        },
+        "d20_missing_info_vs_no_one_knows": {
+          "notes": "友人は被害を一部知る。加害者・被害者・第三者の誰が全容や対処情報を特権的に把握するかは未確定で、Uが妥当。",
+          "status": "PASS"
+        },
+        "d21_reality_anchor": {
+          "notes": "海外旅行、衣料品店、街角が一般的現実背景を与える。実在の刊行物や比較形の具体的な地名・事件史を主形のアンカーへ移していない。",
+          "status": "PASS"
+        },
+        "dimension_semantics": {
+          "notes": "凍結Scoped ContentでD01〜D06は成立不明、媒体の順位・確認済み候補、再話、提示形式、話者の真偽留保を別々に扱う。D07〜D10は対人脅威、直接の出来事、隠れた原因化、人為的加害に対応する。D11は受動的遭遇と入室の文脈、D12〜D18は身体加害の主列と再認の別帰結、D19〜D21は公開Web、保持者不明、一般的現実背景に対応する。D02・D03には00の修正後に再判定が必要となる。",
+          "status": "PASS"
+        },
+        "entry_classification": {
+          "notes": "旅行者が人為的に連れ去られ、深刻な加害を受けた姿で見つかる筋は「犯罪・対人脅威」「物語・伝説」に整合する。",
+          "status": "PASS"
+        },
+        "evidence_confidence_ceiling": {
+          "notes": "物語の因果に対するIは後年の再話からの意味論的推定。公的機関の実際の介入、被害の実在、起源や伝播の確定へ確信度を引き上げていない。",
+          "status": "PASS"
+        },
+        "semantic_traceability": {
+          "notes": "中心の判定はCNT-001〜004、提示・流通の判定はCNT-005〜009・018〜019・023〜024から追える。00で確認した追加の掲示板資料は、現行Analysisの根拠には用いていない。",
+          "status": "PASS"
+        },
+        "status_reasoning": {
+          "notes": "D01は生成時期、D02は現行Contentにおける適格な友人間伝達と紙誌の先後、D16は損傷が成立する時間構造、D17は有効な対処、D20は情報保持の所在に関してUの理由がある。D06とD19のDは確認した提示姿勢と公開Webへの再提示に限る。",
+          "status": "PASS"
+        },
+        "taxonomy_gap": {
+          "notes": "不明の理由は成立時期・媒体順位・加害までの時間編成・有効な制御・情報保持者に関する資料上の限界であり、既知の構造を既存Childへ押し込めた例は確認しなかった。",
+          "status": "PASS"
+        },
+        "version_scope": {
+          "notes": "VAR-001の共有核と詳形の終端を区別している。新婚旅行形、代議士の娘の形、オルレアン等は比較・同定に限定され、対象形の因果列には入らない。",
+          "status": "PASS"
+        }
+      },
+      "findings": [],
+      "review_notes": "D02・D03の判定は凍結時点のScoped Contentに基づく。00で確認した2004年の再提示について、共有核との対応と発見経路の差がContentに反映された時点で、最古確認点と確認媒体の順位を再評価する。",
+      "sensemaking_reconstruction": {
+        "content_refs": [
+          "CNT-001",
+          "CNT-002",
+          "CNT-003",
+          "CNT-004",
+          "CNT-009"
+        ],
+        "dimension_refs": [
+          "D07",
+          "D08",
+          "D09",
+          "D10"
+        ],
+        "model": "旅先の日常的な買い物の場で、試着室に入った女性の消息が途絶える。何が起きたかという問題を立ち上げるのは、まずこの失踪である。数年後、友人が異国の街角で四肢を欠いて展示されている人物を同じ女性として見いだすことで、失踪が隠れた誘拐と人為的な身体加害につながる。だるまの比喩は再認時の外見を伝える。モデルは通常の人間による加害を置き、実行者の素性や組織性、連れ去りの手段、救出の可否を開いたままにする。",
+        "notes": "失踪と再認はD08の手掛かり、試着室への入室はD11の遭遇場面に当たる。D09は二場面を人為的加害で結ぶ説明操作であり、D10はそこで置かれる原因の種類である。",
+        "status": "PASS"
+      }
+    }
+  },
+  "reconciliation": {
+    "challenge_outcomes": [],
+    "history_assessment": {
+      "00": "第1回00:F001〜F004は解消。現行EVD-020〜024は1989年の新婚旅行形・刊行前の親族聴取・邦訳の間接証拠を区別し、EVD-018は2012年の紙誌掲載、EVD-019は詳形を掲載した記事自身の真偽留保、EVD-004は大阪形の精神的変調と極秘入院を保持する。第2回00:F001は、美崎形で更衣室の仕掛けが拉致に使われることをEVD-006に明記して解消。第3回00:F001・F002は、EVD-025〜028で松田の書籍と聴取回顧を、EVD-029で1994年章に帰属する代議士の娘の比較形を記録して解消。第2回00:F002と第3回00:F003の補助参照誤りは同じ箇所に残り、現行00:F002に対応する。現行候補ではsource_assessmentに記録し、関係資料を復元できるためMinorを維持した。現行00:F001は新規。2004年の掲示板投稿327は、女子大生とされる旅行者の試着室失踪と、父が手配した探索による展示状態での発見を結ぶ。発見経路は詳形と異なるが、短形を媒体比較に含める現行基準では、2012年を日付付き最古の適格提示とする前提を再検証する必要がある。投稿者が回顧する雑誌の刊行や伝承の起源は、このログから確定できない。",
+      "10": "第1回10:F001はCNT-016が美崎による1994年刊書との関連づけとその限界を保持したことで解消。第1回10:F002はCNT-019が座談話者の現実性評価と詳形を載せた記事自身の真偽留保を保持したことで解消。第2回10:F001は、補強されたEVD-006からCNT-010・VAR-002の仕掛けによる拉致を検証できるため解消。第3回10:F001は、発動欄が入室後の失踪と間隔不明を明記し、即時性を固定しなくなったことで解消。現行10:F001は別の新規Minor。松田が述べた流布時期は公開引用で確認できるが、CNT-006の参照先EVD-026には筋のみが抽出されている。帰属の照合に局所的な欠陥が残る一方、後年の年代帰属と生成時期の留保は維持され、要約の再構成とD01のUには影響しない。固定済みのBlind Decode、各Probeのblind、coverageのblind_reconstructionに変更はない。",
+      "20": "第1回20:F001は、D02が1994年の同名採録を最古適格とする判断を撤回し、紙誌と友人間伝達の先後をScoped Contentから確定できない理由をUに記録したことで解消。第1回20:F002で指摘された紙誌の欠落は、CNT-018の追加とD03での媒体候補の比較により解消。第1回20:F003は、CNT-019に保存された採用形の提示姿勢からD06をT6と判定したことで解消。第1回20:F004は、数年後の再認を知識上の後続帰結として保持し、身体損傷に至る時間編成をD16でUとしたことで解消。第2・3回の20にFindingはなく、現行候補にも残存・再発・新規Findingはない。現行00:F001で確認した掲示板資料は凍結Scoped Contentに未収録であり、上流に反映した後でD02・D03を再評価する。"
+    },
+    "review_changes": {}
+  }
+}

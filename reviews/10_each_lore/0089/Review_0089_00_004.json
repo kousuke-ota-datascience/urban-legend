@@ -1,0 +1,86 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "起源と刊行・再提示を区別できている。一方、2004年の掲示板ログに、対象の共有核との適格性を検討すべき日付付き再提示がある。2004年は投稿の年であり、投稿者が回顧する雑誌の刊行年や伝承の成立年は確定しない。",
+      "status": "FINDING"
+    },
+    "evidence_integrity": {
+      "notes": "逐語引用を装った要約は確認しなかった。Brunvandの本文は四肢の損傷を述べ、凍結Evidenceは切断箇所や程度を確定していない。松田の本文引用と書評者自身の回顧も区別されている。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "1992年邦訳と1994年章の本文全体には公開アクセス上の制約がある。書誌、後年の言及、明示的な部分引用の証明範囲は区別されている。2008年ブログや2006年の回顧は各掲載・発言の記録として扱い、事件の一次記録として用いていない。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "全21登録Sourceを、主形の筋と提示、比較形の差異、成立・流通、受容、現実アンカーの用途で照合した。既存Evidenceは短形と詳形、新婚旅行形、1994年章の引用例、オルレアンとの必要な差異を保持する。2004年の掲示板上の近接再話は、現行の最古提示・媒体順位の根拠を検証するために必要だが、Evidenceにない。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "書誌・目次、掲載本文、転載、回顧、研究上の解説の用途は概ね妥当。誌面と紙誌の照合先、Brunvandの刊行確認先、本文転記の内部参照に誤りがある。",
+      "status": "FINDING"
+    },
+    "source_evidence_support": {
+      "notes": "Lynzoの短形、松田の詳形と聴取回顧、ゾゾゾの詳形と真偽の留保、川根の1994年章からの引用を公開本文または索引本文で照合した。2008年楽天ブログは記事一覧に載る本文で大阪・上海の両話を照合した。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "松田の入学年と聴取年、1980年代の回顧と同時代記録、オルレアンからの伝播説と実証、現実の警戒・回避意向と実際の行動結果が区別されている。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0089",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-009",
+        "EVD-018",
+        "EVD-027"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "過去ログの転載関係、投稿日、投稿が再話する筋と留保を登録する。父による探索、人物属性・地名の曖昧さ、投稿者の雑誌回顧を分けて記録し、共有核と照合できるContentを経由してD02・D03を再評価する。",
+      "impact": "Consequence: 2012年の紙誌を日付付きの最古適格提示とする前提と、D03で同誌を最も早い直接確認媒体に置く判断を検証できない。登録済みの友人間伝達との先後比較も、掲示板提示を候補に含めるかで変わる。",
+      "notes": "同じスレッドの投稿324は別の被害を語る。投稿327に混ぜて筋を補完しない。",
+      "rationale": "Requirement: Workflow 20 §5.1・§8.0とcoding rules §8.2–8.3・§9.1–9.2は、対象形と同定できる内容を日時・媒体と結ぶ証拠を最古確認と流通媒体の比較に用いることを求める。\nPolicy: 詳形の友人による再認は全提示の必須条件ではない。短い再提示については女子大生の海外旅行、試着室での失踪、だるま姿の展示という共有核と、発見経路の差を照合する。\nDefect: 2004年6月25日の投稿327は、女子大生とされる旅行者の試着室失踪と、父が手配した探索による見世物小屋でのだるま姿の発見を結ぶ。00の注記とEvidenceには、この日付付き再提示も、友人が発見する詳形との違いもない。[2ちゃんねる過去ログ「未解決事件20」投稿327](https://kako.5ch.io/test/read.cgi/occult/1086512666/327-426)\nAlternative: EVD-009は伝承群のネット拡散を述べる。EVD-018は2012年の紙誌を示す。どちらからも、2004年の掲示板発信、共有核との一致、発見者の違いは検証できない。",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-007",
+        "SRC-014"
+      ],
+      "summary": "2012年より前の掲示板再話が、最古確認と媒体順位の検討から抜けている"
+    },
+    {
+      "category": "source_assessment",
+      "evidence_refs": [
+        "EVD-018",
+        "EVD-020",
+        "EVD-022"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "該当する3箇所の参照IDを、現行の紙誌書誌・同時代書評・本文転記に合わせる。",
+      "impact": "内部参照だけをたどると照合先を誤る。EVD-018、EVD-020〜022と各書誌から正しい対応を再現でき、媒体・刊行年・比較形の帰属と支持強度は維持される。",
+      "rationale": "SRC-006の紙誌照合先はSRC-014だが、注記は邦訳に言及するコラムのSRC-018を指す。SRC-015の1989年刊行の照合先はSRC-016、EVD-022の本文転記はSRC-015だが、それぞれSRC-020、SRC-019を指している。",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-006",
+        "SRC-014",
+        "SRC-015",
+        "SRC-016",
+        "SRC-018"
+      ],
+      "summary": "誌面・刊行年・転記の照合先を示す内部参照が誤っている"
+    }
+  ],
+  "review_notes": "Research suggestion — 1999年『伝染る「怖い話」』と2003年『3本足のリカちゃん人形』には同題材の収録が目録で確認できる。対象形の構造を本文で確認できた場合に限り、最古提示・媒体比較に加えられる。川根§7.1・注17が要約する保護者・添乗員による警告も、具体的な語りとの対応を確認できれば、伝承群の受容史を精密化できる。[横浜市立図書館](https://newopac.library.city.yokohama.lg.jp/result?bookid=1113806043&keyword=E69D91E4B88AE698A5E6A8B9&sess=0x3c9a4d479ba7bc) [石川県立図書館](https://www.library.pref.ishikawa.lg.jp/shosho/detail/bib/1009910487238) [川根論文](https://lab.kuas.ac.jp/~jinbungakkai/pdf/2009/p2009_03.pdf#page=10)",
+  "review_seq": 4,
+  "schema_version": "1.2",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0089_daruma_onna/0089_00_sources.json",
+    "blob_sha": "137df11ee3710351a8745c1236e4bcdf38fedfb4",
+    "commit_sha": "fcb281192c4fddc22e16784251dbbbaba4427f6d",
+    "reviewed_at": "2026-12-16T17:10:51Z"
+  },
+  "verdict": "Moderate"
+}
