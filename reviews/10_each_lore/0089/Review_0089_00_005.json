@@ -1,0 +1,83 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "日付が確定する女子大生形の共有核の短い再提示は2004年の投稿327で、女子大生と明示した紙誌例は2012年。1989年刊書と刊行前の親族間聴取は新婚旅行形、1994年章から内容を確認できる引用は代議士の娘の形に属する。松田の聴取年と投稿者が回顧する雑誌の刊行・本文は確定せず、いずれの確認点も生成時期の断定を支えない。先行する2002年のコラム本文の近接再話はインドで夫が妻を探す型。投稿324も四肢を欠いただるま姿での展示を欠き、投稿327の確認点を更新しない。 [2002年のコラム](https://www5d.biglobe.ne.jp/~DD2/Rumor/column/daruma.htm) [投稿324](https://kako.5ch.io/test/read.cgi/occult/1086512666/324) [投稿327](https://kako.5ch.io/test/read.cgi/occult/1086512666/327) [Brunvandの転記](https://www.scribd.com/document/1101507306/Curses-Broiled-Again-Jan-H-z-library-sk-1lib-sk-z-lib-sk-pdf)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "すべて要約として扱われている。EVD-022の参照IDとEVD-017の受傷原因に局所的な誤りがある。F001・F002参照。",
+      "status": "FINDING"
+    },
+    "primary_source_relation": {
+      "notes": "保存ログは2004年の発信、誌面PDFは2012年の紙誌掲載、書評の本文引用は2014年の刊書での再話を支える。1994年章は目次と川根の引用で確認できる範囲にとどまり、Brunvandの転記も授業論文の直接実見とは区別される。個人の受容談は本人の発言の記録として扱われている。 [掲示板保存ログ](https://kako.5ch.io/test/read.cgi/occult/1086512666/327) [佛教大学図書館の誌面](https://www.bukkyo-u.ac.jp/assets/pdf/library/publish/lynzo008.pdf#page=3) [松田著の本文を引く書評](https://fujipon.hatenadiary.com/entry/20140827/p1) [川根論文](https://lab.kuas.ac.jp/~jinbungakkai/pdf/2009/p2009_03.pdf#page=10)",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "全22 Source・31 Evidenceを、主形の条件・人為的加害・再認と終端、異伝を識別する役割と帰結、年代・媒体・帰属・受容効果の順に照合した。2002年コラムの別筋、川根による伝承群一般の警告的な伝達の説明、Brunvandが付記する別の誘拐手段は、凍結Evidence全体で成立する主形の再構成、比較上の差、媒体判定を変更しない。1992年邦訳と1994年章の全体は館内限定で未実見。ゾゾゾとLiuの該当箇所は検索収録本文、楽天ブログは記事一覧にある本文表示で照合した。 [ゾゾゾの再話](https://zozozo.jp/rumor/story-46) [Liu論文の該当頁](https://dukespace.lib.duke.edu/bitstreams/b25bbc41-28fd-43c6-b019-5692a08b88a7/download#page=18) [楽天ブログの記事一覧](https://plaza.rakuten.co.jp/babideboo/diaryall/)",
+      "status": "PASS"
+    },
+    "source_assessment": {
+      "notes": "資料は同定できる。SRC-006とSRC-015の照合先注記に旧IDが残る。F001参照。",
+      "status": "FINDING"
+    },
+    "source_evidence_support": {
+      "notes": "主形、掲示板再話、同名章からの引用、比較形、受容記録の主要命題は支持される。中村久子の略歴の要約に局所的な誤りがある。F002参照。",
+      "status": "FINDING"
+    },
+    "uncertainty_preservation": {
+      "notes": "投稿327の学生属性・旅先・捜索者、雑誌の出典回顧、松田と書評者の別々の聴取、オルレアンからの系譜仮説、事件の実在と受容後の行動の未確認が保持される。冒頭ノートの初期掲示板原投稿未確認は、末尾で明記された2004年の再話の記録と区別して読める。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0089",
+  "findings": [
+    {
+      "category": "source_assessment",
+      "evidence_refs": [
+        "EVD-008",
+        "EVD-018",
+        "EVD-020",
+        "EVD-022"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "3箇所の注記を現行の照合先に合わせる。",
+      "impact": "注記から資料を引く際に誤参照が生じる。誌面と巻号はEVD-008・018、採録本文と刊行年はEVD-020〜022からそれぞれ照合でき、掲載・刊行の判断と証拠強度は維持される。",
+      "rationale": "SRC-006の紙誌書誌はSRC-018ではなくSRC-014。SRC-015の1989年刊行を独立に支える書評はSRC-020ではなくSRC-016。EVD-022が該当話の転記として指すSRC-019は現行一覧になく、実体はSRC-015である。",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-006",
+        "SRC-014",
+        "SRC-015",
+        "SRC-016",
+        "SRC-018"
+      ],
+      "summary": "照合に使った資料を指す注記に旧IDが残っている。"
+    },
+    {
+      "category": "source_evidence_support",
+      "evidence_refs": [
+        "EVD-017"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "原因を典拠どおり凍傷の悪化に改め、CNT-017の対応表現をそろえる。",
+      "impact": "実在人物の略歴の局所的な誤記。幼少時に四肢を失ったのちに興行に出演した経歴は追跡でき、海外旅行中の誘拐を語る主形との識別や、両者の系譜が未確認という判断は維持される。",
+      "rationale": "笠間市掲載資料は幼少時の凍傷の悪化と記す。 [中村久子さんの略歴](https://www.city.kasama.lg.jp/data/doc/1605676226_doc_78_0.pdf#page=1)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-013"
+      ],
+      "summary": "EVD-017が中村久子の四肢喪失の原因を病気と記す。"
+    }
+  ],
+  "review_notes": "Research suggestion — 『週刊読売』1981年8月2日号に新婚旅行形を取り上げた記事があるという後年の言及がある。該当記事本文は確認できず、言及された筋も女子大生形と異なる。新婚旅行形の来歴を別途深掘りする場合の候補。 [後年の言及](https://note.com/horaiken/n/nf2997f5a4790)",
+  "review_seq": 5,
+  "schema_version": "1.2",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0089_daruma_onna/0089_00_sources.json",
+    "blob_sha": "1cf5cb6e7d331afd6b317cbdb4de20fc41381629",
+    "commit_sha": "0be24935b8d347d933dc0ab6c84cb6fe18c74db0",
+    "reviewed_at": "2026-12-16T17:21:28Z"
+  },
+  "verdict": "Minor"
+}
