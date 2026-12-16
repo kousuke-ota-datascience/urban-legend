@@ -1,0 +1,61 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "古版本の現存最古層と実際の初出を区別している。先行するフランス荒廃説、指定月の宇宙戦争説、1968年宣材に伝わる年指定の地球滅亡説は、確認範囲では指定月付き日本形の1973年刊より早い確認点を立てない。",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "原詩第4行の引用と他の要約を区別できる。リゴー版の別公開複製で第4行の語列と句点を確認した。登録された転載PDF自体の再取得には制約があった。[リゴー版の公開複製](https://www.propheties.it/biblio/0085.pdf#page=199)",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "刊行書誌、初巻の部分引用、著者回顧、番組経由の引用、雑誌の見出し、放送記録の証拠距離を区別している。APの二掲載は同一通信社の同日報道として扱われる。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜030の範囲で、原詩・先行比較、初巻の意味形成と破局・救済・終景、増刷・後続形、流通と外部作用を確認した。EVD-025の生存者の終端とEVD-056の水質汚濁による致死は、採用形への帰属と確度を含めて保存される。第一刷本文、1968年宣材原物、放送映像は未照合。",
+      "status": "PASS"
+    },
+    "source_assessment": {
+      "notes": "SRC-004の掲載誌名に局所的な誤記が残る。資料の同定、校合研究としての位置付け、Evidenceの使用範囲は支持される。",
+      "status": "FINDING"
+    },
+    "source_evidence_support": {
+      "notes": "SRC-020の表は行見出しに続いて初版・第8版・第20版を旧前書き、第50版を重版用と表示する。本文は第20版を重版用とする。EVD-034はこの食い違いを正しく記録している。[版本比較の分類表と本文](https://w.atwiki.jp/nostradamus/pages/2526.html)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "原詩の初出・真筆性・異読、初巻の使用刷、受容報告の範囲を区別している。第20版の前書きの記述には資料内の食い違いと切替刷の留保がある。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "source_assessment",
+      "evidence_refs": [
+        "EVD-008"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "SRC-004の掲載誌名を正式名称に合わせる。",
+      "impact": "誌名による検索と書誌照合に手間がかかる。著者・論文題名・巻・頁・URLで論文を識別でき、EVD-008の支持と現存最古層の判断は維持される。",
+      "rationale": "SRC-004は掲載誌を『フランス語フランス文学』と記す。J-STAGEの誌名は『フランス語フランス文学研究』である。Review 012/00 F001および013/00 F003と同じ書誌上の欠陥が残る。[J-STAGEの掲載記録](https://www.jstage.jst.go.jp/article/ellf/126/0/126_27/_article/-char/ja/)",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-004"
+      ],
+      "summary": "SRC-004の所在欄で正式誌名の「研究」が脱落している。"
+    }
+  ],
+  "review_notes": "独立候補の00:F001は、分類表の行見出しと第20版の列の対応を誤ったため撤回した。",
+  "review_seq": 14,
+  "schema_version": "1.2",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+    "blob_sha": "524e38dede8d390c030ebaceaf6f955788dd8874",
+    "commit_sha": "c790b1d9393d68523126937c3836ff617ed5fd82",
+    "reviewed_at": "2026-12-16T15:44:03Z"
+  },
+  "verdict": "Minor"
+}
