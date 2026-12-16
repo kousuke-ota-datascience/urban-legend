@@ -129,6 +129,18 @@
 - 修正前に確定したFindingを対象SHA・Scope・規則・根拠に結び付け、§3.5の独立判定とWorkflow 20 §8・§9.1に従う。過去の修正方向を正解として機械的にコードを反転させない。解消済みの欠陥を理由に再修正せず、新たな実質的影響があれば必要な範囲だけ再評価する。合理的な代替判定や規則自体の曖昧性は根拠を整理し、必要に応じ正規の再Reviewで判断する。
 - Review結果を遡及改変しない。上流変更時の下流再評価は§4・§5.8に従う。
 
+### 3.6.1. Creator Response（Workflow 00配下のcorrection）
+
+- 各blocking Findingの現行契約・根拠・materiality・修正範囲を独立に検討する。ACCEPT（受け入れて修正）、PARTIAL_ACCEPT（認める部分を修正し残る異議を示す）、CHALLENGE（根拠付き異議）を区別する。修正しないための自己正当化を認めず、真の欠陥を放置しない。
+- 実際のcorrection終了時の最終応答は次のJSON objectのみ。全blocking FindingへartifactとFinding IDで一意に応答する。reasonには適用規則、証拠、修正内容または異議の具体的理由・代替案を簡潔に記録する。対象Review Seq・targetはWF00が実際の入力bundleから付与する。
+
+```json
+{"responses":[{"artifact":"00","finding_id":"F001","decision":"CHALLENGE","reason":"適用規則・具体的根拠・代替案"}]}
+```
+
+- ACCEPTを含む場合、実質的修正を行う。全blocking Findingに異議がある場合、Canonicalを変更せず再評価を要求できる。異議だけのためにresearch_startedや空commitを作らない。PARTIAL_ACCEPTの場合も必要な修正を省略しない。決定論的validationと通常同期は維持する。
+- 応答はReview正本を変更せず、WF00が独立候補固定後に異議だけをReviewerへ提供する。CreatorはReviewを起動・裁定せず、未解決時はWF00のfail-stopに従う。
+
 # 4. canonical artifactの依存関係
 
 ```text

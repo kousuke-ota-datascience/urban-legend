@@ -238,7 +238,7 @@ def test_each_review_cycle_gets_a_fresh_reviewer_session(monkeypatch):
     monkeypatch.setattr(
         pipeline,
         "write_review_cycle",
-        lambda entry, cycle, reviews: {
+        lambda entry, cycle, reviews, audit=None: {
             "entry_id": entry,
             "review_seq": cycle["review_seq"],
             "paths": {a: f"reviews/{a}.json" for a in pipeline.ARTIFACTS},
@@ -247,6 +247,8 @@ def test_each_review_cycle_gets_a_fresh_reviewer_session(monkeypatch):
     )
     monkeypatch.setattr(pipeline, "_commit_review_cycle", lambda _written: "commit")
 
+    monkeypatch.setattr(pipeline, "validate_review_candidate", lambda *_args, **_kwargs: None)
+    monkeypatch.setattr(pipeline, "load_entry_review_state", lambda _: SimpleNamespace(issues=(), all_reviews=()))
     runtime = _FakeRuntime()
     first = pipeline._run_review_cycle("0001", runtime)
     second = pipeline._run_review_cycle("0001", runtime)
@@ -302,10 +304,12 @@ def _stub_review_cycle_dependencies(monkeypatch, *, write_review_cycle):
         lambda entry, cycle: {"entry_id": entry, "review_seq": cycle["review_seq"]},
     )
     monkeypatch.setattr(pipeline, "write_review_cycle", write_review_cycle)
+    monkeypatch.setattr(pipeline, "validate_review_candidate", lambda *_args, **_kwargs: None)
+    monkeypatch.setattr(pipeline, "load_entry_review_state", lambda _: SimpleNamespace(issues=(), all_reviews=()))
     monkeypatch.setattr(pipeline, "_commit_review_cycle", lambda _written: "commit")
 
 
-def _successful_write(entry, cycle, reviews):
+def _successful_write(entry, cycle, reviews, audit=None):
     return {
         "entry_id": entry,
         "review_seq": cycle["review_seq"],
@@ -335,20 +339,20 @@ def test_review_retry_after_json_parse_failure_uses_fresh_reviewer(monkeypatch):
     assert len(set(runtime.reviewer_threads)) == 2
 
 
-def test_review_retry_after_writer_value_error_uses_fresh_reviewer(monkeypatch):
+def test_review_retry_after_independent_validation_error_uses_fresh_reviewer(monkeypatch):
     calls = 0
 
-    def flaky_write(entry, cycle, reviews):
+    def flaky_validation(entry, cycle, reviews):
         nonlocal calls
         calls += 1
         if calls == 1:
             raise ValueError("schema validation failed")
-        return _successful_write(entry, cycle, reviews)
 
     _stub_review_cycle_dependencies(
         monkeypatch,
-        write_review_cycle=flaky_write,
+        write_review_cycle=_successful_write,
     )
+    monkeypatch.setattr(pipeline, "validate_review_candidate", flaky_validation)
     valid = json.dumps(
         {"reviews": {"00": {}, "10": {}, "20": {}}},
         ensure_ascii=False,
@@ -399,7 +403,7 @@ def test_review_cycle_limit_blocks_after_five(monkeypatch):
     monkeypatch.setattr(
         pipeline,
         "_run_review_cycle",
-        lambda entry, runtime: calls.append(entry),
+        lambda entry, runtime, **_kwargs: calls.append(entry),
     )
 
     result = pipeline.run_entry_pipeline("0001", runtime=_FakeRuntime())
@@ -670,6 +674,8 @@ def test_codex_reviewer_is_fresh_read_only_and_isolated(monkeypatch, tmp_path):
         "entry_id": "0001", "review_seq": 4, "schemas": _review_schemas()
     }
     assert serialized.index('"schemas"') < serialized.index('"entry_id"')
+    session.close()
+    assert not cwd.exists()
 
     monkeypatch.setattr(runtime, "_invoke", lambda *_args, **_kwargs: ("thread-invalid", '{"reviews":'))
     invalid = runtime.create_reviewer_session("0001", 4)
@@ -915,3 +921,183 @@ def test_creator_receives_only_blocking_findings(monkeypatch, tmp_path):
     result = pipeline._read_latest_nonpass_reviews("0001")
     assert set(result) == {"10"}
     assert result["10"]["findings"] == [{"severity": "Moderate"}]
+
+
+def test_codex_reconciliation_resumes_only_same_isolated_thread(monkeypatch, tmp_path):
+    monkeypatch.setattr(codex_cli.shutil, "which", lambda _: "/usr/bin/codex")
+    config = tmp_path / "codex.toml"
+    config.write_text('[reviewer]\nmodel = "reviewer-model"\n', encoding="utf-8")
+    runtime = codex_cli.CodexCLIRuntime(config_path=config)
+    monkeypatch.setattr(runtime, "_ensure_chatgpt_login", lambda: None)
+    calls = []
+    schemas = _review_schemas()
+
+    def invoke(args, prompt, *, cwd, session=None):
+        schema = json.loads(Path(args[args.index("--output-schema") + 1]).read_text())
+        calls.append((list(args), prompt, cwd, schema))
+        assert (cwd / ".git").exists()
+        if "resume" not in args:
+            assert "Prior Review history:" not in prompt
+            return "same-thread", '{"reviews":{"00":{},"10":{},"20":{}}}'
+        assert args[-2:] == ["resume", "same-thread"]
+        assert 'sandbox_mode="read-only"' in args
+        return "same-thread", json.dumps({
+            "review_changes": {a: None for a in pipeline.ARTIFACTS},
+            "history_assessment": {a: "No material change" for a in pipeline.ARTIFACTS},
+            "challenge_outcomes": [],
+        })
+
+    monkeypatch.setattr(runtime, "_invoke", invoke)
+    session = runtime.create_reviewer_session("0001", 2)
+    with pytest.raises(ValueError):
+        runtime.run_reconciliation(session, schemas, "too early")
+    try:
+        runtime.run_reviewer(session, {"schemas": schemas}, "independent")
+        result = runtime.run_reconciliation(session, schemas, "Prior Review history: []")
+        assert json.loads(result.output)["review_changes"] == {}
+        assert calls[0][2] == calls[1][2]
+        assert "review_changes" in calls[1][3]["properties"]
+        with pytest.raises(ValueError):
+            runtime.run_reconciliation(session, schemas, "second reconciliation")
+        with pytest.raises(ValueError):
+            runtime.run_reviewer(session, {"schemas": schemas}, "not fresh")
+    finally:
+        session.close()
+    assert not calls[0][2].exists()
+
+
+@pytest.mark.parametrize("phase2_valid", [True, False])
+def test_history_is_loaded_only_after_candidate_freeze_and_no_full_retry(
+    monkeypatch, tmp_path, phase2_valid,
+):
+    from src.orchestration import review_challenge as challenge
+
+    _stub_review_cycle_dependencies(monkeypatch, write_review_cycle=_successful_write)
+    monkeypatch.setattr(challenge.tempfile, "tempdir", str(tmp_path))
+    events = []
+    stage_paths = []
+    history = [{"review_seq": 6, "artifact": "00", "verdict": "Moderate"}]
+    reviews = {a: {"findings": []} for a in pipeline.ARTIFACTS}
+
+    def stage(cycle, independent, responses):
+        events.append("freeze")
+        path = challenge.stage_independent(cycle, independent, responses)
+        stage_paths.append(path)
+        return path
+
+    def load_history(snapshot, seq):
+        events.append("history")
+        assert events == ["independent", "validate", "freeze", "history"]
+        assert stage_paths[0].is_file()
+        record = json.loads(stage_paths[0].read_text())
+        assert record["independent_digest"] == challenge.digest(reviews)
+        assert seq == 7
+        return history
+
+    def write(entry, cycle, reviews, audit=None):
+        events.append("write")
+        assert audit["history_refs"] == [{"artifact": "00", "review_seq": 6}]
+        assert audit["independent_digest"] == challenge.digest(audit["independent_reviews"])
+        assert audit["final_digest"] == challenge.digest(reviews)
+        return _successful_write(entry, cycle, reviews, audit)
+
+    monkeypatch.setattr(pipeline, "build_reviewer_context", lambda *_: {"schemas": {}})
+    monkeypatch.setattr(pipeline, "stage_independent", stage)
+    monkeypatch.setattr(pipeline, "history_context", load_history)
+    monkeypatch.setattr(pipeline, "validate_review_candidate", lambda *_a, **_kw: events.append("validate"))
+    monkeypatch.setattr(pipeline, "write_review_cycle", write)
+
+    class StagedRuntime(_FakeRuntime):
+        def run_reviewer(self, session, context, prompt):
+            events.append("independent")
+            assert "Prior Review history:" not in prompt
+            session.thread_id = "independent-thread"
+            return RuntimeResult(json.dumps({"reviews": reviews}))
+
+        def run_reconciliation(self, session, schemas, prompt):
+            events.append("reconcile")
+            assert session.thread_id == "independent-thread"
+            assert "Prior Review history:" in prompt
+            if not phase2_valid:
+                return RuntimeResult("{}")
+            return RuntimeResult(json.dumps({
+                "review_changes": {},
+                "history_assessment": {a: "unchanged" for a in pipeline.ARTIFACTS},
+                "challenge_outcomes": [],
+            }))
+
+    runtime = StagedRuntime()
+    if phase2_valid:
+        pipeline._run_review_cycle("0001", runtime)
+        assert events == ["independent", "validate", "freeze", "history", "reconcile", "write"]
+        assert not stage_paths[0].exists()
+    else:
+        with pytest.raises(ValueError, match="Invalid reconciliation envelope"):
+            pipeline._run_review_cycle("0001", runtime)
+        assert events == ["independent", "validate", "freeze", "history", "reconcile"]
+        assert stage_paths[0].exists()
+    assert len(runtime.reviewer_ids) == 1
+
+
+def test_final_writer_failure_after_freeze_is_not_retried(monkeypatch, tmp_path):
+    from src.orchestration import review_challenge as challenge
+
+    def fail(*args, **kwargs):
+        raise ValueError("final writer validation failed")
+
+    monkeypatch.setattr(challenge.tempfile, "tempdir", str(tmp_path))
+    _stub_review_cycle_dependencies(monkeypatch, write_review_cycle=fail)
+    runtime = _RetryRuntime(['{"reviews":{"00":{},"10":{},"20":{}}}'])
+    with pytest.raises(ValueError, match="final writer validation failed"):
+        pipeline._run_review_cycle("0001", runtime)
+    assert len(runtime.reviewer_ids) == 1
+
+
+@pytest.mark.parametrize("decision", ["ACCEPT", "PARTIAL_ACCEPT", "CHALLENGE"])
+def test_unchanged_correction_requires_dispute_and_new_review(monkeypatch, decision):
+    state = {"reviewed": False}
+    original = pipeline.EntryClassification(
+        "0001", pipeline.CORRECTION_REQUIRED, latest_review_seq=7,
+        validation_result="PASS",
+    )
+    complete = pipeline.EntryClassification(
+        "0001", pipeline.COMPLETE, latest_review_seq=8, validation_result="PASS",
+        review_target_relation={a: "exact" for a in pipeline.ARTIFACTS},
+    )
+    target = {"artifact_path": "docs/00.json", "commit_sha": "a" * 40, "blob_sha": "b" * 40}
+    bundle = {"00": {"review_seq": 7, "target": target, "findings": [
+        {"finding_id": "F001", "severity": "Moderate"},
+    ]}}
+    calls = []
+    monkeypatch.setattr(pipeline, "classify_entry_state", lambda _: complete if state["reviewed"] else original)
+    monkeypatch.setattr(pipeline, "sync_controlplane", lambda *_a, **_kw: {"result": "PASS", "verified": True})
+    monkeypatch.setattr(pipeline, "validate_entry", lambda *_a, **_kw: {"result": "PASS"})
+    monkeypatch.setattr(pipeline, "_artifact_signature", lambda _: (("00", "a", "b"),))
+    monkeypatch.setattr(pipeline, "_read_latest_nonpass_reviews", lambda _: bundle)
+
+    def review(entry, runtime, *, responses, challenge_review_seq):
+        calls.append((entry, responses, challenge_review_seq))
+        assert challenge_review_seq == 7
+        assert responses[0]["target"] == target
+        assert responses[0]["decision"] == decision
+        state["reviewed"] = True
+
+    monkeypatch.setattr(pipeline, "_run_review_cycle", review)
+
+    class CreatorRuntime(_FakeRuntime):
+        def run_creator(self, session, prompt):
+            assert "PARTIAL_ACCEPT" in prompt
+            return RuntimeResult(json.dumps({"responses": [{
+                "artifact": "00", "finding_id": "F001", "decision": decision,
+                "reason": "Specific rule and evidence",
+            }]}))
+
+    result = pipeline.run_entry_pipeline("0001", runtime=CreatorRuntime())
+    if decision == "ACCEPT":
+        assert result.result == "BLOCKED"
+        assert result.reason_code == "CREATOR_NO_PROGRESS"
+        assert not calls
+    else:
+        assert result.result == "PASS"
+        assert result.review_cycles_created == 1
+        assert len(calls) == 1

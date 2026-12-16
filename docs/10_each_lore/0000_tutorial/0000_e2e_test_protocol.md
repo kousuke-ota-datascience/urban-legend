@@ -207,10 +207,18 @@ CNT-009に兄の終端がなければFAIL
 
 ## 第7次改善の検証
 
-- Amendment 1固定SHA 53b723001041daac98bc6fd3736af483b14d6a2b を改修本体の基点とする。Amendment 2 (2ed6354) は7 commit / 5 fileの追加差分。追加調停の費用対効果は未実証、固定005回帰が3回の独立監査＋調停後の保存契約違反でERRORになったため自動調停は採用しない。D11/D16一般規則は引き継ぐ。履歴照合は手動監査とし、必要なら正規の独立再Review。独立監査とwriter fail-stopを維持する。
+- 第7次初回改修は第6次Amendment 1固定SHA 53b723001041daac98bc6fd3736af483b14d6a2b を基点とした。第6次Amendment 2 (2ed6354) は7 commit / 5 fileの追加差分で、固定005回帰が3回の独立監査＋調停後の保存契約違反でERRORとなった。第7次初回では全面自動調停を除外し、D11/D16一般規則を継承した。第7次Amendment 1では独立候補の固定後に同一Reviewer threadをresumeする履歴照合を導入し、全面再監査の再試行は行わない。
 - 固定005からの回帰E2Eと、改修後0169のゼロベースE2Eを別々の検証ブランチで実施する。既存canonical・Review履歴を固定SHAへ保存してから検証用Git/Notion初期状態を一致させる。別の通常EntryでもゼロベースE2Eを実施する。固定005回帰のみでは合格にしない。
 - 5 cycle以内の受入、全3 Verdictと受入判定、Scope、Evidence、D07–D10を含む全21 Dimension、reconstruction/invariance、受入Minorの実質影響を手動評価。旧Severityとの差を記録する。
 - Creator/Reviewer別、cycle/retry別にCLI turn.completedのinput/cached/uncached/output/reasoning tokens、elapsed、実行回数、利用枠を区別して集計する。イベント単位・実効モデル/effort・初期状態・欠測を記録し、cache率のみで合格としない。未実施の検証は未達として扱う。
+
+## 第7次 Amendment 1 の統制比較
+
+- 比較起点は第7次初回E2E直前の固定SHA `0eebfb4619b82c5fd6d489536f21f8ae2bf0e30b`（0169 Review 010）。比較対象は初回E2E終了固定SHA `7afd64014952dc784254cb57494c7da62d4d3b51`（015、未収束）。改修本体はenhance/workflow_improvement_v7、検証先はtest/workflow_v7_amendment1_0169。010時点へAmendment 1の改修コミットだけをcherry-pickし、011〜015のCanonical/Reviewを混入させない。既存分岐からの実行前に追加改修コミットを取り込む。
+- 検証用Control Planeを初期Canonical commit/blobとReview 010に整合させる。Notionを本番と共用する場合は明示的な初期化承認・旧値の記録・他workflowとの排他を確保する。初期条件の不整合は修正前にBLOCKEDとし、guardを迂回しない。015からの継続試験、固定005回帰、ゼロベースE2Eとは別の実験として記録する。
+- 既存pytestに加え、blocking Meta Output、応答の全件参照、変更なしChallengeの正規遷移、独立候補固定後の同一thread照合、Blind Decode等の不変条件、未解決・不正参照のfail-stop、AuditとReviewのappend-only保存を確認する。構造検証と意味論的判定を区別する。
+- Review 011〜015で観測された詳細化連鎖、必要な先行比較、真の因果・判定欠陥を事後に対照評価する。過去の期待Verdictや個別境界例は独立Reviewerに渡さない。各異議の成立根拠、最終Findingへの対応、独立候補との差、受入Minor、逆転・再発、追加detailの実質的必要性を監査する。人間による原典確認が必要な判断は未検証と記録する。
+- 5 cycle上限を維持。各sessionのCLI usageと時間を独立監査・照合・Creatorに分離し、再試行、全cycleの累積負荷、未取得値を記録する。追加照合の負荷が減少したcycle数で相殺されるか実測し、収束のみで品質保証完了としない。
 
 # 9. Promotion
 
