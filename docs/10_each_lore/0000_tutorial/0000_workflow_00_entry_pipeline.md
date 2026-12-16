@@ -431,7 +431,7 @@ review_started
 
 へ反復する。各 `Workflow 10 → Workflow 20` の接続はWorkflow 00が明示的に判断・起動し、Workflow 10自身は後続Reviewを起動しない。
 
-Verdict severity自体から修正artifactを決めない。Creatorへの強制修正入力はModerate/Major Findingだけに絞る。受入済みMinorも上流変更によるinvalidationがあれば再評価する。旧1.0/1.1 Minorは旧Verdictを保持し、必須修正のない場合はcurrent targetを新基準で直接再Reviewする。Moderate/Majorが併存すれば先に必須修正を行う。旧Passは既存の受入契約で維持し、過去Reviewを一括書き換えない。新規cycleは全3artifactを1.2で保存する。
+Verdict severity自体から修正artifactを決めない。Creatorへの必須検討入力はModerate/Major Findingだけに絞る。CreatorはWorkflow 10 §3.6に従い各blocking Findingを ACCEPT / PARTIAL_ACCEPT / CHALLENGE として応答し、根拠のある異議だけを次の独立Review確定後に照合する。Creator自身にVerdictの変更・受入権限はない。受入済みMinorも上流変更によるinvalidationがあれば再評価する。旧1.0/1.1 Minorは旧Verdictを保持し、必須修正のない場合はcurrent targetを新基準で直接再Reviewする。Moderate/Majorが併存すれば先に必須修正を行う。旧Passは既存の受入契約で維持し、過去Reviewを一括書き換えない。新規cycleは全3artifactを1.2で保存する。
 
 ## 7.6. Phase 5: task start events
 
@@ -456,6 +456,7 @@ Workflow 00はtask実行意思を、静的なEntry状態ではなく**実際のW
 - 初回Review: `レビュー待 -> レビュー中`
 - re-review: `再レビュー待 -> レビュー中`
 - re-review cycleに含まれる未変更の受入済みartifact: 条件を満たす場合 `完了 -> レビュー中`
+- 全blocking Findingへの応答がPARTIAL_ACCEPT/CHALLENGEでCanonicalを変更しない場合、WF00は現行targetと直前cycleのexact一致・応答の全件対応を確認し、内部イベント `challenge_review_seq` を伴う3点の `review_started` により `要修正 -> レビュー中` を許可する。異議だけで完了とはしない。ACCEPTを含む変更なし修正は従来どおりCREATOR_NO_PROGRESS。異議による再Reviewも5 cycle上限に含む。
 - Review中にcanonical artifactが更新された場合はfail-stopする。
 - 重複eventはidempotentとする。
 
@@ -814,22 +815,34 @@ Creator and Reviewer isolation is enforced at runtime:
 - Workflow 10 uses one persistent Codex Creator thread.
 - The first Creator turn uses `codex exec --json`; subsequent correction turns
   use `codex exec ... resume <thread_id>` so Creator context is preserved.
-- Every Workflow 20 cycle launches a **fresh** `codex exec` Reviewer process;
-  Reviewer threads are never resumed.
-- The Reviewer receives a structured JSON response schema derived from the
-  current Review schemas. Save-time validation stays with `review_writer.py`.
-  Invalid JSON from the structured CLI call stops the run as an execution error.
-  Save-time validation failures before a Review is saved allow up to three
-  attempts on the same freeze. Commit, push, and synchronization failures stop
-  the pipeline after the save.
+- Every Workflow 20 cycle starts a **fresh** Reviewer thread in an isolated
+  temporary repository. Only the second phase of the same cycle may resume
+  that thread, with the same read-only workspace.
+- The independent candidate uses a structured response schema derived from the
+  current Review schemas. Validate it against the frozen target and materiality
+  assertions without publishing it. Freeze the candidate in a private temporary
+  file with a SHA256 digest before loading history. Up to three fresh attempts
+  are allowed for independent candidate validation errors; malformed structured
+  CLI output remains an execution error.
+- When history or Creator responses exist, one same-thread reconciliation turn
+  receives compact same-entry history and only scoped objections, not Creator
+  conversation history. It returns changed Review bodies, artifact-level history
+  assessments and objection outcomes. Preserve Blind Decode and blind probe /
+  coverage fields; unresolved or invalid reconciliation fails closed without
+  another independent audit. The writer revalidates final bodies, and commits
+  the three Review JSON files plus the append-only audit together. Initial cycles
+  without history or objections skip phase 2. Audit staging is retained on
+  failure for inspection; commit/push/sync errors stop the run.
 - Creator and Reviewer CLI calls have a default timeout of 1,200 seconds per
   call, configurable via `WORKFLOW_CODEX_TIMEOUT_SECONDS` as a positive integer.
   A timeout stops the run and reports `CodexCLITimeoutError`.
 - Reviewer input is rebuilt from a whitelist containing Entry_ID, Workflow 20,
   the freeze-bound canonical target, schemas, taxonomy/coding rules, and
   external Evidence.
-- Creator conversation history, rationale, intermediate notes, and mutable
-  working-tree canonical copies are excluded from Reviewer input.
+- Creator conversation history, unrestricted rationale, intermediate notes,
+  historical Reviews and mutable working-tree canonical copies are excluded
+  from the independent Reviewer input. Only validated, Finding-specific
+  Creator objections and prior Review history are disclosed in phase 2.
 - Reviewer runs in a temporary empty Git repository with a read-only sandbox
   and live web search enabled. The Reviewer prompt explicitly forbids local
   shell use and production repository working-tree inspection.

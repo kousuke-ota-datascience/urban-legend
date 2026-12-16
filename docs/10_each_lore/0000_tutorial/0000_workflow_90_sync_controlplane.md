@@ -38,6 +38,10 @@
   - 初回Review / re-reviewを共通に `レビュー中` として表す。
   - 同一Review cycleで変更のない受入済みartifactも00 / 10 / 20の3点セットとして再Reviewする場合は対象に含めてよい。
 
+- `challenge_review_seq: int`（WF00内部専用、任意）
+  - 変更なしの異議再Review時のみ、00 / 10 / 20全点のreview_startedと併用する。WF00が全blocking FindingへのCreator応答を検証した上で、直前の共有Review Seqを渡す。
+  - reconcileは直前3点すべてのSeq、current commit/blob、Review target、Control Plane post-SHAのexact一致と少なくとも1点のblocking Verdictを検証する。不一致やresearch_startedとの併用はBLOCKED、mutationなし。通常のCLI review-start条件は緩和しない。
+
 両eventとも `reconcile.py` が適用可能性を決定論的に検査する。同一artifactについてresearchとReviewの開始eventを同時に発行してはならない。
 
 ## 2.2. 出力
@@ -391,6 +395,8 @@ stale/diverged Review、artifact更新済み、対象外、未知artifactでは�
 5. Review write / push後の通常Workflow 90同期で、新Review factに従い `完了` または `要修正` へ収束する。
 
 初回Reviewでは `レビュー待 -> レビュー中`、re-reviewでは `再レビュー待 -> レビュー中` を基本とする。同一3点Review cycleで変更されなかったartifactは、直前Reviewがcurrent版にexact一致し受入可能であれば `完了 -> レビュー中` を許容する。
+
+変更なしの異議再Reviewでは、上記の `challenge_review_seq` を伴う内部イベントにより条件を満たす `要修正 -> レビュー中` を許容する。新Review保存前に完了へ遷移させない。Notion schemaと既存Review受入ポリシーは変更しない。
 
 ## 10.3. 共通不変条件
 

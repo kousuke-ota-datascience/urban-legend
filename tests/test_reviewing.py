@@ -351,3 +351,43 @@ def test_review10_material_meaning_loss_cannot_pass(
     body["reconstruction"]["coverage_audit"][0]["salient_meaning"] = missing_meaning
     with pytest.raises(ValueError, match="requires reconstruction.verdict=FINDING"):
         review_writer._validate_review10_coverage_contract("0001", body)
+
+
+def test_staged_audit_is_append_only_and_separate_from_review_facts(
+    tmp_path, monkeypatch, review_bodies,
+):
+    from src.orchestration.review_challenge import digest
+
+    root = tmp_path / "article"
+    review_root = root / "reviews/10_each_lore"
+    monkeypatch.setattr(review_writer, "ARTICLE_ROOT", root)
+    monkeypatch.setattr(review_writer, "REVIEW_ROOT", review_root)
+    monkeypatch.setattr(review_state, "REVIEW_ROOT", review_root)
+    monkeypatch.setattr(review_writer, "_validate_cycle_is_current", lambda cycle: None)
+    monkeypatch.setattr(review_writer, "_validate_review10_coverage_contract", lambda *_: None)
+    cycle = review_writer.ReviewCycleSnapshot(
+        "0001", 1, "2026-12-16T00:00:00Z", {
+            a: review_writer.TargetSnapshot(f"docs/{a}.json", "a" * 40, "b" * 40)
+            for a in ("00", "10", "20")
+        },
+    )
+    audit = {
+        "cycle": cycle.to_dict(), "audit_version": "1.0",
+        "independent_reviews": review_bodies,
+        "independent_digest": digest(review_bodies),
+        "creator_responses": [], "history_refs": [], "history_digest": digest([]),
+        "reconciliation": None, "final_digest": digest(review_bodies),
+    }
+    bad = {**audit, "final_digest": "bad"}
+    with pytest.raises(ValueError, match="candidate digests"):
+        review_writer.write_review_cycle("0001", cycle=cycle, reviews=review_bodies, audit=bad)
+    assert not list(review_root.rglob("*.json"))
+    result = review_writer.write_review_cycle("0001", cycle=cycle, reviews=review_bodies, audit=audit)
+    path = root / result["audit_path"]
+    assert path == review_root / "0001/audit/Audit_0001_001.json"
+    assert json.loads(path.read_text()) == audit
+    facts = review_state.load_entry_review_state("0001")
+    assert not facts.issues
+    assert len(facts.all_reviews) == 3
+    with pytest.raises(FileExistsError, match="overwrite is forbidden"):
+        review_writer.write_review_cycle("0001", cycle=cycle, reviews=review_bodies, audit=audit)

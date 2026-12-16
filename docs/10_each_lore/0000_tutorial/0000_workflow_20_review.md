@@ -362,16 +362,24 @@ D07〜D10を中心とするsense-making Reviewでは、参照文書の責務を�
 - §4〜7のsalient completeness、Scope、layer bypass、Narrative/Analysis Reconstruction、Invariance、Critical checksにおける実質的失敗はModerate以上。必須gateのFINDINGをMinorにして迂回しない。適用条件付きcheckのNOT_APPLICABLEは理由を残す。任意detailを必須gateの失敗としない。
 - 複数Minorが同じ必須判断を累積的に損なう場合は、共通根本欠陥としてModerate以上を記録する。別々の軽微な欠陥が多数あることだけでは格上げしない。曖昧な場合は根拠と反実仮想で影響を検討し、収束目的の格下げは禁止。
 
-### 8.1.1. 境界例（過去Findingからの静的評価、現行対象の正解ではない）
+### 8.1.1. Materialityの立証責任とReview Meta Output
 
-- 0169 Review 00 008: 版情報の食い違いは原資料の版と閲覧時点を確認する。実際の誤りが確定し、必要な初期流通・警告の帰属を左右しないならMinor。初期刊本における警告の成立時点を変えるならModerate。資料更新の可能性だけではFindingにしない。
-- 0169 Review 20 007: 民衆を抑える目的を実行済み作用と記述し、初巻固有の因果列を変える場合はModerate。旧Minorを機械的に受入しない。限定的破局の帰属も、共有核と著作固有の帰結の取り違えならModerate以上、周辺的な書誌誤記で支持が変わらなければMinor。
-- 0169 Review 00 010: 1968年の先行形は、月指定付き対象形の最古確認や必要な比較境界を変えず、既存主張も覆さないならResearch suggestion。現行の「五島以前に世界規模の帰結がない」等の実質的な主張を反証するならModerate。宣材現物・継承未確認を確定事実にしない。
-- 0169 Review 20 008 / 009: D11の暦上の時点指定とD16の因果列の期限を区別する。必須時間構造の誤分類ならModerate。両判定がScoped Contentと操作規則上合理的な場合はFindingにしない。期日だけからDEADLINEを決めない。
-- 0178 Review 10/20 008: 睡眠と乗車の接触条件を混同しD11/D13を変える欠陥、除外異伝へのD04依存、座席順の予測・作用、先行乗客の身体危害の欠落はModerate以上。読後の類似夢の具体化は、Contentで必要な比較境界・留保が成立しsummaryの責務外なら任意提案。誤った感染規則の断定はModerate。
-- 0081 Review 20 001: 確認済みの1994年書籍を無視してD02/D03をUとするのは必須の媒体集計に影響するためModerate。補助DimensionであってもMinorへ格下げしない。
+- Findingの存在とblockingの必要性を区別する。ReviewerがModerate/Majorを要求する場合、現行の必須契約、実在する具体的欠陥、未修正で成立しない必要な意味・判定・比較・根拠、既存記述では代替できない理由を立証する。候補情報そのものの欠落、資料との関連、詳細化の便益だけでは足りない。独自ポリシーを創作しない。
+- 既存のrationale / impact / fix_directionに記録し、schema_version 1.2と既存Verdict集約は維持する。Workflow 00配下の独立候補と最終候補について、Moderate/Majorは次のラベルを空欄にせず順序どおり記述する。
 
-事例の評価は保存済みFindingの記述に基づく条件付き判断である。独立した凍結版・典拠監査で再判定すること。
+```text
+rationale:
+Requirement: 適用する具体的な規則または必須保存目的
+Policy: 現行対象への規則の適用解釈
+Defect: 根拠を伴う具体的な不適合
+Alternative: 既存記述・既存Evidence全体・合理的な代替では不足する理由
+impact:
+Consequence: 未修正で成立しない必須の意味・判定・比較・支持
+```
+
+- 実在する欠陥であっても必須判断に実質影響がなければMinor、欠陥が示されない精密化はResearch suggestion。監査不能を自動的にMinor/Passとせず、真正な反証・必要な留保・因果構造・必須gateと累積影響は従来どおり検証する。コード不変でも必須意味の欠落はblockingになり得る。
+- ラベルの存在・非空欄等の検査は構造検証に限る。記述内容が本当に規則や根拠を支持するかはReviewerの意味論的検証と事後監査の責務である。過去の具体的Findingの評価資料は独立Reviewerのwhitelistに含めない。
+
 - checks / reconstructionの全内容をFindingへ複製せず、修正が必要な単位だけをFinding化する。同一根本欠陥を複数checkで検出しても、既存Schema上必要な対応を保持しつつ重複説明を避け、根拠・影響・修正方向は必要十分に簡潔に記録する。必須check・監査証跡は省略しない。
 
 ## 8.2. Verdict
@@ -387,14 +395,19 @@ ReviewerはFindingの意味論的内容を記述し、独自ルールでVerdict�
 
 # 9. Review保存と再Review
 
-## 9.1. 再Reviewの意味論的整合性照合（手動）
+## 9.1. 再Reviewの意味論的整合性照合
 
 1. 新しいReviewerは§3.1に従い凍結された全3artifactを過去Reviewの結論を参照せず独立監査する。Blind Decodeを固定し、初回のchecks・Finding候補と根拠を確定してから履歴照合へ進む。
 2. 履歴照合は独立判定後に、直前の完全なReview cycleと必要に応じ関連する過去cycleを用い、対象箇所・Dimension・根拠・修正内容で対応付ける（Finding IDはcycle内の識別子であり、cycle間の同一性を保証しない）。全3artifactの対象commit / blob SHA、Scope、関連Content・Evidence、適用規則、新たに確認した反証の変化を確認する。個別blobが同じでも入力全体が同じとはみなさない。
 3. 解消済みFindingは同じ実質的欠陥が残存・再発していない限り再要求しない。過去Passも無条件継承しない。逆転・再発・新規Findingでは§8の成立要件に加えて、何が変わったか、または前回見逃した実質的欠陥・誤判定をどの証拠と規則で確認したかを示す。履歴と異なること自体はFindingでも棄却理由でもない。代替判定にすぎない場合は非blockingとする。
 4. 照合では、残存・再発、新規（新根拠または見逃し）、判定逆転、解消、合理的代替・任意改善を区別する。Scope変更については対象IDだけでなく共有核・対象形の具体的意味、根拠、変更理由および影響範囲を照合する。同一根本欠陥の複数layerでの検出は、独立したcheckを保ったまま共通の最小修正方向を示す。照合によって必要な欠陥を確認・解消した場合は、現行cycleの対応checkとFinding候補を整合させ、理由を既存`review_notes`またはFindingの根拠に簡潔に記録する。過去のJSON・Verdict、凍結target、固定したBlind Decodeは変更しない。最終Verdictは既存writer契約に従う。
 
-第7次はAmendment 1を基点とし、Amendment 2の自動調停を採用しない。照合は履歴を後から参照できる手動のReview実行で保存前に行う。自動実行では追加モデル呼出しを行わず、fresh独立監査結果を既存writerで検証する。不正な出力の保存fallbackは行わない。Workflow 00の既存Codex CLIはfresh Reviewerのwhitelistに過去Reviewを渡さず、独立Review後の照合フェーズも提供していないため、自動実行で照合済みとは主張しない。自動実行の保存済み結果は手動で比較・監査できるが、既存JSONを遡及改変せず、必要なら正規の新cycleで再評価する。新規自動化・whitelist拡張・Verdict上書き・強制Passは本変更の対象外とする。
+第7次Amendment 1では第6次Amendment 2の全面調停セッションを再導入せず、Workflow 00による二段階処理を採用する。
+
+- Phase 1：fresh Reviewerは従来のfreeze-bound whitelistだけで独立監査する。候補3bodyをwriterの非保存validationとMateriality検証に通し、SHA256とともに一時ファイルへ固定してから履歴を読み出す。独立候補検証エラーのみ既存上限内のfresh retry対象とする。
+- Phase 2：同一Reviewer threadと隔離workspaceをresumeし、過去の同一EntryのReview target・Finding・check statusと、WF00が実際の対象Findingへ紐付けたCreatorの異議を提供する。履歴・応答がない初回は省略する。Creatorの会話・未限定の内部メモは開示しない。
+- 出力は変更するbody、3artifactそれぞれのhistory_assessment、各異議へのchallenge_outcomes（UPHELD / REVISED / WITHDRAWN / RESOLVED_BY_CHANGE / UNRESOLVED）と具体的根拠。UPHELDは現行blocking Finding、REVISEDは現行Findingへの参照を要する。WITHDRAWN / RESOLVED_BY_CHANGEは参照null。UNRESOLVED、参照不整合、独立Blind Decode・blind probe・blind coverageの改変、最終候補検証失敗は停止とし、独立候補へのfallbackや全面再監査はしない。人間による確認対象とする。
+- 同一対象の再ReviewはWF00の明示判断に限り、異議のみで受入にしない。必要な欠陥は最終Reviewに維持し、過去のFinding/Passを無条件に引き継がない。手動Reviewも同じ意味論的照合順序を守る。
 
 ## 9.2. 保存手順
 
@@ -403,10 +416,10 @@ ReviewerはFindingの意味論的内容を記述し、独自ルールでVerdict�
 - Codex CLI 実行では `--output-schema` を使い、現行 Review Schema 由来の JSON 構造を指定する。出力上の省略可能な `null` は保存前に省略へ戻す。意味論の gate、参照、最終 Schema の検証は writer が行う。
 - writerは保存直前に、Entry validation PASS、次Seq、対象commit/blob、working tree一致を再確認する。prepare後にartifact更新または別Review cycleの追加があれば保存せずERRORとする。
 - writerは3 artifactを同一 `Review_Seq` で一括validationし、3ファイルすべてが有効な場合だけappend-onlyで保存する。
-- 保存後、当該3 Review JSONだけを1つのReview cycle commitとしてcommit / pushする。
+- Workflow 00配下では同一cycleの独立候補・digest・Creator応答・履歴参照/digest・再裁定出力・最終digestを `reviews/10_each_lore/<Entry_ID>/audit/Audit_<Entry_ID>_<Review_Seq>.json` にappend-onlyで保存する。AuditはReview正本3点のVerdictと別の監査記録であり、既存Review readerの3点集合には含めない。3 Review JSONとAuditを同一commitとしてcommit / pushする。手動writer呼出しの既存3点保存契約は互換性のため維持する。
 - push後にWorkflow 90を**通常同期**として実行する。`review_started` は再送しない。
 - 新しいReview JSONがcurrent targetとexact一致した時点で、`レビュー中` は各artifactの受入判定に従い `完了` または `要修正` へ収束する。MinorのVerdict・Findingは保存したままとする。
-- 修正後の再Reviewでは再度prepareを行い、新しい対象SHA / blobと新Review Seqを固定し、同じ `review_started` 手順を反復する。
+- 修正後または異議申立て後の再Reviewでは再度prepareを行い、現行対象SHA / blobと新Review Seqを固定する。Canonicalが同一の異議による再ReviewはWF00のchallenge_review_seq付き内部イベントに従う。
 - Review JSON作成・再Review時にMarkdownを自動生成しない。
 - Markdown viewが必要な場合は、人からの明示指示を受けて `render_review.py` を個別実行する。
 - 旧Reviewを上書きしない。
