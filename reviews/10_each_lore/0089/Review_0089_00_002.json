@@ -1,0 +1,85 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "1989年刊書と刊行前の聴取は新婚旅行形、1992年は邦訳の書誌、1994年は同名章の目次、2012年は女子大生形の短い紙誌掲載として区別できる。2012年以前の公開Web旧版で確認したのは夫が妻を再認する比較形で、女子大生形の紙誌確認点を覆さない。いずれの確認点からも生成時期は決まらない。[1989年の書評](https://www.latimes.com/archives/la-xpm-1989-12-17-bk-1392-story.html)・[1992年の邦訳書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000002201018)・[1994年刊書の目次](https://www.library.city.nagoya.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009410236138)・[2012年4月の公開Web旧版](https://ja.wikipedia.org/w/index.php?oldid=42061945&title=だるま女)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "EVD-022と二つのSource注記に照合先のID誤記がある。資料の同定と支持関係は、正しいSource項目と各本文から回復できる。",
+      "status": "FINDING"
+    },
+    "primary_source_relation": {
+      "notes": "Brunvandの本文転記は本人による採録経路の説明を伝える。授業論文の直接閲覧、女子大生形の親族間伝達、邦訳本文の確認までは主張していない。ブログと配信コメントの一次性は各投稿・自己報告に限られる。[Brunvandの本文転記](https://www.scribd.com/document/1101507306/Curses-Broiled-Again-Jan-H-z-library-sk-1lib-sk-z-lib-sk-pdf)・[配信とコメント](https://stand.fm/episodes/6465c5fbd84c9baf38fb891f)",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜018をEVD-001〜024全体と照合した。主形の失踪、四肢切断、見世物化、時間差を経た本人の再認と、採録・流通・受容の主要な留保は保存される。美崎形については、試着室の機械的な仕掛けが拉致を成立させるという、比較上必要な肯定命題がEvidenceに欠ける。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "書誌、発行元の誌面、公開再話、研究、受容の自己報告を、それぞれが直接確認できる事実に限定して評価した。誌面は発行元PDFと紙誌の所蔵を照合した。[佛教大学図書館の誌面](https://www.bukkyo-u.ac.jp/assets/pdf/library/publish/lynzo008.pdf#page=3)・[国立国会図書館の巻号書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000010994077-i4623402)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "登録済みの要約は、確認できた記述の範囲を実質的に超えていない。美崎形の拉致手段は過大主張でなく未抽出として扱った。楽天の個別記事は記事一覧の本文再掲、Liuとゾゾゾは検索索引の該当本文で照合した。ゾゾゾの公開日の日本時間表記と構造化データは独立に再取得できなかった。[楽天ブログ記事一覧](https://plaza.rakuten.co.jp/babideboo/diaryall/)・[Liu論文](https://dukespace.lib.duke.edu/bitstreams/b25bbc41-28fd-43c6-b019-5692a08b88a7/download#page=18)・[ゾゾゾの再話](https://zozozo.jp/rumor/story-46)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "未実見の二冊、遡及的な年代帰属、オルレアンからの伝播仮説、主形の被害の実在、個人の反応と実際の行動を区別している。フランスで確認された反ユダヤ的な騒動は比較形に帰属する。[同時代の書評](https://www.lemonde.fr/archives/article/1969/12/27/la-rumeur-d-orleans-d-edgar-morin_2406838_1819218.html)・[Asserafの歴史研究](https://www.cambridge.org/core/journals/comparative-studies-in-society-and-history/article/return-to-orleans-racism-rumor-and-social-scientists-in-1960s-france/1017EC70FB25BDF95B1D679F0C9AFC14)",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0089",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-006",
+        "EVD-007",
+        "EVD-015"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "EVD-006に、美崎の要約では更衣室の仕掛けが拉致に使われることを帰属付きで加え、CNT-010とVAR-002の支持を再確認する。",
+      "impact": "Consequence: Evidenceだけでは、主形と美崎形が試着室という場面を共有しつつ、拉致機構の明示で異なることを検証できない。比較形の仕掛けを主形へ移さない判断の根拠が欠ける。",
+      "rationale": "Requirement: Workflow 20 §5.1・§8.0は、比較形を識別するために必要な因果差と帰属の保存を求める。\nPolicy: 美崎形との比較では、試着室が失踪現場であることと、試着室の仕掛けが拉致を実行することを区別する。\nDefect: 美崎は更衣室のどんでん返しによる拉致を語る。EVD-006の本文は更衣室での誘拐までで、留保欄は誘拐装置を共通設定にできないとだけ記す。\nAlternative: EVD-007は伝播についての筆者の説明であり、EVD-015の薬物と地下通路はオルレアン形に属する。いずれからも美崎形の仕掛けの役割は復元できない。[美崎の記事](https://gihyo.jp/lifestyle/serial/01/lifelog/0020)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-005"
+      ],
+      "summary": "美崎形を区別する拉致機構がEvidenceに抽出されていない。"
+    },
+    {
+      "category": "evidence_integrity",
+      "evidence_refs": [
+        "EVD-018",
+        "EVD-020",
+        "EVD-021",
+        "EVD-022"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "3箇所のIDを対応する登録済みSource IDに訂正する。",
+      "impact": "注記をたどると無関係なコラムか未登録IDに行き着く。正しい資料、掲載年と本文の分担はEVD-018、EVD-020〜022および各Sourceの書誌から回復でき、最古確認と比較形の帰属は維持される。",
+      "rationale": "SRC-006の注記が指す紙誌書誌はSRC-018ではなくSRC-014。SRC-015の注記が指す1989年の書評はSRC-020ではなくSRC-016。EVD-022が本文転記として指すべき資料はSRC-019ではなくSRC-015。",
+      "severity": "Minor",
+      "source_refs": [
+        "SRC-006",
+        "SRC-014",
+        "SRC-015",
+        "SRC-016",
+        "SRC-018"
+      ],
+      "summary": "紙誌とBrunvand刊書の照合注記が誤ったSource IDを指す。"
+    }
+  ],
+  "review_notes": "Research suggestion — 松田美佐『うわさとは何か』75頁は、女子大生形のあらすじに対するページ単位の引用があり、書籍での再提示を確認する候補になる。現時点で当該頁は未実見。『週刊読売』1981年8月2日号への間接言及は新婚旅行形に帰属し、女子大生形の早期記録には算入できない。[松田著の出版社書誌](https://www.chuko.co.jp/shinsho/2014/04/102263.html)・[75頁への引用](https://ja.wikipedia.org/wiki/だるま女#脚注)・[週刊読売への間接言及](https://ja.wikipedia.org/wiki/忽然と客の消えるブティック)",
+  "review_seq": 2,
+  "schema_version": "1.2",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0089_daruma_onna/0089_00_sources.json",
+    "blob_sha": "79f68880e2db9c5b87aa46319697c5d452f798a8",
+    "commit_sha": "55668eaf1b11c9ceea912cd05b942bea4fcf2ee6",
+    "reviewed_at": "2026-12-16T16:49:35Z"
+  },
+  "verdict": "Moderate"
+}
