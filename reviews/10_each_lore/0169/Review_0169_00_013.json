@@ -1,0 +1,67 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "1568年表示の現存最古層、月指定と人類滅亡を併記する1973年刊本、実際の成立時点を区別できる。1957年のフランス荒廃、1963年書評の同月の宇宙戦争、1968年宣材の再録にある年指定の地球滅亡を照合した。いずれも指定月付きの日本の人類滅亡命題の先行例として確定できない。[1963年の英語原著書評](https://iapsop.com/archive/materials/aberree/aberree_v10_1963-64.pdf#page=5) [1968年宣材とされる文面の再録](https://kawada0zo.hatenablog.com/entry/20130801/p1)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "EVD-002の逐語引用と、版・語義の比較や著作内容を伝える要約を区別した。転載PDFの該当頁は再取得できなかったため、所蔵本の同定と校合論文の同句を照合した。逐語の確認にはこの制約が残る。[リヨン本の書誌](https://bibale.irht.cnrs.fr/numelyo.php/97277) [鈴木の校合](https://www.jstage.jst.go.jp/article/bellf/33/0/33_51/_pdf/-char/ja)",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "SRC-006は五島の後年の発言、SRC-007は1999年展示、SRC-008は期日当月のWeb再提示をそれぞれ直接確認できる。初巻本文、早期受容、他誌経由の退職報道は各資料に示された証拠距離で扱われている。SRC-010とSRC-022は同じAP報道である。[五島の回顧](https://bunshun.jp/articles/-/39135?page=3) [国立国会図書館の展示](https://dl.ndl.go.jp/view/download/digidepo_998374_po_101.pdf?contentNo=1) [INTERNET Watch](https://internet.watch.impress.co.jp/www/article/1999/0726/nos.htm)",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜032を対象に、共有核、採用された初巻の意味形成・破局・救済、先行形と派生形の識別、受容の根拠をEVD-001〜059全体と照合した。掲載画像の出所の疑いは保持される一方、採用された人魚の的中例で、詩の描写と報道された姿が逆であることと、五島訳の一般化によってその違いが見えにくくなることが欠ける。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "古版本の複製と校合、五島本の書誌と部分引用、初期刊本の間接報告、同時代の再提示・受容、後続解釈の用途を確認した。国会図書館の書誌は副題・刊行の根拠となり、館内限定の本文は別の証拠を要する。[国立国会図書館サーチ](https://ndlsearch.ndl.go.jp/books/R100000002-I000001314234)",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "副題、原詩の解釈幅、初期刊本の破局・救済、版本差、売上、受容報告を照合した。EVD-019の数値は1999年に関するノストラダムスの終末予言を問う設問の集計と一致する。EVD-056〜059は捕獲報道の利用、画像の掲載・照合、差し替えを支持する。翻訳と捕獲報道の対応関係には別途抽出漏れがある。[學生調査 Table 9b1](https://www.kokugakuin.ac.jp/assets/uploads/2019/04/CSATRS-GA1.pdf) [第114版の掲載頁を示す記事](https://note.com/tonytani37/n/n27c3b68bf882)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "1558年版の実在、真筆性、原刊第一刷への遡及、初期増刷の前書きに関する比較報告内の不一致、画像の転載経路、退職後の移動、売上の集計差が留保されている。[初巻の版本比較](https://w.atwiki.jp/nostradamus/pages/2526.html) [1999年の同時代報道](https://www.theguardian.com/world/1999/jul/01/jonathanwatts)",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-055",
+        "EVD-056",
+        "EVD-057",
+        "EVD-058",
+        "EVD-059"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "SRC-030に帰属させて詩・五島訳・報道の三者の記述差を記録し、原刊と新聞原紙の未照合を明示する。Contentの人魚の記述とD08の根拠を再評価する。",
+      "impact": "画像の来歴や捕獲の真偽を保留しても、報道された事例がそもそも詩と合致するかは検証できる。現行Evidenceではこの比較ができず、採用された信用形成の手掛かりを、訳を介した対応付けではなく詩と報道の直接の一致として読む余地が残る。",
+      "rationale": "SRC-030の「懐疑的な視点」は、詩の人面・魚尾の描写、五島訳での一般的な人魚表現、報道された魚の上半身と人の下半身を比較する。EVD-055〜059を合わせると、捕獲報道を予言全般の信用につなぐ論法、画像の姿と出所の疑い、後の象徴解釈への差し替えは復元できる。五島訳で具体的特徴が省かれ、報道された姿が詩の描写と逆になる関係は復元できない。[第3巻21番の本文・訳・諸解釈](https://w.atwiki.jp/nostradamus/pages/1980.html)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-030",
+        "SRC-020",
+        "SRC-031"
+      ],
+      "summary": "初巻の人魚の的中例について、原詩と捕獲報道の食い違いを検証できない。"
+    }
+  ],
+  "review_notes": "全文や現物を再取得できなかった資料は、凍結版の抽出、検索収録文、照合可能な補助資料の範囲で評価した。これにはリゴー版転載PDF、クラウタウの記事、1963年書評のPDF、MoMAの指定図版が含まれる。五島本第一刷の該当頁、雑誌原紙、放送録画、1968年宣材原物の直接照合は未実施。",
+  "review_seq": 13,
+  "schema_version": "1.2",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+    "blob_sha": "c4c478fd06acc8111a4605e383ead02dad42e9df",
+    "commit_sha": "5cd01275dc82c418a0a3a02eada6b3b792418e8e",
+    "reviewed_at": "2026-12-16T00:25:28Z"
+  },
+  "verdict": "Moderate"
+}
