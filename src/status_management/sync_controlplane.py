@@ -49,6 +49,7 @@ def sync_controlplane(
     *,
     research_started: Iterable[str] = (),
     review_started: Iterable[str] = (),
+    challenge_review_seq: int | None = None,
 ) -> dict:
     try:
         cp = load_entry_state(entry_id)
@@ -61,6 +62,7 @@ def sync_controlplane(
             _relations(cp, git, reviews),
             research_started=research_started,
             review_started=review_started,
+            challenge_review_seq=challenge_review_seq,
         )
         base = {
             "entry_id": entry_id,
