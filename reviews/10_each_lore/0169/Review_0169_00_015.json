@@ -1,0 +1,65 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "原詩の現存確認は1568年版系統。対象の日本語の指定月付き人類滅亡説は、今回の確認範囲では1973年11月刊本が最も早い。1957年形のフランス荒廃、1963年書評の同月の宇宙戦争、1968年宣材再録の月を明示しない地球滅亡、1973年4月邦訳が未照合のウィルソンを比較した。確認点から成立年や起源は確定できない。[鈴木の古版本研究](https://www.jstage.jst.go.jp/article/ellf/126/0/126_27/_pdf/-char/ja#page=1) [ウィルソン英語版](https://selfdefinition.org/colin-wilson/Colin-Wilson-The-Occult.pdf#page=296) [邦訳書誌](https://ci.nii.ac.jp/ncid/BN02426122?l=ja)",
+      "status": "PASS"
+    },
+    "evidence_integrity": {
+      "notes": "EVD-002の第4行は指定のリゴー版複製と一致する。現代資料の要約も、著者の回顧、媒体が伝えた引用、評者の解釈を区別している。原詩の引用と世界滅亡の解釈も識別できる。[リゴー版複製](https://www.astrologie-mondiale.com/wp-content/uploads/2021/01/Les-propheties-de-Nostradamus-edition-Rigaud.pdf#page=200)",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "五島本人の発言、番組が引用した末章を伝える報道、研究者が引用した付章、第41版を使用したという書評、第114版として公開された紙面写真の証拠距離が維持されている。原刊第一刷の本文、新聞原紙、画像の転載経路は未確認として残る。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "SRC-001〜035について、古版本・先行形、初巻の提示と版本差、具体的な破局・救済、比較形、流通・受容・反証をEVD-001〜063全体と照合した。人魚の捕獲報道が的中例に使われたこと、姿の不一致、図版の来歴の留保は保持されている。五島がこの報道を唯一の例として扱った主張と、解説が示す先行の捕獲報告が欠ける。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "現存古版本の複製、五島本の書誌・頁指定付き引用、同時代の展示・報道、後年の書評・版本比較を、それぞれの確認範囲で使っている。APの二つの掲載は同一通信社の報道として扱われている。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "指定月と人類滅亡を結ぶ副題、復活目的を含む本文引用、初期刊本固有の破局経路・救済論、期日当月の再提示、限定的な受容上の反応を、各資料の帰属と照合した。調査参加者の回答割合も集計表と一致する。[国立国会図書館書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000001314234) [徐翌の本文引用](https://da.lib.kobe-u.ac.jp/da/kernel/81010089/81010089.pdf#page=14) [國學院大學の調査報告](https://www.kokugakuin.ac.jp/assets/uploads/2019/04/CSATRS-GA1.pdf#page=92)",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "1558年版の実在、原詩の真筆性と異読、初巻第一刷への遡及、前書きの差し替え時期をめぐる表と本文の不一致、巻末加筆の文面、初巻売上の報道差が保持されている。退職の報告から避難の実施や全国の行動規模を推定していない。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0169",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-055",
+        "EVD-056",
+        "EVD-057",
+        "EVD-058",
+        "EVD-060"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "五島による唯一性の主張と、解説が挙げる先行の捕獲報告を、帰属と確認限界を付けてEvidenceに追記する。捕獲の実在は未確認として扱い、ContentとD08の根拠記述に必要な反映を再評価する。",
+      "impact": "初巻が将来の滅亡予告の信用を高めるため、同種の報告が他にないという前提から一件の報道に強い証明力を持たせたことを検証できない。形態の不一致や図版の疑義を押さえても、既存の捕獲譚と似た報告を一度きりの異例な的中として扱う問題は評価できない。",
+      "rationale": "SRC-030の「同時代的な視点」は初巻p.138を挙げ、五島が予言者の時代以来、捕獲が広く知られたのはこの一件だけだと位置付けたと伝える。同節は16世紀の瓦版に出現・捕獲の噂が繰り返し載ったとも指摘する。EVD-055〜060からは、報道を難しい予言の的中として扱う論法と、形態・画像をめぐる問題まで復元できる。既報が一例しかないという前提と、それに対する同種報告の先行例は復元できない。[第3巻21番の解説と注15](https://w.atwiki.jp/nostradamus/pages/1980.html#id_e6aa766b)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-030"
+      ],
+      "summary": "人魚の捕獲報道を特別な的中例にするために五島が置いた唯一性の主張と、その反対材料がEvidenceにない。"
+    }
+  ],
+  "review_notes": "第一刷、1965年邦訳本文、ウィルソン邦訳の該当本文、1968年宣材原物、放送映像は直接照合できなかった。古版本・論文・記事の一部は公開複製または検索収録版で確認した。Research suggestion：1999年6月の女子短大の授業内調査には、同時期の受容者が申告した媒体の内訳がある。設問が対象命題の三要素を一体として提示するかと、標本の範囲を確認できれば、媒体経路の補足に使える。[佐藤健の調査報告](https://tenkyo.net/kaiho/pdf/1999_07/1999-07-06.pdf#page=1)",
+  "review_seq": 15,
+  "schema_version": "1.2",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0169_nostradamus_prophecy/0169_00_sources.json",
+    "blob_sha": "72f05bfffb6712d60ee2e713d141b02caa726d91",
+    "commit_sha": "bdb5e2128fa36218f3cb21178f190994282e4511",
+    "reviewed_at": "2026-12-16T00:48:56Z"
+  },
+  "verdict": "Moderate"
+}
