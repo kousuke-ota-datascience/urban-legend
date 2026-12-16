@@ -1,0 +1,188 @@
+{
+  "artifact": "20",
+  "checks": {
+    "analysis_invariance": {
+      "notes": "summaryは重点次元の因果構造と必要な境界を保持する。とくに、数年が再発見までの間隔で、空白内での加害過程は不明という区別を復元できる。",
+      "status": "PASS"
+    },
+    "causality": {
+      "notes": "D11〜D15の主因果列は接続する。D16は身体損傷を生じさせる時間編成に、再発見によって損傷を知るまでの時間を代入している。F004参照。",
+      "status": "FINDING"
+    },
+    "content_layer_bypass": {
+      "notes": "D02は美崎による1994年書籍への関連づけを用いるが、その意味はEVD-007にあり、参照先のScoped Contentにはない。F001参照。",
+      "status": "FINDING"
+    },
+    "d12_d13_d15_causal_chain": {
+      "notes": "CNT-002〜004から、連れ去られた女性に四肢への物理的加害が直接及び、重大な欠損が残る。友人の再認は別の知識上の帰結で、友人を直接の被害対象へ置いていない。",
+      "status": "PASS"
+    },
+    "d18_scope_independent_x_evidence": {
+      "notes": "L3は付与されていない。CNT-008の注意・恐怖・旅行回避意向は保持され、行動変化の独立した確認や、比較形オルレアンの騒動を用いたL3認定はない。",
+      "status": "NOT_APPLICABLE"
+    },
+    "d19_publicability_vs_national_distribution": {
+      "notes": "CNT-007が支持する公開Webでの実際の再提示に限定し、読者数・到達地域・全国的大衆は認定していない。",
+      "status": "PASS"
+    },
+    "d20_missing_info_vs_no_one_knows": {
+      "notes": "CNT-002〜004では友人が被害を一部知るが、真相や対処情報の特権的保持者は判定できない。Uは妥当で、NO_ONE_KNOWSを付与していない。",
+      "status": "PASS"
+    },
+    "d21_reality_anchor": {
+      "notes": "パッケージ旅行、試着室、街角という一般的な現実背景がA1を支持する。比較形の実在地や実在人物、典拠の実在性を主形のアンカーに算入していない。",
+      "status": "PASS"
+    },
+    "dimension_semantics": {
+      "notes": "D02・D03は媒体の適格性と順位、D06は判定対象となる提示形、D16は主帰結に至る時間編成に欠陥がある。D01のU、D04の再話、D05の物語＋解説、D07〜D15の主構造、D17〜D21の現行限定は支持される。",
+      "status": "FINDING"
+    },
+    "entry_classification": {
+      "notes": "犯罪・対人脅威と物語・伝説は、旅行者が人の加害を受け再認される語りに整合する。友人の登場をFOAFの伝達証拠にしていない。",
+      "status": "PASS"
+    },
+    "evidence_confidence_ceiling": {
+      "notes": "D02の1994年最古適格という判断を支える対象同定が足りず、D16の段階進行も再発見までの時間差からは支持されない。D03の公開Webでの再提示そのものは直接支持される。",
+      "status": "FINDING"
+    },
+    "semantic_traceability": {
+      "notes": "D02の美崎による書籍との対応は参照先のContentに現れない。D16も参照先から確認できるのは再認までの時間差と、加害経過の空白まで。F001・F004参照。",
+      "status": "FINDING"
+    },
+    "status_reasoning": {
+      "notes": "D02のIとD16のIは、それぞれScoped Contentで特定できる範囲を超える。D06のUは、採用形の提示を検討しても残る不明として根拠を立て直す必要がある。D01・D17・D20のUにはそれぞれ具体的な不足が示されている。",
+      "status": "FINDING"
+    },
+    "taxonomy_gap": {
+      "notes": "主形の意味形成・加害・帰結を表現する既存Childがある。D16の問題は時間構造の支持不足であり、既存分類で表現不能な安定構造は確認できない。",
+      "status": "PASS"
+    },
+    "version_scope": {
+      "notes": "VAR-001の女子大生形を対象とし、試着室での失踪・身体被害・見世物化の核と、詳しい再話に帰属する数年後の友人再認を区別する境界は妥当。比較形は同定・来歴の補助に限定される。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0089",
+  "findings": [
+    {
+      "category": "content_layer_bypass",
+      "content_refs": [
+        "CNT-005",
+        "CNT-006",
+        "CNT-007",
+        "CNT-008",
+        "CNT-010",
+        "CNT-016"
+      ],
+      "dimension_refs": [
+        "D02"
+      ],
+      "evidence_refs": [
+        "EVD-002",
+        "EVD-007",
+        "EVD-009"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "参照できるContentで支持される範囲にD02を限定し、最古媒体が決まらなければUとする。上流で先行形、採録された伝達関係、1994年の章同定を区別して保持した後、適格性と順位を再判定する。",
+      "impact": "Consequence: 掲載を知る最古の書誌と、対象Scopeが実際に流通した最古媒体が混同され、先行候補との比較も成立しない。",
+      "notes": "EVD-007は欠けた根拠の所在を示す監査証跡。D02の正当化には使用していない。",
+      "rationale": "Requirement: Workflow 20 §6.2、coding rules §8.2–8.3。Scoped Contentで識別構造と媒体・時期を結び、適格候補間の順位を支える。\nPolicy: 同名目次、後年の近接形、章本文の確認を、それぞれの支持範囲で評価する。\nDefect: D02 rationaleの美崎による書籍との対応はEVD-007にしか現れない。Scoped Contentで確認できるCNT-005の目次と、CNT-007・010・016の別資料の筋や系譜説では、1994年章に試着室を含む対象核が掲載されたことを結べない。\nAlternative: 大島の後年のFamily要約や同名目次ではその結合を代替できない。Iは候補の対象適格性を確保する規則ではない。",
+      "severity": "Moderate",
+      "summary": "D02はContentにない書籍との対応を援用し、1994年を最古適格と判定している。"
+    },
+    {
+      "category": "dimension_semantics",
+      "content_refs": [
+        "CNT-002",
+        "CNT-003",
+        "CNT-004",
+        "CNT-005",
+        "CNT-007"
+      ],
+      "dimension_refs": [
+        "D03"
+      ],
+      "evidence_refs": [
+        "EVD-008",
+        "EVD-010"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "紙誌の発信と日付を上流からContentに反映し、書籍・雑誌・Webの候補を同じ核の基準で照合して順位と確度を再判定する。Webでの再提示は確認済みとして維持する。",
+      "impact": "Consequence: 確認された紙誌の流通がポートフォリオから欠落し、WebがPrimaryとなる条件も検証できない。",
+      "notes": "紙誌の外部確認はReview 00のF002に示した。",
+      "rationale": "Requirement: Coding rules §9.1–9.3。対象の核を保持した確認媒体を評価し、構造上不可欠な媒体、資料が示す主な回路、最も早い直接確認点の順でPrimaryを決める。\nPolicy: CNT-002〜004で区別されているように、短い主形の提示も、その形に限定して媒体判定に使える。\nDefect: D03はCNT-007のWeb再提示のみを評価する。CNT-002の座談は同じ核を伝え、媒体情報を上流で照合すると紙の季刊誌への掲載が確認できる。現行Contentではその媒体・時期が欠けるため、Webのみという判断にも順位にも必要な比較根拠がそろわない。\nAlternative: 詳しい友人再認までそろうことを媒体の条件にすると、採用Scope自体が認める短い主形を落とす。刊行の外部確認をAnalysisへ直接持ち込んでもContentの欠落は解消しない。",
+      "severity": "Moderate",
+      "summary": "D03のWebのみという判定が、Scopeに含まれる短い主形の発信に同じ適格基準を適用していない。"
+    },
+    {
+      "category": "status_reasoning",
+      "content_refs": [
+        "CNT-004",
+        "CNT-005",
+        "CNT-008",
+        "CNT-009"
+      ],
+      "dimension_refs": [
+        "D06"
+      ],
+      "evidence_refs": [
+        "EVD-008",
+        "EVD-010",
+        "EVD-011",
+        "EVD-012"
+      ],
+      "finding_id": "F003",
+      "fix_direction": "上流で保存した座談・Web再話の話者自身の提示姿勢を用いて採用形を判定する。資料不足でUを残す場合も、Scope内のどの区別が決まらないかを示す。",
+      "impact": "Consequence: 実見した伝承形が真実性をどう扱うかという必須判定が、初期史料が残っているかどうかの判定に置き換わる。",
+      "rationale": "Requirement: Coding rules §4・§12、理論設計 §8.2。対象Scopeで受容者に求められる真実性を判定し、Uは必要な根拠が不足するときに用いる。\nPolicy: 初期の語り方は来歴上の留保として保持し、採用された座談・公開再話の提示形を先に評価する。\nDefect: D06 rationaleは初期の語り手がどのように主張したかをUの根拠にする。対象Scopeは後年の確認形であり、CNT-008の実話感も、CNT-009の戒めという解釈も、採用再話自体の真実性提示を決めない。必要な提示情報には上流欠落がある。\nAlternative: 初期本文未実見だけでは現行ScopeのUを根拠づけられない。現在のScoped Contentから確定値を直ちに補うこともできない。",
+      "severity": "Moderate",
+      "summary": "D06のUが、対象Scope内の確認済み提示よりも初期採録の不明を判定基準にしている。"
+    },
+    {
+      "category": "causality",
+      "content_refs": [
+        "CNT-002",
+        "CNT-003",
+        "CNT-004"
+      ],
+      "dimension_refs": [
+        "D13",
+        "D15",
+        "D16"
+      ],
+      "finding_id": "F004",
+      "fix_direction": "主列で支持できる時間編成を再判定し、動的な主列の型が特定できなければUとする。数年後の再認は帰属付きで保持し、知識上の後続帰結の時間として評価する。",
+      "impact": "Consequence: 加害が中長期に進行する伝承と、成立時点の分からない被害が数年後に発覚する伝承が、因果時間構造の比較で同じ型に計上される。",
+      "rationale": "Requirement: Coding rules §18・§21・§22.3。D16 PrimaryはD13の主作用とD15の主帰結に至る時間編成を表す。STAGED_PROGRESSIONには中長期に複数段階を経る作用の支持を要する。\nPolicy: 身体損傷の成立までと、友人がその結果を知るまでの時間を分ける。\nDefect: CNT-002〜004では、失踪、四肢を切られた状態、数年後の再発見が分かる。空白期間に損傷がどう進行したかは分からない。現行rationaleの数年を除くと変わる意味は友人による知識獲得であり、主帰結の身体損傷に至る過程ではない。\nAlternative: 叙述上の先後と再認までの間隔を合わせても、加害の段階進行、遅延、同一場面性のいずれも立証できない。現行manifestationの留保を添えてもPrimaryの含意は残る。",
+      "severity": "Moderate",
+      "summary": "D16は再認までの経過年数を、身体被害に至る中長期の段階進行としてコードしている。"
+    }
+  ],
+  "review_notes": "D01〜D21をScoped Contentから監査した。外部資料は上流欠落と支持強度の確認に用い、Scoped Contentにない意味から代替コードを確定していない。",
+  "review_seq": 1,
+  "schema_version": "1.2",
+  "sensemaking_reconstruction": {
+    "content_refs": [
+      "CNT-001",
+      "CNT-002",
+      "CNT-003",
+      "CNT-004"
+    ],
+    "dimension_refs": [
+      "D07",
+      "D08",
+      "D09",
+      "D10"
+    ],
+    "model": "ごく普通の旅行先の試着室で女性が戻らなくなる。何が彼女に起きたかが説明を要求する問題となる。失踪という最初の出来事に、別の国で友人が四肢を欠いた本人を見いだす場面が手掛かりとして重なる。伝承はこの二場面を、外から見えない連れ去りと身体への加害でつなぎ、日常の買い物の場を隠れた対人危険の場として理解可能にする。原因の担い手は人間と読める一方、人数、組織、所属、実行経路は定まらない。だるまという形容は外見を把握させ、友人の再認は被害が同じ人物に生じたことを示す。",
+    "notes": "D07の誘拐・暴行への脅威、D08の出来事への直接遭遇、D09の隠れた原因化、D10の人間の加害という並びは、対象、手掛かり、操作、因果源の関係を保つ。",
+    "status": "PASS"
+  },
+  "target": {
+    "artifact_path": "docs/10_each_lore/0089_daruma_onna/0089_20_analysis.json",
+    "blob_sha": "386e2e58833c119d15827fa8762830f473ff4a6a",
+    "commit_sha": "821ae68f9b36efaee7d6d99696331052da717459",
+    "reviewed_at": "2026-12-16T16:36:05Z"
+  },
+  "verdict": "Moderate"
+}

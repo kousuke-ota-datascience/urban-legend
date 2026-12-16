@@ -1,0 +1,209 @@
+{
+  "artifact": "10",
+  "checks": {
+    "evidence_content_support": {
+      "notes": "主形の筋、詳しい形の再発見、収録と回顧の区別、比較形の主要差は参照Evidenceに沿う。CNT-010の仕掛けは美崎形に限定され、主形の拉致機構へ移されていない。",
+      "status": "PASS"
+    },
+    "narrative_reconstruction": {
+      "notes": "主形の旅行者、失踪、四肢欠損と展示、別国での再認を、帰還などを補わず再構成できる。",
+      "status": "PASS"
+    },
+    "salient_content_completeness": {
+      "notes": "EVD-001〜017を、主形、来歴・受容、VAR-002〜007、比較する実在人物の各群として監査した。現行Evidenceから必要な来歴上の対応と、座談での提示評価をContentに追跡できない。Review 00で特定したEvidence未抽出部分をSourceから補完していない。",
+      "status": "FINDING"
+    },
+    "structural_probe": {
+      "notes": "P01〜P12で、詳しい主形の具体的展開と必要な留保・境界が一致する。",
+      "status": "PASS"
+    },
+    "summary_reconstruction": {
+      "notes": "対象の因果、時間差、だるまに似た外見、同一人物の再認、発見後の不明を復元できる。summaryに必要な意味は5件のcoverage_refsで追跡できる。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "生成・伝播・拉致手段・再認の手掛かり・救出とその後・独立事件記録・社会行動の限界を保持する。典拠の提示評価の未抽出は完全性チェックに記録した。",
+      "status": "PASS"
+    },
+    "variant_boundary": {
+      "notes": "VAR-001の核と詳しい再話の終端を区別し、VAR-002〜007の場所・仕掛け・取引・発見者・後日談を主形へ遡及していない。1994年の本文未確認形を初期variantに立てていない。",
+      "status": "PASS"
+    }
+  },
+  "entry_id": "0089",
+  "findings": [
+    {
+      "category": "salient_content_completeness",
+      "content_refs": [
+        "CNT-005",
+        "CNT-007",
+        "CNT-010",
+        "CNT-016"
+      ],
+      "evidence_refs": [
+        "EVD-002",
+        "EVD-007",
+        "EVD-009"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "CNT-016等にEVD-007の書籍への言及とその限界を帰属付きで保持する。章の内容を確認したかのような推論を避け、D02の主張も支持範囲へ限定する。",
+      "impact": "Consequence: 現行D02が使う間接同定の一段がContentから監査できず、同名採録をどこまで対象Scopeへ帰属させられるかを判断できない。",
+      "rationale": "Requirement: Workflow 20 §4.2・§5.2。既存の対象同定・媒体判断を検証するために必要な帰属と証拠の限界を保持する。\nPolicy: 同名目次と個別の筋の対応を検証できるよう、確認された掲載と、後年の筆者が結び付けた書名を区別する。\nDefect: EVD-007の書籍への言及がCNT-016に残らない。CNT-005は同名目次、CNT-007は大島の広い核、CNT-010は美崎形の筋を保持するが、美崎がこの系統の刊行例として当該書を挙げたという関係を表現していない。\nAlternative: この3記述を併読しても、後年の筆者による関連づけと、1994年章の実見に基づく構造同定の違いを検証できない。",
+      "severity": "Moderate",
+      "summary": "美崎が1994年の書籍を関連する刊行例として挙げたことがContentで追跡できない。",
+      "variant_refs": [
+        "VAR-002"
+      ]
+    },
+    {
+      "category": "salient_content_completeness",
+      "content_refs": [
+        "CNT-002",
+        "CNT-008",
+        "CNT-009"
+      ],
+      "evidence_refs": [
+        "EVD-008",
+        "EVD-011",
+        "EVD-012"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "EVD-008の評価を座談の話者に帰属させてContentへ補う。詳しいWeb再話の真偽留保は00で抽出された後に取り込む。",
+      "impact": "Consequence: 座談の短い形で、あり得そうな話として例示することと体験事実の主張を区別できない。D06の評価が初期資料の不足だけに引き寄せられる。",
+      "rationale": "Requirement: Workflow 20 §4.2・§5.2、理論設計 §8.2。確認済みのScope内の提示形を評価するために、話者が求める本当らしさの手掛かりを保持する。\nPolicy: 再話者による可能性の評価と、読者の実話感、事件の実在を別々に評価できるようにする。\nDefect: EVD-008には座談の話者が現実に起こり得そうな話と評したことがある。CNT-002とCNT-009は座談の筋またはWeb記事の戒めを保存するが、その評価を保存していない。\nAlternative: CNT-008の受容者の回顧やCNT-009の戒めという読みには、座談で話者がどう提示したかを代替する支持がない。",
+      "severity": "Moderate",
+      "summary": "確認できる短い主形に付された話者の現実性評価がContentに残らない。",
+      "variant_refs": [
+        "VAR-001"
+      ]
+    }
+  ],
+  "reconstruction": {
+    "analysis_invariance": {
+      "notes": "D07〜D18・D21に必要な、失踪と再認から隠れた人為的加害を推論する関係、場面条件、直接対象、身体損傷、発見までの時間差と空白、制御情報の不足、作品内作用、一般的現実背景を再構成できる。D16の現行コードの適否はこれと独立に判定した。",
+      "status": "PASS"
+    },
+    "blind_decode": "海外をパッケージツアーで旅行していた女子大生が、衣料品店の試着室に入ったあと消息を絶つ。人に連れ去られ、両腕と両脚を切られ、だるまのような外見を人前にさらされる。数年後、別の国の街角で、友人が見世物にされている女性を失踪した本人だと認め、そこで話が終わる。犯人の身元、連れ去り方、空白期間の経過、本人確認の手掛かり、救出やその後は不明。入室すれば再現する規則や回避法は示されず、具体的な国名・仕掛け・後日談は他の形から補わない。",
+    "coverage_audit": [
+      {
+        "blind_reconstruction": "旅行中の女子大生の入室と、その場で生じた失踪を復元できる。再現条件は示されない。",
+        "content_ref": "CNT-001",
+        "difference": "NONE",
+        "salient_meaning": "海外パッケージ旅行中の女子大生が衣料品店の試着室に入る。入室による再現規則は示されない。"
+      },
+      {
+        "blind_reconstruction": "試着室で消息を絶ち、人に連れ去られたとされる。誰がどう実行したかは不明。",
+        "content_ref": "CNT-002",
+        "difference": "NONE",
+        "salient_meaning": "入室後の失踪は連れ去りとして語られ、加害者と拉致手段は不明。"
+      },
+      {
+        "blind_reconstruction": "四肢切断、だるまに似た外見、展示、失踪者との同一性を復元できる。",
+        "content_ref": "CNT-003",
+        "difference": "NONE",
+        "salient_meaning": "両腕両脚を切られ、失踪者本人がだるまに似た外見の見世物となる。"
+      },
+      {
+        "blind_reconstruction": "数年と国境を隔てた街角での再認が結末。救出もその後も語られない。",
+        "content_ref": "CNT-004",
+        "difference": "NONE",
+        "salient_meaning": "数年後、別の国の街角で友人が本人を再認する。認めた手掛かりと発見後の消息は不明。"
+      },
+      {
+        "blind_reconstruction": "物語から有効な対処法は分からない。",
+        "content_ref": "CNT-009",
+        "difference": "NONE",
+        "notes": "記事の社会的解釈をsummaryに再掲しなくても、作中の規則と留保を復元できる。",
+        "salient_meaning": "主形に有効な回避手順・安全条件は示されない。記事による戒めという読みはContent全体の保存対象。"
+      }
+    ],
+    "probes": [
+      {
+        "blind": "旅行中の女子大生、数年後に本人を認める友人、素性不明の人間の加害側。",
+        "difference": "NONE",
+        "probe_id": "P01",
+        "reference": "女子大生、詳しい形での発見者である友人、素性・所属不明の加害側。"
+      },
+      {
+        "blind": "失踪し、両腕両脚を切られるその女子大生。",
+        "difference": "NONE",
+        "probe_id": "P02",
+        "reference": "連れ去られ、四肢への暴力と見世物化を受ける同一人物。"
+      },
+      {
+        "blind": "旅先の衣料品店で試着室に入ったあと消息を絶つ。",
+        "difference": "NONE",
+        "probe_id": "P03",
+        "reference": "海外旅行先で試着室に入り失踪する。入室は被害に遭う場面を定める。"
+      },
+      {
+        "blind": "人が連れ去り、見世物にする。身元や所属は不明。",
+        "difference": "NONE",
+        "probe_id": "P04",
+        "reference": "失踪は人による誘拐として語られ、個人や組織は特定されない。"
+      },
+      {
+        "blind": "連れ去り、両腕両脚を切り、だるまに似た姿を人前にさらす。拉致手段は不明。",
+        "difference": "NONE",
+        "probe_id": "P05",
+        "reference": "人為的な拉致と四肢への加害、見世物化。具体的な実行過程は明かされない。"
+      },
+      {
+        "blind": "旅行者から失踪者となり、四肢を失った見世物の姿で、同じ女性と認められる。",
+        "difference": "NONE",
+        "probe_id": "P06",
+        "reference": "失踪、身体と扱われ方の変化、外見が変わった本人の再認。"
+      },
+      {
+        "blind": "入室と失踪のあと、数年を隔てて別の国で発見される。途中の時点と経過は不明。",
+        "difference": "NONE",
+        "probe_id": "P07",
+        "reference": "詳しい形では失踪から別国での再発見まで数年。空白中の詳しい経過は不明。"
+      },
+      {
+        "blind": "入室は場面条件。同じ帰結が再現する規則や禁忌は示されない。",
+        "difference": "NONE",
+        "probe_id": "P08",
+        "reference": "ツアーや入室だけで被害を反復する規則は資料にない。"
+      },
+      {
+        "blind": "有効な回避・制御法は不明。",
+        "difference": "NONE",
+        "notes": "戒めという記事の解釈はContentに保存されている。",
+        "probe_id": "P09",
+        "reference": "後年の戒めという解釈はあるが、物語には有効な回避手順が示されない。"
+      },
+      {
+        "blind": "別国の街角で、だるまに似た姿の見世物として友人に本人と認められる。",
+        "difference": "NONE",
+        "probe_id": "P10",
+        "reference": "見世物の状態で友人が失踪者本人を見いだし、詳しい主形の話はそこで終わる。"
+      },
+      {
+        "blind": "犯人、誘拐法、再認の手掛かり、救出、帰国、発見後の消息は不明。事件の独立記録は未確認。",
+        "difference": "NONE",
+        "probe_id": "P11",
+        "reference": "同じ不明点を保持する。空白期間の出来事や被害の実在も確定しない。"
+      },
+      {
+        "blind": "試着室での失踪と身体が変わった本人の展示・再発見が主形を識別する。国名、仕掛け、後日談は取り込まない。",
+        "difference": "NONE",
+        "notes": "比較形の全展開や採録書誌の再掲は、このsummaryの再構成に不要。",
+        "probe_id": "P12",
+        "reference": "VAR-001の短い核と詳しい終端を識別できる。比較形の追加要素と未実見の初期層を主形に帰属させない。"
+      }
+    ],
+    "reference_story": "日本から海外へ旅行した若い女性が衣料品店の試着室に入り、消息を絶つ。座談の短い形では女子大生の試着室からの誘拐と、別の国で四肢を切られ見世物になった被害が語られる。詳しい形ではパッケージ旅行の数年後、別の国の街角で友人が、四肢を欠いただるまのような姿の見世物を同じ女性と認める。拉致の手段・加害者の特定・認めた手掛かり・救出やその後は不明。入室による再現規則や有効な回避法は示されない。具体的な行き先・仕掛けや比較形の後日談は主形に移さない。",
+    "verdict": "PASS"
+  },
+  "review_notes": "要約の再構成は成立する。Content全体の判定には、要約への再掲を要しない来歴・提示上の根拠の欠落が残る。",
+  "review_seq": 1,
+  "schema_version": "1.2",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0089_daruma_onna/0089_10_contents.json",
+    "blob_sha": "0ea342629091dc5d24deead0c647a29e5a60aa2a",
+    "commit_sha": "02b682ad4000c14e063d0f5433bf72cc42340617",
+    "reviewed_at": "2026-12-16T16:36:05Z"
+  },
+  "verdict": "Moderate"
+}

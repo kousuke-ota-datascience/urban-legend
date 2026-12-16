@@ -1,0 +1,118 @@
+{
+  "artifact": "00",
+  "checks": {
+    "earliest_attestation": {
+      "notes": "1994年の同名採録は目次で確認できる。共有核を備える新婚旅行形には、それより古い書籍再提示と、それに先行する親族からの伝聞の記録がある。女子大生形の最古確認とは粒度を分けて比較する必要がある。F001参照。",
+      "status": "FINDING"
+    },
+    "evidence_integrity": {
+      "notes": "EVD-001〜017はいずれも要約として扱われ、逐語引用や事件記録として提示されていない。必要な抽出漏れは完全性チェックに記録した。",
+      "status": "PASS"
+    },
+    "primary_source_relation": {
+      "notes": "目録と採録本文、再話の公開と被害事件、受容者の自己報告と初期流通を区別できる。ゾゾゾの再話は起源や実在を立証する独立資料に用いられていない。",
+      "status": "PASS"
+    },
+    "salient_evidence_completeness": {
+      "notes": "EVD-001〜017を全登録典拠と照合し、現行の最古媒体・確認媒体を変え得る反証も確認した。主形の失踪、身体損傷、展示、再認は保存される。先行する近接形の伝達記録、紙誌での主形提示、Web再話の真実性提示、大阪比較形の精神的帰結に実質的な欠落がある。",
+      "status": "FINDING"
+    },
+    "source_assessment": {
+      "notes": "登録13件を用途別に照合した。書誌は刊行・収録、公開再話は提示内容、自己報告は受容経験を支持する。SRC-004は個別URLに代えて同じブログの一覧掲載本文を確認した。",
+      "status": "PASS"
+    },
+    "source_evidence_support": {
+      "notes": "既存の書誌、再話の筋、後年の回顧、オルレアンの騒動、中村久子の略歴は、それぞれの典拠が支持する範囲に収まる。",
+      "status": "PASS"
+    },
+    "uncertainty_preservation": {
+      "notes": "採録本文、成立時期、系譜、被害の実在、実際の旅行中止への留保は維持される。採用Web再話が受容者に示す真偽の留保はEvidenceに保存されていない。F003参照。",
+      "status": "FINDING"
+    }
+  },
+  "entry_id": "0089",
+  "findings": [
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-001",
+        "EVD-002",
+        "EVD-003",
+        "EVD-007",
+        "EVD-009",
+        "EVD-013"
+      ],
+      "finding_id": "F001",
+      "fix_direction": "1989年の再話、採録された伝達関係、1992年邦訳への間接証拠を確度別に記録する。同名採録、共有核の確認点、詳しい女子大生形の確認点を区別し、D02の適格候補と順位を再評価する。",
+      "impact": "Consequence: 1994年の同名採録を最古の適格媒体と扱うと、共有核がそれ以前に発信されていたことと、限定された親族伝達の報告が失われる。逆に先行形を女子大生形と同一視すると、その形の最古確認を過大に遡らせる。",
+      "rationale": "Requirement: Workflow 20 §5.1・§8.0、coding rules §8.2–8.3。対象の識別構造と時期・媒体・伝達関係を結ぶ根拠を保持する。\nPolicy: 同名採録と、別名でも採用形の共有因果核を備える近接形を比較し、詳しい女子大生形への帰属の可否を記録する。\nDefect: Brunvandの1989年刊書には、パリの試着室で消えた日本人新婚女性を、数年後に夫の友人がマニラで四肢を損傷した見世物として発見する再話がある。著者はShudoがいとこから聞いた経路を記す。1992年の邦訳書誌と、邦訳に類話が載るという後年の言及も確認した。\nAlternative: EVD-001〜003、007、009、013では、この共有核を具備する先行書籍と具体的な親族伝達を比較できない。1989年形から女子大生形や日本国内の伝達時期を確定することもできない。[1989年刊書の本文転記](https://www.scribd.com/document/1101507306/Curses-Broiled-Again-Jan-H-z-library-sk-1lib-sk-z-lib-sk-pdf) [1989年の同時代書評](https://www.latimes.com/archives/la-xpm-1989-12-17-bk-1392-story.html) [1992年邦訳書誌](https://ndlsearch.ndl.go.jp/books/R100000002-I000002201018) [邦訳への言及](https://www5d.biglobe.ne.jp/~DD2/Rumor/column/daruma.htm)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-001",
+        "SRC-002",
+        "SRC-005",
+        "SRC-007"
+      ],
+      "summary": "最古媒体の検証に必要な、1994年以前の近接形と伝達記録が未抽出。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-008",
+        "EVD-010"
+      ],
+      "finding_id": "F002",
+      "fix_direction": "EVD-008に対応するH証拠として、実際に筋を載せた紙の巻号と発行時点を記録し、D03の候補比較へ渡す。",
+      "impact": "Consequence: 確認済みの雑誌媒体がポートフォリオから消え、Webのみとする現行D03の候補比較とPrimary順位を検証できない。",
+      "rationale": "Requirement: Workflow 20 §5.1・§8.0、coding rules §9.1–9.3。現行Scopeの核を実際に再提示した確認媒体を保持する。\nPolicy: 試着室での失踪、四肢への加害、別の国での見世物化を備える短い形は、詳しい友人再認を省略していても媒体判定に適格となる。\nDefect: SRC-006の座談は紙の季刊『Lynzo』vol. 8に掲載され、2012年7月の当該巻の所蔵が確認できる。EVD-008は筋を取るが、紙媒体での発信と刊行時点を保持していない。\nAlternative: PDFの閲覧可能性や座談会の発言位置では、紙の季刊誌としての再提示とWeb再話との前後を判定できない。[佛教大学の誌面・奥付](https://www.bukkyo-u.ac.jp/assets/pdf/library/publish/lynzo008.pdf) [国立国会図書館の巻号・所蔵](https://ndlsearch.ndl.go.jp/books/R100000002-I000010994077)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-006",
+        "SRC-008"
+      ],
+      "summary": "主形の核を載せた2012年の紙の季刊誌が、媒体の証拠として保存されていない。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-010",
+        "EVD-011",
+        "EVD-012"
+      ],
+      "finding_id": "F003",
+      "fix_direction": "当該記事に帰属させて真偽留保を抽出する。記事が並記する実在人物の話は、主形の被害が実在したとの確証に使わない。",
+      "impact": "Consequence: 採用Web再話を真偽を開いた提示として評価できず、初期資料が未確認であることと、現に確認した提示形のスタンスが混同される。",
+      "rationale": "Requirement: Workflow 20 §5.1・§8.0、coding rules §12。採用した提示形が受容者に求める認識論的スタンスを保持する。\nPolicy: 話を載せた記事自身の留保を、調査者による事件確認や読者の信じ方と区別する。\nDefect: SRC-008は詳しい筋を紹介する際に被害の実態を未確定と位置づけ、末尾でも可能性を述べる形にとどめる。EVD-010〜011には筋・年代・戒めの読みがあり、この提示上の留保はない。\nAlternative: 事件の独立記録が得られないという調査上の留保や、EVD-012の読者の実話感では、記事自身がどの程度の真実性を主張したかを復元できない。[ゾゾゾの再話と結語](https://zozozo.jp/rumor/story-46)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-008"
+      ],
+      "summary": "詳しい主形を提示する記事の真偽留保が抽出されていない。"
+    },
+    {
+      "category": "salient_evidence_completeness",
+      "evidence_refs": [
+        "EVD-004"
+      ],
+      "finding_id": "F004",
+      "fix_direction": "EVD-004に精神的変調と精神科への極秘入院を再話内の主張として短く補い、大阪形のContentを更新する。",
+      "impact": "Consequence: 主形との差が再発見後の尺と家族の反応に縮まり、大阪形に固有の精神面の結果とその後の処遇を比較できない。",
+      "rationale": "Requirement: Workflow 20 §5.1・§8.0。比較異伝を識別する終端と帰結領域を、原話への帰属付きで保持する。\nPolicy: 再認で終わる主形と、再認時の本人の状態および発見後の処遇を語る大阪形の差に適用する。\nDefect: SRC-004は、発見時に本人がすでに精神的に変調を来しており、その後も精神科病院に極秘入院していると語る。EVD-004は家族の拒絶と極秘入院を残すが、精神面の帰結を落としている。\nAlternative: 四肢欠損、妊娠、家族の拒絶、入院の組合せからは、身体治療の入院と、この再話が語る精神的帰結および処遇を区別できない。[銀ねこの再話を収める楽天ブログ記事一覧](https://plaza.rakuten.co.jp/babideboo/diaryall/)",
+      "severity": "Moderate",
+      "source_refs": [
+        "SRC-004"
+      ],
+      "summary": "大阪比較形の精神的帰結が一般的な入院へ縮約されている。"
+    }
+  ],
+  "review_notes": "1994年採録本文と1992年邦訳本文は公開範囲の制約により未実見。Research suggestion — 『週刊読売』1981年8月2日号にローマ・スペインの新婚旅行形が掲載されたという後年の出典指示がある。記事本文と見世物の有無は未確認で、確定した最古候補には算入していない。[後年の出典指示](https://note.com/horaiken/n/nf2997f5a4790)",
+  "review_seq": 1,
+  "schema_version": "1.2",
+  "target": {
+    "artifact_path": "docs/10_each_lore/0089_daruma_onna/0089_00_sources.json",
+    "blob_sha": "49986e760f4f9d6200b5058f056965069c7ed74e",
+    "commit_sha": "a62f6438802c9cf04ae2465f3928c151edd2bc38",
+    "reviewed_at": "2026-12-16T16:36:05Z"
+  },
+  "verdict": "Moderate"
+}
