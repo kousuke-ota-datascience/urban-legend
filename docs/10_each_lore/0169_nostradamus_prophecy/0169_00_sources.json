@@ -427,6 +427,47 @@
       ],
       "url": "https://www.moma.org/documents/moma_catalogue_119_300062306.pdf#page=33",
       "notes": "美術館図録の作品複製。五島本掲載画像の図柄を照合するための比較資料。新聞や書籍への転載経路を示す資料ではない。"
+    },
+    {
+      "source_id": "SRC-033",
+      "source_type": "mirror_reprint_or_restoration",
+      "title": "Colin Wilson, The Occult（英語版PDF）",
+      "locator": "Part Two, “A History of Magic”, ch. 4 末尾、pp.296–297",
+      "accessed_at": "2026-12-16",
+      "relation_to_primary": "direct_derivative",
+      "evidence_role": [
+        "C",
+        "H"
+      ],
+      "url": "https://selfdefinition.org/colin-wilson/Colin-Wilson-The-Occult.pdf#page=296",
+      "notes": "英語本文のオンライン複製。作品の英語刊行はCiNii Books BA04055212（Hodder and Stoughton、1971年）で確認した。PDFの底本の刷と1971年初版現物は未照合。"
+    },
+    {
+      "source_id": "SRC-034",
+      "source_type": "reliable_secondary_or_research",
+      "title": "CiNii Books「オカルト」新潮社版",
+      "locator": "NCID BN02426122、責任表示・出版事項・巻次",
+      "accessed_at": "2026-12-16",
+      "relation_to_primary": "direct_derivative",
+      "evidence_role": [
+        "H"
+      ],
+      "url": "https://ci.nii.ac.jp/ncid/BN02426122?l=ja",
+      "archive_info": "国立国会図書館の上巻デジタル版はPID 12610779（https://ndlsearch.ndl.go.jp/books/R100000039-I12610779）。館内限定公開、図書館・個人送信対象外と表示される。",
+      "notes": "邦訳の刊行と巻次を確認できる書誌。内容や邦訳の措辞は確認できない。"
+    },
+    {
+      "source_id": "SRC-035",
+      "source_type": "later_summary_or_commentary",
+      "title": "朝倉「日本のノストラダムス現象」",
+      "locator": "年表の1973年4月、中村保男訳『オカルト』上巻の項",
+      "accessed_at": "2026-12-16",
+      "relation_to_primary": "indirect_derivative",
+      "evidence_role": [
+        "H"
+      ],
+      "url": "https://www.ne.jp/asahi/mm/asakura/nostra/report/Phenomenon.htm",
+      "notes": "後年の年表による邦訳中の該当箇所の所在報告。引用本文や具体的な解釈の内容は掲げない。"
     }
   ],
   "evidence": [
@@ -908,6 +949,30 @@
       "content": "解説が掲げる第3巻21番の第3行は人の顔と水棲の尾を持つ魚を描く。解説が引く五島訳は姿を特定せず奇怪な人魚とする。同解説によれば、五島が引いた捕獲報道では上半身が魚、下半身が人であり、人と魚の特徴の配置は詩の描写と逆になる。五島訳の一般的な人魚という表現ではこの差が表れない。",
       "representation": "paraphrase",
       "uncertainty": "詩句は解説が掲載する転写と訳、五島訳と報道の内容は同解説の引用・紹介を介して確認した。五島本の第一刷と該当頁の現物、夕刊フジの原紙は未照合。姿の比較から五島の意図や捕獲の真偽は確定しない。"
+    },
+    {
+      "evidence_id": "EVD-061",
+      "source_id": "SRC-033",
+      "locator": "pp.296–297、1999年の四行詩とその解釈を紹介する箇所",
+      "content": "ウィルソンは1999年の第七月に恐怖の大王が空から降りるという詩を掲げ、それを世界の終わりと取る人々の読みと、宇宙からの侵入と取る読みを併記する。次頁では1999年7月が終わりそのものではなく終わりの始まりだとする可能性にも触れる。",
+      "representation": "paraphrase",
+      "uncertainty": "公開された英語版での確認。世界の終わりは紹介された一つの読みで、人類がその月に死滅すると断定する固定命題や大王と死滅との因果までは示さない。初版の措辞、邦訳への反映、五島本との伝達関係は未確認。"
+    },
+    {
+      "evidence_id": "EVD-062",
+      "source_id": "SRC-034",
+      "locator": "出版事項と責任表示・巻次",
+      "content": "CiNii Booksはコリン・ウィルソン著、中村保男訳『オカルト』上・下巻を新潮社から1973年4月に刊行された邦訳として記録する。",
+      "representation": "paraphrase",
+      "uncertainty": "刊行月は書誌で確認。国立国会図書館のデジタル上巻は館内限定と表示され、公開検索でも当該邦訳本文を確認できなかった。"
+    },
+    {
+      "evidence_id": "EVD-063",
+      "source_id": "SRC-035",
+      "locator": "年表、1973年4月『オカルト 上巻』の項",
+      "content": "朝倉は、中村保男訳『オカルト』上巻の「魔術の歴史」に、原文を併記したノストラダムスの四行詩の解釈があると記す。",
+      "representation": "paraphrase",
+      "uncertainty": "後年の年表を介した所在情報。邦訳の詩句、終末や宇宙からの侵入の解釈がどの範囲で訳出されたか、指定月の人類滅亡を一つの予告として提示したかは未確認。"
     }
   ],
   "notes": "対象は日本で流通した1999年7の月の人類滅亡説。現存古版本、1973年刊の書誌と研究中の引用、同年12月刊を用いた書評、受容記録を照合した。原刊第一刷および初巻全文は未照合。初巻の破局解釈、付章の確実性の主張と運命の変更、番組経由で伝わる人為的破滅の予防、著者回顧による被害軽減を出典別に記録した。原詩の推定成立年・真筆性、先行邦訳の全数、派生や媒体の網羅はこの範囲では確定しない。"
